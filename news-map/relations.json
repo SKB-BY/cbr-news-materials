@@ -165,8 +165,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "поставка",
 "event_date": null,
-"evidence_count": 51,
+"evidence_count": 52,
 "evidence": [
+{
+"url": "https://tvzvezda.ru/news/202611281923-RpVqZ.html",
+"published_at": "2026-11-28T16:28:21Z",
+"quote": "Ранее газета Financial Times сообщала, что Пентагон задерживает поставки ракет Patriot для боевиков ВСУ."
+},
 {
 "url": "https://t.me/sbbytoday_by/203202",
 "published_at": "2026-11-27T17:48:54Z",
@@ -186,11 +191,6 @@
 "url": "https://defence-ua.com/army_and_war/chi_dijsno_v_italiji_je_vinischuvachi_eurofighter_typhoon_dlja_peredachi_ukrajini_ta_jaki_njuansi_v_istoriji_z_mozhlivim_popovnennjam_parku_ps_zsu-24847.html",
 "published_at": "2026-11-25T17:09:00Z",
 "quote": "Чи дійсно в Італії є винищувачі Eurofighter Typhoon для передачі Україні та які нюанси в історії з можливим поповненням парку ПС ЗСУ"
-},
-{
-"url": "https://t.me/mod_russia/69323",
-"published_at": "2026-11-25T14:37:52Z",
-"quote": "Белая Церковь Киевской области, используемый для хранения грузов двойного назначения, поставляемых ВСУ западными странами."
 }
 ],
 "sentiment": {
@@ -600,6 +600,46 @@
 }
 },
 {
+"id": "rel_e8e6e2acf2c100a2",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 13,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202611281923-RpVqZ.html",
+"published_at": "2026-11-28T16:28:21Z",
+"quote": "Ранее газета Financial Times сообщала, что Пентагон задерживает поставки ракет Patriot для боевиков ВСУ."
+},
+{
+"url": "https://vpk.name/news/1174510_ft_hegset_zaderzhal_postavku_raket_patriot_na_ukrainu.html",
+"published_at": "2026-11-24T21:00:01Z",
+"quote": "FT: Пентагон задержал отправку 60 ракет для систем Patriot на Украину Министр обороны США Пит Хегсет якобы приостановил процесс передачи украинской армии около 60 зенитных ракет для комплексов противовоздушной обороны Patriot, пишут британс"
+},
+{
+"url": "https://defence24.com/defence-policy/a-new-source-of-f-16s-for-ukraine-europe-negotiates-with-the-pentagon",
+"published_at": "2026-11-24T14:10:02Z",
+"quote": "European countries are in talks with the Pentagon about transferring F-16 fighter jets from the US Air National Guard to Ukraine."
+},
+{
+"url": "https://kyivpost.com/post/91035",
+"published_at": "2026-11-24T10:38:53Z",
+"quote": "Pentagon Delays Transfer of 60 Patriot Missiles to Ukraine – FT"
+},
+{
+"url": "https://focus.ua/voennye-novosti/775799-obstrel-ukrainy-drony-rf-nanesli-udary-po-obektam-v-centralnyh-oblastyah",
+"published_at": "2026-11-24T08:00:41Z",
+"quote": "Уже должны были поступить ВСУ: Пентагон задерживает передачу Украине около 60 ракет для систем Patriot"
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_9952377d07758483",
 "from": "ent_82d695889d3fa2fa",
 "to": "ent_6db9790c0b5ee6ca",
@@ -677,46 +717,6 @@
 "score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_e8e6e2acf2c100a2",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_b677547c4bb180c5",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 12,
-"evidence": [
-{
-"url": "https://vpk.name/news/1174510_ft_hegset_zaderzhal_postavku_raket_patriot_na_ukrainu.html",
-"published_at": "2026-11-24T21:00:01Z",
-"quote": "FT: Пентагон задержал отправку 60 ракет для систем Patriot на Украину Министр обороны США Пит Хегсет якобы приостановил процесс передачи украинской армии около 60 зенитных ракет для комплексов противовоздушной обороны Patriot, пишут британс"
-},
-{
-"url": "https://defence24.com/defence-policy/a-new-source-of-f-16s-for-ukraine-europe-negotiates-with-the-pentagon",
-"published_at": "2026-11-24T14:10:02Z",
-"quote": "European countries are in talks with the Pentagon about transferring F-16 fighter jets from the US Air National Guard to Ukraine."
-},
-{
-"url": "https://kyivpost.com/post/91035",
-"published_at": "2026-11-24T10:38:53Z",
-"quote": "Pentagon Delays Transfer of 60 Patriot Missiles to Ukraine – FT"
-},
-{
-"url": "https://focus.ua/voennye-novosti/775799-obstrel-ukrainy-drony-rf-nanesli-udary-po-obektam-v-centralnyh-oblastyah",
-"published_at": "2026-11-24T08:00:41Z",
-"quote": "Уже должны были поступить ВСУ: Пентагон задерживает передачу Украине около 60 ракет для систем Patriot"
-},
-{
-"url": "https://israeldefense.co.il/en/node/73208",
-"published_at": "2026-11-24T00:00:00Z",
-"quote": "sharing Ukraine Plans to Double Drone Supplies and Triple Deep Strikes Kyiv pushes ahead with long-range strike capabilities despite Pentagon criticism, backed by security assistance packages from the UK, Germany, and Norway."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -1960,6 +1960,46 @@
 }
 },
 {
+"id": "rel_ae365a077c3b45e7",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_76aae9f116d88191",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 7,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202611281923-RpVqZ.html",
+"published_at": "2026-11-28T16:28:21Z",
+"quote": "Ранее газета Financial Times сообщала, что Пентагон задерживает поставки ракет Patriot для боевиков ВСУ."
+},
+{
+"url": "https://vpk.name/news/1174510_ft_hegset_zaderzhal_postavku_raket_patriot_na_ukrainu.html",
+"published_at": "2026-11-24T21:00:01Z",
+"quote": "FT: Пентагон задержал отправку 60 ракет для систем Patriot на Украину Министр обороны США Пит Хегсет якобы приостановил процесс передачи украинской армии около 60 зенитных ракет для комплексов противовоздушной обороны Patriot, пишут британс"
+},
+{
+"url": "https://defence24.com/defence-policy/a-new-source-of-f-16s-for-ukraine-europe-negotiates-with-the-pentagon",
+"published_at": "2026-11-24T14:10:02Z",
+"quote": "European countries are in talks with the Pentagon about transferring F-16 fighter jets from the US Air National Guard to Ukraine."
+},
+{
+"url": "https://kyivpost.com/post/91035",
+"published_at": "2026-11-24T10:38:53Z",
+"quote": "Pentagon Delays Transfer of 60 Patriot Missiles to Ukraine – FT"
+},
+{
+"url": "https://israeldefense.co.il/en/node/73208",
+"published_at": "2026-11-24T00:00:00Z",
+"quote": "sharing Ukraine Plans to Double Drone Supplies and Triple Deep Strikes Kyiv pushes ahead with long-range strike capabilities despite Pentagon criticism, backed by security assistance packages from the UK, Germany, and Norway."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_af9c3dd12649a73d",
 "from": "ent_cd3c86a3a1af0b40",
 "to": "ent_76aae9f116d88191",
@@ -2480,46 +2520,6 @@
 }
 },
 {
-"id": "rel_ae365a077c3b45e7",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_76aae9f116d88191",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 6,
-"evidence": [
-{
-"url": "https://vpk.name/news/1174510_ft_hegset_zaderzhal_postavku_raket_patriot_na_ukrainu.html",
-"published_at": "2026-11-24T21:00:01Z",
-"quote": "FT: Пентагон задержал отправку 60 ракет для систем Patriot на Украину Министр обороны США Пит Хегсет якобы приостановил процесс передачи украинской армии около 60 зенитных ракет для комплексов противовоздушной обороны Patriot, пишут британс"
-},
-{
-"url": "https://defence24.com/defence-policy/a-new-source-of-f-16s-for-ukraine-europe-negotiates-with-the-pentagon",
-"published_at": "2026-11-24T14:10:02Z",
-"quote": "European countries are in talks with the Pentagon about transferring F-16 fighter jets from the US Air National Guard to Ukraine."
-},
-{
-"url": "https://kyivpost.com/post/91035",
-"published_at": "2026-11-24T10:38:53Z",
-"quote": "Pentagon Delays Transfer of 60 Patriot Missiles to Ukraine – FT"
-},
-{
-"url": "https://israeldefense.co.il/en/node/73208",
-"published_at": "2026-11-24T00:00:00Z",
-"quote": "sharing Ukraine Plans to Double Drone Supplies and Triple Deep Strikes Kyiv pushes ahead with long-range strike capabilities despite Pentagon criticism, backed by security assistance packages from the UK, Germany, and Norway."
-},
-{
-"url": "https://defensenews.com/global/europe/2026/11/19/ukraine-plans-to-double-drone-supplies-triple-deep-strikes",
-"published_at": "2026-11-19T13:21:10Z",
-"quote": "KYIV, Ukraine — Ukraine plans to double its drone supplies and more than triple its long-range strike capabilities next year, according to Ukraine’s defense minister, as Kyiv presses ahead with its long-range strike campaign despite the Pen"
-}
-],
-"sentiment": {
-"score_pm1": -0.4,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_a4f7a48bc5d30e7d",
 "from": "ent_59965f590d8fcc04",
 "to": "ent_0ba1871797e8e25f",
@@ -2677,6 +2677,46 @@
 "score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_68b3077c127d4616",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202611281923-RpVqZ.html",
+"published_at": "2026-11-28T16:28:21Z",
+"quote": "Ранее газета Financial Times сообщала, что Пентагон задерживает поставки ракет Patriot для боевиков ВСУ."
+},
+{
+"url": "https://focus.ua/voennye-novosti/775799-obstrel-ukrainy-drony-rf-nanesli-udary-po-obektam-v-centralnyh-oblastyah",
+"published_at": "2026-11-24T08:00:41Z",
+"quote": "Уже должны были поступить ВСУ: Пентагон задерживает передачу Украине около 60 ракет для систем Patriot"
+},
+{
+"url": "https://vpk.name/news/1171198_stali_izvestny_rossiiskie_perehvatchiki_rzhavyh_kinzhalov_vsu.html",
+"published_at": "2026-11-11T21:00:01Z",
+"quote": "Эксперт Кнутов: Ракеты Rusty Dagger могут перехватывать российские системы ПВО Крылатые ракеты Rusty Dagger («Ржавый кинжал»), которые США поставили Вооруженным силам Украины (ВСУ), могут перехватывать российские системы противовоздушной об"
+},
+{
+"url": "https://vpk.name/news/1171190_nositelyami_rzhavyh_kinzhalov_vsu_stali_f-16_i_mig-29.html",
+"published_at": "2026-11-11T21:00:01Z",
+"quote": "Эксперт Степанов: Носителями украинских «Ржавых кинжалов» стали F-16 и МиГ-29 Носителями ракет Rusty Dagger («Ржавые кинжалы»), которые США поставили Вооруженным силам Украины (ВСУ), стали истребители F-16 и МиГ-29."
+},
+{
+"url": "https://t.me/uav_tech/36905",
+"published_at": "2026-08-17T16:44:30Z",
+"quote": "Сейчас ВСУ активно используют американские БПЛА Hornet, Турция собирается передать незалежной 100 тыс."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -3652,41 +3692,6 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_68b3077c127d4616",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_b677547c4bb180c5",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://focus.ua/voennye-novosti/775799-obstrel-ukrainy-drony-rf-nanesli-udary-po-obektam-v-centralnyh-oblastyah",
-"published_at": "2026-11-24T08:00:41Z",
-"quote": "Уже должны были поступить ВСУ: Пентагон задерживает передачу Украине около 60 ракет для систем Patriot"
-},
-{
-"url": "https://vpk.name/news/1171198_stali_izvestny_rossiiskie_perehvatchiki_rzhavyh_kinzhalov_vsu.html",
-"published_at": "2026-11-11T21:00:01Z",
-"quote": "Эксперт Кнутов: Ракеты Rusty Dagger могут перехватывать российские системы ПВО Крылатые ракеты Rusty Dagger («Ржавый кинжал»), которые США поставили Вооруженным силам Украины (ВСУ), могут перехватывать российские системы противовоздушной об"
-},
-{
-"url": "https://vpk.name/news/1171190_nositelyami_rzhavyh_kinzhalov_vsu_stali_f-16_i_mig-29.html",
-"published_at": "2026-11-11T21:00:01Z",
-"quote": "Эксперт Степанов: Носителями украинских «Ржавых кинжалов» стали F-16 и МиГ-29 Носителями ракет Rusty Dagger («Ржавые кинжалы»), которые США поставили Вооруженным силам Украины (ВСУ), стали истребители F-16 и МиГ-29."
-},
-{
-"url": "https://t.me/uav_tech/36905",
-"published_at": "2026-08-17T16:44:30Z",
-"quote": "Сейчас ВСУ активно используют американские БПЛА Hornet, Турция собирается передать незалежной 100 тыс."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -5272,6 +5277,36 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_73a1d7573a1f19a8",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_ed88ced226e6c399",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202611281923-RpVqZ.html",
+"published_at": "2026-11-28T16:28:21Z",
+"quote": "Ранее газета Financial Times сообщала, что Пентагон задерживает поставки ракет Patriot для боевиков ВСУ."
+},
+{
+"url": "https://focus.ua/voennye-novosti/775799-obstrel-ukrainy-drony-rf-nanesli-udary-po-obektam-v-centralnyh-oblastyah",
+"published_at": "2026-11-24T08:00:41Z",
+"quote": "Уже должны были поступить ВСУ: Пентагон задерживает передачу Украине около 60 ракет для систем Patriot"
+},
+{
+"url": "https://t.me/uav_tech/36345",
+"published_at": "2026-06-06T06:19:54Z",
+"quote": "❗️Вероятнее всего рейс связан с реализацией программы USAI (Ukraine Security Assistance Initiative), в рамках которой Пентагон продолжает закупать и поставлять вооружение для ВСУ напрямую у американских производителей."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -8370,31 +8405,6 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_73a1d7573a1f19a8",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_ed88ced226e6c399",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://focus.ua/voennye-novosti/775799-obstrel-ukrainy-drony-rf-nanesli-udary-po-obektam-v-centralnyh-oblastyah",
-"published_at": "2026-11-24T08:00:41Z",
-"quote": "Уже должны были поступить ВСУ: Пентагон задерживает передачу Украине около 60 ракет для систем Patriot"
-},
-{
-"url": "https://t.me/uav_tech/36345",
-"published_at": "2026-06-06T06:19:54Z",
-"quote": "❗️Вероятнее всего рейс связан с реализацией программы USAI (Ukraine Security Assistance Initiative), в рамках которой Пентагон продолжает закупать и поставлять вооружение для ВСУ напрямую у американских производителей."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -44012,6 +44022,166 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_7f8c0c3bc7d1b817",
+"from": "ent_5e1671988abf8a43",
+"to": "ent_bf2fbe051c9d72b1",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
+"published_at": "2026-11-28T18:38:59Z",
+"quote": "Africa Corps is a state-backed paramilitary organization that was rebranded from the Wagner Group, which was disbanded after its founder, Yevgeny Prigozhin, attempted a coup against Russian President Vladimir Putin in 2023."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_3cfecaadedbee69d",
+"from": "ent_0c36b0d6c4e30d69",
+"to": "ent_86a408b5b14fa5a6",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/uav_tech/37606",
+"published_at": "2026-11-28T16:15:05Z",
+"quote": "Напомним, Берлин передаст Киеву из своих запасов ракеты-перехватчики PAC-2 для зенитных ракетных комплексов (ЗРК) Patriot, заявил во вторник глава Минобороны ФРГ Борис Писториус."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_bf6b9a4f213a7463",
+"from": "ent_7af60e51312772aa",
+"to": "ent_86a408b5b14fa5a6",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/uav_tech/37606",
+"published_at": "2026-11-28T16:15:05Z",
+"quote": "\"Я принял решение о поставках ракет-перехватчиков PAC-2 из запасов Бундесвера\", - сказал он в ходе онлайн-встречи Контактной группы по обороне Украины."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_042f670dec1774f0",
+"from": "ent_cc536968c15118bb",
+"to": "ent_e072c37c11e4af20",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://defence-industry.eu/lockheed-martin-says-it-will-supply-peru-with-an-indago-4-drone-for-el-nino-flood-surveys-and-emergency-communications",
+"published_at": "2026-11-28T17:01:37Z",
+"quote": "Lockheed Martin says it will supply Peru with an Indago 4 drone for El Niño flood surveys and emergency communications"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_b3a75f886a43fb2c",
+"from": "ent_0105b226f2378443",
+"to": "ent_cc536968c15118bb",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://defence-industry.eu/lockheed-martin-says-it-will-supply-peru-with-an-indago-4-drone-for-el-nino-flood-surveys-and-emergency-communications",
+"published_at": "2026-11-28T17:01:37Z",
+"quote": "“We stand with Peru during this period of extraordinary humanitarian need, and we will continue to collaborate on long-term national resilience, security, and industrial development,” said Kristen Leroux, vice president and regional executi"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_60c661a79ea4f6f6",
+"from": "ent_fb9d115f2c2a9a7b",
+"to": "ent_9507678c3635d317",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/drone-industry-body-wants-five-per-cent-of-defence-budget",
+"published_at": "2026-11-28T17:00:49Z",
+"quote": "The body launched at the RAF Club in London on Wednesday morning in front of more than 120 guests from industry, Parliament, government and the Armed Forces, with Will Stone MP, the Labour MP for Swindon North and Chair of the APPG for the "
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_2b94f147ddb39323",
+"from": "ent_a3fe8fa0a414e10c",
+"to": "ent_e7fb5de102412885",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/drone-industry-body-wants-five-per-cent-of-defence-budget",
+"published_at": "2026-11-28T17:00:49Z",
+"quote": "Britain needs a specialist voice for this sector, and we welcome the launch of Autonomous UK” Alex Le Maitre, CEO of Seeing Systems, said: “A small contract carries the same assurance demands as a big one."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_64f98cbbe433cab7",
+"from": "ent_f6f22e6d2313b401",
+"to": "ent_0c58a33a4f3368a1",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/Belarus_VPO/90523",
+"published_at": "2026-11-28T16:39:01Z",
+"quote": "00:13 - сбитие разведывательного дрона \"Mavic 3 T\" 00:25 - сбитие разведывательного дрона \"Mavic 3Pro\" 00:35 - уничтожение гексокоптера…"
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 }
 ]

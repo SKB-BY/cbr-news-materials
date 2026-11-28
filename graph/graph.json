@@ -2,14 +2,14 @@
 "meta": {
 "version": "t171u-graph-1",
 "links_version": "t167u-links-2",
-"oi_as_of": "2026-11-28T19:12:09+03:00",
-"built_at": "2026-11-28T20:46:13+03:00",
+"oi_as_of": "2026-11-28T22:42:08+03:00",
+"built_at": "2026-11-28T23:06:22+03:00",
 "copyright": "© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR",
 "rule": "t167u: связь только при реальной связи (основание с URL); совместные упоминания не включены",
 "counts": {
-"nodes": 2453,
-"edges": 2276,
-"persons": 114,
+"nodes": 2458,
+"edges": 2279,
+"persons": 117,
 "darpa_programs": 779
 }
 },
@@ -620,11 +620,11 @@
 "kind": "company",
 "country": "США",
 "src": "реестр",
-"n": 275,
+"n": 276,
 "url": "https://www.lockheedmartin.com/",
 "role": "прайм: авиация, ПВО/ПРО, C-UAS, космос",
 "reg": true,
-"deg": 52
+"deg": 53
 },
 {
 "id": "mercury",
@@ -764,7 +764,7 @@
 "kind": "company",
 "country": "Германия",
 "src": "реестр",
-"n": 21,
+"n": 22,
 "url": "https://arx-robotics.com/",
 "role": "наземные роботизированные платформы",
 "reg": true,
@@ -956,7 +956,7 @@
 "kind": "company",
 "country": "Франция/Великобритания/Италия/Германия",
 "src": "реестр",
-"n": 104,
+"n": 105,
 "url": "https://www.mbda-systems.com/",
 "role": "ракеты, ПВО, C-UAS",
 "reg": true,
@@ -1040,7 +1040,7 @@
 "kind": "company",
 "country": "Эстония",
 "src": "реестр",
-"n": 18,
+"n": 19,
 "url": "https://frankenburg.tech/",
 "role": "управляемые ракетные системы (формулировка сайта: Guided Missile Systems)",
 "reg": true,
@@ -1208,7 +1208,7 @@
 "kind": "company",
 "country": "Германия",
 "src": "реестр",
-"n": 174,
+"n": 175,
 "url": "https://quantum-systems.com/",
 "role": "разведывательные БЛА (Vector)",
 "reg": true,
@@ -1268,7 +1268,7 @@
 "kind": "company",
 "country": "Австрия",
 "src": "реестр",
-"n": 46,
+"n": 47,
 "url": "https://schiebel.net/",
 "role": "БЛА вертикального взлёта CAMCOPTER S-100 / S-300 и миноискатели. Основана в 1951 г. в Вене, производство — Винер-Нойштадт; площадки также в Абу-Даби (ОАЭ), Лондоне, Манассасе, Эр-Рияде, Сеуле, Шолхейвене, Тулоне. По сайту компании — военная, коммерческая и гуманитарная продукция",
 "reg": true,
@@ -1280,7 +1280,7 @@
 "kind": "company",
 "country": "Германия",
 "src": "реестр",
-"n": 37,
+"n": 39,
 "url": "https://www.stark-defence.com/",
 "role": "барражирующие боеприпасы",
 "reg": true,
@@ -1328,7 +1328,7 @@
 "kind": "company",
 "country": "Франция",
 "src": "реестр",
-"n": 222,
+"n": 223,
 "url": "https://www.thalesgroup.com/",
 "role": "прайм: радары, C-UAS, связь, навигация",
 "reg": true,
@@ -1388,7 +1388,7 @@
 "kind": "company",
 "country": "Турция",
 "src": "реестр",
-"n": 109,
+"n": 110,
 "url": "https://www.aselsan.com/en",
 "role": "электроника ВПК: РЭБ, БЛА, C-UAS",
 "reg": true,
@@ -1412,7 +1412,7 @@
 "kind": "company",
 "country": "Турция",
 "src": "реестр",
-"n": 518,
+"n": 522,
 "url": "https://baykartech.com/",
 "role": "ударные БЛА (Bayraktar TB2, Akıncı)",
 "reg": true,
@@ -1424,7 +1424,7 @@
 "kind": "company",
 "country": "Китай",
 "src": "реестр",
-"n": 3790,
+"n": 3791,
 "url": "https://www.dji.com/",
 "role": "гражданские БЛА (массово применяются в армиях)",
 "reg": true,
@@ -1460,7 +1460,7 @@
 "kind": "company",
 "country": "Израиль",
 "src": "реестр",
-"n": 76,
+"n": 77,
 "url": "https://www.iai.co.il/",
 "role": "БЛА, ПВО",
 "reg": true,
@@ -1520,7 +1520,7 @@
 "kind": "company",
 "country": "Турция",
 "src": "реестр",
-"n": 62,
+"n": 64,
 "url": "https://www.tusas.com/",
 "role": "авиация, БЛА (Anka)",
 "reg": true,
@@ -2036,7 +2036,7 @@
 "kind": "company",
 "country": "Литва",
 "src": "реестр",
-"n": 4,
+"n": 5,
 "url": "https://rsieu.com/",
 "role": "FPV-дроны и системы дистанционного инициирования; член Ассоциации оборонной и охранной промышленности Литвы (по сайту компании). Названия Shpak / RISE-1 и адрес V. Nagevičiaus g. 3, Вильнюс — не подтверждено",
 "reg": true,
@@ -4808,7 +4808,7 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 1,
+"n": 2,
 "url": "",
 "role": "",
 "reg": false,
@@ -7791,6 +7791,18 @@
 "deg": 0
 },
 {
+"id": "c:ent_d920de06cfd94b1f",
+"label": "Platform Aerospace",
+"kind": "company",
+"country": "",
+"src": "контур",
+"n": 1,
+"url": "",
+"role": "",
+"reg": false,
+"deg": 0
+},
+{
 "id": "c:ent_00740304930946ee",
 "label": "Police Purchased Israeli Anti-Drone Systems",
 "kind": "company",
@@ -8545,6 +8557,18 @@
 "role": "",
 "reg": false,
 "deg": 0
+},
+{
+"id": "c:ent_e7fb5de102412885",
+"label": "Seeing Systems",
+"kind": "company",
+"country": "",
+"src": "контур",
+"n": 1,
+"url": "",
+"role": "",
+"reg": false,
+"deg": 1
 },
 {
 "id": "c:ent_9fb376fb0438e4a5",
@@ -9560,7 +9584,7 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 78,
+"n": 79,
 "url": "",
 "role": "",
 "reg": false,
@@ -9980,11 +10004,11 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 3,
+"n": 4,
 "url": "",
 "role": "",
 "reg": false,
-"deg": 0
+"deg": 1
 },
 {
 "id": "c:ent_72ba72f3bd76b3e2",
@@ -12080,7 +12104,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 82,
+"n": 84,
 "url": "",
 "role": "",
 "reg": false,
@@ -12092,7 +12116,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 187,
+"n": 190,
 "url": "",
 "role": "",
 "reg": false,
@@ -12128,7 +12152,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 87,
+"n": 88,
 "url": "",
 "role": "",
 "reg": false,
@@ -12164,7 +12188,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 1226,
+"n": 1229,
 "url": "",
 "role": "",
 "reg": false,
@@ -12188,7 +12212,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 76,
+"n": 77,
 "url": "",
 "role": "",
 "reg": false,
@@ -12224,7 +12248,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 301,
+"n": 303,
 "url": "",
 "role": "",
 "reg": false,
@@ -12248,7 +12272,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 750,
+"n": 757,
 "url": "",
 "role": "",
 "reg": false,
@@ -12272,7 +12296,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 300,
+"n": 301,
 "url": "",
 "role": "",
 "reg": false,
@@ -12296,7 +12320,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 94,
+"n": 95,
 "url": "",
 "role": "",
 "reg": false,
@@ -14444,7 +14468,7 @@
 "kind": "company",
 "country": "Германия",
 "src": "реестр",
-"n": 62,
+"n": 63,
 "url": "https://wingcopter.com/",
 "role": "немецкий разработчик и производитель электрических беспилотных систем (доставка, съёмка; подразделение Wingcopter Security & Defence). 13.02.2026 — меморандум с TAF Industries о намерении создать СП для производства разведывательных БЛА TAF в Германии (по сайтам Wingcopter и TAF)",
 "reg": true,
@@ -29071,7 +29095,7 @@
 "kind": "person",
 "country": "",
 "src": "контур (персона)",
-"n": 37,
+"n": 38,
 "url": "",
 "role": "",
 "reg": false,
@@ -30224,6 +30248,42 @@
 "country": "",
 "src": "контур (персона)",
 "n": 3,
+"url": "",
+"role": "",
+"reg": false,
+"deg": 1
+},
+{
+"id": "person:ent_5e1671988abf8a43",
+"label": "Vladimir Putin",
+"kind": "person",
+"country": "",
+"src": "контур (персона)",
+"n": 9,
+"url": "",
+"role": "",
+"reg": false,
+"deg": 1
+},
+{
+"id": "person:ent_0105b226f2378443",
+"label": "Kristen Leroux",
+"kind": "person",
+"country": "",
+"src": "контур (персона)",
+"n": 1,
+"url": "",
+"role": "",
+"reg": false,
+"deg": 1
+},
+{
+"id": "person:ent_a3fe8fa0a414e10c",
+"label": "Le Maitre",
+"kind": "person",
+"country": "",
+"src": "контур (персона)",
+"n": 1,
 "url": "",
 "role": "",
 "reg": false,
@@ -31404,7 +31464,7 @@
 "d1": "2026-11-28"
 },
 {
-"id": "ctr:69",
+"id": "ctr:70",
 "s": "by-volatavto",
 "t": "c:ent_860f7b8707ef4321",
 "type": "поставка",
@@ -31452,7 +31512,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:71",
+"id": "ctr:72",
 "s": "nspa",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "контракт",
@@ -31634,7 +31694,48 @@
 "d1": "2026-11-21"
 },
 {
-"id": "ctr:138",
+"id": "ctr:112",
+"s": "c:ent_b0bba4c8f275ffd0",
+"t": "c:ent_ed88ced226e6c399",
+"type": "поставка",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://tvzvezda.ru/news/202611281923-RpVqZ.html",
+"date": "",
+"n": 3,
+"s2": 0,
+"s1": -0.1,
+"ev": [
+[
+"https://tvzvezda.ru/news/202611281923-RpVqZ.html",
+"2026-11-28 19:28",
+"Ранее газета Financial Times сообщала, что Пентагон задерживает поставки ракет Patriot для боевиков ВСУ."
+],
+[
+"https://focus.ua/voennye-novosti/775799-obstrel-ukrainy-drony-rf-nanesli-udary-po-obektam-v-centralnyh-oblastyah",
+"2026-11-24 11:00",
+"Уже должны были поступить ВСУ: Пентагон задерживает передачу Украине около 60 ракет для систем Patriot"
+],
+[
+"https://t.me/uav_tech/36345",
+"2026-06-06 09:19",
+"❗️Вероятнее всего рейс связан с реализацией программы USAI (Ukraine Security Assistance Initiative), в рамках которой Пентагон продолжает закупать и поставлять вооружение для ВСУ напрямую у американских производителей."
+]
+],
+"oi": [
+"Б1",
+"Б2",
+"В4"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 3,
+"d0": "2026-06-06",
+"d1": "2026-11-28"
+},
+{
+"id": "ctr:139",
 "s": "boeing",
 "t": "c:ent_7902a5283b8ea891",
 "type": "поставка",
@@ -31675,7 +31776,7 @@
 "d1": "2026-11-27"
 },
 {
-"id": "ctr:154",
+"id": "ctr:155",
 "s": "lockheed",
 "t": "c:ent_801f9ef8848ff36b",
 "type": "контракт",
@@ -31711,7 +31812,7 @@
 "d1": "2026-11-09"
 },
 {
-"id": "ctr:158",
+"id": "ctr:159",
 "s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_c4d02534cbe847ba",
 "type": "контракт",
@@ -31748,7 +31849,7 @@
 "d1": "2026-11-12"
 },
 {
-"id": "ctr:165",
+"id": "ctr:166",
 "s": "elbit",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "контракт",
@@ -31783,7 +31884,7 @@
 "d1": "2026-11-13"
 },
 {
-"id": "ctr:173",
+"id": "ctr:174",
 "s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_c4d02534cbe847ba",
 "type": "опровержение",
@@ -31818,7 +31919,7 @@
 "d1": "2026-11-16"
 },
 {
-"id": "ctr:180",
+"id": "ctr:181",
 "s": "rheinmetall",
 "t": "c:ent_7af60e51312772aa",
 "type": "поставка",
@@ -31853,7 +31954,7 @@
 "d1": "2026-08-15"
 },
 {
-"id": "ctr:184",
+"id": "ctr:185",
 "s": "aerovironment",
 "t": "c:ent_9645ce799b9cf1d7",
 "type": "контракт",
@@ -31886,41 +31987,6 @@
 "nd": 2,
 "d0": "2026-07-06",
 "d1": "2026-07-31"
-},
-{
-"id": "ctr:191",
-"s": "c:ent_b0bba4c8f275ffd0",
-"t": "c:ent_ed88ced226e6c399",
-"type": "поставка",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://focus.ua/voennye-novosti/775799-obstrel-ukrainy-drony-rf-nanesli-udary-po-obektam-v-centralnyh-oblastyah",
-"date": "",
-"n": 2,
-"s2": 0,
-"s1": -0.1,
-"ev": [
-[
-"https://focus.ua/voennye-novosti/775799-obstrel-ukrainy-drony-rf-nanesli-udary-po-obektam-v-centralnyh-oblastyah",
-"2026-11-24 11:00",
-"Уже должны были поступить ВСУ: Пентагон задерживает передачу Украине около 60 ракет для систем Patriot"
-],
-[
-"https://t.me/uav_tech/36345",
-"2026-06-06 09:19",
-"❗️Вероятнее всего рейс связан с реализацией программы USAI (Ukraine Security Assistance Initiative), в рамках которой Пентагон продолжает закупать и поставлять вооружение для ВСУ напрямую у американских производителей."
-]
-],
-"oi": [
-"Б2",
-"В4"
-],
-"sp": [
-"БПЛА"
-],
-"nd": 2,
-"d0": "2026-06-06",
-"d1": "2026-11-24"
 },
 {
 "id": "ctr:198",
@@ -63257,6 +63323,93 @@
 "nd": 1,
 "d0": "2026-11-27",
 "d1": "2026-11-27"
+},
+{
+"id": "per:rel_7f8c0c3bc7d1b817",
+"s": "person:ent_5e1671988abf8a43",
+"t": "c:ent_bf2fbe051c9d72b1",
+"type": "должность",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
+"date": "",
+"n": 1,
+"s2": 0,
+"s1": 0.0,
+"ev": [
+[
+"https://twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
+"2026-11-28 18:38",
+"Africa Corps is a state-backed paramilitary organization that was rebranded from the Wagner Group, which was disbanded after its founder, Yevgeny Prigozhin, attempted a coup against Russian President Vladimir Putin in 2023."
+]
+],
+"oi": [
+"Б5"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 1,
+"d0": "2026-11-28",
+"d1": "2026-11-28"
+},
+{
+"id": "per:rel_b3a75f886a43fb2c",
+"s": "person:ent_0105b226f2378443",
+"t": "lockheed",
+"type": "должность",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://defence-industry.eu/lockheed-martin-says-it-will-supply-peru-with-an-indago-4-drone-for-el-nino-flood-surveys-and-emergency-communications",
+"date": "",
+"n": 1,
+"s2": 0,
+"s1": 0.0,
+"ev": [
+[
+"https://defence-industry.eu/lockheed-martin-says-it-will-supply-peru-with-an-indago-4-drone-for-el-nino-flood-surveys-and-emergency-communications",
+"2026-11-28 17:01",
+"“We stand with Peru during this period of extraordinary humanitarian need, and we will continue to collaborate on long-term national resilience, security, and industrial development,” said Kristen Leroux, vice president and regional executi"
+]
+],
+"oi": [
+"Б2"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 1,
+"d0": "2026-11-28",
+"d1": "2026-11-28"
+},
+{
+"id": "per:rel_2b94f147ddb39323",
+"s": "person:ent_a3fe8fa0a414e10c",
+"t": "c:ent_e7fb5de102412885",
+"type": "должность",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://ukdefencejournal.org.uk/drone-industry-body-wants-five-per-cent-of-defence-budget",
+"date": "",
+"n": 1,
+"s2": 1,
+"s1": 0.5,
+"ev": [
+[
+"https://ukdefencejournal.org.uk/drone-industry-body-wants-five-per-cent-of-defence-budget",
+"2026-11-28 17:00",
+"Britain needs a specialist voice for this sector, and we welcome the launch of Autonomous UK” Alex Le Maitre, CEO of Seeing Systems, said: “A small contract carries the same assurance demands as a big one."
+]
+],
+"oi": [
+"Б2"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 1,
+"d0": "2026-11-28",
+"d1": "2026-11-28"
 }
 ]
 }

@@ -13,9 +13,9 @@
 "рф"
 ],
 "country": "Россия",
-"items": 3260,
+"items": 3270,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T16:01:20Z"
+"last_seen": "2026-11-28T19:03:27Z"
 },
 {
 "id": "ent_76aae9f116d88191",
@@ -36,9 +36,9 @@
 "Ukrainie"
 ],
 "country": "Украина",
-"items": 3140,
+"items": 3154,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T16:04:05Z"
+"last_seen": "2026-11-28T19:03:47Z"
 },
 {
 "id": "ent_b677547c4bb180c5",
@@ -59,9 +59,9 @@
 "американски"
 ],
 "country": "США",
-"items": 1957,
+"items": 1961,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T16:01:48Z"
+"last_seen": "2026-11-28T19:03:04Z"
 },
 {
 "id": "ent_ed88ced226e6c399",
@@ -75,9 +75,9 @@
 "ЗСУ"
 ],
 "country": null,
-"items": 1245,
+"items": 1248,
 "first_seen": "2026-11-12T13:36:13Z",
-"last_seen": "2026-11-28T15:03:13Z"
+"last_seen": "2026-11-28T19:03:47Z"
 },
 {
 "id": "ent_db376d4d7bc4d9da",
@@ -117,24 +117,25 @@
 "iranische"
 ],
 "country": "Иран",
-"items": 812,
+"items": 817,
 "first_seen": "2026-11-12T13:36:10Z",
-"last_seen": "2026-11-28T16:01:19Z"
+"last_seen": "2026-11-28T19:03:13Z"
 },
 {
 "id": "ent_cd3c86a3a1af0b40",
 "type": "организация",
 "name": "НАТО",
 "aliases": [
+"Gel",
 "i çı",
 "NATO",
 "u ve",
 "НАТО"
 ],
 "country": null,
-"items": 755,
+"items": 762,
 "first_seen": "2026-11-12T13:36:07Z",
-"last_seen": "2026-11-28T16:01:35Z"
+"last_seen": "2026-11-28T19:03:21Z"
 },
 {
 "id": "ent_c32678e4a0ae4599",
@@ -155,9 +156,9 @@
 "киевский"
 ],
 "country": null,
-"items": 745,
+"items": 751,
 "first_seen": "2026-11-12T13:36:04Z",
-"last_seen": "2026-11-28T16:01:25Z"
+"last_seen": "2026-11-28T19:03:08Z"
 },
 {
 "id": "ent_7bc34647511f8698",
@@ -167,9 +168,9 @@
 "DJI"
 ],
 "country": "Китай",
-"items": 715,
+"items": 716,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T16:01:20Z"
+"last_seen": "2026-11-28T19:00:16Z"
 },
 {
 "id": "ent_382bc265ebab3a18",
@@ -190,9 +191,9 @@
 "британка"
 ],
 "country": "Великобритания",
-"items": 611,
+"items": 615,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T16:01:48Z"
+"last_seen": "2026-11-28T19:02:56Z"
 },
 {
 "id": "ent_5ef06d4929a4484b",
@@ -213,9 +214,32 @@
 "Москву"
 ],
 "country": null,
-"items": 527,
+"items": 529,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T16:01:20Z"
+"last_seen": "2026-11-28T19:00:10Z"
+},
+{
+"id": "ent_461f895cd3ecdc32",
+"type": "локация",
+"name": "Германия",
+"aliases": [
+"Bundeswehr",
+"German",
+"germana",
+"germane",
+"germani",
+"Germania",
+"germanilor",
+"Germantown",
+"Germany",
+"germană",
+"бундесвер",
+"Германией"
+],
+"country": "Германия",
+"items": 479,
+"first_seen": "2026-11-12T13:36:02Z",
+"last_seen": "2026-11-28T19:03:10Z"
 },
 {
 "id": "ent_bd84f4b50b17b685",
@@ -241,29 +265,6 @@
 "last_seen": "2026-11-28T15:03:07Z"
 },
 {
-"id": "ent_461f895cd3ecdc32",
-"type": "локация",
-"name": "Германия",
-"aliases": [
-"Bundeswehr",
-"German",
-"germana",
-"germane",
-"germani",
-"Germania",
-"germanilor",
-"Germantown",
-"Germany",
-"germană",
-"бундесвер",
-"Германией"
-],
-"country": "Германия",
-"items": 474,
-"first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T16:04:05Z"
-},
-{
 "id": "ent_9e51a7ee6340af7b",
 "type": "локация",
 "name": "Прибалтика",
@@ -282,9 +283,9 @@
 "Латвию"
 ],
 "country": null,
-"items": 448,
+"items": 450,
 "first_seen": "2026-11-12T13:36:09Z",
-"last_seen": "2026-11-28T16:01:25Z"
+"last_seen": "2026-11-28T19:03:03Z"
 },
 {
 "id": "ent_e7e61f26b8fd6566",
@@ -305,9 +306,9 @@
 "Крымской"
 ],
 "country": null,
-"items": 439,
+"items": 441,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T16:04:05Z"
+"last_seen": "2026-11-28T19:03:27Z"
 },
 {
 "id": "ent_f2dcf230404a0bff",
@@ -341,9 +342,9 @@
 "F-16V"
 ],
 "country": null,
-"items": 364,
+"items": 369,
 "first_seen": "2026-11-12T13:36:24Z",
-"last_seen": "2026-11-28T15:02:58Z"
+"last_seen": "2026-11-28T19:03:29Z"
 },
 {
 "id": "ent_43252652072753d2",
@@ -383,9 +384,9 @@
 "Белгородской"
 ],
 "country": null,
-"items": 336,
+"items": 340,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T16:01:20Z"
+"last_seen": "2026-11-28T19:03:27Z"
 },
 {
 "id": "ent_422593a4ae9bc429",
@@ -406,9 +407,9 @@
 "Israelkritiker"
 ],
 "country": "Израиль",
-"items": 333,
+"items": 335,
 "first_seen": "2026-11-12T13:36:24Z",
-"last_seen": "2026-11-28T16:04:05Z"
+"last_seen": "2026-11-28T19:03:13Z"
 },
 {
 "id": "ent_b0bba4c8f275ffd0",
@@ -426,9 +427,9 @@
 "Пентагонът"
 ],
 "country": null,
-"items": 303,
+"items": 304,
 "first_seen": "2026-11-12T13:36:11Z",
-"last_seen": "2026-11-28T11:02:39Z"
+"last_seen": "2026-11-28T19:01:42Z"
 },
 {
 "id": "ent_72167ac7999f6b9e",
@@ -449,9 +450,9 @@
 "Министерством обороны России"
 ],
 "country": null,
-"items": 301,
+"items": 303,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T16:01:02Z"
+"last_seen": "2026-11-28T19:03:27Z"
 },
 {
 "id": "ent_4596fd0f95231b61",
@@ -471,9 +472,9 @@
 "Курскую"
 ],
 "country": null,
-"items": 291,
+"items": 294,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T16:01:20Z"
+"last_seen": "2026-11-28T19:03:27Z"
 },
 {
 "id": "ent_61cfa3db2af82321",
@@ -493,9 +494,9 @@
 "Брянскую"
 ],
 "country": null,
-"items": 287,
+"items": 289,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T16:01:20Z"
+"last_seen": "2026-11-28T19:03:27Z"
 },
 {
 "id": "ent_f21e3f20f2f1139f",
@@ -558,9 +559,9 @@
 "Румыния"
 ],
 "country": null,
-"items": 269,
+"items": 270,
 "first_seen": "2026-11-12T13:36:13Z",
-"last_seen": "2026-11-28T15:05:26Z"
+"last_seen": "2026-11-28T19:03:08Z"
 },
 {
 "id": "ent_4018d1bb0230fed7",
@@ -577,9 +578,9 @@
 "Черным мор"
 ],
 "country": null,
-"items": 266,
+"items": 268,
 "first_seen": "2026-11-12T13:36:06Z",
-"last_seen": "2026-11-28T16:01:27Z"
+"last_seen": "2026-11-28T19:01:48Z"
 },
 {
 "id": "ent_e66a2be7fe38d473",
@@ -610,9 +611,9 @@
 "старлинк"
 ],
 "country": null,
-"items": 259,
+"items": 260,
 "first_seen": "2026-11-12T13:36:24Z",
-"last_seen": "2026-11-28T13:08:13Z"
+"last_seen": "2026-11-28T19:01:00Z"
 },
 {
 "id": "ent_7bfad24d9b0db5c3",
@@ -652,26 +653,9 @@
 "Франција"
 ],
 "country": "Франция",
-"items": 247,
+"items": 250,
 "first_seen": "2026-11-12T13:36:05Z",
-"last_seen": "2026-11-28T16:01:20Z"
-},
-{
-"id": "ent_f0b2f8109fce6ff2",
-"type": "локация",
-"name": "Финляндия",
-"aliases": [
-"finland",
-"Finnish",
-"Финляндией",
-"Финляндии",
-"Финляндию",
-"Финляндия"
-],
-"country": "Финляндия",
-"items": 211,
-"first_seen": "2026-11-12T13:36:28Z",
-"last_seen": "2026-11-28T13:00:17Z"
+"last_seen": "2026-11-28T19:03:04Z"
 },
 {
 "id": "ent_7c4278bb1c2365e3",
@@ -690,9 +674,26 @@
 "ogra"
 ],
 "country": null,
-"items": 210,
+"items": 214,
 "first_seen": "2026-11-12T13:36:05Z",
-"last_seen": "2026-11-28T15:02:58Z"
+"last_seen": "2026-11-28T19:03:29Z"
+},
+{
+"id": "ent_f0b2f8109fce6ff2",
+"type": "локация",
+"name": "Финляндия",
+"aliases": [
+"finland",
+"Finnish",
+"Финляндией",
+"Финляндии",
+"Финляндию",
+"Финляндия"
+],
+"country": "Финляндия",
+"items": 211,
+"first_seen": "2026-11-12T13:36:28Z",
+"last_seen": "2026-11-28T13:00:17Z"
 },
 {
 "id": "ent_503b5bb2fa38e881",
@@ -733,9 +734,9 @@
 "Газы"
 ],
 "country": null,
-"items": 198,
+"items": 199,
 "first_seen": "2026-11-12T13:36:26Z",
-"last_seen": "2026-11-28T11:03:07Z"
+"last_seen": "2026-11-28T19:00:06Z"
 },
 {
 "id": "ent_90ac71ee611cbc4c",
@@ -781,9 +782,9 @@
 "ВВС США"
 ],
 "country": null,
-"items": 187,
+"items": 190,
 "first_seen": "2026-11-12T13:36:05Z",
-"last_seen": "2026-11-28T15:02:58Z"
+"last_seen": "2026-11-28T19:02:56Z"
 },
 {
 "id": "ent_0a0009fc82d3fadc",
@@ -841,9 +842,9 @@
 "Днепропетровского"
 ],
 "country": null,
-"items": 172,
+"items": 173,
 "first_seen": "2026-11-12T13:36:07Z",
-"last_seen": "2026-11-28T16:01:20Z"
+"last_seen": "2026-11-28T19:01:27Z"
 },
 {
 "id": "ent_a22db82c40874406",
@@ -864,9 +865,9 @@
 "Запорожье"
 ],
 "country": null,
-"items": 166,
+"items": 167,
 "first_seen": "2026-11-12T13:36:26Z",
-"last_seen": "2026-11-28T16:01:20Z"
+"last_seen": "2026-11-28T19:01:30Z"
 },
 {
 "id": "ent_8a1fb18f6e513bb6",
@@ -887,9 +888,9 @@
 "Донбассу"
 ],
 "country": null,
-"items": 162,
+"items": 164,
 "first_seen": "2026-11-12T13:36:25Z",
-"last_seen": "2026-11-28T16:01:20Z"
+"last_seen": "2026-11-28T19:02:35Z"
 },
 {
 "id": "ent_82e26e90a014009e",
@@ -904,9 +905,9 @@
 "Япония"
 ],
 "country": "Япония",
-"items": 156,
+"items": 157,
 "first_seen": "2026-11-12T13:36:06Z",
-"last_seen": "2026-11-28T01:00:08Z"
+"last_seen": "2026-11-28T19:03:10Z"
 },
 {
 "id": "ent_ef0cfce175421f33",
@@ -927,9 +928,9 @@
 "Канадская"
 ],
 "country": "Канада",
-"items": 134,
+"items": 136,
 "first_seen": "2026-11-12T13:36:04Z",
-"last_seen": "2026-11-28T13:01:23Z"
+"last_seen": "2026-11-28T19:01:00Z"
 },
 {
 "id": "ent_276f84cd7d3f6204",
@@ -946,13 +947,13 @@
 "RAKTAR İH",
 "YKAR,",
 "yraktar A",
-"yraktar’a",
-"Байкар"
+"yraktar T",
+"yraktar’a"
 ],
 "country": "Турция",
-"items": 130,
+"items": 134,
 "first_seen": "2026-11-12T13:36:28Z",
-"last_seen": "2026-11-28T15:03:17Z"
+"last_seen": "2026-11-28T19:03:28Z"
 },
 {
 "id": "ent_cc536968c15118bb",
@@ -963,9 +964,29 @@
 "Lockheed Martin"
 ],
 "country": "США",
-"items": 128,
+"items": 129,
 "first_seen": "2026-11-12T13:36:14Z",
-"last_seen": "2026-11-28T13:01:59Z"
+"last_seen": "2026-11-28T19:00:13Z"
+},
+{
+"id": "ent_0c36b0d6c4e30d69",
+"type": "локация",
+"name": "Берлин",
+"aliases": [
+"Berlin",
+"Берлин",
+"Берлина",
+"Берлине",
+"Берлином",
+"Берлинская",
+"Берлинского",
+"Берлинской",
+"Берлину"
+],
+"country": null,
+"items": 128,
+"first_seen": "2026-11-12T13:36:13Z",
+"last_seen": "2026-11-28T19:02:34Z"
 },
 {
 "id": "ent_7ca60072d6c35a72",
@@ -1011,26 +1032,6 @@
 "last_seen": "2026-11-28T15:03:13Z"
 },
 {
-"id": "ent_0c36b0d6c4e30d69",
-"type": "локация",
-"name": "Берлин",
-"aliases": [
-"Berlin",
-"Берлин",
-"Берлина",
-"Берлине",
-"Берлином",
-"Берлинская",
-"Берлинского",
-"Берлинской",
-"Берлину"
-],
-"country": null,
-"items": 125,
-"first_seen": "2026-11-12T13:36:13Z",
-"last_seen": "2026-11-28T16:01:34Z"
-},
-{
 "id": "ent_16ae998a15fd862f",
 "type": "локация",
 "name": "Тегеран",
@@ -1044,9 +1045,9 @@
 "Тегеранями"
 ],
 "country": null,
-"items": 123,
+"items": 125,
 "first_seen": "2026-11-12T13:36:20Z",
-"last_seen": "2026-11-28T16:01:19Z"
+"last_seen": "2026-11-28T19:01:52Z"
 },
 {
 "id": "ent_54a6fa8993794d9e",
@@ -1096,9 +1097,9 @@
 "лондонскую"
 ],
 "country": null,
-"items": 108,
+"items": 109,
 "first_seen": "2026-11-12T13:36:20Z",
-"last_seen": "2026-11-28T13:01:40Z"
+"last_seen": "2026-11-28T19:01:38Z"
 },
 {
 "id": "ent_1fe07bc04101d05b",
@@ -1118,9 +1119,9 @@
 "Минску"
 ],
 "country": null,
-"items": 105,
+"items": 106,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T16:03:02Z"
+"last_seen": "2026-11-28T19:06:37Z"
 },
 {
 "id": "ent_e741f5958b08543d",
@@ -1224,9 +1225,9 @@
 "СБУ"
 ],
 "country": null,
-"items": 94,
+"items": 95,
 "first_seen": "2026-11-12T13:36:19Z",
-"last_seen": "2026-11-28T16:01:02Z"
+"last_seen": "2026-11-28T19:00:06Z"
 },
 {
 "id": "ent_f4de600127d3237b",
@@ -1279,9 +1280,23 @@
 "Копенгаген"
 ],
 "country": "Дания",
-"items": 87,
+"items": 88,
 "first_seen": "2026-11-12T13:36:08Z",
-"last_seen": "2026-11-27T21:01:03Z"
+"last_seen": "2026-11-28T19:01:39Z"
+},
+{
+"id": "ent_c9797c9635450715",
+"type": "организация",
+"name": "US Navy",
+"aliases": [
+"U.S. Navy",
+"US Navy",
+"ВМС США"
+],
+"country": null,
+"items": 88,
+"first_seen": "2026-11-12T13:36:10Z",
+"last_seen": "2026-11-28T19:01:40Z"
 },
 {
 "id": "ent_9f72e91636eefa2e",
@@ -1303,20 +1318,6 @@
 "items": 87,
 "first_seen": "2026-11-12T13:36:09Z",
 "last_seen": "2026-11-26T15:05:34Z"
-},
-{
-"id": "ent_c9797c9635450715",
-"type": "организация",
-"name": "US Navy",
-"aliases": [
-"U.S. Navy",
-"US Navy",
-"ВМС США"
-],
-"country": null,
-"items": 87,
-"first_seen": "2026-11-12T13:36:10Z",
-"last_seen": "2026-11-28T11:01:23Z"
 },
 {
 "id": "ent_e075b2ff37cd5b37",
@@ -1358,20 +1359,6 @@
 "last_seen": "2026-11-28T06:31:45Z"
 },
 {
-"id": "ent_ac7bda7536b13c9b",
-"type": "компания",
-"name": "Rheinmetall",
-"aliases": [
-"alia'dan 2",
-"Rheinmetall",
-"talia'dan 2"
-],
-"country": "Германия",
-"items": 83,
-"first_seen": "2026-11-12T13:36:13Z",
-"last_seen": "2026-11-28T13:02:16Z"
-},
-{
 "id": "ent_7af60e51312772aa",
 "type": "организация",
 "name": "Bundeswehr",
@@ -1384,9 +1371,23 @@
 "Бундесверу"
 ],
 "country": null,
-"items": 83,
+"items": 85,
 "first_seen": "2026-11-12T13:36:07Z",
-"last_seen": "2026-11-27T11:02:07Z"
+"last_seen": "2026-11-28T19:02:34Z"
+},
+{
+"id": "ent_ac7bda7536b13c9b",
+"type": "компания",
+"name": "Rheinmetall",
+"aliases": [
+"alia'dan 2",
+"Rheinmetall",
+"talia'dan 2"
+],
+"country": "Германия",
+"items": 83,
+"first_seen": "2026-11-12T13:36:13Z",
+"last_seen": "2026-11-28T13:02:16Z"
 },
 {
 "id": "ent_c4d02534cbe847ba",
@@ -1408,9 +1409,25 @@
 "UK Defence"
 ],
 "country": null,
-"items": 78,
+"items": 79,
 "first_seen": "2026-11-12T15:16:22Z",
-"last_seen": "2026-11-28T11:01:31Z"
+"last_seen": "2026-11-28T19:01:38Z"
+},
+{
+"id": "ent_86a408b5b14fa5a6",
+"type": "изделие",
+"name": "MIM-104 Patriot",
+"aliases": [
+"MIM-104 Patriot",
+"PAC-2",
+"PAC-3",
+"patriot",
+"ЗРК Patriot"
+],
+"country": null,
+"items": 78,
+"first_seen": "2026-11-12T13:36:04Z",
+"last_seen": "2026-11-28T19:00:11Z"
 },
 {
 "id": "ent_39d83ee9f5b177ce",
@@ -1433,22 +1450,6 @@
 "last_seen": "2026-11-28T11:02:05Z"
 },
 {
-"id": "ent_86a408b5b14fa5a6",
-"type": "изделие",
-"name": "MIM-104 Patriot",
-"aliases": [
-"MIM-104 Patriot",
-"PAC-2",
-"PAC-3",
-"patriot",
-"ЗРК Patriot"
-],
-"country": null,
-"items": 77,
-"first_seen": "2026-11-12T13:36:04Z",
-"last_seen": "2026-11-27T19:01:53Z"
-},
-{
 "id": "ent_f7a9f659b73e4140",
 "type": "организация",
 "name": "ГУР",
@@ -1459,9 +1460,9 @@
 "ГУР"
 ],
 "country": null,
-"items": 76,
+"items": 77,
 "first_seen": "2026-11-12T13:36:17Z",
-"last_seen": "2026-11-28T13:08:13Z"
+"last_seen": "2026-11-28T19:03:37Z"
 },
 {
 "id": "ent_469aac1a6973d563",
@@ -1475,20 +1476,6 @@
 "items": 72,
 "first_seen": "2026-11-12T13:36:05Z",
 "last_seen": "2026-11-27T19:00:52Z"
-},
-{
-"id": "ent_108f5c34b430d90e",
-"type": "компания",
-"name": "Airbus Defence and Space",
-"aliases": [
-"Airbus",
-"Airbus Defence and Space",
-"e Leon"
-],
-"country": "Франция/Германия/Испания",
-"items": 70,
-"first_seen": "2026-11-12T13:36:14Z",
-"last_seen": "2026-11-28T11:03:11Z"
 },
 {
 "id": "ent_811de8cf3998eec5",
@@ -1506,9 +1493,23 @@
 "SELSAN."
 ],
 "country": "Турция",
-"items": 70,
+"items": 71,
 "first_seen": "2026-11-12T13:37:00Z",
-"last_seen": "2026-11-28T15:03:17Z"
+"last_seen": "2026-11-28T19:03:28Z"
+},
+{
+"id": "ent_108f5c34b430d90e",
+"type": "компания",
+"name": "Airbus Defence and Space",
+"aliases": [
+"Airbus",
+"Airbus Defence and Space",
+"e Leon"
+],
+"country": "Франция/Германия/Испания",
+"items": 70,
+"first_seen": "2026-11-12T13:36:14Z",
+"last_seen": "2026-11-28T11:03:11Z"
 },
 {
 "id": "ent_868a15ba4aeb446a",
@@ -1555,9 +1556,9 @@
 "Парижу"
 ],
 "country": null,
-"items": 66,
+"items": 67,
 "first_seen": "2026-11-12T13:36:18Z",
-"last_seen": "2026-11-27T19:06:51Z"
+"last_seen": "2026-11-28T19:00:11Z"
 },
 {
 "id": "ent_07ff4090ab029069",
@@ -1570,9 +1571,9 @@
 "Т-14 Армата"
 ],
 "country": null,
-"items": 64,
+"items": 65,
 "first_seen": "2026-11-15T16:10:49Z",
-"last_seen": "2026-11-28T15:03:13Z"
+"last_seen": "2026-11-28T19:03:07Z"
 },
 {
 "id": "ent_9ab08c2213ed942f",
@@ -1609,9 +1610,9 @@
 "Thales"
 ],
 "country": "Франция",
-"items": 59,
+"items": 60,
 "first_seen": "2026-11-12T13:36:05Z",
-"last_seen": "2026-11-28T13:02:52Z"
+"last_seen": "2026-11-28T19:03:04Z"
 },
 {
 "id": "ent_59965f590d8fcc04",
@@ -1693,6 +1694,18 @@
 "last_seen": "2026-11-27T11:02:23Z"
 },
 {
+"id": "ent_ed380c18bfbba014",
+"type": "компания",
+"name": "Quantum-Systems",
+"aliases": [
+"Quantum Systems"
+],
+"country": "Германия",
+"items": 54,
+"first_seen": "2026-11-12T13:36:18Z",
+"last_seen": "2026-11-28T19:01:38Z"
+},
+{
 "id": "ent_63d8d9b08e5add2f",
 "type": "локация",
 "name": "Балтийское море",
@@ -1746,18 +1759,6 @@
 "items": 54,
 "first_seen": "2026-11-12T13:36:04Z",
 "last_seen": "2026-11-28T09:02:57Z"
-},
-{
-"id": "ent_ed380c18bfbba014",
-"type": "компания",
-"name": "Quantum-Systems",
-"aliases": [
-"Quantum Systems"
-],
-"country": "Германия",
-"items": 53,
-"first_seen": "2026-11-12T13:36:18Z",
-"last_seen": "2026-11-28T16:01:19Z"
 },
 {
 "id": "ent_78f1ace85264a541",
@@ -1987,6 +1988,18 @@
 "last_seen": "2026-11-28T13:01:28Z"
 },
 {
+"id": "ent_ba903dccb0560ddb",
+"type": "компания",
+"name": "MBDA",
+"aliases": [
+"MBDA"
+],
+"country": "Франция/Великобритания/Италия/Германия",
+"items": 39,
+"first_seen": "2026-11-12T13:36:29Z",
+"last_seen": "2026-11-28T19:03:04Z"
+},
+{
 "id": "ent_875f89720c603994",
 "type": "изделие",
 "name": "UH-60 Black Hawk",
@@ -2004,16 +2017,16 @@
 "last_seen": "2026-11-27T13:01:31Z"
 },
 {
-"id": "ent_ba903dccb0560ddb",
-"type": "компания",
-"name": "MBDA",
+"id": "ent_1af8e80224936974",
+"type": "персона",
+"name": "Volodymyr Zelenskyy",
 "aliases": [
-"MBDA"
+"Volodymyr Zelenskyy"
 ],
-"country": "Франция/Великобритания/Италия/Германия",
+"country": null,
 "items": 38,
-"first_seen": "2026-11-12T13:36:29Z",
-"last_seen": "2026-11-28T13:02:52Z"
+"first_seen": "2026-11-12T15:15:35Z",
+"last_seen": "2026-11-28T19:01:00Z"
 },
 {
 "id": "ent_9ba18c687c9f4339",
@@ -2034,18 +2047,6 @@
 "items": 37,
 "first_seen": "2026-11-12T15:16:57Z",
 "last_seen": "2026-11-28T15:01:46Z"
-},
-{
-"id": "ent_1af8e80224936974",
-"type": "персона",
-"name": "Volodymyr Zelenskyy",
-"aliases": [
-"Volodymyr Zelenskyy"
-],
-"country": null,
-"items": 37,
-"first_seen": "2026-11-12T15:15:35Z",
-"last_seen": "2026-11-28T09:02:37Z"
 },
 {
 "id": "ent_82e7db2d9eb367cd",
@@ -2137,6 +2138,34 @@
 "last_seen": "2026-11-28T13:01:22Z"
 },
 {
+"id": "ent_0e439444e0d24c40",
+"type": "компания",
+"name": "Stark Defence",
+"aliases": [
+"STARK",
+"Stark Defence"
+],
+"country": "Германия",
+"items": 34,
+"first_seen": "2026-11-12T13:36:15Z",
+"last_seen": "2026-11-28T19:03:03Z"
+},
+{
+"id": "ent_340314be7304a427",
+"type": "изделие",
+"name": "МиГ-29",
+"aliases": [
+"MiG-29",
+"MiG-29s",
+"МиГ-29",
+"МиГ-29СМТ"
+],
+"country": null,
+"items": 32,
+"first_seen": "2026-11-12T13:36:11Z",
+"last_seen": "2026-11-28T19:00:06Z"
+},
+{
 "id": "ent_ef817cedf5e8def8",
 "type": "изделие",
 "name": "Т-72",
@@ -2156,19 +2185,6 @@
 "items": 32,
 "first_seen": "2026-11-12T13:37:07Z",
 "last_seen": "2026-11-27T19:01:48Z"
-},
-{
-"id": "ent_0e439444e0d24c40",
-"type": "компания",
-"name": "Stark Defence",
-"aliases": [
-"STARK",
-"Stark Defence"
-],
-"country": "Германия",
-"items": 32,
-"first_seen": "2026-11-12T13:36:15Z",
-"last_seen": "2026-11-25T13:01:32Z"
 },
 {
 "id": "ent_858ae74c4b9cafc3",
@@ -2229,21 +2245,6 @@
 "items": 32,
 "first_seen": "2026-11-12T13:36:07Z",
 "last_seen": "2026-11-20T05:30:45Z"
-},
-{
-"id": "ent_340314be7304a427",
-"type": "изделие",
-"name": "МиГ-29",
-"aliases": [
-"MiG-29",
-"MiG-29s",
-"МиГ-29",
-"МиГ-29СМТ"
-],
-"country": null,
-"items": 31,
-"first_seen": "2026-11-12T13:36:11Z",
-"last_seen": "2026-11-28T16:01:25Z"
 },
 {
 "id": "ent_286ac1a705054b05",
@@ -2328,6 +2329,18 @@
 "last_seen": "2026-11-26T16:00:52Z"
 },
 {
+"id": "ent_f6f22e6d2313b401",
+"type": "изделие",
+"name": "Mavic 3",
+"aliases": [
+"Mavic 3"
+],
+"country": null,
+"items": 27,
+"first_seen": "2026-11-12T13:36:25Z",
+"last_seen": "2026-11-28T19:03:47Z"
+},
+{
 "id": "ent_679ed15d3efa0b99",
 "type": "изделие",
 "name": "Mirage 2000",
@@ -2365,18 +2378,6 @@
 "items": 26,
 "first_seen": "2026-11-16T13:02:30Z",
 "last_seen": "2026-11-19T23:04:18Z"
-},
-{
-"id": "ent_f6f22e6d2313b401",
-"type": "изделие",
-"name": "Mavic 3",
-"aliases": [
-"Mavic 3"
-],
-"country": null,
-"items": 26,
-"first_seen": "2026-11-12T13:36:25Z",
-"last_seen": "2026-11-27T21:03:50Z"
 },
 {
 "id": "ent_85a81afee9e48a7e",
@@ -2630,6 +2631,18 @@
 "last_seen": "2026-11-18T13:02:05Z"
 },
 {
+"id": "ent_ff94773595f94176",
+"type": "изделие",
+"name": "SAMP/T",
+"aliases": [
+"SAMP/T"
+],
+"country": null,
+"items": 20,
+"first_seen": "2026-11-12T15:15:37Z",
+"last_seen": "2026-11-28T19:03:04Z"
+},
+{
 "id": "ent_0cf94809207eaa8c",
 "type": "компания",
 "name": "Echodyne",
@@ -2664,18 +2677,6 @@
 "items": 19,
 "first_seen": "2026-11-12T13:36:47Z",
 "last_seen": "2026-11-15T08:25:06Z"
-},
-{
-"id": "ent_ff94773595f94176",
-"type": "изделие",
-"name": "SAMP/T",
-"aliases": [
-"SAMP/T"
-],
-"country": null,
-"items": 19,
-"first_seen": "2026-11-12T15:15:37Z",
-"last_seen": "2026-11-28T13:02:52Z"
 },
 {
 "id": "ent_9acd114b618054be",
@@ -2768,6 +2769,24 @@
 "items": 18,
 "first_seen": "2026-11-12T13:36:58Z",
 "last_seen": "2026-11-26T09:01:45Z"
+},
+{
+"id": "ent_1a1881d433103ad3",
+"type": "компания",
+"name": "Turkish Aerospace (TUSAŞ)",
+"aliases": [
+"ANKA",
+"KA v",
+"NGUR",
+"SAŞ t",
+"Turkish Aerospace",
+"Turkish Aerospace (TUSAŞ)",
+"TUSAŞ"
+],
+"country": "Турция",
+"items": 18,
+"first_seen": "2026-11-12T13:36:45Z",
+"last_seen": "2026-11-28T19:03:28Z"
 },
 {
 "id": "ent_cf397e362a4204ee",
@@ -2867,6 +2886,18 @@
 "last_seen": "2026-11-15T08:25:01Z"
 },
 {
+"id": "ent_b5f76dc0ce128813",
+"type": "изделие",
+"name": "Богдана",
+"aliases": [
+"Богдана"
+],
+"country": null,
+"items": 16,
+"first_seen": "2026-11-12T15:17:54Z",
+"last_seen": "2026-11-28T19:01:27Z"
+},
+{
 "id": "ent_d47855c7671fbfc5",
 "type": "изделие",
 "name": "Су-25",
@@ -2905,21 +2936,18 @@
 "last_seen": "2026-11-27T21:01:37Z"
 },
 {
-"id": "ent_1a1881d433103ad3",
+"id": "ent_bf76140e590eb4ac",
 "type": "компания",
-"name": "Turkish Aerospace (TUSAŞ)",
+"name": "Schiebel Group (Schiebel Elektronische Geräte)",
 "aliases": [
-"ANKA",
-"NGUR",
-"SAŞ t",
-"Turkish Aerospace",
-"Turkish Aerospace (TUSAŞ)",
-"TUSAŞ"
+"Camcopter",
+"Schiebel",
+"Schiebel Group (Schiebel Elektronische Geräte)"
 ],
-"country": "Турция",
+"country": "Австрия",
 "items": 16,
-"first_seen": "2026-11-12T13:36:45Z",
-"last_seen": "2026-11-28T15:03:17Z"
+"first_seen": "2026-11-15T08:21:41Z",
+"last_seen": "2026-11-28T19:01:00Z"
 },
 {
 "id": "ent_53563ae8a12059b4",
@@ -2932,32 +2960,6 @@
 "items": 15,
 "first_seen": "2026-11-12T13:36:04Z",
 "last_seen": "2026-11-26T15:00:15Z"
-},
-{
-"id": "ent_b5f76dc0ce128813",
-"type": "изделие",
-"name": "Богдана",
-"aliases": [
-"Богдана"
-],
-"country": null,
-"items": 15,
-"first_seen": "2026-11-12T15:17:54Z",
-"last_seen": "2026-11-24T16:01:44Z"
-},
-{
-"id": "ent_bf76140e590eb4ac",
-"type": "компания",
-"name": "Schiebel Group (Schiebel Elektronische Geräte)",
-"aliases": [
-"Camcopter",
-"Schiebel",
-"Schiebel Group (Schiebel Elektronische Geräte)"
-],
-"country": "Австрия",
-"items": 15,
-"first_seen": "2026-11-15T08:21:41Z",
-"last_seen": "2026-11-24T16:03:55Z"
 },
 {
 "id": "ent_6639eede8c4f823e",
@@ -3039,6 +3041,18 @@
 "last_seen": "2026-11-19T07:05:49Z"
 },
 {
+"id": "ent_6f8ea24f9a22eb00",
+"type": "изделие",
+"name": "Mavic 4",
+"aliases": [
+"Mavic 4"
+],
+"country": null,
+"items": 14,
+"first_seen": "2026-11-12T13:36:48Z",
+"last_seen": "2026-11-28T19:00:16Z"
+},
+{
 "id": "ent_88a35e9d9716037f",
 "type": "изделие",
 "name": "Ми-28",
@@ -3083,6 +3097,20 @@
 "items": 14,
 "first_seen": "2026-11-12T15:15:36Z",
 "last_seen": "2026-11-28T13:01:28Z"
+},
+{
+"id": "ent_def4b845abd669ad",
+"type": "компания",
+"name": "Israel Aerospace Industries",
+"aliases": [
+"IAI",
+"Israel Aerospace",
+"Israel Aerospace Industries"
+],
+"country": "Израиль",
+"items": 14,
+"first_seen": "2026-11-15T08:22:56Z",
+"last_seen": "2026-11-28T19:03:04Z"
 },
 {
 "id": "ent_801f9ef8848ff36b",
@@ -3177,16 +3205,16 @@
 "last_seen": "2026-11-19T16:31:03Z"
 },
 {
-"id": "ent_6f8ea24f9a22eb00",
+"id": "ent_c34f46f88f20c7b6",
 "type": "изделие",
-"name": "Mavic 4",
+"name": "Matrice 4T",
 "aliases": [
-"Mavic 4"
+"Matrice 4T"
 ],
 "country": null,
 "items": 13,
-"first_seen": "2026-11-12T13:36:48Z",
-"last_seen": "2026-11-27T16:00:52Z"
+"first_seen": "2026-11-12T13:37:05Z",
+"last_seen": "2026-11-28T19:00:16Z"
 },
 {
 "id": "ent_e64fc102fc360199",
@@ -3241,20 +3269,6 @@
 "items": 13,
 "first_seen": "2026-11-12T15:16:16Z",
 "last_seen": "2026-11-27T15:01:37Z"
-},
-{
-"id": "ent_def4b845abd669ad",
-"type": "компания",
-"name": "Israel Aerospace Industries",
-"aliases": [
-"IAI",
-"Israel Aerospace",
-"Israel Aerospace Industries"
-],
-"country": "Израиль",
-"items": 13,
-"first_seen": "2026-11-15T08:22:56Z",
-"last_seen": "2026-11-26T19:04:57Z"
 },
 {
 "id": "ent_a94f6bc9fb9d26d9",
@@ -3366,18 +3380,6 @@
 "items": 12,
 "first_seen": "2026-11-12T13:36:37Z",
 "last_seen": "2026-11-25T19:01:39Z"
-},
-{
-"id": "ent_c34f46f88f20c7b6",
-"type": "изделие",
-"name": "Matrice 4T",
-"aliases": [
-"Matrice 4T"
-],
-"country": null,
-"items": 12,
-"first_seen": "2026-11-12T13:37:05Z",
-"last_seen": "2026-11-15T08:25:44Z"
 },
 {
 "id": "ent_f59b5dd89f5c4152",
@@ -3584,6 +3586,18 @@
 "items": 11,
 "first_seen": "2026-11-12T13:36:43Z",
 "last_seen": "2026-11-27T15:00:17Z"
+},
+{
+"id": "ent_66e74c9156ebf487",
+"type": "изделие",
+"name": "COS Project 28",
+"aliases": [
+"COS Project 28"
+],
+"country": null,
+"items": 11,
+"first_seen": "2026-11-12T13:36:41Z",
+"last_seen": "2026-11-28T19:00:16Z"
 },
 {
 "id": "ent_c6fa6bb87edb4431",
@@ -3814,18 +3828,6 @@
 "items": 10,
 "first_seen": "2026-11-12T13:36:50Z",
 "last_seen": "2026-11-21T09:00:15Z"
-},
-{
-"id": "ent_66e74c9156ebf487",
-"type": "изделие",
-"name": "COS Project 28",
-"aliases": [
-"COS Project 28"
-],
-"country": null,
-"items": 10,
-"first_seen": "2026-11-12T13:36:41Z",
-"last_seen": "2026-11-28T09:00:14Z"
 },
 {
 "id": "ent_cb7c1f3d074b8838",
@@ -4233,6 +4235,18 @@
 "last_seen": "2026-11-27T03:01:42Z"
 },
 {
+"id": "ent_1db75717397c088c",
+"type": "компания",
+"name": "ARX Robotics",
+"aliases": [
+"ARX Robotics"
+],
+"country": "Германия",
+"items": 9,
+"first_seen": "2026-11-15T08:19:48Z",
+"last_seen": "2026-11-28T19:01:38Z"
+},
+{
 "id": "ent_1591ba366fc1731f",
 "type": "компания",
 "name": "Epirus",
@@ -4256,6 +4270,18 @@
 "items": 9,
 "first_seen": "2026-11-15T08:23:57Z",
 "last_seen": "2026-11-28T15:01:47Z"
+},
+{
+"id": "ent_5e1671988abf8a43",
+"type": "персона",
+"name": "Vladimir Putin",
+"aliases": [
+"Vladimir Putin"
+],
+"country": null,
+"items": 9,
+"first_seen": "2026-11-12T15:16:57Z",
+"last_seen": "2026-11-28T19:00:06Z"
 },
 {
 "id": "ent_8f42d352455df0d1",
@@ -4576,18 +4602,6 @@
 "last_seen": "2026-11-27T05:01:29Z"
 },
 {
-"id": "ent_1db75717397c088c",
-"type": "компания",
-"name": "ARX Robotics",
-"aliases": [
-"ARX Robotics"
-],
-"country": "Германия",
-"items": 8,
-"first_seen": "2026-11-15T08:19:48Z",
-"last_seen": "2026-11-27T11:08:56Z"
-},
-{
 "id": "ent_37b6d67947e52241",
 "type": "компания",
 "name": "Kratos Defense & Security Solutions",
@@ -4699,18 +4713,6 @@
 "last_seen": "2026-11-15T08:25:32Z"
 },
 {
-"id": "ent_5e1671988abf8a43",
-"type": "персона",
-"name": "Vladimir Putin",
-"aliases": [
-"Vladimir Putin"
-],
-"country": null,
-"items": 8,
-"first_seen": "2026-11-12T15:16:57Z",
-"last_seen": "2026-11-24T01:03:31Z"
-},
-{
 "id": "ent_dea4e7c7592b9d59",
 "type": "персона",
 "name": "Дмитрий Клименко",
@@ -4733,6 +4735,18 @@
 "items": 7,
 "first_seen": "2026-11-12T13:36:10Z",
 "last_seen": "2026-11-26T19:05:15Z"
+},
+{
+"id": "ent_9bc99860382ef37b",
+"type": "изделие",
+"name": "Bayraktar TB2",
+"aliases": [
+"Bayraktar TB2"
+],
+"country": null,
+"items": 7,
+"first_seen": "2026-11-16T13:04:25Z",
+"last_seen": "2026-11-28T19:03:28Z"
 },
 {
 "id": "ent_04bf21482671b3e8",
@@ -5002,6 +5016,19 @@
 "last_seen": "2026-11-27T21:01:37Z"
 },
 {
+"id": "ent_c4455f3c7a880565",
+"type": "компания",
+"name": "RSI Europe, UAB",
+"aliases": [
+"RSI Europe",
+"RSI Europe, UAB"
+],
+"country": "Литва",
+"items": 7,
+"first_seen": "2026-11-17T10:20:44Z",
+"last_seen": "2026-11-28T19:01:38Z"
+},
+{
 "id": "ent_bf8ddbfa19659a66",
 "type": "компания",
 "name": "TYTAN Technologies",
@@ -5198,18 +5225,6 @@
 "items": 6,
 "first_seen": "2026-11-16T13:03:50Z",
 "last_seen": "2026-11-23T19:03:29Z"
-},
-{
-"id": "ent_9bc99860382ef37b",
-"type": "изделие",
-"name": "Bayraktar TB2",
-"aliases": [
-"Bayraktar TB2"
-],
-"country": null,
-"items": 6,
-"first_seen": "2026-11-16T13:04:25Z",
-"last_seen": "2026-11-23T07:04:49Z"
 },
 {
 "id": "ent_e62daf80313db26f",
@@ -5559,19 +5574,6 @@
 "items": 6,
 "first_seen": "2026-11-12T13:36:17Z",
 "last_seen": "2026-11-26T09:01:41Z"
-},
-{
-"id": "ent_c4455f3c7a880565",
-"type": "компания",
-"name": "RSI Europe, UAB",
-"aliases": [
-"RSI Europe",
-"RSI Europe, UAB"
-],
-"country": "Литва",
-"items": 6,
-"first_seen": "2026-11-17T10:20:44Z",
-"last_seen": "2026-11-27T11:03:34Z"
 },
 {
 "id": "ent_59bf21fe1f3ae02e",
@@ -6725,6 +6727,18 @@
 "last_seen": "2026-11-23T05:31:36Z"
 },
 {
+"id": "ent_fa8f693737afdf46",
+"type": "изделие",
+"name": "King Air 350ER",
+"aliases": [
+"King Air 350ER"
+],
+"country": null,
+"items": 4,
+"first_seen": "2026-11-21T11:01:31Z",
+"last_seen": "2026-11-28T19:01:48Z"
+},
+{
 "id": "ent_89b9a64e85b2e3a2",
 "type": "изделие",
 "name": "LGM-35 Sentinel",
@@ -6882,6 +6896,18 @@
 "items": 4,
 "first_seen": "2026-11-15T08:25:17Z",
 "last_seen": "2026-11-26T13:00:08Z"
+},
+{
+"id": "ent_7f36a2b21d59c196",
+"type": "изделие",
+"name": "RadioMaster TX16S",
+"aliases": [
+"RadioMaster TX16S"
+],
+"country": null,
+"items": 4,
+"first_seen": "2026-11-15T08:23:21Z",
+"last_seen": "2026-11-28T19:01:00Z"
 },
 {
 "id": "ent_47b5c16c3c46a754",
@@ -7397,6 +7423,18 @@
 "items": 4,
 "first_seen": "2026-11-12T13:36:13Z",
 "last_seen": "2026-11-17T11:32:49Z"
+},
+{
+"id": "ent_bf2fbe051c9d72b1",
+"type": "компания",
+"name": "Wagner Group",
+"aliases": [
+"Wagner Group"
+],
+"country": null,
+"items": 4,
+"first_seen": "2026-11-15T08:21:00Z",
+"last_seen": "2026-11-28T19:00:06Z"
 },
 {
 "id": "ent_ec707213df02627d",
@@ -8042,18 +8080,6 @@
 "last_seen": "2026-11-22T19:03:23Z"
 },
 {
-"id": "ent_fa8f693737afdf46",
-"type": "изделие",
-"name": "King Air 350ER",
-"aliases": [
-"King Air 350ER"
-],
-"country": null,
-"items": 3,
-"first_seen": "2026-11-21T11:01:31Z",
-"last_seen": "2026-11-26T06:31:29Z"
-},
-{
 "id": "ent_fd3092d02b9a7d83",
 "type": "изделие",
 "name": "KOALICJA 26",
@@ -8306,18 +8332,6 @@
 "items": 3,
 "first_seen": "2026-11-15T08:20:26Z",
 "last_seen": "2026-11-15T08:20:28Z"
-},
-{
-"id": "ent_7f36a2b21d59c196",
-"type": "изделие",
-"name": "RadioMaster TX16S",
-"aliases": [
-"RadioMaster TX16S"
-],
-"country": null,
-"items": 3,
-"first_seen": "2026-11-15T08:23:21Z",
-"last_seen": "2026-11-15T08:25:12Z"
 },
 {
 "id": "ent_33cf749b05728aeb",
@@ -9100,18 +9114,6 @@
 "items": 3,
 "first_seen": "2026-11-20T11:34:29Z",
 "last_seen": "2026-11-22T11:01:49Z"
-},
-{
-"id": "ent_bf2fbe051c9d72b1",
-"type": "компания",
-"name": "Wagner Group",
-"aliases": [
-"Wagner Group"
-],
-"country": null,
-"items": 3,
-"first_seen": "2026-11-15T08:21:00Z",
-"last_seen": "2026-11-26T05:01:24Z"
 },
 {
 "id": "ent_6ff86eb771181072",
@@ -10260,6 +10262,18 @@
 "items": 2,
 "first_seen": "2026-11-24T19:43:29Z",
 "last_seen": "2026-11-24T19:48:32Z"
+},
+{
+"id": "ent_f537c8c9ae79b0a8",
+"type": "изделие",
+"name": "Blok-73",
+"aliases": [
+"Blok-73"
+],
+"country": null,
+"items": 2,
+"first_seen": "2026-11-28T19:03:20Z",
+"last_seen": "2026-11-28T19:03:21Z"
 },
 {
 "id": "ent_fb9464b135b9495f",
@@ -12326,6 +12340,18 @@
 "last_seen": "2026-11-23T19:00:17Z"
 },
 {
+"id": "ent_7ce4b7372dae74cd",
+"type": "изделие",
+"name": "SpeedyBee F405",
+"aliases": [
+"SpeedyBee F405"
+],
+"country": null,
+"items": 2,
+"first_seen": "2026-11-15T08:23:30Z",
+"last_seen": "2026-11-28T19:01:00Z"
+},
+{
 "id": "ent_41c57708cc93a040",
 "type": "изделие",
 "name": "Standard Missile-3",
@@ -12744,6 +12770,30 @@
 "items": 2,
 "first_seen": "2026-11-12T13:37:10Z",
 "last_seen": "2026-11-26T15:01:01Z"
+},
+{
+"id": "ent_02ca238aeae71b09",
+"type": "изделие",
+"name": "Vanta 12",
+"aliases": [
+"Vanta 12"
+],
+"country": null,
+"items": 2,
+"first_seen": "2026-11-12T15:18:23Z",
+"last_seen": "2026-11-28T19:03:03Z"
+},
+{
+"id": "ent_006c0cef10b1c6aa",
+"type": "изделие",
+"name": "Vanta 24",
+"aliases": [
+"Vanta 24"
+],
+"country": null,
+"items": 2,
+"first_seen": "2026-11-12T13:36:15Z",
+"last_seen": "2026-11-28T19:03:03Z"
 },
 {
 "id": "ent_e6235189594f3454",
@@ -13708,6 +13758,18 @@
 "items": 2,
 "first_seen": "2026-11-15T08:24:36Z",
 "last_seen": "2026-11-25T19:01:09Z"
+},
+{
+"id": "ent_9ef112252d9e3b70",
+"type": "компания",
+"name": "Evolve Dynamics",
+"aliases": [
+"Evolve Dynamics"
+],
+"country": null,
+"items": 2,
+"first_seen": "2026-11-25T19:00:09Z",
+"last_seen": "2026-11-28T19:01:38Z"
 },
 {
 "id": "ent_c59af58817050e48",
@@ -17939,6 +18001,18 @@
 "last_seen": "2026-11-15T08:20:49Z"
 },
 {
+"id": "ent_796504f8933e1ba2",
+"type": "изделие",
+"name": "ArduPlane 4",
+"aliases": [
+"ArduPlane 4"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:01:00Z",
+"last_seen": "2026-11-28T19:01:00Z"
+},
+{
 "id": "ent_025b25367facbd4a",
 "type": "изделие",
 "name": "Ariane 5",
@@ -18081,6 +18155,30 @@
 "items": 1,
 "first_seen": "2026-11-26T15:01:30Z",
 "last_seen": "2026-11-26T15:01:30Z"
+},
+{
+"id": "ent_7c3cd790cdceab3c",
+"type": "изделие",
+"name": "ASELSAN ANTIDOT 2ES",
+"aliases": [
+"ASELSAN ANTIDOT 2ES"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:03:28Z",
+"last_seen": "2026-11-28T19:03:28Z"
+},
+{
+"id": "ent_ad541a79e3489d7e",
+"type": "изделие",
+"name": "ASELSAN ANTIDOT 5",
+"aliases": [
+"ASELSAN ANTIDOT 5"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:03:28Z",
+"last_seen": "2026-11-28T19:03:28Z"
 },
 {
 "id": "ent_70d9c82bfd942b03",
@@ -19197,6 +19295,18 @@
 "items": 1,
 "first_seen": "2026-11-21T23:02:59Z",
 "last_seen": "2026-11-21T23:02:59Z"
+},
+{
+"id": "ent_46156f9da582a5f7",
+"type": "изделие",
+"name": "Borcea 86",
+"aliases": [
+"Borcea 86"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:03:21Z",
+"last_seen": "2026-11-28T19:03:21Z"
 },
 {
 "id": "ent_088f245dbeb09b80",
@@ -25727,6 +25837,18 @@
 "last_seen": "2026-11-12T13:36:10Z"
 },
 {
+"id": "ent_e072c37c11e4af20",
+"type": "изделие",
+"name": "Indago 4",
+"aliases": [
+"Indago 4"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:00:13Z",
+"last_seen": "2026-11-28T19:00:13Z"
+},
+{
 "id": "ent_29442de9d95c58dd",
 "type": "изделие",
 "name": "Innovation Launches C30",
@@ -27839,6 +27961,18 @@
 "last_seen": "2026-11-15T08:24:50Z"
 },
 {
+"id": "ent_0c58a33a4f3368a1",
+"type": "изделие",
+"name": "Mavic 3Pro",
+"aliases": [
+"Mavic 3Pro"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:03:47Z",
+"last_seen": "2026-11-28T19:03:47Z"
+},
+{
 "id": "ent_69ad5c794fe010e1",
 "type": "изделие",
 "name": "Mavic Air 2S",
@@ -29445,6 +29579,18 @@
 "items": 1,
 "first_seen": "2026-11-12T15:16:21Z",
 "last_seen": "2026-11-12T15:16:21Z"
+},
+{
+"id": "ent_ddd74ed4c0aaa058",
+"type": "изделие",
+"name": "Over 30",
+"aliases": [
+"Over 30"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:01:30Z",
+"last_seen": "2026-11-28T19:01:30Z"
 },
 {
 "id": "ent_2077ce4351380756",
@@ -32951,18 +33097,6 @@
 "last_seen": "2026-11-26T19:04:58Z"
 },
 {
-"id": "ent_7ce4b7372dae74cd",
-"type": "изделие",
-"name": "SpeedyBee F405",
-"aliases": [
-"SpeedyBee F405"
-],
-"country": null,
-"items": 1,
-"first_seen": "2026-11-15T08:23:30Z",
-"last_seen": "2026-11-15T08:23:30Z"
-},
-{
 "id": "ent_869b3f6867afd7ab",
 "type": "изделие",
 "name": "SpeedyBee FS225",
@@ -35124,28 +35258,16 @@
 "last_seen": "2026-11-15T08:21:23Z"
 },
 {
-"id": "ent_02ca238aeae71b09",
+"id": "ent_012dd1e1848d4ce3",
 "type": "изделие",
-"name": "Vanta 12",
+"name": "VANTA 6",
 "aliases": [
-"Vanta 12"
+"VANTA 6"
 ],
 "country": null,
 "items": 1,
-"first_seen": "2026-11-12T15:18:23Z",
-"last_seen": "2026-11-12T15:18:23Z"
-},
-{
-"id": "ent_006c0cef10b1c6aa",
-"type": "изделие",
-"name": "Vanta 24",
-"aliases": [
-"Vanta 24"
-],
-"country": null,
-"items": 1,
-"first_seen": "2026-11-12T13:36:15Z",
-"last_seen": "2026-11-12T13:36:15Z"
+"first_seen": "2026-11-28T19:03:03Z",
+"last_seen": "2026-11-28T19:03:03Z"
 },
 {
 "id": "ent_d823f5dd3bfb37f1",
@@ -36070,6 +36192,18 @@
 "items": 1,
 "first_seen": "2026-11-25T15:01:02Z",
 "last_seen": "2026-11-25T15:01:02Z"
+},
+{
+"id": "ent_3d8a3f7b93f6b75e",
+"type": "изделие",
+"name": "Zero 2W",
+"aliases": [
+"Zero 2W"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:01:00Z",
+"last_seen": "2026-11-28T19:01:00Z"
 },
 {
 "id": "ent_76c4638c7b739132",
@@ -39360,18 +39494,6 @@
 "last_seen": "2026-11-18T19:00:17Z"
 },
 {
-"id": "ent_9ef112252d9e3b70",
-"type": "компания",
-"name": "Evolve Dynamics",
-"aliases": [
-"Evolve Dynamics"
-],
-"country": null,
-"items": 1,
-"first_seen": "2026-11-25T19:00:09Z",
-"last_seen": "2026-11-25T19:00:09Z"
-},
-{
 "id": "ent_7b3953f8979c040d",
 "type": "компания",
 "name": "Exail Technologies",
@@ -39646,6 +39768,19 @@
 "items": 1,
 "first_seen": "2026-11-16T16:31:23Z",
 "last_seen": "2026-11-16T16:31:23Z"
+},
+{
+"id": "ent_fd528a091de02867",
+"type": "компания",
+"name": "Frankenburg Technologies OÜ",
+"aliases": [
+"Frankenburg",
+"Frankenburg Technologies OÜ"
+],
+"country": "Эстония",
+"items": 1,
+"first_seen": "2026-11-28T19:01:38Z",
+"last_seen": "2026-11-28T19:01:38Z"
 },
 {
 "id": "ent_741f8c295d25322c",
@@ -41617,6 +41752,18 @@
 "last_seen": "2026-11-25T23:03:08Z"
 },
 {
+"id": "ent_d920de06cfd94b1f",
+"type": "компания",
+"name": "Platform Aerospace",
+"aliases": [
+"Platform Aerospace"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:01:38Z",
+"last_seen": "2026-11-28T19:01:38Z"
+},
+{
 "id": "ent_00740304930946ee",
 "type": "компания",
 "name": "Police Purchased Israeli Anti-Drone Systems",
@@ -42095,6 +42242,18 @@
 "items": 1,
 "first_seen": "2026-11-27T13:00:11Z",
 "last_seen": "2026-11-27T13:00:11Z"
+},
+{
+"id": "ent_e7fb5de102412885",
+"type": "компания",
+"name": "Seeing Systems",
+"aliases": [
+"Seeing Systems"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:01:38Z",
+"last_seen": "2026-11-28T19:01:38Z"
 },
 {
 "id": "ent_9fb376fb0438e4a5",
@@ -42912,6 +43071,18 @@
 "items": 1,
 "first_seen": "2026-11-18T07:01:35Z",
 "last_seen": "2026-11-18T07:01:35Z"
+},
+{
+"id": "ent_59d3c23950407c16",
+"type": "компания",
+"name": "Uncrewed Systems",
+"aliases": [
+"Uncrewed Systems"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:01:38Z",
+"last_seen": "2026-11-28T19:01:38Z"
 },
 {
 "id": "ent_d2c61c27ae243611",
@@ -45923,6 +46094,18 @@
 "last_seen": "2026-11-12T15:18:15Z"
 },
 {
+"id": "ent_65e924c1b0652479",
+"type": "персона",
+"name": "Dan Valenti",
+"aliases": [
+"Dan Valenti"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:00:13Z",
+"last_seen": "2026-11-28T19:00:13Z"
+},
+{
 "id": "ent_505902680ba682a0",
 "type": "персона",
 "name": "Dana Van",
@@ -47459,6 +47642,18 @@
 "last_seen": "2026-11-25T13:03:03Z"
 },
 {
+"id": "ent_0105b226f2378443",
+"type": "персона",
+"name": "Kristen Leroux",
+"aliases": [
+"Kristen Leroux"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:00:13Z",
+"last_seen": "2026-11-28T19:00:13Z"
+},
+{
 "id": "ent_968be76dc63bf4c7",
 "type": "персона",
 "name": "Krzysztof Gawkowski",
@@ -47517,6 +47712,18 @@
 "items": 1,
 "first_seen": "2026-11-12T15:15:38Z",
 "last_seen": "2026-11-12T15:15:38Z"
+},
+{
+"id": "ent_a3fe8fa0a414e10c",
+"type": "персона",
+"name": "Le Maitre",
+"aliases": [
+"Le Maitre"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:01:38Z",
+"last_seen": "2026-11-28T19:01:38Z"
 },
 {
 "id": "ent_b696688698a6af31",
@@ -50097,6 +50304,18 @@
 "items": 1,
 "first_seen": "2026-11-27T05:01:28Z",
 "last_seen": "2026-11-27T05:01:28Z"
+},
+{
+"id": "ent_497471bb318e2364",
+"type": "персона",
+"name": "Бастьен Лашо",
+"aliases": [
+"Бастьен Лашо"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T19:00:11Z",
+"last_seen": "2026-11-28T19:00:11Z"
 },
 {
 "id": "ent_a0282e3da2f66964",
