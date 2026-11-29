@@ -5,8 +5,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 532,
+"evidence_count": 534,
 "evidence": [
+{
+"url": "https://belvpo.com/penzenskij-gubernator-rasskazal-o-bespilotnike-vsu-sbitom-nad-oblastyu",
+"published_at": "2026-11-29T06:35:36Z",
+"quote": "Пензенский губернатор рассказал о беспилотнике ВСУ, сбитом над областью"
+},
 {
 "url": "https://ria.ru/20261129/bespilotnik-2134690442.html",
 "published_at": "2026-11-29T06:24:12Z",
@@ -26,11 +31,6 @@
 "url": "https://ria.ru/20261129/svo-2134685513.html",
 "published_at": "2026-11-29T05:25:51Z",
 "quote": "ВС России поразили цеха табачной фабрики, производившей боеприпасы для ВСУ"
-},
-{
-"url": "https://rg.ru/2026/11/29/reg-cfo/vsu-vtoruiu-noch-podriad-atakuiut-kaluzhskuiu-oblast-nad-regionom-sbili-65-bpla.html",
-"published_at": "2026-11-29T05:12:07Z",
-"quote": "ВСУ вторую ночь подряд атакуют Калужскую область, над регионом сбили 65 БПЛА"
 }
 ],
 "sentiment": {
@@ -880,6 +880,46 @@
 }
 },
 {
+"id": "rel_4a8082603ee4132a",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_4596fd0f95231b61",
+"type": "применение",
+"event_date": null,
+"evidence_count": 11,
+"evidence": [
+{
+"url": "https://unian.net/war/ataka-dronov-na-rossiyu-29-noyabrya-v-tolyatti-gorit-zavod-bpla-atakovali-nizhnekamsk-i-moskvu-13574595.html",
+"published_at": "2026-11-29T06:52:48Z",
+"quote": "Также 8-й корпус ДШВ ВСУ сообщил, что десантники нанесли удар по логистическому хабу оккупантов в селе Снагость Курской области, расположенном примерно в 7 км от украинской границы."
+},
+{
+"url": "https://unian.net/war/situaciya-v-kurskoy-oblasti-desantniki-nanesli-udar-po-logisticheskomu-habu-rossiyan-s-pomoshchyu-himars-13574520.html",
+"published_at": "2026-11-28T21:12:00Z",
+"quote": "Бойцы 8-го корпуса Десантно-штурмовых войск ВСУ нанесли удар по логистическому хабу россиян в селе Снагость Курской области РФ."
+},
+{
+"url": "https://ria.ru/20261128/bars-kursk-2134626952.html",
+"published_at": "2026-11-28T14:11:31Z",
+"quote": "Боец бригады \"Барс-Курск\" сбил дрон ВСУ с расстояния более полукилометра"
+},
+{
+"url": "https://ria.ru/20261128/spetsoperatsiya-2134561124.html",
+"published_at": "2026-11-28T02:03:13Z",
+"quote": "Бойцы \"Севера\" уничтожили БПЛА \"Чайка\" ВСУ в курском приграничье"
+},
+{
+"url": "https://tass.ru/armiya-i-opk/28347763",
+"published_at": "2026-11-24T02:56:10Z",
+"quote": "\"БАРС-Курск\" уничтожил в приграничье три дрона ВСУ"
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_31dd6347d00bef05",
 "from": "ent_59965f590d8fcc04",
 "to": "ent_28fea1c77915c37a",
@@ -911,6 +951,46 @@
 "url": "https://unian.net/war/na-savasleyke-porazheny-5-samoletov-kotorymi-rossiyane-terroriziruyut-ukraincev-13570893.html",
 "published_at": "2026-11-25T11:38:00Z",
 "quote": "По предварительной информации, обнародованной Генеральным штабом ВСУ, три российских самолета МиГ-31 и два Су-34 некоторое время не смогут летать – они были поражены."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_73679d0dfe29d7fd",
+"from": "ent_14d1757585b55c53",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 10,
+"evidence": [
+{
+"url": "https://unian.net/war/massirovannaya-ataka-dronov-na-moskvu-sobyanin-soobshchil-o-542-bespilotnikah-za-noch-13574601.html",
+"published_at": "2026-11-29T07:18:00Z",
+"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
+},
+{
+"url": "https://unian.net/war/ataka-dronov-na-rossiyu-29-noyabrya-v-tolyatti-gorit-zavod-bpla-atakovali-nizhnekamsk-i-moskvu-13574595.html",
+"published_at": "2026-11-29T06:52:48Z",
+"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
+},
+{
+"url": "https://rg.ru/2026/11/29/wp-iran-mog-ispolzovat-starlink-dlia-udarov-po-amerikancam-v-kuvejte.html",
+"published_at": "2026-11-29T06:49:52Z",
+"quote": "WP: Иран мог использовать Starlink для ударов по американцам в Кувейте"
+},
+{
+"url": "https://tvzvezda.ru/news/20261129413-WOKYa.html",
+"published_at": "2026-11-29T01:22:00Z",
+"quote": "Ему стало известно, что для управления дронами-камикадзе военнослужащие США применяли Starshield - военную версию Starlink, - но на тарифном плане, предназначенном исключительно для наземных операций."
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28365635",
+"published_at": "2026-11-28T23:10:16Z",
+"quote": "WP заявила, что Иран мог использовать Starlink для удара по объектам США"
 }
 ],
 "sentiment": {
@@ -1071,46 +1151,6 @@
 "url": "https://bastion-karpenko.ru/%d1%8d%d0%ba%d0%b8%d0%bf%d0%b0%d0%b6-%d1%81%d1%83-34-%d0%b2%d0%ba%d1%81-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bd%d0%b0%d0%bd%d0%b5%d1%81-%d1%83%d0%b4%d0%b0%d1%80-%d0%bf%d0%be-%d0%bb%d0%b8%d1%87",
 "published_at": "2026-11-23T06:47:22Z",
 "quote": "ЭКИПАЖ СУ-34 ВКС РОССИИ НАНЕС УДАР ПО ЛИЧНОМУ СОСТАВУ И ЗАМАСКИРОВАННОМУ ОПОРНОМУ ПУНКТУ ВСУ В ЗОНЕ ОТВЕТСТВЕННОСТИ ГРУППИРОВКИ ВОЙСК «ЮЖНАЯ»"
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_4a8082603ee4132a",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_4596fd0f95231b61",
-"type": "применение",
-"event_date": null,
-"evidence_count": 10,
-"evidence": [
-{
-"url": "https://unian.net/war/situaciya-v-kurskoy-oblasti-desantniki-nanesli-udar-po-logisticheskomu-habu-rossiyan-s-pomoshchyu-himars-13574520.html",
-"published_at": "2026-11-28T21:12:00Z",
-"quote": "Бойцы 8-го корпуса Десантно-штурмовых войск ВСУ нанесли удар по логистическому хабу россиян в селе Снагость Курской области РФ."
-},
-{
-"url": "https://ria.ru/20261128/bars-kursk-2134626952.html",
-"published_at": "2026-11-28T14:11:31Z",
-"quote": "Боец бригады \"Барс-Курск\" сбил дрон ВСУ с расстояния более полукилометра"
-},
-{
-"url": "https://ria.ru/20261128/spetsoperatsiya-2134561124.html",
-"published_at": "2026-11-28T02:03:13Z",
-"quote": "Бойцы \"Севера\" уничтожили БПЛА \"Чайка\" ВСУ в курском приграничье"
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28347763",
-"published_at": "2026-11-24T02:56:10Z",
-"quote": "\"БАРС-Курск\" уничтожил в приграничье три дрона ВСУ"
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28344383",
-"published_at": "2026-11-23T02:37:37Z",
-"quote": "Боец Араб: \"БАРС-Курск\" уничтожил в курском приграничье три FPV-дрона ВСУ"
 }
 ],
 "sentiment": {
@@ -1840,46 +1880,6 @@
 }
 },
 {
-"id": "rel_73679d0dfe29d7fd",
-"from": "ent_14d1757585b55c53",
-"to": "ent_b677547c4bb180c5",
-"type": "применение",
-"event_date": null,
-"evidence_count": 7,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/20261129413-WOKYa.html",
-"published_at": "2026-11-29T01:22:00Z",
-"quote": "Ему стало известно, что для управления дронами-камикадзе военнослужащие США применяли Starshield - военную версию Starlink, - но на тарифном плане, предназначенном исключительно для наземных операций."
-},
-{
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28365635",
-"published_at": "2026-11-28T23:10:16Z",
-"quote": "WP заявила, что Иран мог использовать Starlink для удара по объектам США"
-},
-{
-"url": "https://t.me/uav_tech/37550",
-"published_at": "2026-11-20T06:05:31Z",
-"quote": "И суета, которая возникла вокруг темы использования Starlink и Starshield при ударах, показывает обеспокоенность внутри команды Трампа возможными последствиями участия США в планировании и осуществлении этих ударов."
-},
-{
-"url": "https://focus.ua/voennye-novosti/775227-udar-po-krymskomu-mostu-letayushchie-modemy-vsu-zamenili-starlink-podrobnosti",
-"published_at": "2026-11-18T20:46:47Z",
-"quote": "Украина смогла обойтись без американских Starlink/Starshield во время удара по Крымскому мосту."
-},
-{
-"url": "https://belvpo.com/ekzistenczialnyj-vopros",
-"published_at": "2026-11-18T10:14:52Z",
-"quote": "Островитяне инсайдят, что ВСУ провели недавние удары по Крымскому мосту без использования американской системы Starlink/Starshield."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_58fef7162b6e3a35",
 "from": "ent_a9338747cf31985c",
 "to": "ent_605d5251eb35436f",
@@ -2395,6 +2395,46 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_9bb1303fd7df7ba9",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_43252652072753d2",
+"type": "применение",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://defence24.com/defence-policy/romania-battles-drones-is-it-doing-better-than-poland",
+"published_at": "2026-11-29T09:00:01Z",
+"quote": "Poland is not the only NATO member state whose territory is being struck by the „outgrowths” of Russian military technology."
+},
+{
+"url": "https://focus.ua/voennye-novosti/776012-gur-unichtozhilo-unikalnyy-kompleks-vozdushno-kosmicheskoy-razvedki-rf",
+"published_at": "2026-11-25T12:19:26Z",
+"quote": "Путин \"считал\" слабость еще в 2022 году: почему на самом деле Польша не сбила Х-101 и решится ли теперь НАТО показать \"зубы\""
+},
+{
+"url": "https://focus.ua/voennye-novosti/775982-vzryvy-v-rf-na-baze-savaslaeevo-popali-po-mig-31-i-su-34-detali",
+"published_at": "2026-11-25T10:35:49Z",
+"quote": "Путин \"считал\" слабость еще в 2022 году: почему на самом деле Польша не сбила Х-101 и решится ли теперь НАТО показать \"зубы\""
+},
+{
+"url": "https://theguardian.com/world/2026/nov/22/ukraine-war-briefing-russian-cargo-ship-hit-by-drone-in-baltic-sea-as-finland-pm-says-conflict-spilling-over",
+"published_at": "2026-11-22T02:19:48Z",
+"quote": "<p>Vessel erupts in flames after strike in Gulf of Finland; Nato vows to defend ‘every inch’ of Polish territory."
+},
+{
+"url": "https://topwar.ru/293923-aviacija-nato-ne-smogla-sbit-zaletevshuju-v-polshu-raketu-iz-za-plohoj-pogody.html",
+"published_at": "2026-11-21T07:41:04Z",
+"quote": "Авиация НАТО не смогла сбить залетевшую в Польшу ракету «из-за плохой погоды»"
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -3120,46 +3160,6 @@
 }
 },
 {
-"id": "rel_9bb1303fd7df7ba9",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_43252652072753d2",
-"type": "применение",
-"event_date": null,
-"evidence_count": 5,
-"evidence": [
-{
-"url": "https://focus.ua/voennye-novosti/776012-gur-unichtozhilo-unikalnyy-kompleks-vozdushno-kosmicheskoy-razvedki-rf",
-"published_at": "2026-11-25T12:19:26Z",
-"quote": "Путин \"считал\" слабость еще в 2022 году: почему на самом деле Польша не сбила Х-101 и решится ли теперь НАТО показать \"зубы\""
-},
-{
-"url": "https://focus.ua/voennye-novosti/775982-vzryvy-v-rf-na-baze-savaslaeevo-popali-po-mig-31-i-su-34-detali",
-"published_at": "2026-11-25T10:35:49Z",
-"quote": "Путин \"считал\" слабость еще в 2022 году: почему на самом деле Польша не сбила Х-101 и решится ли теперь НАТО показать \"зубы\""
-},
-{
-"url": "https://theguardian.com/world/2026/nov/22/ukraine-war-briefing-russian-cargo-ship-hit-by-drone-in-baltic-sea-as-finland-pm-says-conflict-spilling-over",
-"published_at": "2026-11-22T02:19:48Z",
-"quote": "<p>Vessel erupts in flames after strike in Gulf of Finland; Nato vows to defend ‘every inch’ of Polish territory."
-},
-{
-"url": "https://topwar.ru/293923-aviacija-nato-ne-smogla-sbit-zaletevshuju-v-polshu-raketu-iz-za-plohoj-pogody.html",
-"published_at": "2026-11-21T07:41:04Z",
-"quote": "Авиация НАТО не смогла сбить залетевшую в Польшу ракету «из-за плохой погоды»"
-},
-{
-"url": "https://t.me/uav_tech/36271",
-"published_at": "2026-05-27T16:02:07Z",
-"quote": "изоляцией района боевых действий, с соответствующим ультиматумом, а потом, если он в течение 24 часов не принимается (а он не принимается), ядерными ударами ТЯО по тем объектам инфраструктуры НАТО в Европе (Германии, Польше, Румынии, Чехии,"
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_b6d89c0b49d2e82c",
 "from": "ent_b0bba4c8f275ffd0",
 "to": "ent_76aae9f116d88191",
@@ -3520,6 +3520,46 @@
 }
 },
 {
+"id": "rel_cfc5492ee8cb7e7e",
+"from": "ent_e075b2ff37cd5b37",
+"to": "ent_e55238bf82c70aa9",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://bmpd.livejournal.com/5017403.html",
+"published_at": "2026-11-29T06:17:41Z",
+"quote": "com/en/article/five-nation-landmark-agreement-worth-6b-for-new-cv90-combat-vehicles\" target=\"_blank\">контрактные соглашения</a> между корпорацией ВАЕ Systems (в лице ее шведского подразделения BAE Systems Hägglunds АВ) и пятью странами - Шв"
+},
+{
+"url": "https://overtdefense.com/2026/11/27/sweden-norway-finland-lithuania-and-the-netherlands-place-joint-cv90-ifv-order",
+"published_at": "2026-11-28T03:23:23Z",
+"quote": "According to manufacturer BAE Systems, the contracts signed have a total value of $6 billion, with the overarching framework contract defining a common Nordic Edition vehicle configuration based on the CV90 MkIV equipped with the 35mm Bushm"
+},
+{
+"url": "https://armyrecognition.com/news/army-news/2026/five-nato-countries-order-over-400-bae-systems-cv90-infantry-fighting-vehicles-in-6b-deal",
+"published_at": "2026-11-27T18:40:16Z",
+"quote": "Five NATO Countries Order Over 400 BAE Systems CV90 Infantry Fighting Vehicles in $6B Deal"
+},
+{
+"url": "https://army-technology.com/news/bae-systems-denmark-cv90-simulators",
+"published_at": "2026-11-27T18:14:17Z",
+"quote": "BAE Systems secures $90m contract for Danish CV90 simulators"
+},
+{
+"url": "https://bastion-karpenko.ru/%d1%88%d0%b2%d0%b5%d0%b4%d1%81%d0%ba%d0%b0%d1%8f-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b7%d0%b0%d0%ba%d0%bb%d1%8e%d1%87%d0%b8%d0%bb%d0%b0-%d0%ba%d1%80%d1%83%d0%bf%d0%bd%d0%b5%d0%b9",
+"published_at": "2026-11-27T15:39:32Z",
+"quote": "ШВЕДСКАЯ КОМПАНИЯ ЗАКЛЮЧИЛА КРУПНЕЙШУЮ В ИСТОРИИ СТРАНЫ СДЕЛКУ ПО ПОСТАВКАМ БМП НА $6 МЛРД Шведская оборонная компания BAE Systems Hagglunds заключила в пятницу контракты на поставку пяти странам НАТО боевых машин пехоты CV 9035 Mk IV Nordi"
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_78016c356543d94a",
 "from": "ent_3d66be6936f89f7f",
 "to": "ent_cd75b7acacf53304",
@@ -3651,6 +3691,41 @@
 "url": "https://t.me/uav_tech/36694",
 "published_at": "2026-07-18T12:52:40Z",
 "quote": "❗️Кадыров призвал Путина начать военные действия против стран НАТО Глава Чечни заявил, что России следует «открыть огонь» по государствам, которые поставляют Украине оружие и разведданные."
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_4399960c00385062",
+"from": "ent_7c4278bb1c2365e3",
+"to": "ent_d380c846b4a97fed",
+"type": "применение",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://flight.com.gr/british-and-american-forces-shot-down-drones-at-raf-lakenheath-air-base/?utm_source=rss&utm_medium=rss&utm_campaign=british-and-american-forces-shot-down-drones-at-raf-lakenheath-air-base",
+"published_at": "2026-11-29T08:00:00Z",
+"quote": "Επαναλαμβανόμενα περιστατικά στη Βρετανία Η RAF Lakenheath αποτελεί έδρα της 48ης Πτέρυγας Μαχητικών (48FW «Liberty Wing») της USAF, της μεγαλύτερης δύναμης αμερικανικών μαχητικών στην Ευρώπη, με τέσσερις επιχειρησιακές Μοίρες εξοπλισμένες "
+},
+{
+"url": "https://theaviationist.com/2026/11/28/raf-lakenheath-drones-repelled",
+"published_at": "2026-11-28T20:56:28Z",
+"quote": "Personnel at RAF Lakenheath, which is home to the 48th Fighter Wing’s F-35A Lightning IIs and F-15E Strike Eagles, were ordered to shelter in place when unidentified drones were detected in the surrounding area."
+},
+{
+"url": "https://theaviationist.com/2026/11/13/raf-lakenheath-sounds-alarm-drone-activity",
+"published_at": "2026-11-13T22:20:09Z",
+"quote": "Air Force installations in Europe and hosts the 48th Fighter Wing, which operates the F-15E Strike Eagle and F-35A Lightning II."
+},
+{
+"url": "https://theaviationist.com/2026/11/10/raf-mildenhall-security-threat-dispersal",
+"published_at": "2026-11-10T15:30:54Z",
+"quote": "While aircraft were not dispersed from the latter base, its status as a fighter base means its F-15E Strike Eagles and F-35A Lightning IIs are able to be secured in hardened aircraft shelters (HAS) to protect them from external threats."
 }
 ],
 "sentiment": {
@@ -4080,6 +4155,41 @@
 }
 },
 {
+"id": "rel_c83ba53f44058ed2",
+"from": "ent_7902a5283b8ea891",
+"to": "ent_7c4278bb1c2365e3",
+"type": "применение",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://flight.com.gr/british-and-american-forces-shot-down-drones-at-raf-lakenheath-air-base/?utm_source=rss&utm_medium=rss&utm_campaign=british-and-american-forces-shot-down-drones-at-raf-lakenheath-air-base",
+"published_at": "2026-11-29T08:00:00Z",
+"quote": "Επαναλαμβανόμενα περιστατικά στη Βρετανία Η RAF Lakenheath αποτελεί έδρα της 48ης Πτέρυγας Μαχητικών (48FW «Liberty Wing») της USAF, της μεγαλύτερης δύναμης αμερικανικών μαχητικών στην Ευρώπη, με τέσσερις επιχειρησιακές Μοίρες εξοπλισμένες "
+},
+{
+"url": "https://dronexl.co/2026/11/28/lakenheath-six-drones-repelled-not-recovered-ft",
+"published_at": "2026-11-28T14:34:00Z",
+"quote": "webp\" alt=\"Grey F-35A fighter jet with LN tail code climbing away on afterburner, landing gear still down, against a cloudy sky\" /></p> <p>US forces used counter-drone technology to drive off about half a dozen drones flying around <strong>"
+},
+{
+"url": "https://topwar.ru/293975-istrebitel-f-35a-vvs-ssha-zaprosil-jekstrennuju-posadku-posle-udara-pvo-irana.html",
+"published_at": "2026-11-22T05:06:13Z",
+"quote": "Истребитель F-35A ВВС США запросил экстренную посадку после удара ПВО Ирана"
+},
+{
+"url": "https://t.me/uav_tech/35572",
+"published_at": "2026-03-19T16:17:54Z",
+"quote": "Средства ПВО Ирана сбили F-35 ВВС США, истребитель получил серьезные повреждения, заявляет Корпус стражей исламской революции."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_8e3a989d6c0f5241",
 "from": "ent_b89569b4c89018bb",
 "to": "ent_9e51a7ee6340af7b",
@@ -4215,6 +4325,41 @@
 ],
 "sentiment": {
 "score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_20a7bbcb945b055a",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_bd84f4b50b17b685",
+"type": "применение",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://belvpo.com/penzenskij-gubernator-rasskazal-o-bespilotnike-vsu-sbitom-nad-oblastyu",
+"published_at": "2026-11-29T06:35:36Z",
+"quote": "ru Чтобы оперативно получать информацию, подписывайтесь на наш телеграм БелВПО Сообщение Пензенский губернатор рассказал о беспилотнике ВСУ, сбитом над областью появились сначала на БЕЛОРУССКОЕ ВОЕННО-ПОЛИТИЧЕСКОЕ ОБОЗРЕНИЕ ."
+},
+{
+"url": "https://belvpo.com/rossijskij-voennyj-sbil-dron-vsu-kaskoj-pri-osvobozhdenii-shilovki-v-dnr",
+"published_at": "2026-11-24T05:30:16Z",
+"quote": "ru Чтобы оперативно получать информацию, подписывайтесь на наш телеграм БелВПО Сообщение Российский военный сбил дрон ВСУ каской при освобождении Шиловки в ДНР появились сначала на БЕЛОРУССКОЕ ВОЕННО-ПОЛИТИЧЕСКОЕ ОБОЗРЕНИЕ ."
+},
+{
+"url": "https://belvpo.com/voennye-severa-unichtozhayut-drony-vsu-v-sumskoj-oblasti",
+"published_at": "2026-11-24T02:49:42Z",
+"quote": "ru Чтобы оперативно получать информацию, подписывайтесь на наш телеграм БелВПО Сообщение Военные «Севера» уничтожают дроны ВСУ в Сумской области появились сначала на БЕЛОРУССКОЕ ВОЕННО-ПОЛИТИЧЕСКОЕ ОБОЗРЕНИЕ ."
+},
+{
+"url": "https://belvpo.com/v-pentagone-vyskazalis-ob-udarah-vsu-vglub-rossii",
+"published_at": "2026-11-17T18:37:10Z",
+"quote": "ru Чтобы оперативно получать информацию, подписывайтесь на наш телеграм БелВПО Сообщение В Пентагоне высказались об ударах ВСУ вглубь России появились сначала на БЕЛОРУССКОЕ ВОЕННО-ПОЛИТИЧЕСКОЕ ОБОЗРЕНИЕ ."
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -4465,38 +4610,38 @@
 }
 },
 {
-"id": "rel_cfc5492ee8cb7e7e",
-"from": "ent_e075b2ff37cd5b37",
-"to": "ent_e55238bf82c70aa9",
-"type": "контракт",
+"id": "rel_c64b13e2332ef00f",
+"from": "ent_14d1757585b55c53",
+"to": "ent_42945ce6b8f796c3",
+"type": "применение",
 "event_date": null,
 "evidence_count": 4,
 "evidence": [
 {
-"url": "https://overtdefense.com/2026/11/27/sweden-norway-finland-lithuania-and-the-netherlands-place-joint-cv90-ifv-order",
-"published_at": "2026-11-28T03:23:23Z",
-"quote": "According to manufacturer BAE Systems, the contracts signed have a total value of $6 billion, with the overarching framework contract defining a common Nordic Edition vehicle configuration based on the CV90 MkIV equipped with the 35mm Bushm"
+"url": "https://unian.net/war/massirovannaya-ataka-dronov-na-moskvu-sobyanin-soobshchil-o-542-bespilotnikah-za-noch-13574601.html",
+"published_at": "2026-11-29T07:18:00Z",
+"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
 },
 {
-"url": "https://armyrecognition.com/news/army-news/2026/five-nato-countries-order-over-400-bae-systems-cv90-infantry-fighting-vehicles-in-6b-deal",
-"published_at": "2026-11-27T18:40:16Z",
-"quote": "Five NATO Countries Order Over 400 BAE Systems CV90 Infantry Fighting Vehicles in $6B Deal"
+"url": "https://unian.net/war/ataka-dronov-na-rossiyu-29-noyabrya-v-tolyatti-gorit-zavod-bpla-atakovali-nizhnekamsk-i-moskvu-13574595.html",
+"published_at": "2026-11-29T06:52:48Z",
+"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
 },
 {
-"url": "https://army-technology.com/news/bae-systems-denmark-cv90-simulators",
-"published_at": "2026-11-27T18:14:17Z",
-"quote": "BAE Systems secures $90m contract for Danish CV90 simulators"
+"url": "https://rg.ru/2026/11/29/wp-iran-mog-ispolzovat-starlink-dlia-udarov-po-amerikancam-v-kuvejte.html",
+"published_at": "2026-11-29T06:49:52Z",
+"quote": "WP: Иран мог использовать Starlink для ударов по американцам в Кувейте"
 },
 {
-"url": "https://bastion-karpenko.ru/%d1%88%d0%b2%d0%b5%d0%b4%d1%81%d0%ba%d0%b0%d1%8f-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b7%d0%b0%d0%ba%d0%bb%d1%8e%d1%87%d0%b8%d0%bb%d0%b0-%d0%ba%d1%80%d1%83%d0%bf%d0%bd%d0%b5%d0%b9",
-"published_at": "2026-11-27T15:39:32Z",
-"quote": "ШВЕДСКАЯ КОМПАНИЯ ЗАКЛЮЧИЛА КРУПНЕЙШУЮ В ИСТОРИИ СТРАНЫ СДЕЛКУ ПО ПОСТАВКАМ БМП НА $6 МЛРД Шведская оборонная компания BAE Systems Hagglunds заключила в пятницу контракты на поставку пяти странам НАТО боевых машин пехоты CV 9035 Mk IV Nordi"
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28365635",
+"published_at": "2026-11-28T23:10:16Z",
+"quote": "WP заявила, что Иран мог использовать Starlink для удара по объектам США"
 }
 ],
 "sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -4827,36 +4972,6 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_4399960c00385062",
-"from": "ent_7c4278bb1c2365e3",
-"to": "ent_d380c846b4a97fed",
-"type": "применение",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://theaviationist.com/2026/11/28/raf-lakenheath-drones-repelled",
-"published_at": "2026-11-28T20:56:28Z",
-"quote": "Personnel at RAF Lakenheath, which is home to the 48th Fighter Wing’s F-35A Lightning IIs and F-15E Strike Eagles, were ordered to shelter in place when unidentified drones were detected in the surrounding area."
-},
-{
-"url": "https://theaviationist.com/2026/11/13/raf-lakenheath-sounds-alarm-drone-activity",
-"published_at": "2026-11-13T22:20:09Z",
-"quote": "Air Force installations in Europe and hosts the 48th Fighter Wing, which operates the F-15E Strike Eagle and F-35A Lightning II."
-},
-{
-"url": "https://theaviationist.com/2026/11/10/raf-mildenhall-security-threat-dispersal",
-"published_at": "2026-11-10T15:30:54Z",
-"quote": "While aircraft were not dispersed from the latter base, its status as a fighter base means its F-15E Strike Eagles and F-35A Lightning IIs are able to be secured in hardened aircraft shelters (HAS) to protect them from external threats."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -5520,36 +5635,6 @@
 }
 },
 {
-"id": "rel_c83ba53f44058ed2",
-"from": "ent_7902a5283b8ea891",
-"to": "ent_7c4278bb1c2365e3",
-"type": "применение",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://dronexl.co/2026/11/28/lakenheath-six-drones-repelled-not-recovered-ft",
-"published_at": "2026-11-28T14:34:00Z",
-"quote": "webp\" alt=\"Grey F-35A fighter jet with LN tail code climbing away on afterburner, landing gear still down, against a cloudy sky\" /></p> <p>US forces used counter-drone technology to drive off about half a dozen drones flying around <strong>"
-},
-{
-"url": "https://topwar.ru/293975-istrebitel-f-35a-vvs-ssha-zaprosil-jekstrennuju-posadku-posle-udara-pvo-irana.html",
-"published_at": "2026-11-22T05:06:13Z",
-"quote": "Истребитель F-35A ВВС США запросил экстренную посадку после удара ПВО Ирана"
-},
-{
-"url": "https://t.me/uav_tech/35572",
-"published_at": "2026-03-19T16:17:54Z",
-"quote": "Средства ПВО Ирана сбили F-35 ВВС США, истребитель получил серьезные повреждения, заявляет Корпус стражей исламской революции."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_6ff2d45fd001ff1f",
 "from": "ent_db376d4d7bc4d9da",
 "to": "ent_7bc34647511f8698",
@@ -5725,36 +5810,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.4,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_20a7bbcb945b055a",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_bd84f4b50b17b685",
-"type": "применение",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://belvpo.com/rossijskij-voennyj-sbil-dron-vsu-kaskoj-pri-osvobozhdenii-shilovki-v-dnr",
-"published_at": "2026-11-24T05:30:16Z",
-"quote": "ru Чтобы оперативно получать информацию, подписывайтесь на наш телеграм БелВПО Сообщение Российский военный сбил дрон ВСУ каской при освобождении Шиловки в ДНР появились сначала на БЕЛОРУССКОЕ ВОЕННО-ПОЛИТИЧЕСКОЕ ОБОЗРЕНИЕ ."
-},
-{
-"url": "https://belvpo.com/voennye-severa-unichtozhayut-drony-vsu-v-sumskoj-oblasti",
-"published_at": "2026-11-24T02:49:42Z",
-"quote": "ru Чтобы оперативно получать информацию, подписывайтесь на наш телеграм БелВПО Сообщение Военные «Севера» уничтожают дроны ВСУ в Сумской области появились сначала на БЕЛОРУССКОЕ ВОЕННО-ПОЛИТИЧЕСКОЕ ОБОЗРЕНИЕ ."
-},
-{
-"url": "https://belvpo.com/v-pentagone-vyskazalis-ob-udarah-vsu-vglub-rossii",
-"published_at": "2026-11-17T18:37:10Z",
-"quote": "ru Чтобы оперативно получать информацию, подписывайтесь на наш телеграм БелВПО Сообщение В Пентагоне высказались об ударах ВСУ вглубь России появились сначала на БЕЛОРУССКОЕ ВОЕННО-ПОЛИТИЧЕСКОЕ ОБОЗРЕНИЕ ."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -11450,6 +11505,31 @@
 }
 },
 {
+"id": "rel_996e5d8067e8656d",
+"from": "ent_8fb86f78250fd022",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://news.err.ee/1610210335/expert-us-hopes-to-reach-peace-deal-faster-by-praising-putin",
+"published_at": "2026-11-29T06:43:00Z",
+"quote": "He believes Russia is trying to destroy Ukraine's economy and make supporting the country too heavy a burden for the European Union."
+},
+{
+"url": "https://lrt.lt/en/news-in-english/19/3124066/lithuanian-prepaid-sim-cards-found-in-russian-drones-used-against-ukraine-media",
+"published_at": "2026-11-24T07:21:00Z",
+"quote": "The European Commission, responding to information provided by journalists, urged European Union member states to investigate possible cases of European SIM cards being used in Russian military operations."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_0b6f36e448799708",
 "from": "ent_ed9a0f916fe4db1d",
 "to": "ent_422593a4ae9bc429",
@@ -11725,6 +11805,31 @@
 }
 },
 {
+"id": "rel_673083a2d0a77e25",
+"from": "ent_7902a5283b8ea891",
+"to": "ent_d380c846b4a97fed",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://flight.com.gr/british-and-american-forces-shot-down-drones-at-raf-lakenheath-air-base/?utm_source=rss&utm_medium=rss&utm_campaign=british-and-american-forces-shot-down-drones-at-raf-lakenheath-air-base",
+"published_at": "2026-11-29T08:00:00Z",
+"quote": "Επαναλαμβανόμενα περιστατικά στη Βρετανία Η RAF Lakenheath αποτελεί έδρα της 48ης Πτέρυγας Μαχητικών (48FW «Liberty Wing») της USAF, της μεγαλύτερης δύναμης αμερικανικών μαχητικών στην Ευρώπη, με τέσσερις επιχειρησιακές Μοίρες εξοπλισμένες "
+},
+{
+"url": "https://flight.com.gr/usaf-autonomous-air-to-air-weapons-to-counter-massive-attacks-by-drones-and-cruise-missiles/?utm_source=rss&utm_medium=rss&utm_campaign=usaf-autonomous-air-to-air-weapons-to-counter-massive-attacks-by-drones-and-cruise-missiles",
+"published_at": "2026-11-25T18:59:00Z",
+"quote": "Η εμπειρία των APKWS II Η USAF έχει ήδη πραγματοποιήσει σημαντικά βήματα προς την κατεύθυνση της οικονομικότερης αντιμετώπισης μη επανδρωμένων αεροχημάτων, με την αξιοποίηση των κατευθυνόμενων με λέιζερ ρουκετών AGR-20F APKWS II στα F-16 Fi"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_4bf259993a474d9e",
 "from": "ent_54a6fa8993794d9e",
 "to": "ent_82e26e90a014009e",
@@ -11797,6 +11902,31 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_7a6c586057d45818",
+"from": "ent_fb9d115f2c2a9a7b",
+"to": "ent_382bc265ebab3a18",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/britain-has-gifted-no-warriors-to-ukraine-minister-confirms",
+"published_at": "2026-11-29T08:45:32Z",
+"quote": "The post Britain has gifted no Warriors to Ukraine, minister confirms first appeared on UK Defence Journal ."
+},
+{
+"url": "https://ukdefencejournal.org.uk/ministry-says-it-will-keep-reassessing-palantir-use",
+"published_at": "2026-11-27T08:30:21Z",
+"quote": "” In January, the MoD confirmed it had directly awarded Palantir a £240 million, three-year contract for data analytics in December without competition, and Pollard said: “UK Defence data used and developed in Palantir’s software remains so"
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -11947,6 +12077,31 @@
 "score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_e877363e23a7067c",
+"from": "ent_14d1757585b55c53",
+"to": "ent_503b5bb2fa38e881",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://unian.net/war/massirovannaya-ataka-dronov-na-moskvu-sobyanin-soobshchil-o-542-bespilotnikah-za-noch-13574601.html",
+"published_at": "2026-11-29T07:18:00Z",
+"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
+},
+{
+"url": "https://unian.net/war/ataka-dronov-na-rossiyu-29-noyabrya-v-tolyatti-gorit-zavod-bpla-atakovali-nizhnekamsk-i-moskvu-13574595.html",
+"published_at": "2026-11-29T06:52:48Z",
+"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -39110,26 +39265,6 @@
 }
 },
 {
-"id": "rel_996e5d8067e8656d",
-"from": "ent_8fb86f78250fd022",
-"to": "ent_28fea1c77915c37a",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://lrt.lt/en/news-in-english/19/3124066/lithuanian-prepaid-sim-cards-found-in-russian-drones-used-against-ukraine-media",
-"published_at": "2026-11-24T07:21:00Z",
-"quote": "The European Commission, responding to information provided by journalists, urged European Union member states to investigate possible cases of European SIM cards being used in Russian military operations."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_d278a06891da5a79",
 "from": "ent_1a985232fb21db2f",
 "to": "ent_28fea1c77915c37a",
@@ -40527,26 +40662,6 @@
 "score_pm1": 0.5,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_673083a2d0a77e25",
-"from": "ent_7902a5283b8ea891",
-"to": "ent_d380c846b4a97fed",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://flight.com.gr/usaf-autonomous-air-to-air-weapons-to-counter-massive-attacks-by-drones-and-cruise-missiles/?utm_source=rss&utm_medium=rss&utm_campaign=usaf-autonomous-air-to-air-weapons-to-counter-massive-attacks-by-drones-and-cruise-missiles",
-"published_at": "2026-11-25T18:59:00Z",
-"quote": "Η εμπειρία των APKWS II Η USAF έχει ήδη πραγματοποιήσει σημαντικά βήματα προς την κατεύθυνση της οικονομικότερης αντιμετώπισης μη επανδρωμένων αεροχημάτων, με την αξιοποίηση των κατευθυνόμενων με λέιζερ ρουκετών AGR-20F APKWS II στα F-16 Fi"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -42750,26 +42865,6 @@
 }
 },
 {
-"id": "rel_7a6c586057d45818",
-"from": "ent_fb9d115f2c2a9a7b",
-"to": "ent_382bc265ebab3a18",
-"type": "подтверждение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/ministry-says-it-will-keep-reassessing-palantir-use",
-"published_at": "2026-11-27T08:30:21Z",
-"quote": "” In January, the MoD confirmed it had directly awarded Palantir a £240 million, three-year contract for data analytics in December without competition, and Pollard said: “UK Defence data used and developed in Palantir’s software remains so"
-}
-],
-"sentiment": {
-"score_pm1": 0.5,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_3ac5517590716d98",
 "from": "ent_72167ac7999f6b9e",
 "to": "ent_3d6bccf8f395f173",
@@ -44250,26 +44345,6 @@
 }
 },
 {
-"id": "rel_c64b13e2332ef00f",
-"from": "ent_14d1757585b55c53",
-"to": "ent_42945ce6b8f796c3",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28365635",
-"published_at": "2026-11-28T23:10:16Z",
-"quote": "WP заявила, что Иран мог использовать Starlink для удара по объектам США"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_cb573d3876f03d7b",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_9ab08c2213ed942f",
@@ -44447,6 +44522,386 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_ae5d00d7cc40446f",
+"from": "ent_76aae9f116d88191",
+"to": "ent_f205950f5e419e80",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://belvpo.com/v-shvejczarii-sostoitsya-referendum-po-uproshheniyu-eksporta-vooruzhenij",
+"published_at": "2026-11-29T07:41:15Z",
+"quote": "Так, Швейцария не раз отказывала Германии в разрешении на перепродажу Украине вооружений и боеприпасов швейцарского производства, включая снаряды для зенитных установок Gepard."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_d7b526e0daf7da40",
+"from": "ent_461f895cd3ecdc32",
+"to": "ent_f205950f5e419e80",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://belvpo.com/v-shvejczarii-sostoitsya-referendum-po-uproshheniyu-eksporta-vooruzhenij",
+"published_at": "2026-11-29T07:41:15Z",
+"quote": "Так, Швейцария не раз отказывала Германии в разрешении на перепродажу Украине вооружений и боеприпасов швейцарского производства, включая снаряды для зенитных установок Gepard."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_cf8797565a99f351",
+"from": "ent_fb9d115f2c2a9a7b",
+"to": "ent_76aae9f116d88191",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/britain-has-gifted-no-warriors-to-ukraine-minister-confirms",
+"published_at": "2026-11-29T08:45:32Z",
+"quote": "The post Britain has gifted no Warriors to Ukraine, minister confirms first appeared on UK Defence Journal ."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_c676a4e28d29d023",
+"from": "ent_78f1ace85264a541",
+"to": "ent_d86f029c01852476",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://kyivpost.com/post/91514",
+"published_at": "2026-11-29T07:25:00Z",
+"quote": "Ukraine Orders €450M in Saab Giraffe 1X Air Defense Radars for 2027"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_993e68684751eac7",
+"from": "ent_78f1ace85264a541",
+"to": "ent_ed88ced226e6c399",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://kyivpost.com/post/91514",
+"published_at": "2026-11-29T07:25:00Z",
+"quote": "Swedish defense company Saab has announced that it received a €450 million ($490 million) order from the Armed Forces of Ukraine to supply Giraffe 1X mobile 3D air surveillance radars in 2027, Reuters reported."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_17c6b9589dd13c43",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_d86f029c01852476",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://kyivpost.com/post/91514",
+"published_at": "2026-11-29T07:25:00Z",
+"quote": "Swedish defense company Saab has announced that it received a €450 million ($490 million) order from the Armed Forces of Ukraine to supply Giraffe 1X mobile 3D air surveillance radars in 2027, Reuters reported."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_22c1bc56fabf18ec",
+"from": "ent_b6c4ae2842e0dc08",
+"to": "ent_a6df7175414b7cd4",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://c4defence.com/en/gobi-air-defence-system",
+"published_at": "2026-11-29T08:24:50Z",
+"quote": "Gobi Air Defence System Delivered to France"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_6d5fd358920f86c4",
+"from": "ent_e5f190ccc39e3fdd",
+"to": "ent_7026226ebfcc268e",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/sudoplatov_official/9733",
+"published_at": "2026-11-29T06:34:23Z",
+"quote": "В Днепропетровской области в результате применения FPV-дронов уничтожен бронетранспортёр YPR-765 голландского производства."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_8b8a1a7ba42f9d6b",
+"from": "ent_7026226ebfcc268e",
+"to": "ent_e5f190ccc39e3fdd",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/sudoplatov_official/9733",
+"published_at": "2026-11-29T06:34:23Z",
+"quote": "В Днепропетровской области в результате применения FPV-дронов уничтожен бронетранспортёр YPR-765 голландского производства."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_44859d489b088c42",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_28fea1c77915c37a",
+"type": "поставка",
+"event_date": "2021-12-17",
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/belta_telegramm/405790",
+"published_at": "2026-11-29T08:46:02Z",
+"quote": "Комментируя тезис Президента Александра Лукашенко о том, что европейская структура безопасности невозможна без участия России, эксперт отметил, что это не просто слова - глава государства подразумевает два конкретных проекта, которые были п"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_54a8def6563a3ca7",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": "2021-12-17",
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/belta_telegramm/405790",
+"published_at": "2026-11-29T08:46:02Z",
+"quote": "Комментируя тезис Президента Александра Лукашенко о том, что европейская структура безопасности невозможна без участия России, эксперт отметил, что это не просто слова - глава государства подразумевает два конкретных проекта, которые были п"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_5fb5628cc2299703",
+"from": "ent_d5b517870d653757",
+"to": "ent_5ef06d4929a4484b",
+"type": "применение",
+"event_date": "2026-11-29",
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://focus.ua/voennye-novosti/776434-drony-atakovali-rf-pod-udarom-okazalis-moskva-i-poligon-kapustin-yar-video",
+"published_at": "2026-11-29T04:28:06Z",
+"quote": "ВОЕННЫЙ ФОКУС РОССИЙСКО-УКРАИНСКАЯ ВОЙНА УДАРЫ ПО ВОЕННЫМ ОБЪЕКТАМ В РФ Дроны атаковали Москву, Тольятти, Нижнекамск и полигон \"Капустин Яр\", откуда РФ запускает \"Орешник\" (видео) Ирина Семеренко 29."
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_6a3d7dc817895849",
+"from": "ent_8fb86f78250fd022",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://news.err.ee/1610210335/expert-us-hopes-to-reach-peace-deal-faster-by-praising-putin",
+"published_at": "2026-11-29T06:43:00Z",
+"quote": "He believes Russia is trying to destroy Ukraine's economy and make supporting the country too heavy a burden for the European Union."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_dce86d433c470cbf",
+"from": "ent_def4b845abd669ad",
+"to": "ent_ce0bf7d7b2b2f975",
+"type": "испытание",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://securitymagazin.cz/defence/rcws-fire-storm-250-iai-sig-sauer-1404074861.html",
+"published_at": "2026-11-29T06:00:00Z",
+"quote": "IAI and SIG SAUER announce successful firing test of the FIRE STORM 250."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_0098a3d5e6692be6",
+"from": "ent_422593a4ae9bc429",
+"to": "ent_ff878af017a8077e",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://israeldefense.co.il/en/node/73340",
+"published_at": "2026-11-29T00:00:00Z",
+"quote": "0 / Wikimedia Commons Deliveries of new Israeli-made strike weapons for the Hellenic Air Force's F-16 fleet…"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_995bbd10e0d63b8b",
+"from": "ent_ff878af017a8077e",
+"to": "ent_422593a4ae9bc429",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://israeldefense.co.il/en/node/73340",
+"published_at": "2026-11-29T00:00:00Z",
+"quote": "Deliveries of new Israeli-made strike weapons for the Hellenic Air Force's F-16 fleet are underway."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_f755d8fba7f5e5f1",
+"from": "ent_461f895cd3ecdc32",
+"to": "ent_538a758db17c4ef5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://israeldefense.co.il/en/node/73339",
+"published_at": "2026-11-29T00:00:00Z",
+"quote": "Initial deliveries are slated for 2026, with Panzerbrigade 45, stationed in Lithuania, expected to be the first German unit equipped with the systems starting in 2027."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_d6a2641b98ba30e4",
+"from": "ent_9e51a7ee6340af7b",
+"to": "ent_538a758db17c4ef5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://israeldefense.co.il/en/node/73339",
+"published_at": "2026-11-29T00:00:00Z",
+"quote": "Initial deliveries are slated for 2026, with Panzerbrigade 45, stationed in Lithuania, expected to be the first German unit equipped with the systems starting in 2027."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_6162d947af3f01ed",
+"from": "ent_538a758db17c4ef5",
+"to": "ent_9e51a7ee6340af7b",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://israeldefense.co.il/en/node/73339",
+"published_at": "2026-11-29T00:00:00Z",
+"quote": "The demonstrations in Lithuania represent a key step in transforming Panzerbrigade 45 into a digitally networked armored brigade that integrates intelligence collection, rapid strike, and conventional maneuver warfare."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 }
 ]
