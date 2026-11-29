@@ -5,8 +5,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 539,
+"evidence_count": 541,
 "evidence": [
+{
+"url": "https://eadaily.com/ru/news/2026/11/29/v-turcii-upal-i-vzorvalsya-ukrainskiy-udarnyy-bespilotnik-fp-1",
+"published_at": "2026-11-29T20:31:00Z",
+"quote": "В Турции упал и взорвался украинский ударный беспилотник FP-1 Сегодня 20:31 Немецкий двигатель в ударном беспилотнике ВСУ FP-1."
+},
 {
 "url": "https://rg.ru/2026/11/29/bojcy-vsu-sniali-emocionalno-video-udara-su-34-pod-prikrytiem-su-35.html",
 "published_at": "2026-11-29T15:05:43Z",
@@ -18,19 +23,14 @@
 "quote": "Сегодня днем Вооруженные силы (ВС) России поразили беспилотными летательными аппаратами объекты военно-промышленного комплекса (ВПК) и энергетики, а также морские суда, задействованные в интересах Вооруженных сил Украины (ВСУ)."
 },
 {
+"url": "https://t.me/nm_dnr/16257",
+"published_at": "2026-11-29T13:04:30Z",
+"quote": "📹 «Охотник» уничтожил ББМ и три НРТК ВСУ"
+},
+{
 "url": "https://rg.ru/2026/11/29/reg-lnr/ochevidec-rasskazal-ob-atake-bespilotnikov-na-pvz-v-luganske.html",
 "published_at": "2026-11-29T12:56:02Z",
 "quote": "ВСУ накануне, 28 ноября, нанесли два удара беспилотниками по пункту выдачи заказов в Луганске, первый дрон атаковал вход в здание, а второй ударил по крыше."
-},
-{
-"url": "https://rg.ru/2026/11/29/pvo-sbila-za-sutki-1612-bespilotnikov-vsu-nad-regionami-rf.html",
-"published_at": "2026-11-29T09:49:02Z",
-"quote": "ПВО сбила за сутки 1612 беспилотников ВСУ над регионами РФ"
-},
-{
-"url": "https://belvpo.com/vsu-poteryali-do-350-voennyh-v-zone-dejstviya-czentra-za-sutki",
-"published_at": "2026-11-29T09:18:42Z",
-"quote": "Нанесли поражение живой силе и технике двух механизированных, воздушно-десантной бригад, четырех штурмовых полков ВСУ, бригады морской пехоты, четырех бригад нацгвардии и бригады спецназначения «Азов» (запрещенная в России террористическая "
 }
 ],
 "sentiment": {
@@ -160,6 +160,46 @@
 }
 },
 {
+"id": "rel_c474f78c59715bdf",
+"from": "ent_72167ac7999f6b9e",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 53,
+"evidence": [
+{
+"url": "https://foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue",
+"published_at": "2026-11-29T16:19:22Z",
+"quote": "Meanwhile, Reuters reported via Russian news agency Interfax that Russia's Defense Ministry claimed its troops struck facilities at the Philip Morris tobacco factory in Kharkiv, alleging the site was being used to produce ammunition for the"
+},
+{
+"url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns",
+"published_at": "2026-11-29T09:03:22Z",
+"quote": "According to Russia's Defense Ministry, 1,017 Ukrainian drones were shot down overnight on Nov."
+},
+{
+"url": "https://lenta.ru/news/2026/11/28/minoborony-rossii-otchitalos-o-sbityh-za-sutki-dronah",
+"published_at": "2026-11-28T09:19:00Z",
+"quote": "Минобороны России отчиталось о сбитых за сутки дронах"
+},
+{
+"url": "https://tvzvezda.ru/news/202611271051-UCJjt.html",
+"published_at": "2026-11-27T08:14:27Z",
+"quote": "Минобороны России сообщило о нанесении огневого поражения украинской боевой машине пехоты БМП-1 в зоне проведения специальной военной операции."
+},
+{
+"url": "https://rg.ru/2026/11/27/sily-pvo-sbili-za-noch-318-ukrainskih-bespilotnikov-nad-11-regionami-rossii.html",
+"published_at": "2026-11-27T05:53:02Z",
+"quote": "За прошедшую ночь дежурные силы противовоздушной обороны России перехватили и уничтожили 318 украинских беспилотников самолетного типа, сообщило утром Министерство обороны РФ в своем \"Макс\"-канале."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_e1c52a5b186cf847",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_76aae9f116d88191",
@@ -197,46 +237,6 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_c474f78c59715bdf",
-"from": "ent_72167ac7999f6b9e",
-"to": "ent_28fea1c77915c37a",
-"type": "применение",
-"event_date": null,
-"evidence_count": 52,
-"evidence": [
-{
-"url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns",
-"published_at": "2026-11-29T09:03:22Z",
-"quote": "According to Russia's Defense Ministry, 1,017 Ukrainian drones were shot down overnight on Nov."
-},
-{
-"url": "https://lenta.ru/news/2026/11/28/minoborony-rossii-otchitalos-o-sbityh-za-sutki-dronah",
-"published_at": "2026-11-28T09:19:00Z",
-"quote": "Минобороны России отчиталось о сбитых за сутки дронах"
-},
-{
-"url": "https://tvzvezda.ru/news/202611271051-UCJjt.html",
-"published_at": "2026-11-27T08:14:27Z",
-"quote": "Минобороны России сообщило о нанесении огневого поражения украинской боевой машине пехоты БМП-1 в зоне проведения специальной военной операции."
-},
-{
-"url": "https://rg.ru/2026/11/27/sily-pvo-sbili-za-noch-318-ukrainskih-bespilotnikov-nad-11-regionami-rossii.html",
-"published_at": "2026-11-27T05:53:02Z",
-"quote": "За прошедшую ночь дежурные силы противовоздушной обороны России перехватили и уничтожили 318 украинских беспилотников самолетного типа, сообщило утром Министерство обороны РФ в своем \"Макс\"-канале."
-},
-{
-"url": "https://eadaily.com/ru/news/2026/11/27/sily-pvo-sbili-chetyre-drona-v-tulskoy-oblasti",
-"published_at": "2026-11-27T04:45:00Z",
-"quote": "«В небе над Тульской областью подразделениями ПВО Минобороны России уничтожены четыре украинских беспилотника», —…"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -600,6 +600,46 @@
 }
 },
 {
+"id": "rel_6d86617406752333",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 13,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28366891",
+"published_at": "2026-11-29T18:23:01Z",
+"quote": "У Пентагона нет данных об использовании Ираном Starlink для ударов по базам США"
+},
+{
+"url": "https://dronexl.co/2026/11/26/pentagon-diu-500-million-extended-range-strike-drones",
+"published_at": "2026-11-26T15:34:00Z",
+"quote": "Pentagon Offers Up To $500M For Strike Drones Under $250,000 Each"
+},
+{
+"url": "https://dronelife.com/2026/11/25/pentagon-extended-range-strike-drone-program",
+"published_at": "2026-11-25T18:55:07Z",
+"quote": "Pentagon Budgets Up to $500 Million for Extended Range Drone Strike Program"
+},
+{
+"url": "https://israeldefense.co.il/en/node/73208",
+"published_at": "2026-11-24T00:00:00Z",
+"quote": "Kyiv pushes ahead with long-range strike capabilities despite Pentagon criticism, backed by security assistance packages from the UK, Germany, and Norway."
+},
+{
+"url": "https://thinkdefence.co.uk/2026/11/week-in-defence-2026-w47",
+"published_at": "2026-11-21T09:00:00Z",
+"quote": "A Pentagon policy chief criticised Ukraine’s deep strikes inside Russia; the Defence Secretary, Wes Streeting, said they had helped degrade Putin’s war machine."
+}
+],
+"sentiment": {
+"score_pm1": -0.4,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_e8e6e2acf2c100a2",
 "from": "ent_b0bba4c8f275ffd0",
 "to": "ent_b677547c4bb180c5",
@@ -680,41 +720,41 @@
 }
 },
 {
-"id": "rel_6d86617406752333",
-"from": "ent_b0bba4c8f275ffd0",
+"id": "rel_73679d0dfe29d7fd",
+"from": "ent_14d1757585b55c53",
 "to": "ent_b677547c4bb180c5",
 "type": "применение",
 "event_date": null,
 "evidence_count": 12,
 "evidence": [
 {
-"url": "https://dronexl.co/2026/11/26/pentagon-diu-500-million-extended-range-strike-drones",
-"published_at": "2026-11-26T15:34:00Z",
-"quote": "Pentagon Offers Up To $500M For Strike Drones Under $250,000 Each"
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28366891",
+"published_at": "2026-11-29T18:23:01Z",
+"quote": "У Пентагона нет данных об использовании Ираном Starlink для ударов по базам США"
 },
 {
-"url": "https://dronelife.com/2026/11/25/pentagon-extended-range-strike-drone-program",
-"published_at": "2026-11-25T18:55:07Z",
-"quote": "Pentagon Budgets Up to $500 Million for Extended Range Drone Strike Program"
+"url": "https://dronexl.co/2026/11/29/iran-starlink-drone-attacks-us-forces-lucas-starshield",
+"published_at": "2026-11-29T15:27:00Z",
+"quote": "webp\" alt=\"Two men beside a gray delta-wing LUCAS one-way attack drone with a wooden propeller, mounted on a table outside an open aircraft hangar\" /></p> <p>Iran used SpaceX’s Starlink satellite internet to help run its military campaign a"
 },
 {
-"url": "https://israeldefense.co.il/en/node/73208",
-"published_at": "2026-11-24T00:00:00Z",
-"quote": "Kyiv pushes ahead with long-range strike capabilities despite Pentagon criticism, backed by security assistance packages from the UK, Germany, and Norway."
+"url": "https://unian.net/war/massirovannaya-ataka-dronov-na-moskvu-sobyanin-soobshchil-o-542-bespilotnikah-za-noch-13574601.html",
+"published_at": "2026-11-29T07:18:00Z",
+"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
 },
 {
-"url": "https://thinkdefence.co.uk/2026/11/week-in-defence-2026-w47",
-"published_at": "2026-11-21T09:00:00Z",
-"quote": "A Pentagon policy chief criticised Ukraine’s deep strikes inside Russia; the Defence Secretary, Wes Streeting, said they had helped degrade Putin’s war machine."
+"url": "https://unian.net/war/ataka-dronov-na-rossiyu-29-noyabrya-v-tolyatti-gorit-zavod-bpla-atakovali-nizhnekamsk-i-moskvu-13574595.html",
+"published_at": "2026-11-29T06:52:48Z",
+"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
 },
 {
-"url": "https://defensenews.com/global/europe/2026/11/19/ukraine-plans-to-double-drone-supplies-triple-deep-strikes",
-"published_at": "2026-11-19T13:21:10Z",
-"quote": "(Bernd von Jutrczenka/picture alliance via Getty Images) “While the public conversation focuses on the spectacle of deep strikes designed to incur pain on the Russian population, our assessment is that such strikes have not been effective i"
+"url": "https://rg.ru/2026/11/29/wp-iran-mog-ispolzovat-starlink-dlia-udarov-po-amerikancam-v-kuvejte.html",
+"published_at": "2026-11-29T06:49:52Z",
+"quote": "WP: Иран мог использовать Starlink для ударов по американцам в Кувейте"
 }
 ],
 "sentiment": {
-"score_pm1": -0.4,
+"score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -755,46 +795,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_73679d0dfe29d7fd",
-"from": "ent_14d1757585b55c53",
-"to": "ent_b677547c4bb180c5",
-"type": "применение",
-"event_date": null,
-"evidence_count": 11,
-"evidence": [
-{
-"url": "https://dronexl.co/2026/11/29/iran-starlink-drone-attacks-us-forces-lucas-starshield",
-"published_at": "2026-11-29T15:27:00Z",
-"quote": "webp\" alt=\"Two men beside a gray delta-wing LUCAS one-way attack drone with a wooden propeller, mounted on a table outside an open aircraft hangar\" /></p> <p>Iran used SpaceX’s Starlink satellite internet to help run its military campaign a"
-},
-{
-"url": "https://unian.net/war/massirovannaya-ataka-dronov-na-moskvu-sobyanin-soobshchil-o-542-bespilotnikah-za-noch-13574601.html",
-"published_at": "2026-11-29T07:18:00Z",
-"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
-},
-{
-"url": "https://unian.net/war/ataka-dronov-na-rossiyu-29-noyabrya-v-tolyatti-gorit-zavod-bpla-atakovali-nizhnekamsk-i-moskvu-13574595.html",
-"published_at": "2026-11-29T06:52:48Z",
-"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
-},
-{
-"url": "https://rg.ru/2026/11/29/wp-iran-mog-ispolzovat-starlink-dlia-udarov-po-amerikancam-v-kuvejte.html",
-"published_at": "2026-11-29T06:49:52Z",
-"quote": "WP: Иран мог использовать Starlink для ударов по американцам в Кувейте"
-},
-{
-"url": "https://tvzvezda.ru/news/20261129413-WOKYa.html",
-"published_at": "2026-11-29T01:22:00Z",
-"quote": "Ему стало известно, что для управления дронами-камикадзе военнослужащие США применяли Starshield - военную версию Starlink, - но на тарифном плане, предназначенном исключительно для наземных операций."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -1280,6 +1280,46 @@
 }
 },
 {
+"id": "rel_8ce93377b6096661",
+"from": "ent_14d1757585b55c53",
+"to": "ent_ea737724a72411d4",
+"type": "применение",
+"event_date": null,
+"evidence_count": 10,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/iran-us-drone-fishing-boat-sirik",
+"published_at": "2026-11-29T17:15:00Z",
+"quote": "co/2026/11/29/iran-starlink-drone-attacks-us-forces-lucas-starshield/\">Iran used Starlink in its own drone attacks on US forces</a>."
+},
+{
+"url": "https://tvzvezda.ru/news/20261129413-WOKYa.html",
+"published_at": "2026-11-29T01:22:00Z",
+"quote": "Ему стало известно, что для управления дронами-камикадзе военнослужащие США применяли Starshield - военную версию Starlink, - но на тарифном плане, предназначенном исключительно для наземных операций."
+},
+{
+"url": "https://t.me/uav_tech/37550",
+"published_at": "2026-11-20T06:05:31Z",
+"quote": "И суета, которая возникла вокруг темы использования Starlink и Starshield при ударах, показывает обеспокоенность внутри команды Трампа возможными последствиями участия США в планировании и осуществлении этих ударов."
+},
+{
+"url": "https://unian.net/war/ogranichenie-skorosti-starlink-mask-oproverg-svoyu-prichastnost-13565382.html",
+"published_at": "2026-11-19T20:35:00Z",
+"quote": "Ранее УНИАН сообщал, что один из офицеров, участвовавший в операции, рассказал The Times, что удары по Крымскому мосту доказали, что Украина больше не нуждается в сетях Starlink и Starshield Илона Маска для проведения ударных миссий."
+},
+{
+"url": "https://focus.ua/voennye-novosti/775227-udar-po-krymskomu-mostu-letayushchie-modemy-vsu-zamenili-starlink-podrobnosti",
+"published_at": "2026-11-18T20:46:47Z",
+"quote": "Украина смогла обойтись без американских Starlink/Starshield во время удара по Крымскому мосту."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_3dc69122575c150b",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_14d1757585b55c53",
@@ -1560,37 +1600,37 @@
 }
 },
 {
-"id": "rel_8ce93377b6096661",
+"id": "rel_c64b13e2332ef00f",
 "from": "ent_14d1757585b55c53",
-"to": "ent_ea737724a72411d4",
+"to": "ent_42945ce6b8f796c3",
 "type": "применение",
 "event_date": null,
 "evidence_count": 9,
 "evidence": [
 {
-"url": "https://tvzvezda.ru/news/20261129413-WOKYa.html",
-"published_at": "2026-11-29T01:22:00Z",
-"quote": "Ему стало известно, что для управления дронами-камикадзе военнослужащие США применяли Starshield - военную версию Starlink, - но на тарифном плане, предназначенном исключительно для наземных операций."
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28366891",
+"published_at": "2026-11-29T18:23:01Z",
+"quote": "У Пентагона нет данных об использовании Ираном Starlink для ударов по базам США"
 },
 {
-"url": "https://t.me/uav_tech/37550",
-"published_at": "2026-11-20T06:05:31Z",
-"quote": "И суета, которая возникла вокруг темы использования Starlink и Starshield при ударах, показывает обеспокоенность внутри команды Трампа возможными последствиями участия США в планировании и осуществлении этих ударов."
+"url": "https://dronexl.co/2026/11/29/iran-us-drone-fishing-boat-sirik",
+"published_at": "2026-11-29T17:15:00Z",
+"quote": "co/2026/11/29/iran-starlink-drone-attacks-us-forces-lucas-starshield/\">Iran used Starlink in its own drone attacks on US forces</a>."
 },
 {
-"url": "https://unian.net/war/ogranichenie-skorosti-starlink-mask-oproverg-svoyu-prichastnost-13565382.html",
-"published_at": "2026-11-19T20:35:00Z",
-"quote": "Ранее УНИАН сообщал, что один из офицеров, участвовавший в операции, рассказал The Times, что удары по Крымскому мосту доказали, что Украина больше не нуждается в сетях Starlink и Starshield Илона Маска для проведения ударных миссий."
+"url": "https://dronexl.co/2026/11/29/iran-starlink-drone-attacks-us-forces-lucas-starshield",
+"published_at": "2026-11-29T15:27:00Z",
+"quote": "Iran Used Starlink in Drone Attacks on US Forces, Washington Post Says"
 },
 {
-"url": "https://focus.ua/voennye-novosti/775227-udar-po-krymskomu-mostu-letayushchie-modemy-vsu-zamenili-starlink-podrobnosti",
-"published_at": "2026-11-18T20:46:47Z",
-"quote": "Украина смогла обойтись без американских Starlink/Starshield во время удара по Крымскому мосту."
+"url": "https://aerotime.aero/articles/iran-spacexs-starlink-attacks-us-forces",
+"published_at": "2026-11-29T13:18:05Z",
+"quote": "Iran used SpaceX’s Starlink to launch attacks against US forces: Washington Post"
 },
 {
-"url": "https://belvpo.com/ekzistenczialnyj-vopros",
-"published_at": "2026-11-18T10:14:52Z",
-"quote": "Островитяне инсайдят, что ВСУ провели недавние удары по Крымскому мосту без использования американской системы Starlink/Starshield."
+"url": "https://kyivpost.com/post/91530",
+"published_at": "2026-11-29T11:28:00Z",
+"quote": "Iran Used SpaceX’s Starlink in Attacks on US Forces, WP Reports"
 }
 ],
 "sentiment": {
@@ -2151,46 +2191,6 @@
 "url": "https://israeldefense.co.il/en/node/73208",
 "published_at": "2026-11-24T00:00:00Z",
 "quote": "sharing Ukraine Plans to Double Drone Supplies and Triple Deep Strikes Kyiv pushes ahead with long-range strike capabilities despite Pentagon criticism, backed by security assistance packages from the UK, Germany, and Norway."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_c64b13e2332ef00f",
-"from": "ent_14d1757585b55c53",
-"to": "ent_42945ce6b8f796c3",
-"type": "применение",
-"event_date": null,
-"evidence_count": 7,
-"evidence": [
-{
-"url": "https://dronexl.co/2026/11/29/iran-starlink-drone-attacks-us-forces-lucas-starshield",
-"published_at": "2026-11-29T15:27:00Z",
-"quote": "Iran Used Starlink in Drone Attacks on US Forces, Washington Post Says"
-},
-{
-"url": "https://aerotime.aero/articles/iran-spacexs-starlink-attacks-us-forces",
-"published_at": "2026-11-29T13:18:05Z",
-"quote": "Iran used SpaceX’s Starlink to launch attacks against US forces: Washington Post"
-},
-{
-"url": "https://kyivpost.com/post/91530",
-"published_at": "2026-11-29T11:28:00Z",
-"quote": "Iran Used SpaceX’s Starlink in Attacks on US Forces, WP Reports"
-},
-{
-"url": "https://unian.net/war/massirovannaya-ataka-dronov-na-moskvu-sobyanin-soobshchil-o-542-bespilotnikah-za-noch-13574601.html",
-"published_at": "2026-11-29T07:18:00Z",
-"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
-},
-{
-"url": "https://unian.net/war/ataka-dronov-na-rossiyu-29-noyabrya-v-tolyatti-gorit-zavod-bpla-atakovali-nizhnekamsk-i-moskvu-13574595.html",
-"published_at": "2026-11-29T06:52:48Z",
-"quote": "Иран использовал Starlink для ударов по американским войскам, - The Washington Post"
 }
 ],
 "sentiment": {
@@ -2797,6 +2797,46 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_cfc5492ee8cb7e7e",
+"from": "ent_e075b2ff37cd5b37",
+"to": "ent_e55238bf82c70aa9",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://bmpd.livejournal.com/5017403.html",
+"published_at": "2026-11-29T06:17:41Z",
+"quote": "com/en/article/five-nation-landmark-agreement-worth-6b-for-new-cv90-combat-vehicles\" target=\"_blank\">контрактные соглашения</a> между корпорацией ВАЕ Systems (в лице ее шведского подразделения BAE Systems Hägglunds АВ) и пятью странами - Шв"
+},
+{
+"url": "https://israeldefense.co.il/en/node/73391",
+"published_at": "2026-11-29T00:00:00Z",
+"quote": "sharing Five NATO Nations Order Over 400 CV90 Combat Vehicles in $6 Billion Deal Finland, Lithuania, the Netherlands, Norway, and Sweden join forces in a procurement framework for the CV9035 Mk IV Nordic Edition produced by BAE Systems."
+},
+{
+"url": "https://overtdefense.com/2026/11/27/sweden-norway-finland-lithuania-and-the-netherlands-place-joint-cv90-ifv-order",
+"published_at": "2026-11-28T03:23:23Z",
+"quote": "According to manufacturer BAE Systems, the contracts signed have a total value of $6 billion, with the overarching framework contract defining a common Nordic Edition vehicle configuration based on the CV90 MkIV equipped with the 35mm Bushm"
+},
+{
+"url": "https://armyrecognition.com/news/army-news/2026/five-nato-countries-order-over-400-bae-systems-cv90-infantry-fighting-vehicles-in-6b-deal",
+"published_at": "2026-11-27T18:40:16Z",
+"quote": "Five NATO Countries Order Over 400 BAE Systems CV90 Infantry Fighting Vehicles in $6B Deal"
+},
+{
+"url": "https://army-technology.com/news/bae-systems-denmark-cv90-simulators",
+"published_at": "2026-11-27T18:14:17Z",
+"quote": "BAE Systems secures $90m contract for Danish CV90 simulators"
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -3557,46 +3597,6 @@
 "score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_cfc5492ee8cb7e7e",
-"from": "ent_e075b2ff37cd5b37",
-"to": "ent_e55238bf82c70aa9",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 5,
-"evidence": [
-{
-"url": "https://bmpd.livejournal.com/5017403.html",
-"published_at": "2026-11-29T06:17:41Z",
-"quote": "com/en/article/five-nation-landmark-agreement-worth-6b-for-new-cv90-combat-vehicles\" target=\"_blank\">контрактные соглашения</a> между корпорацией ВАЕ Systems (в лице ее шведского подразделения BAE Systems Hägglunds АВ) и пятью странами - Шв"
-},
-{
-"url": "https://overtdefense.com/2026/11/27/sweden-norway-finland-lithuania-and-the-netherlands-place-joint-cv90-ifv-order",
-"published_at": "2026-11-28T03:23:23Z",
-"quote": "According to manufacturer BAE Systems, the contracts signed have a total value of $6 billion, with the overarching framework contract defining a common Nordic Edition vehicle configuration based on the CV90 MkIV equipped with the 35mm Bushm"
-},
-{
-"url": "https://armyrecognition.com/news/army-news/2026/five-nato-countries-order-over-400-bae-systems-cv90-infantry-fighting-vehicles-in-6b-deal",
-"published_at": "2026-11-27T18:40:16Z",
-"quote": "Five NATO Countries Order Over 400 BAE Systems CV90 Infantry Fighting Vehicles in $6B Deal"
-},
-{
-"url": "https://army-technology.com/news/bae-systems-denmark-cv90-simulators",
-"published_at": "2026-11-27T18:14:17Z",
-"quote": "BAE Systems secures $90m contract for Danish CV90 simulators"
-},
-{
-"url": "https://bastion-karpenko.ru/%d1%88%d0%b2%d0%b5%d0%b4%d1%81%d0%ba%d0%b0%d1%8f-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b7%d0%b0%d0%ba%d0%bb%d1%8e%d1%87%d0%b8%d0%bb%d0%b0-%d0%ba%d1%80%d1%83%d0%bf%d0%bd%d0%b5%d0%b9",
-"published_at": "2026-11-27T15:39:32Z",
-"quote": "ШВЕДСКАЯ КОМПАНИЯ ЗАКЛЮЧИЛА КРУПНЕЙШУЮ В ИСТОРИИ СТРАНЫ СДЕЛКУ ПО ПОСТАВКАМ БМП НА $6 МЛРД Шведская оборонная компания BAE Systems Hagglunds заключила в пятницу контракты на поставку пяти странам НАТО боевых машин пехоты CV 9035 Mk IV Nordi"
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -4690,6 +4690,41 @@
 }
 },
 {
+"id": "rel_1d49d77309be96ab",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_e55238bf82c70aa9",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://israeldefense.co.il/en/node/73391",
+"published_at": "2026-11-29T00:00:00Z",
+"quote": "Five NATO Nations Order Over 400 CV90 Combat Vehicles in $6 Billion Deal"
+},
+{
+"url": "https://overtdefense.com/2026/11/27/sweden-norway-finland-lithuania-and-the-netherlands-place-joint-cv90-ifv-order",
+"published_at": "2026-11-28T03:23:23Z",
+"quote": "“This joint procurement of the CV90 strengthens NATO’s capabilities and creates opportunities for both effective and close cooperation around the system between our five countries,” said Swedish defense minister Pål Jonson during the 27 Nov"
+},
+{
+"url": "https://armyrecognition.com/news/army-news/2026/five-nato-countries-order-over-400-bae-systems-cv90-infantry-fighting-vehicles-in-6b-deal",
+"published_at": "2026-11-27T18:40:16Z",
+"quote": "Five NATO Countries Order Over 400 BAE Systems CV90 Infantry Fighting Vehicles in $6B Deal"
+},
+{
+"url": "https://bastion-karpenko.ru/%d1%88%d0%b2%d0%b5%d0%b4%d1%81%d0%ba%d0%b0%d1%8f-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b7%d0%b0%d0%ba%d0%bb%d1%8e%d1%87%d0%b8%d0%bb%d0%b0-%d0%ba%d1%80%d1%83%d0%bf%d0%bd%d0%b5%d0%b9",
+"published_at": "2026-11-27T15:39:32Z",
+"quote": "ШВЕДСКАЯ КОМПАНИЯ ЗАКЛЮЧИЛА КРУПНЕЙШУЮ В ИСТОРИИ СТРАНЫ СДЕЛКУ ПО ПОСТАВКАМ БМП НА $6 МЛРД Шведская оборонная компания BAE Systems Hagglunds заключила в пятницу контракты на поставку пяти странам НАТО боевых машин пехоты CV 9035 Mk IV Nordi"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_25d8bf6ebe7bee26",
 "from": "ent_173e263ab90e6a8d",
 "to": "ent_b13f51a44caf63cf",
@@ -5680,6 +5715,36 @@
 }
 },
 {
+"id": "rel_1357e97867d4b39b",
+"from": "ent_c9797c9635450715",
+"to": "ent_42945ce6b8f796c3",
+"type": "применение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/iran-us-drone-fishing-boat-sirik",
+"published_at": "2026-11-29T17:15:00Z",
+"quote": "webp\" alt=\"Stern of a gray US Navy destroyer cutting a white wake through dark water under storm clouds, with a cargo ship on the horizon\" /></p> <p>Iran’s army says a US drone struck an Iranian fishing boat off Sirik County, on the Strait "
+},
+{
+"url": "https://militarytimes.com/news/your-military/2026/11/18/us-navy-used-expired-munitions-during-iran-war-cao-says",
+"published_at": "2026-11-18T21:05:34Z",
+"quote": "US Navy used expired munitions during Iran war, Cao says"
+},
+{
+"url": "https://t.me/uav_tech/35633",
+"published_at": "2026-03-25T20:26:06Z",
+"quote": "🔴🔴🔴🔴  Иранская система ПВО сбила еще один истребитель ВМС США F-18E Super Hornet."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_6ff2d45fd001ff1f",
 "from": "ent_db376d4d7bc4d9da",
 "to": "ent_7bc34647511f8698",
@@ -5737,6 +5802,36 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_39afbfb4accaa021",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_42945ce6b8f796c3",
+"type": "применение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28366891",
+"published_at": "2026-11-29T18:23:01Z",
+"quote": "У Пентагона нет данных об использовании Ираном Starlink для ударов по базам США"
+},
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/11/16/europe-hunts-for-palantir-alternatives-as-militaries-seek-to-limit-us-dependence",
+"published_at": "2026-11-16T18:00:00Z",
+"quote": "Army Photo) Palantir’s Maven Smart System has been widely used by Ukraine in its fight against Russia while the Pentagon has adopted it as its core military software and has used it in its war with Iran this year."
+},
+{
+"url": "https://nypost.com/2026/11/16/us-news/pentagon-ignored-warnings-before-iran-drone-killed-6-us-service-members-in-kuwait-whistleblower-claims",
+"published_at": "2026-11-16T12:05:27Z",
+"quote": "Stephen Ramsbottom claims the Pentagon ignored warnings before an Iranian drone strike killed six US service members in Kuwait."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -6850,17 +6945,17 @@
 }
 },
 {
-"id": "rel_1d49d77309be96ab",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_e55238bf82c70aa9",
+"id": "rel_bb992f6a0a410a44",
+"from": "ent_e075b2ff37cd5b37",
+"to": "ent_cd3c86a3a1af0b40",
 "type": "контракт",
 "event_date": null,
 "evidence_count": 3,
 "evidence": [
 {
-"url": "https://overtdefense.com/2026/11/27/sweden-norway-finland-lithuania-and-the-netherlands-place-joint-cv90-ifv-order",
-"published_at": "2026-11-28T03:23:23Z",
-"quote": "“This joint procurement of the CV90 strengthens NATO’s capabilities and creates opportunities for both effective and close cooperation around the system between our five countries,” said Swedish defense minister Pål Jonson during the 27 Nov"
+"url": "https://israeldefense.co.il/en/node/73391",
+"published_at": "2026-11-29T00:00:00Z",
+"quote": "sharing Five NATO Nations Order Over 400 CV90 Combat Vehicles in $6 Billion Deal Finland, Lithuania, the Netherlands, Norway, and Sweden join forces in a procurement framework for the CV9035 Mk IV Nordic Edition produced by BAE Systems."
 },
 {
 "url": "https://armyrecognition.com/news/army-news/2026/five-nato-countries-order-over-400-bae-systems-cv90-infantry-fighting-vehicles-in-6b-deal",
@@ -8855,31 +8950,6 @@
 }
 },
 {
-"id": "rel_1357e97867d4b39b",
-"from": "ent_c9797c9635450715",
-"to": "ent_42945ce6b8f796c3",
-"type": "применение",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://militarytimes.com/news/your-military/2026/11/18/us-navy-used-expired-munitions-during-iran-war-cao-says",
-"published_at": "2026-11-18T21:05:34Z",
-"quote": "US Navy used expired munitions during Iran war, Cao says"
-},
-{
-"url": "https://t.me/uav_tech/35633",
-"published_at": "2026-03-25T20:26:06Z",
-"quote": "🔴🔴🔴🔴  Иранская система ПВО сбила еще один истребитель ВМС США F-18E Super Hornet."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_e7866879cf721425",
 "from": "ent_0dd93c1cbb5c85fa",
 "to": "ent_bc57aa0e88611554",
@@ -9100,31 +9170,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.4,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_39afbfb4accaa021",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_42945ce6b8f796c3",
-"type": "применение",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://militarytimes.com/industry/techwatch/2026/11/16/europe-hunts-for-palantir-alternatives-as-militaries-seek-to-limit-us-dependence",
-"published_at": "2026-11-16T18:00:00Z",
-"quote": "Army Photo) Palantir’s Maven Smart System has been widely used by Ukraine in its fight against Russia while the Pentagon has adopted it as its core military software and has used it in its war with Iran this year."
-},
-{
-"url": "https://nypost.com/2026/11/16/us-news/pentagon-ignored-warnings-before-iran-drone-killed-6-us-service-members-in-kuwait-whistleblower-claims",
-"published_at": "2026-11-16T12:05:27Z",
-"quote": "Stephen Ramsbottom claims the Pentagon ignored warnings before an Iranian drone strike killed six US service members in Kuwait."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -11455,6 +11500,31 @@
 }
 },
 {
+"id": "rel_5fc5cf61c00bfedd",
+"from": "ent_72167ac7999f6b9e",
+"to": "ent_0a0009fc82d3fadc",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue",
+"published_at": "2026-11-29T16:19:22Z",
+"quote": "Meanwhile, Reuters reported via Russian news agency Interfax that Russia's Defense Ministry claimed its troops struck facilities at the Philip Morris tobacco factory in Kharkiv, alleging the site was being used to produce ammunition for the"
+},
+{
+"url": "https://belvpo.com/vsu-poteryali-svyshe-220-voennyh-v-zone-dejstviya-zapada-za-sutki-2",
+"published_at": "2026-11-24T09:19:04Z",
+"quote": "Подразделения российской группировки войск «Запад» улучшили положение по переднему краю, нанесли поражение украинским формированиям в Харьковской области и ДНР, противник потерял более 220 военнослужащих, сообщили в Минобороны РФ Отмечается"
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_915e69e57bb8d047",
 "from": "ent_f47e220a05f9d7dc",
 "to": "ent_86a408b5b14fa5a6",
@@ -12105,31 +12175,6 @@
 }
 },
 {
-"id": "rel_bb992f6a0a410a44",
-"from": "ent_e075b2ff37cd5b37",
-"to": "ent_cd3c86a3a1af0b40",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://armyrecognition.com/news/army-news/2026/five-nato-countries-order-over-400-bae-systems-cv90-infantry-fighting-vehicles-in-6b-deal",
-"published_at": "2026-11-27T18:40:16Z",
-"quote": "Five NATO Countries Order Over 400 BAE Systems CV90 Infantry Fighting Vehicles in $6B Deal"
-},
-{
-"url": "https://bastion-karpenko.ru/%d1%88%d0%b2%d0%b5%d0%b4%d1%81%d0%ba%d0%b0%d1%8f-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b7%d0%b0%d0%ba%d0%bb%d1%8e%d1%87%d0%b8%d0%bb%d0%b0-%d0%ba%d1%80%d1%83%d0%bf%d0%bd%d0%b5%d0%b9",
-"published_at": "2026-11-27T15:39:32Z",
-"quote": "ШВЕДСКАЯ КОМПАНИЯ ЗАКЛЮЧИЛА КРУПНЕЙШУЮ В ИСТОРИИ СТРАНЫ СДЕЛКУ ПО ПОСТАВКАМ БМП НА $6 МЛРД Шведская оборонная компания BAE Systems Hagglunds заключила в пятницу контракты на поставку пяти странам НАТО боевых машин пехоты CV 9035 Mk IV Nordi"
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_82dfd232c2195ce7",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_9e51a7ee6340af7b",
@@ -12202,6 +12247,31 @@
 "score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_187d52b53f3dea92",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_14d1757585b55c53",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28366891",
+"published_at": "2026-11-29T18:23:01Z",
+"quote": "У Пентагона нет данных об использовании Ираном Starlink для ударов по базам США"
+},
+{
+"url": "https://dronexl.co/2026/11/29/iran-starlink-drone-attacks-us-forces-lucas-starshield",
+"published_at": "2026-11-29T15:27:00Z",
+"quote": "The Post does not report that Starlink was used in that attack, Central Command declined to tell the paper whether it was, and the Pentagon has not released the findings of its investigation."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -37105,26 +37175,6 @@
 }
 },
 {
-"id": "rel_5fc5cf61c00bfedd",
-"from": "ent_72167ac7999f6b9e",
-"to": "ent_0a0009fc82d3fadc",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://belvpo.com/vsu-poteryali-svyshe-220-voennyh-v-zone-dejstviya-zapada-za-sutki-2",
-"published_at": "2026-11-24T09:19:04Z",
-"quote": "Подразделения российской группировки войск «Запад» улучшили положение по переднему краю, нанесли поражение украинским формированиям в Харьковской области и ДНР, противник потерял более 220 военнослужащих, сообщили в Минобороны РФ Отмечается"
-}
-],
-"sentiment": {
-"score_pm1": -0.5,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_67c49cccb49fd252",
 "from": "ent_72167ac7999f6b9e",
 "to": "ent_8a1fb18f6e513bb6",
@@ -45185,26 +45235,6 @@
 }
 },
 {
-"id": "rel_187d52b53f3dea92",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_14d1757585b55c53",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://dronexl.co/2026/11/29/iran-starlink-drone-attacks-us-forces-lucas-starshield",
-"published_at": "2026-11-29T15:27:00Z",
-"quote": "The Post does not report that Starlink was used in that attack, Central Command declined to tell the paper whether it was, and the Pentagon has not released the findings of its investigation."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_97e0092dc732ffcd",
 "from": "ent_14d1757585b55c53",
 "to": "ent_16ae998a15fd862f",
@@ -45362,6 +45392,326 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_909ae9677f062999",
+"from": "ent_b912ea5a19168e6d",
+"to": "ent_33cf749b05728aeb",
+"type": "разработка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://defence-industry.eu/hii-says-u-s-navy-ordered-82-more-lionfish-undersea-drones-bringing-total-orders-to-175-vehicles",
+"published_at": "2026-11-29T18:20:47Z",
+"quote": "Lionfish is based on HII’s commercial REMUS 300, which was developed through a rapid prototyping initiative with the Navy and the Defense Innovation Unit."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_9794f0176e6bd8e4",
+"from": "ent_e8eeb9a25ef30ef7",
+"to": "ent_7c6e825e936897ed",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/taiwan-altius-600m-paired-strike-test",
+"published_at": "2026-11-29T17:45:00Z",
+"quote": "Anduril Altius-600M Flies Paired Strikes in Taiwan; 2,032 More Planned"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_2ee7c3ed2ddc1d87",
+"from": "ent_b677547c4bb180c5",
+"to": "ent_e8eeb9a25ef30ef7",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/taiwan-altius-600m-paired-strike-test",
+"published_at": "2026-11-29T17:45:00Z",
+"quote": "</p><p>The Liberty Times reported the same day that all 291 Altius-600Ms Taiwan ordered from the United States have been delivered, and that the defense ministry plans to buy 2,032 more Altius drones by 2032."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_c1ef17dce766aa7e",
+"from": "ent_b677547c4bb180c5",
+"to": "ent_fee79f24fef6fa3b",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/taiwan-altius-600m-paired-strike-test",
+"published_at": "2026-11-29T17:45:00Z",
+"quote": "</p><p>The Liberty Times reported the same day that all 291 Altius-600Ms Taiwan ordered from the United States have been delivered, and that the defense ministry plans to buy 2,032 more Altius drones by 2032."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_a2243f02b7a2b20c",
+"from": "ent_7c6e825e936897ed",
+"to": "ent_e8eeb9a25ef30ef7",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/taiwan-altius-600m-paired-strike-test",
+"published_at": "2026-11-29T17:45:00Z",
+"quote": "</p><p>The Liberty Times reported the same day that all 291 Altius-600Ms Taiwan ordered from the United States have been delivered, and that the defense ministry plans to buy 2,032 more Altius drones by 2032."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_045bda75f17f2d0b",
+"from": "ent_7c6e825e936897ed",
+"to": "ent_fee79f24fef6fa3b",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/taiwan-altius-600m-paired-strike-test",
+"published_at": "2026-11-29T17:45:00Z",
+"quote": "</p><p>The Liberty Times reported the same day that all 291 Altius-600Ms Taiwan ordered from the United States have been delivered, and that the defense ministry plans to buy 2,032 more Altius drones by 2032."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_327deb14afe4c7bc",
+"from": "ent_fa323d4f8a738909",
+"to": "ent_6b77a0d5417beafc",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/taiwan-altius-600m-paired-strike-test",
+"published_at": "2026-11-29T17:45:00Z",
+"quote": "The Altius-700M is the strike version of the larger Altius-700, which the U."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_3fbc2fa59b8d9c11",
+"from": "ent_fa323d4f8a738909",
+"to": "ent_a68259f3815ed1d5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/taiwan-altius-600m-paired-strike-test",
+"published_at": "2026-11-29T17:45:00Z",
+"quote": "The Altius-700M is the strike version of the larger Altius-700, which the U."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_b65877435ce07da0",
+"from": "ent_6b77a0d5417beafc",
+"to": "ent_a68259f3815ed1d5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/taiwan-altius-600m-paired-strike-test",
+"published_at": "2026-11-29T17:45:00Z",
+"quote": "The Altius-700M is the strike version of the larger Altius-700, which the U."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_2fd08a1ea31728d0",
+"from": "ent_ea737724a72411d4",
+"to": "ent_42945ce6b8f796c3",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/iran-us-drone-fishing-boat-sirik",
+"published_at": "2026-11-29T17:15:00Z",
+"quote": "co/2026/11/29/iran-starlink-drone-attacks-us-forces-lucas-starshield/\">Iran used Starlink in its own drone attacks on US forces</a>."
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_e3e0d49d5a594803",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_503b5bb2fa38e881",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/11/29/iran-us-drone-fishing-boat-sirik",
+"published_at": "2026-11-29T17:15:00Z",
+"quote": "co/2026/11/18/ecuadorian-fishermen-sue-us-galapagos-drone-strike/\">the Ecuadorian fishermen suing Washington</a> over a drone strike that sank their boat off the Galápagos in March, a strike the Pentagon and the Coast Guard deny carrying ou"
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_a1c6cf7683df2c78",
+"from": "ent_c4d02534cbe847ba",
+"to": "ent_42945ce6b8f796c3",
+"type": "опровержение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ria.ru/20261129/spacex-2134756707.html",
+"published_at": "2026-11-29T17:36:49Z",
+"quote": "SpaceX опровергла сообщения о якобы использовании Ираном Starlink"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_05656abd8f390b49",
+"from": "ent_c4d02534cbe847ba",
+"to": "ent_14d1757585b55c53",
+"type": "опровержение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ria.ru/20261129/spacex-2134756707.html",
+"published_at": "2026-11-29T17:36:49Z",
+"quote": "SpaceX опровергла сообщения о якобы использовании Ираном Starlink"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_56d670330df7a00d",
+"from": "ent_276f84cd7d3f6204",
+"to": "ent_ee33af6cfadb740f",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://turdef.com/article/skydagger-s-toyca-05-kamikaze-uav-enters-serial-production",
+"published_at": "2026-11-29T20:10:00Z",
+"quote": "Baykar CEO Haluk Bayraktar stated that 30000+ TOYCA-05 kamikaze UAVs can be produced per year."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_2e11807dd95b4c7e",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_88b9583e076cfd82",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://eadaily.com/ru/news/2026/11/29/v-turcii-upal-i-vzorvalsya-ukrainskiy-udarnyy-bespilotnik-fp-1",
+"published_at": "2026-11-29T20:31:00Z",
+"quote": "В Турции упал и взорвался украинский ударный беспилотник FP-1 Сегодня 20:31 Немецкий двигатель в ударном беспилотнике ВСУ FP-1."
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_8f987e17329bf8ef",
+"from": "ent_e075b2ff37cd5b37",
+"to": "ent_e55238bf82c70aa9",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://israeldefense.co.il/en/node/73391",
+"published_at": "2026-11-29T00:00:00Z",
+"quote": "Finland, Lithuania, the Netherlands, Norway, and Sweden join forces in a procurement framework for the CV9035 Mk IV Nordic Edition produced by BAE Systems."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 }
 ]
