@@ -2,13 +2,13 @@
 "meta": {
 "version": "t171u-graph-1",
 "links_version": "t167u-links-2",
-"oi_as_of": "2026-11-29T12:14:49+03:00",
-"built_at": "2026-11-29T12:36:26+03:00",
+"oi_as_of": "2026-11-29T19:13:43+03:00",
+"built_at": "2026-11-29T20:14:45+03:00",
 "copyright": "© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR",
 "rule": "t167u: связь только при реальной связи (основание с URL); совместные упоминания не включены",
 "counts": {
-"nodes": 2464,
-"edges": 2280,
+"nodes": 2469,
+"edges": 2282,
 "persons": 117,
 "darpa_programs": 779
 }
@@ -188,7 +188,7 @@
 "kind": "agency",
 "country": "Украина",
 "src": "реестр",
-"n": 119,
+"n": 120,
 "url": "https://brave1.gov.ua/en/",
 "role": "кластер оборонных технологий: гранты и испытания. С 17.07.2025 — платформа Test in Ukraine: иностранные производители испытывают технологии в Украине сами или передают продукт Brave1 для испытаний с отчётом (по Минцифры); первым иностранным участником названа Diehl (НРК, полигон 3-й штурмовой бригады). Структура (t49u, проверено 12.11.2026): презентован 26.04.2023 в Киеве; государственная инициатива, реализуемая Фондом развития инноваций; решения о грантах — большинством голосов наблюдательного совета Фонда (МО Украины, 06.11.2026). 19.10.2026 Brave1 сообщил об уходе CEO Андрея Гриценюка (CEO с 05.2025); Виктор Руденко — и.о. директора Фонда, COO Ирина Заболотная ведёт кластер в переходный период. Страница About на 12.11.2026 ещё называет Гриценюка CEO (не обновлена). Программы с партнёрами: UNITE – Brave NATO, BraveTech EU, EU4UA Defence Tech, Brave Norway, Brave France, Brave Germany, Brave Lithuania, Brave Netherlands (МО Украины, 06.11.2026)",
 "reg": true,
@@ -440,7 +440,7 @@
 "kind": "company",
 "country": "США",
 "src": "реестр",
-"n": 261,
+"n": 265,
 "url": "https://www.boeing.com/defense",
 "role": "прайм: авиация, БЛА (MQ-25)",
 "reg": true,
@@ -572,7 +572,7 @@
 "kind": "company",
 "country": "США",
 "src": "реестр",
-"n": 56,
+"n": 57,
 "url": "https://aerospace.honeywell.com/",
 "role": "инерциальная навигация, авионика",
 "reg": true,
@@ -620,7 +620,7 @@
 "kind": "company",
 "country": "США",
 "src": "реестр",
-"n": 276,
+"n": 277,
 "url": "https://www.lockheedmartin.com/",
 "role": "прайм: авиация, ПВО/ПРО, C-UAS, космос",
 "reg": true,
@@ -728,7 +728,7 @@
 "kind": "company",
 "country": "США",
 "src": "реестр",
-"n": 221,
+"n": 222,
 "url": "https://www.skydio.com/",
 "role": "автономные малые БЛА",
 "reg": true,
@@ -788,7 +788,7 @@
 "kind": "company",
 "country": "Франция/Германия/Испания",
 "src": "реестр",
-"n": 269,
+"n": 272,
 "url": "https://www.airbus.com/en/products-services/defence",
 "role": "прайм: авиация, БЛА, космос",
 "reg": true,
@@ -800,11 +800,11 @@
 "kind": "company",
 "country": "Великобритания",
 "src": "реестр",
-"n": 205,
+"n": 207,
 "url": "https://www.baesystems.com/",
 "role": "прайм; БЛА (в т.ч. через Callen-Lenz), РЭБ",
 "reg": true,
-"deg": 23
+"deg": 24
 },
 {
 "id": "deviro",
@@ -1220,11 +1220,11 @@
 "kind": "company",
 "country": "Германия",
 "src": "реестр",
-"n": 232,
+"n": 233,
 "url": "https://www.rheinmetall.com/",
 "role": "прайм: ПВО (Skynex), C-UAS, БЛА, боеприпасы; в Украине — СП Rheinmetall Ukrainian Defense Industry LLC (51% через Rheinmetall Landsysteme GmbH)",
 "reg": true,
-"deg": 6
+"deg": 7
 },
 {
 "id": "rohde",
@@ -1244,7 +1244,7 @@
 "kind": "company",
 "country": "Швеция",
 "src": "реестр",
-"n": 119,
+"n": 124,
 "url": "https://www.saab.com/",
 "role": "прайм: ПВО, радары, C-UAS",
 "reg": true,
@@ -1328,7 +1328,7 @@
 "kind": "company",
 "country": "Франция",
 "src": "реестр",
-"n": 223,
+"n": 224,
 "url": "https://www.thalesgroup.com/",
 "role": "прайм: радары, C-UAS, связь, навигация",
 "reg": true,
@@ -1352,7 +1352,7 @@
 "kind": "company",
 "country": "Украина",
 "src": "реестр",
-"n": 22,
+"n": 23,
 "url": "https://ukroboronprom.com.ua/en",
 "role": "АО «Украинская оборонная промышленность» — государственный производитель вооружений и военной техники (правопреемник концерна «Укроборонпром»). С 18.10.2023 — участник СП с Rheinmetall (Rheinmetall Ukrainian Defense Industry LLC, 49%; по ЕГР доля записана на 100%-ную «дочку» ТОВ «Западноукраинский машиностроительный завод»)",
 "reg": true,
@@ -1520,7 +1520,7 @@
 "kind": "company",
 "country": "Турция",
 "src": "реестр",
-"n": 64,
+"n": 66,
 "url": "https://www.tusas.com/",
 "role": "авиация, БЛА (Anka)",
 "reg": true,
@@ -1784,7 +1784,7 @@
 "kind": "program",
 "country": "Великобритания/Италия/Япония",
 "src": "реестр",
-"n": 21,
+"n": 22,
 "url": "https://www.gov.uk/government/publications/convention-on-the-establishment-of-the-global-combat-air-programme-gcap-international-government-organisation",
 "role": "программа истребителя следующего поколения и связанной «системы систем» (в т.ч. связка с беспилотными ведомыми / CCA). Отдельного общего сайта программы на проверке 11.11.2026 не открылось; официальный источник — договор на GOV.UK.",
 "reg": true,
@@ -4820,7 +4820,7 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 2,
+"n": 3,
 "url": "",
 "role": "",
 "reg": false,
@@ -6437,6 +6437,18 @@
 {
 "id": "c:ent_92116e54a09caabc",
 "label": "La United Aircraft Corporation",
+"kind": "company",
+"country": "",
+"src": "контур",
+"n": 1,
+"url": "",
+"role": "",
+"reg": false,
+"deg": 0
+},
+{
+"id": "c:ent_0dc74c8b3ea5c9ce",
+"label": "Land Platforms Defence Industry Systems",
 "kind": "company",
 "country": "",
 "src": "контур",
@@ -8360,7 +8372,7 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 2,
+"n": 3,
 "url": "",
 "role": "",
 "reg": false,
@@ -8919,6 +8931,18 @@
 "deg": 0
 },
 {
+"id": "c:ent_8fd14d5d0de882bd",
+"label": "Southern Defense",
+"kind": "company",
+"country": "",
+"src": "контур",
+"n": 1,
+"url": "",
+"role": "",
+"reg": false,
+"deg": 0
+},
+{
 "id": "c:ent_131abc609003de12",
 "label": "Southwestern Air Defense",
 "kind": "company",
@@ -8948,7 +8972,7 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 83,
+"n": 86,
 "url": "",
 "role": "",
 "reg": false,
@@ -9344,7 +9368,7 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 5,
+"n": 6,
 "url": "",
 "role": "",
 "reg": false,
@@ -9632,7 +9656,7 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 82,
+"n": 86,
 "url": "",
 "role": "",
 "reg": false,
@@ -9872,11 +9896,11 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 2,
+"n": 3,
 "url": "",
 "role": "",
 "reg": false,
-"deg": 0
+"deg": 1
 },
 {
 "id": "c:ent_38dbd5ae93552b47",
@@ -10184,7 +10208,7 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 11,
+"n": 12,
 "url": "",
 "role": "",
 "reg": false,
@@ -10988,7 +11012,7 @@
 "kind": "company",
 "country": "",
 "src": "контур",
-"n": 1,
+"n": 2,
 "url": "",
 "role": "",
 "reg": false,
@@ -12188,7 +12212,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 193,
+"n": 196,
 "url": "",
 "role": "",
 "reg": false,
@@ -12200,7 +12224,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 195,
+"n": 196,
 "url": "",
 "role": "",
 "reg": false,
@@ -12236,7 +12260,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 56,
+"n": 57,
 "url": "",
 "role": "",
 "reg": false,
@@ -12248,7 +12272,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 274,
+"n": 278,
 "url": "",
 "role": "",
 "reg": false,
@@ -12260,7 +12284,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 1267,
+"n": 1284,
 "url": "",
 "role": "",
 "reg": false,
@@ -12272,7 +12296,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 48,
+"n": 49,
 "url": "",
 "role": "",
 "reg": false,
@@ -12284,7 +12308,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 77,
+"n": 82,
 "url": "",
 "role": "",
 "reg": false,
@@ -12320,7 +12344,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 308,
+"n": 313,
 "url": "",
 "role": "",
 "reg": false,
@@ -12332,7 +12356,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 90,
+"n": 92,
 "url": "",
 "role": "",
 "reg": false,
@@ -12344,7 +12368,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 769,
+"n": 777,
 "url": "",
 "role": "",
 "reg": false,
@@ -12368,7 +12392,7 @@
 "kind": "agency",
 "country": "",
 "src": "контур",
-"n": 304,
+"n": 305,
 "url": "",
 "role": "",
 "reg": false,
@@ -12500,7 +12524,7 @@
 "kind": "program",
 "country": "",
 "src": "контур",
-"n": 6,
+"n": 7,
 "url": "",
 "role": "",
 "reg": false,
@@ -12759,6 +12783,18 @@
 "deg": 0
 },
 {
+"id": "c:ent_e67d013770b31320",
+"label": "Programme Among Five",
+"kind": "program",
+"country": "",
+"src": "контур",
+"n": 1,
+"url": "",
+"role": "",
+"reg": false,
+"deg": 0
+},
+{
 "id": "c:ent_8ad9690ea1ab3978",
 "label": "Programme Arrangement",
 "kind": "program",
@@ -12785,6 +12821,18 @@
 {
 "id": "c:ent_daf38c47f8f02661",
 "label": "Programme Market Interest",
+"kind": "program",
+"country": "",
+"src": "контур",
+"n": 1,
+"url": "",
+"role": "",
+"reg": false,
+"deg": 0
+},
+{
+"id": "c:ent_a97a2e192338629e",
+"label": "Programme\nUnder",
 "kind": "program",
 "country": "",
 "src": "контур",
@@ -13047,6 +13095,18 @@
 "deg": 0
 },
 {
+"id": "c:ent_43fc965040a7d44f",
+"label": "Project Presagium",
+"kind": "program",
+"country": "",
+"src": "контур",
+"n": 1,
+"url": "",
+"role": "",
+"reg": false,
+"deg": 0
+},
+{
 "id": "c:ent_f6cc967037be2504",
 "label": "Project Quadriga",
 "kind": "program",
@@ -13064,7 +13124,7 @@
 "kind": "program",
 "country": "",
 "src": "контур",
-"n": 3,
+"n": 4,
 "url": "",
 "role": "",
 "reg": false,
@@ -14540,7 +14600,7 @@
 "kind": "company",
 "country": "Германия",
 "src": "реестр",
-"n": 64,
+"n": 65,
 "url": "https://wingcopter.com/",
 "role": "немецкий разработчик и производитель электрических беспилотных систем (доставка, съёмка; подразделение Wingcopter Security & Defence). 13.02.2026 — меморандум с TAF Industries о намерении создать СП для производства разведывательных БЛА TAF в Германии (по сайтам Wingcopter и TAF)",
 "reg": true,
@@ -29047,11 +29107,11 @@
 "kind": "person",
 "country": "",
 "src": "контур (персона)",
-"n": 10,
+"n": 12,
 "url": "",
 "role": "",
 "reg": false,
-"deg": 4
+"deg": 5
 },
 {
 "id": "person:ent_ebcab0b315957eba",
@@ -29599,7 +29659,7 @@
 "kind": "person",
 "country": "",
 "src": "контур (персона)",
-"n": 26,
+"n": 27,
 "url": "",
 "role": "",
 "reg": false,
@@ -31492,12 +31552,17 @@
 "type": "судебный спор",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
-"url": "https://t.me/mod_russia/69442",
+"url": "https://t.me/mod_russia/69453",
 "date": "",
-"n": 25,
+"n": 26,
 "s2": -1,
 "s1": -0.3,
 "ev": [
+[
+"https://t.me/mod_russia/69453",
+"2026-11-29 17:14",
+"❗️ Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам военно-промышленного комплекса, энергетики и морским судам, задействованным в интересах ВСУ."
+],
 [
 "https://t.me/mod_russia/69442",
 "2026-11-29 08:27",
@@ -31517,11 +31582,6 @@
 "https://t.me/mod_russia/69387",
 "2026-11-27 18:35",
 "❗️ Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам транспорта и морским судам, задействованным в интересах ВСУ."
-],
-[
-"https://t.me/mod_russia/69343",
-"2026-11-26 17:35",
-"❗️ Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам энергетики и морским судам, задействованным в интересах ВСУ."
 ]
 ],
 "oi": [
@@ -31532,7 +31592,7 @@
 "БПЛА"
 ],
 "nd": 1,
-"d0": "2026-11-26",
+"d0": "2026-11-27",
 "d1": "2026-11-29"
 },
 {
@@ -31921,7 +31981,7 @@
 "d1": "2026-11-12"
 },
 {
-"id": "ctr:167",
+"id": "ctr:168",
 "s": "elbit",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "контракт",
@@ -31956,7 +32016,7 @@
 "d1": "2026-11-13"
 },
 {
-"id": "ctr:175",
+"id": "ctr:176",
 "s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_c4d02534cbe847ba",
 "type": "опровержение",
@@ -31991,7 +32051,7 @@
 "d1": "2026-11-16"
 },
 {
-"id": "ctr:182",
+"id": "ctr:183",
 "s": "rheinmetall",
 "t": "c:ent_7af60e51312772aa",
 "type": "поставка",
@@ -32026,7 +32086,7 @@
 "d1": "2026-08-15"
 },
 {
-"id": "ctr:186",
+"id": "ctr:187",
 "s": "aerovironment",
 "t": "c:ent_9645ce799b9cf1d7",
 "type": "контракт",
@@ -32061,7 +32121,7 @@
 "d1": "2026-07-31"
 },
 {
-"id": "ctr:199",
+"id": "ctr:200",
 "s": "dji",
 "t": "autel",
 "type": "подтверждение",
@@ -32096,7 +32156,7 @@
 "d1": "2026-04-03"
 },
 {
-"id": "ctr:209",
+"id": "ctr:210",
 "s": "helsing",
 "t": "c:ent_7af60e51312772aa",
 "type": "поставка",
@@ -32132,7 +32192,7 @@
 "d1": "2026-11-24"
 },
 {
-"id": "ctr:211",
+"id": "ctr:212",
 "s": "lockheed",
 "t": "northrop",
 "type": "контракт",
@@ -32167,7 +32227,7 @@
 "d1": "2026-11-24"
 },
 {
-"id": "ctr:214",
+"id": "ctr:215",
 "s": "c:ent_858ba2a76617df8c",
 "t": "c:ent_9645ce799b9cf1d7",
 "type": "участие в программе",
@@ -32201,7 +32261,7 @@
 "d1": "2026-11-17"
 },
 {
-"id": "ctr:228",
+"id": "ctr:229",
 "s": "c:ent_72167ac7999f6b9e",
 "t": "c:ent_ed88ced226e6c399",
 "type": "судебный спор",
@@ -32235,7 +32295,7 @@
 "d1": "2026-11-26"
 },
 {
-"id": "ctr:243",
+"id": "ctr:244",
 "s": "c:ent_bfe1a5bf0e0a39b9",
 "t": "c:ent_8512fc7d42de40f2",
 "type": "контракт",
@@ -32270,7 +32330,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:244",
+"id": "ctr:245",
 "s": "c:ent_bfe1a5bf0e0a39b9",
 "t": "c:ent_28f1954643a07bcb",
 "type": "контракт",
@@ -32305,7 +32365,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:253",
+"id": "ctr:254",
 "s": "bae",
 "t": "leonardo",
 "type": "контракт",
@@ -32341,7 +32401,7 @@
 "d1": "2026-11-25"
 },
 {
-"id": "ctr:262",
+"id": "ctr:263",
 "s": "shieldai",
 "t": "nspa",
 "type": "контракт",
@@ -32375,7 +32435,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:263",
+"id": "ctr:264",
 "s": "shieldai",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "контракт",
@@ -32409,7 +32469,42 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:291",
+"id": "ctr:280",
+"s": "boeing",
+"t": "airbus-ds",
+"type": "контракт",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://aerotime.aero/articles/former-tui-boeing-737-aircraft-teardown-eirtrade",
+"date": "",
+"n": 2,
+"s2": 1,
+"s1": 0.3,
+"ev": [
+[
+"https://aerotime.aero/articles/former-tui-boeing-737-aircraft-teardown-eirtrade",
+"2026-11-29 18:16",
+"RELATED Boeing to win lion’s share of Qantas widebody order over Airbus: Bloomberg The post Former TUI Boeing 737 first of 14 aircraft batch set for teardown with EirTrade appeared first on AeroTime ."
+],
+[
+"https://aerotime.aero/articles/xiamen-airlines-signs-deal-for-50-boeing-737-max-8-aircraft",
+"2026-11-24 16:19",
+"China Southern owns a 55% stake in Xiamen Airlines, which operated an all-Boeing fleet before it placed its first Airbus order in September 2022 ."
+]
+],
+"oi": [
+"Б1",
+"Б2"
+],
+"sp": [
+"авиация"
+],
+"nd": 1,
+"d0": "2026-11-24",
+"d1": "2026-11-29"
+},
+{
+"id": "ctr:294",
 "s": "bae",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "контракт",
@@ -32444,7 +32539,7 @@
 "d1": "2026-11-27"
 },
 {
-"id": "ctr:295",
+"id": "ctr:298",
 "s": "dji",
 "t": "c:ent_7af60e51312772aa",
 "type": "контракт",
@@ -32473,7 +32568,7 @@
 "d1": "2026-11-11"
 },
 {
-"id": "ctr:299",
+"id": "ctr:302",
 "s": "dji",
 "t": "c:ent_9356a3211e4bbc88",
 "type": "контракт",
@@ -32502,7 +32597,7 @@
 "d1": "2026-11-11"
 },
 {
-"id": "ctr:300",
+"id": "ctr:303",
 "s": "c:ent_7af60e51312772aa",
 "t": "c:ent_9356a3211e4bbc88",
 "type": "контракт",
@@ -32531,7 +32626,7 @@
 "d1": "2026-11-11"
 },
 {
-"id": "ctr:309",
+"id": "ctr:312",
 "s": "l3harris",
 "t": "leidos",
 "type": "контракт",
@@ -32561,98 +32656,8 @@
 "d1": "2026-11-11"
 },
 {
-"id": "ctr:310",
-"s": "l3harris",
-"t": "leonardo",
-"type": "контракт",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
-"date": "",
-"n": 1,
-"s2": 1,
-"s1": 0.3,
-"ev": [
-[
-"https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
-"2026-11-11 02:43",
-"” Several defense contractors – L3Harris , Leidos , Leonardo DRS , MDH Strategic Services , Moog , MSI Defense Solutions , SAIC , and the Sierra Nevada Corporation (SNC), to name a few – have already publicly shown relevant designs."
-]
-],
-"oi": [
-"Д2"
-],
-"sp": [
-"БПЛА",
-"бронетехника"
-],
-"nd": 1,
-"d0": "2026-11-11",
-"d1": "2026-11-11"
-},
-{
-"id": "ctr:311",
-"s": "l3harris",
-"t": "c:ent_d33305be0f474b61",
-"type": "контракт",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
-"date": "",
-"n": 1,
-"s2": 1,
-"s1": 0.3,
-"ev": [
-[
-"https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
-"2026-11-11 02:43",
-"” Several defense contractors – L3Harris , Leidos , Leonardo DRS , MDH Strategic Services , Moog , MSI Defense Solutions , SAIC , and the Sierra Nevada Corporation (SNC), to name a few – have already publicly shown relevant designs."
-]
-],
-"oi": [
-"Д2"
-],
-"sp": [
-"БПЛА",
-"бронетехника"
-],
-"nd": 1,
-"d0": "2026-11-11",
-"d1": "2026-11-11"
-},
-{
-"id": "ctr:312",
-"s": "l3harris",
-"t": "c:ent_b9f675a508d4b13c",
-"type": "контракт",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
-"date": "",
-"n": 1,
-"s2": 1,
-"s1": 0.3,
-"ev": [
-[
-"https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
-"2026-11-11 02:43",
-"” Several defense contractors – L3Harris , Leidos , Leonardo DRS , MDH Strategic Services , Moog , MSI Defense Solutions , SAIC , and the Sierra Nevada Corporation (SNC), to name a few – have already publicly shown relevant designs."
-]
-],
-"oi": [
-"Д2"
-],
-"sp": [
-"БПЛА",
-"бронетехника"
-],
-"nd": 1,
-"d0": "2026-11-11",
-"d1": "2026-11-11"
-},
-{
 "id": "ctr:313",
-"s": "leidos",
+"s": "l3harris",
 "t": "leonardo",
 "type": "контракт",
 "g": "контур",
@@ -32682,7 +32687,7 @@
 },
 {
 "id": "ctr:314",
-"s": "leidos",
+"s": "l3harris",
 "t": "c:ent_d33305be0f474b61",
 "type": "контракт",
 "g": "контур",
@@ -32712,7 +32717,7 @@
 },
 {
 "id": "ctr:315",
-"s": "leidos",
+"s": "l3harris",
 "t": "c:ent_b9f675a508d4b13c",
 "type": "контракт",
 "g": "контур",
@@ -32742,6 +32747,96 @@
 },
 {
 "id": "ctr:316",
+"s": "leidos",
+"t": "leonardo",
+"type": "контракт",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
+"date": "",
+"n": 1,
+"s2": 1,
+"s1": 0.3,
+"ev": [
+[
+"https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
+"2026-11-11 02:43",
+"” Several defense contractors – L3Harris , Leidos , Leonardo DRS , MDH Strategic Services , Moog , MSI Defense Solutions , SAIC , and the Sierra Nevada Corporation (SNC), to name a few – have already publicly shown relevant designs."
+]
+],
+"oi": [
+"Д2"
+],
+"sp": [
+"БПЛА",
+"бронетехника"
+],
+"nd": 1,
+"d0": "2026-11-11",
+"d1": "2026-11-11"
+},
+{
+"id": "ctr:317",
+"s": "leidos",
+"t": "c:ent_d33305be0f474b61",
+"type": "контракт",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
+"date": "",
+"n": 1,
+"s2": 1,
+"s1": 0.3,
+"ev": [
+[
+"https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
+"2026-11-11 02:43",
+"” Several defense contractors – L3Harris , Leidos , Leonardo DRS , MDH Strategic Services , Moog , MSI Defense Solutions , SAIC , and the Sierra Nevada Corporation (SNC), to name a few – have already publicly shown relevant designs."
+]
+],
+"oi": [
+"Д2"
+],
+"sp": [
+"БПЛА",
+"бронетехника"
+],
+"nd": 1,
+"d0": "2026-11-11",
+"d1": "2026-11-11"
+},
+{
+"id": "ctr:318",
+"s": "leidos",
+"t": "c:ent_b9f675a508d4b13c",
+"type": "контракт",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
+"date": "",
+"n": 1,
+"s2": 1,
+"s1": 0.3,
+"ev": [
+[
+"https://twz.com/land/army-wants-new-palletized-short-range-air-defenses-in-service-by-the-end-of-2029",
+"2026-11-11 02:43",
+"” Several defense contractors – L3Harris , Leidos , Leonardo DRS , MDH Strategic Services , Moog , MSI Defense Solutions , SAIC , and the Sierra Nevada Corporation (SNC), to name a few – have already publicly shown relevant designs."
+]
+],
+"oi": [
+"Д2"
+],
+"sp": [
+"БПЛА",
+"бронетехника"
+],
+"nd": 1,
+"d0": "2026-11-11",
+"d1": "2026-11-11"
+},
+{
+"id": "ctr:319",
 "s": "leonardo",
 "t": "c:ent_d33305be0f474b61",
 "type": "контракт",
@@ -32771,7 +32866,7 @@
 "d1": "2026-11-11"
 },
 {
-"id": "ctr:317",
+"id": "ctr:320",
 "s": "leonardo",
 "t": "c:ent_b9f675a508d4b13c",
 "type": "контракт",
@@ -32801,7 +32896,7 @@
 "d1": "2026-11-11"
 },
 {
-"id": "ctr:318",
+"id": "ctr:321",
 "s": "c:ent_d33305be0f474b61",
 "t": "c:ent_b9f675a508d4b13c",
 "type": "контракт",
@@ -32831,7 +32926,7 @@
 "d1": "2026-11-11"
 },
 {
-"id": "ctr:322",
+"id": "ctr:325",
 "s": "rtx",
 "t": "kongsberg",
 "type": "принадлежность",
@@ -32862,7 +32957,7 @@
 "d1": "2026-11-10"
 },
 {
-"id": "ctr:325",
+"id": "ctr:328",
 "s": "c:ent_cd3c86a3a1af0b40",
 "t": "c:ent_766676b165f94672",
 "type": "принадлежность",
@@ -32891,7 +32986,7 @@
 "d1": "2026-11-10"
 },
 {
-"id": "ctr:328",
+"id": "ctr:331",
 "s": "ga-asi",
 "t": "anduril",
 "type": "контракт",
@@ -32920,7 +33015,7 @@
 "d1": "2026-11-10"
 },
 {
-"id": "ctr:335",
+"id": "ctr:338",
 "s": "c:ent_f7a9f659b73e4140",
 "t": "shahed",
 "type": "санкции",
@@ -32949,7 +33044,7 @@
 "d1": "2026-11-09"
 },
 {
-"id": "ctr:340",
+"id": "ctr:343",
 "s": "c:ent_0c7791d169d924d7",
 "t": "c:ent_ed88ced226e6c399",
 "type": "поставка",
@@ -32979,7 +33074,7 @@
 "d1": "2026-11-06"
 },
 {
-"id": "ctr:357",
+"id": "ctr:360",
 "s": "leonardo",
 "t": "baykar",
 "type": "подтверждение",
@@ -33008,7 +33103,7 @@
 "d1": "2026-10-20"
 },
 {
-"id": "ctr:358",
+"id": "ctr:361",
 "s": "leonardo",
 "t": "c:ent_d9bfb74312e4d072",
 "type": "подтверждение",
@@ -33037,7 +33132,7 @@
 "d1": "2026-10-20"
 },
 {
-"id": "ctr:361",
+"id": "ctr:364",
 "s": "baykar",
 "t": "c:ent_d9bfb74312e4d072",
 "type": "подтверждение",
@@ -33066,7 +33161,7 @@
 "d1": "2026-10-20"
 },
 {
-"id": "ctr:369",
+"id": "ctr:372",
 "s": "rtx",
 "t": "c:ent_fa323d4f8a738909",
 "type": "контракт",
@@ -33095,7 +33190,7 @@
 "d1": "2026-10-14"
 },
 {
-"id": "ctr:376",
+"id": "ctr:379",
 "s": "boeing",
 "t": "c:ent_9645ce799b9cf1d7",
 "type": "участие в программе",
@@ -33124,7 +33219,7 @@
 "d1": "2026-10-06"
 },
 {
-"id": "ctr:377",
+"id": "ctr:380",
 "s": "aerovironment",
 "t": "c:ent_9645ce799b9cf1d7",
 "type": "участие в программе",
@@ -33153,7 +33248,7 @@
 "d1": "2026-10-06"
 },
 {
-"id": "ctr:378",
+"id": "ctr:381",
 "s": "epirus",
 "t": "c:ent_9645ce799b9cf1d7",
 "type": "участие в программе",
@@ -33182,7 +33277,7 @@
 "d1": "2026-10-06"
 },
 {
-"id": "ctr:387",
+"id": "ctr:390",
 "s": "palantir",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "поставка",
@@ -33211,7 +33306,7 @@
 "d1": "2026-09-25"
 },
 {
-"id": "ctr:389",
+"id": "ctr:392",
 "s": "c:ent_89f73c39ec19ab56",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "поставка",
@@ -33240,7 +33335,7 @@
 "d1": "2026-09-25"
 },
 {
-"id": "ctr:412",
+"id": "ctr:415",
 "s": "c:ent_ed78412afb1afa65",
 "t": "c:ent_2a8c6aa1b2cdb6ad",
 "type": "принадлежность",
@@ -33269,7 +33364,7 @@
 "d1": "2026-11-04"
 },
 {
-"id": "ctr:413",
+"id": "ctr:416",
 "s": "c:ent_ed78412afb1afa65",
 "t": "c:ent_4d325a4683a443c7",
 "type": "контракт",
@@ -33298,7 +33393,7 @@
 "d1": "2026-11-04"
 },
 {
-"id": "ctr:419",
+"id": "ctr:422",
 "s": "rtx",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "поставка",
@@ -33327,7 +33422,7 @@
 "d1": "2026-11-10"
 },
 {
-"id": "ctr:420",
+"id": "ctr:423",
 "s": "kongsberg",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "поставка",
@@ -33356,7 +33451,7 @@
 "d1": "2026-11-10"
 },
 {
-"id": "ctr:437",
+"id": "ctr:439",
 "s": "lockheed",
 "t": "c:ent_3a4f8a243d6bec16",
 "type": "контракт",
@@ -33385,7 +33480,7 @@
 "d1": "2026-10-06"
 },
 {
-"id": "ctr:439",
+"id": "ctr:441",
 "s": "boeing",
 "t": "c:ent_c9797c9635450715",
 "type": "контракт",
@@ -33414,7 +33509,7 @@
 "d1": "2026-10-05"
 },
 {
-"id": "ctr:444",
+"id": "ctr:446",
 "s": "lockheed",
 "t": "c:ent_7902a5283b8ea891",
 "type": "контракт",
@@ -33443,7 +33538,7 @@
 "d1": "2026-09-21"
 },
 {
-"id": "ctr:470",
+"id": "ctr:472",
 "s": "northrop",
 "t": "c:ent_7902a5283b8ea891",
 "type": "подтверждение",
@@ -33472,7 +33567,7 @@
 "d1": "2026-11-13"
 },
 {
-"id": "ctr:488",
+"id": "ctr:490",
 "s": "leidos",
 "t": "bae",
 "type": "контракт",
@@ -33501,7 +33596,7 @@
 "d1": "2026-11-14"
 },
 {
-"id": "ctr:511",
+"id": "ctr:513",
 "s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_9645ce799b9cf1d7",
 "type": "контракт",
@@ -33530,7 +33625,7 @@
 "d1": "2026-11-12"
 },
 {
-"id": "ctr:521",
+"id": "ctr:523",
 "s": "c:ent_ed88ced226e6c399",
 "t": "c:ent_7af60e51312772aa",
 "type": "подтверждение",
@@ -33559,7 +33654,7 @@
 "d1": "2026-09-19"
 },
 {
-"id": "ctr:525",
+"id": "ctr:527",
 "s": "c:ent_cd3c86a3a1af0b40",
 "t": "c:ent_819600c55241241c",
 "type": "принадлежность",
@@ -33589,7 +33684,7 @@
 "d1": "2026-09-15"
 },
 {
-"id": "ctr:529",
+"id": "ctr:531",
 "s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_8badfe3d72e8864a",
 "type": "контракт",
@@ -33618,7 +33713,7 @@
 "d1": "2026-09-13"
 },
 {
-"id": "ctr:531",
+"id": "ctr:533",
 "s": "teledyne-flir",
 "t": "c:ent_2abb6a5383b94ad4",
 "type": "принадлежность",
@@ -33647,7 +33742,7 @@
 "d1": "2026-09-12"
 },
 {
-"id": "ctr:537",
+"id": "ctr:539",
 "s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_7902a5283b8ea891",
 "type": "контракт",
@@ -33676,7 +33771,7 @@
 "d1": "2026-09-01"
 },
 {
-"id": "ctr:549",
+"id": "ctr:551",
 "s": "brave1",
 "t": "c:ent_03a53622e9dcb143",
 "type": "контракт",
@@ -33705,7 +33800,7 @@
 "d1": "2026-08-15"
 },
 {
-"id": "ctr:555",
+"id": "ctr:557",
 "s": "kratos",
 "t": "c:ent_36bf4065a839253e",
 "type": "контракт",
@@ -33735,7 +33830,7 @@
 "d1": "2026-07-29"
 },
 {
-"id": "ctr:587",
+"id": "ctr:589",
 "s": "c:ent_0c7791d169d924d7",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "санкции",
@@ -33764,7 +33859,7 @@
 "d1": "2026-06-24"
 },
 {
-"id": "ctr:590",
+"id": "ctr:592",
 "s": "c:ent_ed88ced226e6c399",
 "t": "c:ent_a02f859093a4e63a",
 "type": "поставка",
@@ -33793,7 +33888,7 @@
 "d1": "2026-06-15"
 },
 {
-"id": "ctr:592",
+"id": "ctr:594",
 "s": "c:ent_e66a2be7fe38d473",
 "t": "c:ent_a02f859093a4e63a",
 "type": "поставка",
@@ -33822,7 +33917,7 @@
 "d1": "2026-06-15"
 },
 {
-"id": "ctr:597",
+"id": "ctr:599",
 "s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_f4e5cdf90f9d5be9",
 "type": "контракт",
@@ -33851,7 +33946,7 @@
 "d1": "2026-06-06"
 },
 {
-"id": "ctr:608",
+"id": "ctr:610",
 "s": "c:ent_e66a2be7fe38d473",
 "t": "c:ent_f7a9f659b73e4140",
 "type": "подтверждение",
@@ -33880,7 +33975,7 @@
 "d1": "2026-05-22"
 },
 {
-"id": "ctr:616",
+"id": "ctr:618",
 "s": "rheinmetall",
 "t": "c:ent_7af60e51312772aa",
 "type": "контракт",
@@ -33909,7 +34004,7 @@
 "d1": "2026-05-05"
 },
 {
-"id": "ctr:617",
+"id": "ctr:619",
 "s": "lockheed",
 "t": "c:ent_858ae74c4b9cafc3",
 "type": "контракт",
@@ -33939,7 +34034,7 @@
 "d1": "2026-04-30"
 },
 {
-"id": "ctr:619",
+"id": "ctr:621",
 "s": "c:ent_858ae74c4b9cafc3",
 "t": "c:ent_801f9ef8848ff36b",
 "type": "контракт",
@@ -33969,7 +34064,7 @@
 "d1": "2026-04-30"
 },
 {
-"id": "ctr:624",
+"id": "ctr:626",
 "s": "airbus-ds",
 "t": "c:ent_c9797c9635450715",
 "type": "поставка",
@@ -33999,7 +34094,7 @@
 "d1": "2026-04-27"
 },
 {
-"id": "ctr:631",
+"id": "ctr:633",
 "s": "elbit",
 "t": "c:ent_25c2298a7dbeaf0d",
 "type": "принадлежность",
@@ -34029,67 +34124,9 @@
 "d1": "2026-04-24"
 },
 {
-"id": "ctr:634",
+"id": "ctr:636",
 "s": "anduril",
 "t": "c:ent_c9797c9635450715",
-"type": "судебный спор",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://t.me/news_UAV/4991",
-"date": "",
-"n": 1,
-"s2": 0,
-"s1": -0.2,
-"ev": [
-[
-"https://t.me/news_UAV/4991",
-"2026-04-22 08:34",
-"Компании Anduril Industries и Kraken Technology Group объявили о партнерстве в области разработки и производства беспилотных надводных судов для ВМС США и их союзников"
-]
-],
-"oi": [
-"В1"
-],
-"sp": [
-"БПЛА"
-],
-"nd": 1,
-"d0": "2026-04-22",
-"d1": "2026-04-22"
-},
-{
-"id": "ctr:635",
-"s": "anduril",
-"t": "c:ent_c29cc83181a40db6",
-"type": "судебный спор",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://t.me/news_UAV/4991",
-"date": "",
-"n": 1,
-"s2": 0,
-"s1": -0.2,
-"ev": [
-[
-"https://t.me/news_UAV/4991",
-"2026-04-22 08:34",
-"Компании Anduril Industries и Kraken Technology Group объявили о партнерстве в области разработки и производства беспилотных надводных судов для ВМС США и их союзников"
-]
-],
-"oi": [
-"В1"
-],
-"sp": [
-"БПЛА"
-],
-"nd": 1,
-"d0": "2026-04-22",
-"d1": "2026-04-22"
-},
-{
-"id": "ctr:636",
-"s": "c:ent_c9797c9635450715",
-"t": "c:ent_c29cc83181a40db6",
 "type": "судебный спор",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34118,6 +34155,64 @@
 {
 "id": "ctr:637",
 "s": "anduril",
+"t": "c:ent_c29cc83181a40db6",
+"type": "судебный спор",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://t.me/news_UAV/4991",
+"date": "",
+"n": 1,
+"s2": 0,
+"s1": -0.2,
+"ev": [
+[
+"https://t.me/news_UAV/4991",
+"2026-04-22 08:34",
+"Компании Anduril Industries и Kraken Technology Group объявили о партнерстве в области разработки и производства беспилотных надводных судов для ВМС США и их союзников"
+]
+],
+"oi": [
+"В1"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 1,
+"d0": "2026-04-22",
+"d1": "2026-04-22"
+},
+{
+"id": "ctr:638",
+"s": "c:ent_c9797c9635450715",
+"t": "c:ent_c29cc83181a40db6",
+"type": "судебный спор",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://t.me/news_UAV/4991",
+"date": "",
+"n": 1,
+"s2": 0,
+"s1": -0.2,
+"ev": [
+[
+"https://t.me/news_UAV/4991",
+"2026-04-22 08:34",
+"Компании Anduril Industries и Kraken Technology Group объявили о партнерстве в области разработки и производства беспилотных надводных судов для ВМС США и их союзников"
+]
+],
+"oi": [
+"В1"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 1,
+"d0": "2026-04-22",
+"d1": "2026-04-22"
+},
+{
+"id": "ctr:639",
+"s": "anduril",
 "t": "c:ent_c9797c9635450715",
 "type": "поставка",
 "g": "контур",
@@ -34145,7 +34240,7 @@
 "d1": "2026-04-22"
 },
 {
-"id": "ctr:640",
+"id": "ctr:642",
 "s": "c:ent_0b8c3ab9e846ccf4",
 "t": "c:ent_f8e8299b001c3ff1",
 "type": "принадлежность",
@@ -34174,7 +34269,7 @@
 "d1": "2026-04-16"
 },
 {
-"id": "ctr:641",
+"id": "ctr:643",
 "s": "c:ent_72167ac7999f6b9e",
 "t": "c:ent_ed88ced226e6c399",
 "type": "поставка",
@@ -34203,7 +34298,7 @@
 "d1": "2026-04-15"
 },
 {
-"id": "ctr:659",
+"id": "ctr:661",
 "s": "helsing",
 "t": "c:ent_ed88ced226e6c399",
 "type": "поставка",
@@ -34233,7 +34328,7 @@
 "d1": "2026-03-12"
 },
 {
-"id": "ctr:666",
+"id": "ctr:668",
 "s": "eda",
 "t": "airbus-ds",
 "type": "принадлежность",
@@ -34263,7 +34358,7 @@
 "d1": "2026-03-06"
 },
 {
-"id": "ctr:676",
+"id": "ctr:678",
 "s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_c4d02534cbe847ba",
 "type": "принадлежность",
@@ -34292,7 +34387,7 @@
 "d1": "2026-02-17"
 },
 {
-"id": "ctr:682",
+"id": "ctr:684",
 "s": "brave1",
 "t": "c:ent_f85d81c079dddcf9",
 "type": "разработка",
@@ -34321,7 +34416,7 @@
 "d1": "2026-02-03"
 },
 {
-"id": "ctr:697",
+"id": "ctr:699",
 "s": "c:ent_b0bba4c8f275ffd0",
 "t": "replicator",
 "type": "контракт",
@@ -34350,7 +34445,7 @@
 "d1": "2026-01-16"
 },
 {
-"id": "ctr:703",
+"id": "ctr:705",
 "s": "dji",
 "t": "autel",
 "type": "контракт",
@@ -34379,7 +34474,7 @@
 "d1": "2026-01-11"
 },
 {
-"id": "ctr:705",
+"id": "ctr:707",
 "s": "c:ent_45d3c16a384ac094",
 "t": "c:ent_cdf13596f9c1d48f",
 "type": "принадлежность",
@@ -34408,7 +34503,7 @@
 "d1": "2026-01-07"
 },
 {
-"id": "ctr:715",
+"id": "ctr:717",
 "s": "tekever",
 "t": "c:ent_5f6783ae9ec5d78b",
 "type": "контракт",
@@ -34437,7 +34532,7 @@
 "d1": "2026-11-15"
 },
 {
-"id": "ctr:722",
+"id": "ctr:724",
 "s": "northrop",
 "t": "c:ent_7902a5283b8ea891",
 "type": "контракт",
@@ -34466,7 +34561,7 @@
 "d1": "2026-11-15"
 },
 {
-"id": "ctr:730",
+"id": "ctr:732",
 "s": "bae",
 "t": "echodyne",
 "type": "контракт",
@@ -34495,7 +34590,7 @@
 "d1": "2026-11-16"
 },
 {
-"id": "ctr:731",
+"id": "ctr:733",
 "s": "bae",
 "t": "echodyne",
 "type": "подтверждение",
@@ -34524,7 +34619,7 @@
 "d1": "2026-11-16"
 },
 {
-"id": "ctr:743",
+"id": "ctr:745",
 "s": "boeing",
 "t": "embraer",
 "type": "контракт",
@@ -34553,7 +34648,7 @@
 "d1": "2026-11-16"
 },
 {
-"id": "ctr:747",
+"id": "ctr:749",
 "s": "c:ent_801f9ef8848ff36b",
 "t": "c:ent_4a617641aad56d85",
 "type": "принадлежность",
@@ -34582,7 +34677,7 @@
 "d1": "2026-11-16"
 },
 {
-"id": "ctr:768",
+"id": "ctr:770",
 "s": "lockheed",
 "t": "aerovironment",
 "type": "принадлежность",
@@ -34611,67 +34706,9 @@
 "d1": "2026-11-16"
 },
 {
-"id": "ctr:769",
-"s": "lockheed",
-"t": "acs",
-"type": "принадлежность",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
-"date": "",
-"n": 1,
-"s2": 0,
-"s1": 0.0,
-"ev": [
-[
-"https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
-"2026-11-16 20:58",
-"According to a Pentagon press release issued Monday, the companies and systems tapped to participate in the phase 2 directed energy “shoot-off” against live targets include Allen Control Systems’ Bullfrog HEL, Aurelius Systems’ Archimedes, "
-]
-],
-"oi": [
-"В2"
-],
-"sp": [
-"БПЛА"
-],
-"nd": 1,
-"d0": "2026-11-16",
-"d1": "2026-11-16"
-},
-{
-"id": "ctr:770",
-"s": "lockheed",
-"t": "c:ent_b0bba4c8f275ffd0",
-"type": "принадлежность",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
-"date": "",
-"n": 1,
-"s2": 0,
-"s1": 0.0,
-"ev": [
-[
-"https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
-"2026-11-16 20:58",
-"According to a Pentagon press release issued Monday, the companies and systems tapped to participate in the phase 2 directed energy “shoot-off” against live targets include Allen Control Systems’ Bullfrog HEL, Aurelius Systems’ Archimedes, "
-]
-],
-"oi": [
-"В2"
-],
-"sp": [
-"БПЛА"
-],
-"nd": 1,
-"d0": "2026-11-16",
-"d1": "2026-11-16"
-},
-{
 "id": "ctr:771",
 "s": "lockheed",
-"t": "c:ent_1b51d8528a19c285",
+"t": "acs",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34700,7 +34737,7 @@
 {
 "id": "ctr:772",
 "s": "lockheed",
-"t": "c:ent_0a42b13c39536e51",
+"t": "c:ent_b0bba4c8f275ffd0",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34729,7 +34766,7 @@
 {
 "id": "ctr:773",
 "s": "lockheed",
-"t": "c:ent_5c9f10c24f38507c",
+"t": "c:ent_1b51d8528a19c285",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34757,8 +34794,8 @@
 },
 {
 "id": "ctr:774",
-"s": "aerovironment",
-"t": "acs",
+"s": "lockheed",
+"t": "c:ent_0a42b13c39536e51",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34786,8 +34823,8 @@
 },
 {
 "id": "ctr:775",
-"s": "aerovironment",
-"t": "c:ent_b0bba4c8f275ffd0",
+"s": "lockheed",
+"t": "c:ent_5c9f10c24f38507c",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34816,7 +34853,7 @@
 {
 "id": "ctr:776",
 "s": "aerovironment",
-"t": "c:ent_1b51d8528a19c285",
+"t": "acs",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34845,7 +34882,7 @@
 {
 "id": "ctr:777",
 "s": "aerovironment",
-"t": "c:ent_0a42b13c39536e51",
+"t": "c:ent_b0bba4c8f275ffd0",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34874,7 +34911,7 @@
 {
 "id": "ctr:778",
 "s": "aerovironment",
-"t": "c:ent_5c9f10c24f38507c",
+"t": "c:ent_1b51d8528a19c285",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34902,8 +34939,8 @@
 },
 {
 "id": "ctr:779",
-"s": "acs",
-"t": "c:ent_b0bba4c8f275ffd0",
+"s": "aerovironment",
+"t": "c:ent_0a42b13c39536e51",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34931,8 +34968,8 @@
 },
 {
 "id": "ctr:780",
-"s": "acs",
-"t": "c:ent_1b51d8528a19c285",
+"s": "aerovironment",
+"t": "c:ent_5c9f10c24f38507c",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34961,7 +34998,7 @@
 {
 "id": "ctr:781",
 "s": "acs",
-"t": "c:ent_0a42b13c39536e51",
+"t": "c:ent_b0bba4c8f275ffd0",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -34990,35 +35027,6 @@
 {
 "id": "ctr:782",
 "s": "acs",
-"t": "c:ent_5c9f10c24f38507c",
-"type": "принадлежность",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
-"date": "",
-"n": 1,
-"s2": 0,
-"s1": 0.0,
-"ev": [
-[
-"https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
-"2026-11-16 20:58",
-"According to a Pentagon press release issued Monday, the companies and systems tapped to participate in the phase 2 directed energy “shoot-off” against live targets include Allen Control Systems’ Bullfrog HEL, Aurelius Systems’ Archimedes, "
-]
-],
-"oi": [
-"В2"
-],
-"sp": [
-"БПЛА"
-],
-"nd": 1,
-"d0": "2026-11-16",
-"d1": "2026-11-16"
-},
-{
-"id": "ctr:783",
-"s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_1b51d8528a19c285",
 "type": "принадлежность",
 "g": "контур",
@@ -35046,9 +35054,38 @@
 "d1": "2026-11-16"
 },
 {
-"id": "ctr:784",
-"s": "c:ent_b0bba4c8f275ffd0",
+"id": "ctr:783",
+"s": "acs",
 "t": "c:ent_0a42b13c39536e51",
+"type": "принадлежность",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
+"date": "",
+"n": 1,
+"s2": 0,
+"s1": 0.0,
+"ev": [
+[
+"https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
+"2026-11-16 20:58",
+"According to a Pentagon press release issued Monday, the companies and systems tapped to participate in the phase 2 directed energy “shoot-off” against live targets include Allen Control Systems’ Bullfrog HEL, Aurelius Systems’ Archimedes, "
+]
+],
+"oi": [
+"В2"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 1,
+"d0": "2026-11-16",
+"d1": "2026-11-16"
+},
+{
+"id": "ctr:784",
+"s": "acs",
+"t": "c:ent_5c9f10c24f38507c",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -35077,7 +35114,7 @@
 {
 "id": "ctr:785",
 "s": "c:ent_b0bba4c8f275ffd0",
-"t": "c:ent_5c9f10c24f38507c",
+"t": "c:ent_1b51d8528a19c285",
 "type": "принадлежность",
 "g": "контур",
 "basis": "цитаты из материалов (контур)",
@@ -35105,7 +35142,7 @@
 },
 {
 "id": "ctr:786",
-"s": "c:ent_1b51d8528a19c285",
+"s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_0a42b13c39536e51",
 "type": "принадлежность",
 "g": "контур",
@@ -35134,7 +35171,7 @@
 },
 {
 "id": "ctr:787",
-"s": "c:ent_1b51d8528a19c285",
+"s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_5c9f10c24f38507c",
 "type": "принадлежность",
 "g": "контур",
@@ -35163,6 +35200,64 @@
 },
 {
 "id": "ctr:788",
+"s": "c:ent_1b51d8528a19c285",
+"t": "c:ent_0a42b13c39536e51",
+"type": "принадлежность",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
+"date": "",
+"n": 1,
+"s2": 0,
+"s1": 0.0,
+"ev": [
+[
+"https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
+"2026-11-16 20:58",
+"According to a Pentagon press release issued Monday, the companies and systems tapped to participate in the phase 2 directed energy “shoot-off” against live targets include Allen Control Systems’ Bullfrog HEL, Aurelius Systems’ Archimedes, "
+]
+],
+"oi": [
+"В2"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 1,
+"d0": "2026-11-16",
+"d1": "2026-11-16"
+},
+{
+"id": "ctr:789",
+"s": "c:ent_1b51d8528a19c285",
+"t": "c:ent_5c9f10c24f38507c",
+"type": "принадлежность",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
+"date": "",
+"n": 1,
+"s2": 0,
+"s1": 0.0,
+"ev": [
+[
+"https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off",
+"2026-11-16 20:58",
+"According to a Pentagon press release issued Monday, the companies and systems tapped to participate in the phase 2 directed energy “shoot-off” against live targets include Allen Control Systems’ Bullfrog HEL, Aurelius Systems’ Archimedes, "
+]
+],
+"oi": [
+"В2"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 1,
+"d0": "2026-11-16",
+"d1": "2026-11-16"
+},
+{
+"id": "ctr:790",
 "s": "c:ent_0a42b13c39536e51",
 "t": "c:ent_5c9f10c24f38507c",
 "type": "принадлежность",
@@ -35191,7 +35286,7 @@
 "d1": "2026-11-16"
 },
 {
-"id": "ctr:803",
+"id": "ctr:805",
 "s": "elbit",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "поставка",
@@ -35220,7 +35315,7 @@
 "d1": "2026-11-17"
 },
 {
-"id": "ctr:805",
+"id": "ctr:807",
 "s": "safran",
 "t": "mbda",
 "type": "контракт",
@@ -35250,7 +35345,7 @@
 "d1": "2026-11-17"
 },
 {
-"id": "ctr:807",
+"id": "ctr:809",
 "s": "c:ent_fa323d4f8a738909",
 "t": "c:ent_b2b169b36c0f8f49",
 "type": "контракт",
@@ -35279,7 +35374,7 @@
 "d1": "2026-11-11"
 },
 {
-"id": "ctr:812",
+"id": "ctr:814",
 "s": "c:ent_f7a9f659b73e4140",
 "t": "c:ent_a02f859093a4e63a",
 "type": "поставка",
@@ -35308,7 +35403,7 @@
 "d1": "2026-11-17"
 },
 {
-"id": "ctr:827",
+"id": "ctr:829",
 "s": "brave1",
 "t": "c:ent_b232eefe72a1cd09",
 "type": "контракт",
@@ -35337,7 +35432,7 @@
 "d1": "2026-11-16"
 },
 {
-"id": "ctr:828",
+"id": "ctr:830",
 "s": "threod",
 "t": "c:ent_4382237214ff7a25",
 "type": "контракт",
@@ -35366,7 +35461,7 @@
 "d1": "2026-11-15"
 },
 {
-"id": "ctr:829",
+"id": "ctr:831",
 "s": "threod",
 "t": "threod",
 "type": "контракт",
@@ -35395,7 +35490,7 @@
 "d1": "2026-11-15"
 },
 {
-"id": "ctr:830",
+"id": "ctr:832",
 "s": "c:ent_4382237214ff7a25",
 "t": "threod",
 "type": "контракт",
@@ -35424,7 +35519,7 @@
 "d1": "2026-11-15"
 },
 {
-"id": "ctr:834",
+"id": "ctr:836",
 "s": "uvision",
 "t": "c:ent_fa323d4f8a738909",
 "type": "поставка",
@@ -35453,7 +35548,7 @@
 "d1": "2026-11-17"
 },
 {
-"id": "ctr:839",
+"id": "ctr:841",
 "s": "airbus-ds",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "принадлежность",
@@ -35482,7 +35577,7 @@
 "d1": "2026-11-17"
 },
 {
-"id": "ctr:864",
+"id": "ctr:866",
 "s": "c:ent_bfe1a5bf0e0a39b9",
 "t": "c:ent_f3d3d600ae9493a3",
 "type": "принадлежность",
@@ -35511,7 +35606,7 @@
 "d1": "2026-11-17"
 },
 {
-"id": "ctr:865",
+"id": "ctr:867",
 "s": "northrop",
 "t": "c:ent_3ccdd1377cf91b5a",
 "type": "принадлежность",
@@ -35542,7 +35637,7 @@
 "d1": "2026-11-17"
 },
 {
-"id": "ctr:877",
+"id": "ctr:879",
 "s": "wb-group",
 "t": "c:ent_47b0c61b21394ed8",
 "type": "принадлежность",
@@ -35572,7 +35667,7 @@
 "d1": "2026-11-18"
 },
 {
-"id": "ctr:892",
+"id": "ctr:894",
 "s": "anduril",
 "t": "c:ent_7902a5283b8ea891",
 "type": "контракт",
@@ -35602,7 +35697,7 @@
 "d1": "2026-11-18"
 },
 {
-"id": "ctr:902",
+"id": "ctr:904",
 "s": "diana",
 "t": "nif",
 "type": "контракт",
@@ -35631,66 +35726,8 @@
 "d1": "2026-11-18"
 },
 {
-"id": "ctr:903",
-"s": "diana",
-"t": "c:ent_cd3c86a3a1af0b40",
-"type": "контракт",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://ukdefencejournal.org.uk/nato-counter-drone-marketplace-offers-24-hour-contracts",
-"date": "",
-"n": 1,
-"s2": 1,
-"s1": 0.3,
-"ev": [
-[
-"https://ukdefencejournal.org.uk/nato-counter-drone-marketplace-offers-24-hour-contracts",
-"2026-11-18 17:15",
-"” NATO responded by setting up DIANA, the Defence Innovation Accelerator for the North Atlantic, to help dual-use firms enter the defence market, and 24 allies then created the NATO Innovation Fund to back companies that might not win a con"
-]
-],
-"oi": [
-"В2"
-],
-"sp": [
-"БПЛА"
-],
-"nd": 1,
-"d0": "2026-11-18",
-"d1": "2026-11-18"
-},
-{
-"id": "ctr:904",
-"s": "diana",
-"t": "diana",
-"type": "контракт",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://ukdefencejournal.org.uk/nato-counter-drone-marketplace-offers-24-hour-contracts",
-"date": "",
-"n": 1,
-"s2": 1,
-"s1": 0.3,
-"ev": [
-[
-"https://ukdefencejournal.org.uk/nato-counter-drone-marketplace-offers-24-hour-contracts",
-"2026-11-18 17:15",
-"” NATO responded by setting up DIANA, the Defence Innovation Accelerator for the North Atlantic, to help dual-use firms enter the defence market, and 24 allies then created the NATO Innovation Fund to back companies that might not win a con"
-]
-],
-"oi": [
-"В2"
-],
-"sp": [
-"БПЛА"
-],
-"nd": 1,
-"d0": "2026-11-18",
-"d1": "2026-11-18"
-},
-{
 "id": "ctr:905",
-"s": "nif",
+"s": "diana",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "контракт",
 "g": "контур",
@@ -35719,7 +35756,7 @@
 },
 {
 "id": "ctr:906",
-"s": "nif",
+"s": "diana",
 "t": "diana",
 "type": "контракт",
 "g": "контур",
@@ -35748,6 +35785,64 @@
 },
 {
 "id": "ctr:907",
+"s": "nif",
+"t": "c:ent_cd3c86a3a1af0b40",
+"type": "контракт",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://ukdefencejournal.org.uk/nato-counter-drone-marketplace-offers-24-hour-contracts",
+"date": "",
+"n": 1,
+"s2": 1,
+"s1": 0.3,
+"ev": [
+[
+"https://ukdefencejournal.org.uk/nato-counter-drone-marketplace-offers-24-hour-contracts",
+"2026-11-18 17:15",
+"” NATO responded by setting up DIANA, the Defence Innovation Accelerator for the North Atlantic, to help dual-use firms enter the defence market, and 24 allies then created the NATO Innovation Fund to back companies that might not win a con"
+]
+],
+"oi": [
+"В2"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 1,
+"d0": "2026-11-18",
+"d1": "2026-11-18"
+},
+{
+"id": "ctr:908",
+"s": "nif",
+"t": "diana",
+"type": "контракт",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://ukdefencejournal.org.uk/nato-counter-drone-marketplace-offers-24-hour-contracts",
+"date": "",
+"n": 1,
+"s2": 1,
+"s1": 0.3,
+"ev": [
+[
+"https://ukdefencejournal.org.uk/nato-counter-drone-marketplace-offers-24-hour-contracts",
+"2026-11-18 17:15",
+"” NATO responded by setting up DIANA, the Defence Innovation Accelerator for the North Atlantic, to help dual-use firms enter the defence market, and 24 allies then created the NATO Innovation Fund to back companies that might not win a con"
+]
+],
+"oi": [
+"В2"
+],
+"sp": [
+"БПЛА"
+],
+"nd": 1,
+"d0": "2026-11-18",
+"d1": "2026-11-18"
+},
+{
+"id": "ctr:909",
 "s": "c:ent_cd3c86a3a1af0b40",
 "t": "diana",
 "type": "контракт",
@@ -35776,7 +35871,7 @@
 "d1": "2026-11-18"
 },
 {
-"id": "ctr:908",
+"id": "ctr:910",
 "s": "c:ent_cd3c86a3a1af0b40",
 "t": "c:ent_fb9d115f2c2a9a7b",
 "type": "контракт",
@@ -35805,7 +35900,7 @@
 "d1": "2026-11-18"
 },
 {
-"id": "ctr:914",
+"id": "ctr:916",
 "s": "lockheed",
 "t": "c:ent_fa323d4f8a738909",
 "type": "контракт",
@@ -35834,7 +35929,7 @@
 "d1": "2026-11-18"
 },
 {
-"id": "ctr:919",
+"id": "ctr:921",
 "s": "elbit",
 "t": "c:ent_3464f349579b9835",
 "type": "контракт",
@@ -35863,7 +35958,7 @@
 "d1": "2026-11-18"
 },
 {
-"id": "ctr:922",
+"id": "ctr:924",
 "s": "redcat",
 "t": "redcat",
 "type": "контракт",
@@ -35892,7 +35987,7 @@
 "d1": "2026-11-18"
 },
 {
-"id": "ctr:926",
+"id": "ctr:928",
 "s": "c:ent_b0bba4c8f275ffd0",
 "t": "c:ent_e02038d40eff00ac",
 "type": "контракт",
@@ -35921,7 +36016,7 @@
 "d1": "2026-11-18"
 },
 {
-"id": "ctr:939",
+"id": "ctr:941",
 "s": "c:ent_907c97c4addb9c0d",
 "t": "c:ent_470885ea93d65177",
 "type": "контракт",
@@ -35950,7 +36045,7 @@
 "d1": "2026-11-19"
 },
 {
-"id": "ctr:945",
+"id": "ctr:947",
 "s": "gd",
 "t": "c:ent_5eb968743a6f989d",
 "type": "контракт",
@@ -35979,7 +36074,7 @@
 "d1": "2026-11-19"
 },
 {
-"id": "ctr:947",
+"id": "ctr:949",
 "s": "elbit",
 "t": "c:ent_ee691ed5488dc7b5",
 "type": "контракт",
@@ -36008,7 +36103,7 @@
 "d1": "2026-11-19"
 },
 {
-"id": "ctr:948",
+"id": "ctr:950",
 "s": "elbit",
 "t": "c:ent_7af60e51312772aa",
 "type": "поставка",
@@ -36037,7 +36132,7 @@
 "d1": "2026-11-19"
 },
 {
-"id": "ctr:955",
+"id": "ctr:957",
 "s": "leidos",
 "t": "c:ent_fe9967ff6ef777da",
 "type": "контракт",
@@ -36066,7 +36161,7 @@
 "d1": "2026-11-19"
 },
 {
-"id": "ctr:971",
+"id": "ctr:973",
 "s": "c:ent_8512fc7d42de40f2",
 "t": "c:ent_28f1954643a07bcb",
 "type": "контракт",
@@ -36095,7 +36190,7 @@
 "d1": "2026-11-19"
 },
 {
-"id": "ctr:973",
+"id": "ctr:975",
 "s": "boeing",
 "t": "c:ent_bfe1a5bf0e0a39b9",
 "type": "контракт",
@@ -36124,7 +36219,7 @@
 "d1": "2026-11-19"
 },
 {
-"id": "ctr:974",
+"id": "ctr:976",
 "s": "boeing",
 "t": "c:ent_8512fc7d42de40f2",
 "type": "контракт",
@@ -36153,7 +36248,7 @@
 "d1": "2026-11-19"
 },
 {
-"id": "ctr:975",
+"id": "ctr:977",
 "s": "boeing",
 "t": "c:ent_28f1954643a07bcb",
 "type": "контракт",
@@ -36182,7 +36277,7 @@
 "d1": "2026-11-19"
 },
 {
-"id": "ctr:984",
+"id": "ctr:986",
 "s": "c:ent_28f1954643a07bcb",
 "t": "c:ent_8512fc7d42de40f2",
 "type": "контракт",
@@ -36211,7 +36306,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:1001",
+"id": "ctr:1003",
 "s": "saab",
 "t": "c:ent_0922e14a3de9eea8",
 "type": "принадлежность",
@@ -36241,7 +36336,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:1004",
+"id": "ctr:1006",
 "s": "tno",
 "t": "c:ent_7419b8d2ea33c1c7",
 "type": "принадлежность",
@@ -36270,7 +36365,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:1005",
+"id": "ctr:1007",
 "s": "tno",
 "t": "c:ent_0fe3005d2c48a27e",
 "type": "принадлежность",
@@ -36299,7 +36394,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:1006",
+"id": "ctr:1008",
 "s": "c:ent_7419b8d2ea33c1c7",
 "t": "c:ent_0fe3005d2c48a27e",
 "type": "принадлежность",
@@ -36328,7 +36423,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:1011",
+"id": "ctr:1013",
 "s": "honeywell",
 "t": "c:ent_f14a1efc77353ea8",
 "type": "принадлежность",
@@ -36357,7 +36452,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:1015",
+"id": "ctr:1017",
 "s": "quantum",
 "t": "c:ent_598710190a3df67b",
 "type": "контракт",
@@ -36386,7 +36481,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:1016",
+"id": "ctr:1018",
 "s": "dji",
 "t": "brinc",
 "type": "судебный спор",
@@ -36415,7 +36510,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:1017",
+"id": "ctr:1019",
 "s": "c:ent_4e682acf234cef87",
 "t": "c:ent_1d50112f158aabe4",
 "type": "разработка",
@@ -36444,7 +36539,7 @@
 "d1": "2026-11-20"
 },
 {
-"id": "ctr:1023",
+"id": "ctr:1025",
 "s": "skydio",
 "t": "dedrone",
 "type": "контракт",
@@ -36473,7 +36568,7 @@
 "d1": "2026-11-21"
 },
 {
-"id": "ctr:1026",
+"id": "ctr:1028",
 "s": "diana",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "поставка",
@@ -36502,7 +36597,7 @@
 "d1": "2026-11-21"
 },
 {
-"id": "ctr:1027",
+"id": "ctr:1029",
 "s": "c:ent_fb9d115f2c2a9a7b",
 "t": "diana",
 "type": "поставка",
@@ -36531,7 +36626,7 @@
 "d1": "2026-11-21"
 },
 {
-"id": "ctr:1028",
+"id": "ctr:1030",
 "s": "c:ent_fb9d115f2c2a9a7b",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "поставка",
@@ -36560,7 +36655,7 @@
 "d1": "2026-11-21"
 },
 {
-"id": "ctr:1033",
+"id": "ctr:1035",
 "s": "lockheed",
 "t": "c:ent_b0bba4c8f275ffd0",
 "type": "контракт",
@@ -36589,7 +36684,7 @@
 "d1": "2026-11-21"
 },
 {
-"id": "ctr:1052",
+"id": "ctr:1054",
 "s": "c:ent_fb9d115f2c2a9a7b",
 "t": "c:ent_5ebc7c9135270823",
 "type": "разработка",
@@ -36618,7 +36713,7 @@
 "d1": "2026-11-22"
 },
 {
-"id": "ctr:1066",
+"id": "ctr:1068",
 "s": "c:ent_fb9d115f2c2a9a7b",
 "t": "c:ent_ed88ced226e6c399",
 "type": "поставка",
@@ -36647,7 +36742,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1069",
+"id": "ctr:1071",
 "s": "c:ent_7902a5283b8ea891",
 "t": "c:ent_7e0b986a7fca01ab",
 "type": "контракт",
@@ -36676,7 +36771,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1070",
+"id": "ctr:1072",
 "s": "c:ent_b9f675a508d4b13c",
 "t": "c:ent_30faed40c11a902c",
 "type": "контракт",
@@ -36705,7 +36800,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1073",
+"id": "ctr:1075",
 "s": "bae",
 "t": "leonardo",
 "type": "контракт",
@@ -36734,7 +36829,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1074",
+"id": "ctr:1076",
 "s": "lockheed",
 "t": "bae",
 "type": "контракт",
@@ -36763,7 +36858,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1077",
+"id": "ctr:1079",
 "s": "leidos",
 "t": "c:ent_858ae74c4b9cafc3",
 "type": "поставка",
@@ -36793,7 +36888,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1084",
+"id": "ctr:1086",
 "s": "dassault-aviation",
 "t": "dga",
 "type": "поставка",
@@ -36822,7 +36917,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1091",
+"id": "ctr:1092",
 "s": "saab",
 "t": "c:ent_a8e13935e5bd7250",
 "type": "контракт",
@@ -36851,7 +36946,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1101",
+"id": "ctr:1102",
 "s": "quantum",
 "t": "c:ent_7af60e51312772aa",
 "type": "контракт",
@@ -36881,7 +36976,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1102",
+"id": "ctr:1103",
 "s": "c:ent_cd3c86a3a1af0b40",
 "t": "c:ent_8fb86f78250fd022",
 "type": "санкции",
@@ -36910,7 +37005,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1103",
+"id": "ctr:1104",
 "s": "by-volatavto",
 "t": "goskomvoenprom",
 "type": "поставка",
@@ -36937,7 +37032,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1104",
+"id": "ctr:1105",
 "s": "goskomvoenprom",
 "t": "c:ent_860f7b8707ef4321",
 "type": "поставка",
@@ -36964,7 +37059,7 @@
 "d1": "2026-11-23"
 },
 {
-"id": "ctr:1107",
+"id": "ctr:1108",
 "s": "stark",
 "t": "c:ent_7af60e51312772aa",
 "type": "поставка",
@@ -36993,7 +37088,7 @@
 "d1": "2026-11-24"
 },
 {
-"id": "ctr:1109",
+"id": "ctr:1110",
 "s": "dji",
 "t": "c:ent_b0bba4c8f275ffd0",
 "type": "судебный спор",
@@ -37022,7 +37117,7 @@
 "d1": "2026-11-24"
 },
 {
-"id": "ctr:1110",
+"id": "ctr:1111",
 "s": "dji",
 "t": "c:ent_b0bba4c8f275ffd0",
 "type": "принадлежность",
@@ -37051,7 +37146,7 @@
 "d1": "2026-11-24"
 },
 {
-"id": "ctr:1113",
+"id": "ctr:1114",
 "s": "rheinmetall",
 "t": "c:ent_ed88ced226e6c399",
 "type": "подтверждение",
@@ -37081,7 +37176,7 @@
 "d1": "2026-11-24"
 },
 {
-"id": "ctr:1120",
+"id": "ctr:1121",
 "s": "saab",
 "t": "c:ent_cd3c86a3a1af0b40",
 "type": "принадлежность",
@@ -37110,7 +37205,7 @@
 "d1": "2026-11-24"
 },
 {
-"id": "ctr:1144",
+"id": "ctr:1145",
 "s": "thales",
 "t": "c:ent_fb9d115f2c2a9a7b",
 "type": "контракт",
@@ -37134,35 +37229,6 @@
 "sp": [
 "авиация",
 "системы ПВО и РВСН"
-],
-"nd": 1,
-"d0": "2026-11-24",
-"d1": "2026-11-24"
-},
-{
-"id": "ctr:1148",
-"s": "boeing",
-"t": "airbus-ds",
-"type": "контракт",
-"g": "контур",
-"basis": "цитаты из материалов (контур)",
-"url": "https://aerotime.aero/articles/xiamen-airlines-signs-deal-for-50-boeing-737-max-8-aircraft",
-"date": "",
-"n": 1,
-"s2": 1,
-"s1": 0.3,
-"ev": [
-[
-"https://aerotime.aero/articles/xiamen-airlines-signs-deal-for-50-boeing-737-max-8-aircraft",
-"2026-11-24 16:19",
-"China Southern owns a 55% stake in Xiamen Airlines, which operated an all-Boeing fleet before it placed its first Airbus order in September 2022 ."
-]
-],
-"oi": [
-"Б2"
-],
-"sp": [
-"авиация"
 ],
 "nd": 1,
 "d0": "2026-11-24",
@@ -38274,6 +38340,35 @@
 ],
 "sp": [
 "системы ПВО и РВСН"
+],
+"nd": 1,
+"d0": "2026-11-29",
+"d1": "2026-11-29"
+},
+{
+"id": "ctr:1367",
+"s": "bae",
+"t": "rheinmetall",
+"type": "контракт",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://ukdefencejournal.org.uk/no-estimate-of-cost-of-britain-quitting-and-rejoining-boxer",
+"date": "",
+"n": 1,
+"s2": 1,
+"s1": 0.3,
+"ev": [
+[
+"https://ukdefencejournal.org.uk/no-estimate-of-cost-of-britain-quitting-and-rejoining-boxer",
+"2026-11-29 18:30",
+"” The British order has grown past 600 vehicles across infantry carrier, specialist carrier, command and ambulance variants, built under licence by Rheinmetall BAE Systems Land at Telford and WFEL at Stockport."
+]
+],
+"oi": [
+"Б1"
+],
+"sp": [
+"бронетехника"
 ],
 "nd": 1,
 "d0": "2026-11-29",
@@ -63511,6 +63606,35 @@
 "nd": 1,
 "d0": "2026-11-28",
 "d1": "2026-11-28"
+},
+{
+"id": "per:rel_acaae04fdee0b86f",
+"s": "person:ent_4cd59525919863d6",
+"t": "c:ent_f47e220a05f9d7dc",
+"type": "должность",
+"g": "контур",
+"basis": "цитаты из материалов (контур)",
+"url": "https://aerotime.aero/articles/iran-spacexs-starlink-attacks-us-forces",
+"date": "",
+"n": 1,
+"s2": -1,
+"s1": -0.3,
+"ev": [
+[
+"https://aerotime.aero/articles/iran-spacexs-starlink-attacks-us-forces",
+"2026-11-29 13:18",
+"A classified document given to US Defense Secretary Pete Hegseth over the summer explained Iran’s use of Starlink to facilitate attacks."
+]
+],
+"oi": [
+"Б1"
+],
+"sp": [
+"средства связи и коммуникаций"
+],
+"nd": 1,
+"d0": "2026-11-29",
+"d1": "2026-11-29"
 }
 ]
 }
