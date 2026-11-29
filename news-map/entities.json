@@ -13,9 +13,9 @@
 "рф"
 ],
 "country": "Россия",
-"items": 3270,
+"items": 3300,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T19:03:27Z"
+"last_seen": "2026-11-29T06:33:35Z"
 },
 {
 "id": "ent_76aae9f116d88191",
@@ -36,9 +36,9 @@
 "Ukrainie"
 ],
 "country": "Украина",
-"items": 3154,
+"items": 3192,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T19:03:47Z"
+"last_seen": "2026-11-29T06:33:31Z"
 },
 {
 "id": "ent_b677547c4bb180c5",
@@ -59,9 +59,9 @@
 "американски"
 ],
 "country": "США",
-"items": 1961,
+"items": 1975,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T19:03:04Z"
+"last_seen": "2026-11-29T05:01:25Z"
 },
 {
 "id": "ent_ed88ced226e6c399",
@@ -75,9 +75,32 @@
 "ЗСУ"
 ],
 "country": null,
-"items": 1248,
+"items": 1280,
 "first_seen": "2026-11-12T13:36:13Z",
-"last_seen": "2026-11-28T19:03:47Z"
+"last_seen": "2026-11-29T06:33:31Z"
+},
+{
+"id": "ent_42945ce6b8f796c3",
+"type": "локация",
+"name": "Иран",
+"aliases": [
+"Iran",
+"Iranci",
+"Irani",
+"Iranian",
+"iraniana",
+"iraniani",
+"iraniano",
+"iraniană",
+"iraniene",
+"Iranienii",
+"iraniens",
+"iranische"
+],
+"country": "Иран",
+"items": 832,
+"first_seen": "2026-11-12T13:36:10Z",
+"last_seen": "2026-11-29T06:31:16Z"
 },
 {
 "id": "ent_db376d4d7bc4d9da",
@@ -99,45 +122,6 @@
 "last_seen": "2026-11-28T15:01:46Z"
 },
 {
-"id": "ent_42945ce6b8f796c3",
-"type": "локация",
-"name": "Иран",
-"aliases": [
-"Iran",
-"Iranci",
-"Irani",
-"Iranian",
-"iraniana",
-"iraniani",
-"iraniano",
-"iraniană",
-"iraniene",
-"Iranienii",
-"iraniens",
-"iranische"
-],
-"country": "Иран",
-"items": 817,
-"first_seen": "2026-11-12T13:36:10Z",
-"last_seen": "2026-11-28T19:03:13Z"
-},
-{
-"id": "ent_cd3c86a3a1af0b40",
-"type": "организация",
-"name": "НАТО",
-"aliases": [
-"Gel",
-"i çı",
-"NATO",
-"u ve",
-"НАТО"
-],
-"country": null,
-"items": 762,
-"first_seen": "2026-11-12T13:36:07Z",
-"last_seen": "2026-11-28T19:03:21Z"
-},
-{
 "id": "ent_c32678e4a0ae4599",
 "type": "локация",
 "name": "Киев",
@@ -156,9 +140,25 @@
 "киевский"
 ],
 "country": null,
-"items": 751,
+"items": 767,
 "first_seen": "2026-11-12T13:36:04Z",
-"last_seen": "2026-11-28T19:03:08Z"
+"last_seen": "2026-11-29T06:31:24Z"
+},
+{
+"id": "ent_cd3c86a3a1af0b40",
+"type": "организация",
+"name": "НАТО",
+"aliases": [
+"Gel",
+"i çı",
+"NATO",
+"u ve",
+"НАТО"
+],
+"country": null,
+"items": 765,
+"first_seen": "2026-11-12T13:36:07Z",
+"last_seen": "2026-11-29T03:03:12Z"
 },
 {
 "id": "ent_7bc34647511f8698",
@@ -191,9 +191,9 @@
 "британка"
 ],
 "country": "Великобритания",
-"items": 615,
+"items": 623,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T19:02:56Z"
+"last_seen": "2026-11-29T05:03:00Z"
 },
 {
 "id": "ent_5ef06d4929a4484b",
@@ -214,9 +214,9 @@
 "Москву"
 ],
 "country": null,
-"items": 529,
+"items": 539,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T19:00:10Z"
+"last_seen": "2026-11-29T05:02:54Z"
 },
 {
 "id": "ent_461f895cd3ecdc32",
@@ -237,9 +237,9 @@
 "Германией"
 ],
 "country": "Германия",
-"items": 479,
+"items": 483,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T19:03:10Z"
+"last_seen": "2026-11-29T05:02:57Z"
 },
 {
 "id": "ent_bd84f4b50b17b685",
@@ -283,9 +283,9 @@
 "Латвию"
 ],
 "country": null,
-"items": 450,
+"items": 451,
 "first_seen": "2026-11-12T13:36:09Z",
-"last_seen": "2026-11-28T19:03:03Z"
+"last_seen": "2026-11-29T01:01:25Z"
 },
 {
 "id": "ent_e7e61f26b8fd6566",
@@ -306,9 +306,9 @@
 "Крымской"
 ],
 "country": null,
-"items": 441,
+"items": 448,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T19:03:27Z"
+"last_seen": "2026-11-29T06:33:35Z"
 },
 {
 "id": "ent_f2dcf230404a0bff",
@@ -321,9 +321,9 @@
 "Герань"
 ],
 "country": "Иран",
-"items": 370,
+"items": 371,
 "first_seen": "2026-11-12T13:36:04Z",
-"last_seen": "2026-11-28T16:01:19Z"
+"last_seen": "2026-11-29T06:31:24Z"
 },
 {
 "id": "ent_ff878af017a8077e",
@@ -361,9 +361,9 @@
 "Польшу"
 ],
 "country": "Польша",
-"items": 353,
+"items": 355,
 "first_seen": "2026-11-12T13:36:07Z",
-"last_seen": "2026-11-28T16:01:25Z"
+"last_seen": "2026-11-28T23:07:58Z"
 },
 {
 "id": "ent_934031688aa80182",
@@ -384,9 +384,9 @@
 "Белгородской"
 ],
 "country": null,
-"items": 340,
+"items": 342,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T19:03:27Z"
+"last_seen": "2026-11-29T06:33:35Z"
 },
 {
 "id": "ent_422593a4ae9bc429",
@@ -407,29 +407,9 @@
 "Israelkritiker"
 ],
 "country": "Израиль",
-"items": 335,
+"items": 337,
 "first_seen": "2026-11-12T13:36:24Z",
-"last_seen": "2026-11-28T19:03:13Z"
-},
-{
-"id": "ent_b0bba4c8f275ffd0",
-"type": "организация",
-"name": "Пентагон",
-"aliases": [
-"Department of Defense",
-"Department of War",
-"entagon",
-"Pentagon",
-"Пентагон",
-"Пентагона",
-"Пентагоне",
-"Пентагону",
-"Пентагонът"
-],
-"country": null,
-"items": 304,
-"first_seen": "2026-11-12T13:36:11Z",
-"last_seen": "2026-11-28T19:01:42Z"
+"last_seen": "2026-11-29T06:31:24Z"
 },
 {
 "id": "ent_72167ac7999f6b9e",
@@ -450,9 +430,29 @@
 "Министерством обороны России"
 ],
 "country": null,
-"items": 303,
+"items": 308,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T19:03:27Z"
+"last_seen": "2026-11-29T06:33:35Z"
+},
+{
+"id": "ent_b0bba4c8f275ffd0",
+"type": "организация",
+"name": "Пентагон",
+"aliases": [
+"Department of Defense",
+"Department of War",
+"entagon",
+"Pentagon",
+"Пентагон",
+"Пентагона",
+"Пентагоне",
+"Пентагону",
+"Пентагонът"
+],
+"country": null,
+"items": 307,
+"first_seen": "2026-11-12T13:36:11Z",
+"last_seen": "2026-11-29T03:03:12Z"
 },
 {
 "id": "ent_4596fd0f95231b61",
@@ -472,9 +472,9 @@
 "Курскую"
 ],
 "country": null,
-"items": 294,
+"items": 298,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T19:03:27Z"
+"last_seen": "2026-11-29T06:33:35Z"
 },
 {
 "id": "ent_61cfa3db2af82321",
@@ -494,9 +494,9 @@
 "Брянскую"
 ],
 "country": null,
-"items": 289,
+"items": 294,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T19:03:27Z"
+"last_seen": "2026-11-29T06:33:35Z"
 },
 {
 "id": "ent_f21e3f20f2f1139f",
@@ -536,9 +536,48 @@
 "Турция"
 ],
 "country": "Турция",
-"items": 279,
+"items": 280,
 "first_seen": "2026-11-12T13:36:06Z",
-"last_seen": "2026-11-28T15:03:17Z"
+"last_seen": "2026-11-29T05:03:01Z"
+},
+{
+"id": "ent_e66a2be7fe38d473",
+"type": "организация",
+"name": "ВС РФ",
+"aliases": [
+"Russian armed forces",
+"Вооруженные Силы Российской Федерации",
+"Вооружённые силы РФ",
+"вооруженным силам России",
+"Вооруженными Силами Российской Федерации",
+"Вооруженных сил России",
+"Вооруженных сил Российской Федерации",
+"Вооруженных сил РФ",
+"ВС РФ"
+],
+"country": null,
+"items": 274,
+"first_seen": "2026-11-12T13:36:08Z",
+"last_seen": "2026-11-29T06:33:31Z"
+},
+{
+"id": "ent_4018d1bb0230fed7",
+"type": "локация",
+"name": "Чёрное море",
+"aliases": [
+"Black Sea",
+"Черно мор",
+"Черного мор",
+"Чёрное мор",
+"Чёрное море",
+"Черном мор",
+"Черному мор",
+"Черным мор"
+],
+"country": null,
+"items": 273,
+"first_seen": "2026-11-12T13:36:06Z",
+"last_seen": "2026-11-29T06:33:31Z"
 },
 {
 "id": "ent_d54ac6fc23eb6450",
@@ -564,45 +603,6 @@
 "last_seen": "2026-11-28T19:03:08Z"
 },
 {
-"id": "ent_4018d1bb0230fed7",
-"type": "локация",
-"name": "Чёрное море",
-"aliases": [
-"Black Sea",
-"Черно мор",
-"Черного мор",
-"Чёрное мор",
-"Чёрное море",
-"Черном мор",
-"Черному мор",
-"Черным мор"
-],
-"country": null,
-"items": 268,
-"first_seen": "2026-11-12T13:36:06Z",
-"last_seen": "2026-11-28T19:01:48Z"
-},
-{
-"id": "ent_e66a2be7fe38d473",
-"type": "организация",
-"name": "ВС РФ",
-"aliases": [
-"Russian armed forces",
-"Вооруженные Силы Российской Федерации",
-"Вооружённые силы РФ",
-"вооруженным силам России",
-"Вооруженными Силами Российской Федерации",
-"Вооруженных сил России",
-"Вооруженных сил Российской Федерации",
-"Вооруженных сил РФ",
-"ВС РФ"
-],
-"country": null,
-"items": 266,
-"first_seen": "2026-11-12T13:36:08Z",
-"last_seen": "2026-11-28T15:03:13Z"
-},
-{
 "id": "ent_14d1757585b55c53",
 "type": "изделие",
 "name": "Starlink",
@@ -611,9 +611,9 @@
 "старлинк"
 ],
 "country": null,
-"items": 260,
+"items": 265,
 "first_seen": "2026-11-12T13:36:24Z",
-"last_seen": "2026-11-28T19:01:00Z"
+"last_seen": "2026-11-29T03:01:39Z"
 },
 {
 "id": "ent_7bfad24d9b0db5c3",
@@ -634,9 +634,9 @@
 "ростовских"
 ],
 "country": null,
-"items": 253,
+"items": 258,
 "first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-28T11:01:16Z"
+"last_seen": "2026-11-29T06:33:35Z"
 },
 {
 "id": "ent_a6df7175414b7cd4",
@@ -653,9 +653,9 @@
 "Франција"
 ],
 "country": "Франция",
-"items": 250,
+"items": 251,
 "first_seen": "2026-11-12T13:36:05Z",
-"last_seen": "2026-11-28T19:03:04Z"
+"last_seen": "2026-11-29T01:01:25Z"
 },
 {
 "id": "ent_7c4278bb1c2365e3",
@@ -674,9 +674,9 @@
 "ogra"
 ],
 "country": null,
-"items": 214,
+"items": 216,
 "first_seen": "2026-11-12T13:36:05Z",
-"last_seen": "2026-11-28T19:03:29Z"
+"last_seen": "2026-11-28T21:03:00Z"
 },
 {
 "id": "ent_f0b2f8109fce6ff2",
@@ -691,9 +691,9 @@
 "Финляндия"
 ],
 "country": "Финляндия",
-"items": 211,
+"items": 212,
 "first_seen": "2026-11-12T13:36:28Z",
-"last_seen": "2026-11-28T13:00:17Z"
+"last_seen": "2026-11-29T01:01:25Z"
 },
 {
 "id": "ent_503b5bb2fa38e881",
@@ -711,9 +711,9 @@
 "Вашингтоні"
 ],
 "country": null,
-"items": 203,
+"items": 207,
 "first_seen": "2026-11-12T13:36:04Z",
-"last_seen": "2026-11-28T16:01:02Z"
+"last_seen": "2026-11-29T03:03:12Z"
 },
 {
 "id": "ent_f4c52f72b16f8fc3",
@@ -734,9 +734,9 @@
 "Газы"
 ],
 "country": null,
-"items": 199,
+"items": 204,
 "first_seen": "2026-11-12T13:36:26Z",
-"last_seen": "2026-11-28T19:00:06Z"
+"last_seen": "2026-11-29T06:31:16Z"
 },
 {
 "id": "ent_90ac71ee611cbc4c",
@@ -752,9 +752,9 @@
 "Эмират"
 ],
 "country": null,
-"items": 198,
+"items": 199,
 "first_seen": "2026-11-12T13:36:12Z",
-"last_seen": "2026-11-28T15:02:58Z"
+"last_seen": "2026-11-29T05:01:48Z"
 },
 {
 "id": "ent_fa323d4f8a738909",
@@ -782,9 +782,9 @@
 "ВВС США"
 ],
 "country": null,
-"items": 190,
+"items": 192,
 "first_seen": "2026-11-12T13:36:05Z",
-"last_seen": "2026-11-28T19:02:56Z"
+"last_seen": "2026-11-29T03:03:12Z"
 },
 {
 "id": "ent_0a0009fc82d3fadc",
@@ -805,23 +805,9 @@
 "Харьковского"
 ],
 "country": null,
-"items": 186,
+"items": 190,
 "first_seen": "2026-11-12T13:36:24Z",
-"last_seen": "2026-11-28T15:01:28Z"
-},
-{
-"id": "ent_1b750b2630b2d5ba",
-"type": "компания",
-"name": "Autel Robotics",
-"aliases": [
-"Autel",
-"Autel Robotics",
-"аутел"
-],
-"country": "Китай",
-"items": 175,
-"first_seen": "2026-11-12T13:36:03Z",
-"last_seen": "2026-11-24T01:00:16Z"
+"last_seen": "2026-11-29T05:01:28Z"
 },
 {
 "id": "ent_e5f190ccc39e3fdd",
@@ -842,9 +828,23 @@
 "Днепропетровского"
 ],
 "country": null,
-"items": 173,
+"items": 176,
 "first_seen": "2026-11-12T13:36:07Z",
-"last_seen": "2026-11-28T19:01:27Z"
+"last_seen": "2026-11-29T06:33:31Z"
+},
+{
+"id": "ent_1b750b2630b2d5ba",
+"type": "компания",
+"name": "Autel Robotics",
+"aliases": [
+"Autel",
+"Autel Robotics",
+"аутел"
+],
+"country": "Китай",
+"items": 175,
+"first_seen": "2026-11-12T13:36:03Z",
+"last_seen": "2026-11-24T01:00:16Z"
 },
 {
 "id": "ent_a22db82c40874406",
@@ -854,6 +854,7 @@
 "Zaporizhia",
 "zaporizhzhia",
 "Запорожие",
+"Запорожка",
 "Запорожск",
 "Запорожская",
 "Запорожский",
@@ -861,13 +862,12 @@
 "Запорожское",
 "Запорожской",
 "Запорожском",
-"Запорожскую",
-"Запорожье"
+"Запорожскую"
 ],
 "country": null,
-"items": 167,
+"items": 170,
 "first_seen": "2026-11-12T13:36:26Z",
-"last_seen": "2026-11-28T19:01:30Z"
+"last_seen": "2026-11-29T06:33:31Z"
 },
 {
 "id": "ent_8a1fb18f6e513bb6",
@@ -888,9 +888,9 @@
 "Донбассу"
 ],
 "country": null,
-"items": 164,
+"items": 167,
 "first_seen": "2026-11-12T13:36:25Z",
-"last_seen": "2026-11-28T19:02:35Z"
+"last_seen": "2026-11-29T06:33:31Z"
 },
 {
 "id": "ent_82e26e90a014009e",
@@ -905,9 +905,32 @@
 "Япония"
 ],
 "country": "Япония",
-"items": 157,
+"items": 158,
 "first_seen": "2026-11-12T13:36:06Z",
-"last_seen": "2026-11-28T19:03:10Z"
+"last_seen": "2026-11-28T23:07:57Z"
+},
+{
+"id": "ent_276f84cd7d3f6204",
+"type": "компания",
+"name": "Baykar",
+"aliases": [
+"ayraktar",
+"ayraktaro",
+"Baykar",
+"Bayraktar",
+"CI TİHA.",
+"Grubu",
+"Milli",
+"RAKTAR İH",
+"YKAR,",
+"yraktar A",
+"yraktar T",
+"yraktar’a"
+],
+"country": "Турция",
+"items": 137,
+"first_seen": "2026-11-12T13:36:28Z",
+"last_seen": "2026-11-29T05:03:01Z"
 },
 {
 "id": "ent_ef0cfce175421f33",
@@ -933,42 +956,6 @@
 "last_seen": "2026-11-28T19:01:00Z"
 },
 {
-"id": "ent_276f84cd7d3f6204",
-"type": "компания",
-"name": "Baykar",
-"aliases": [
-"ayraktar",
-"ayraktaro",
-"Baykar",
-"Bayraktar",
-"CI TİHA.",
-"Grubu",
-"Milli",
-"RAKTAR İH",
-"YKAR,",
-"yraktar A",
-"yraktar T",
-"yraktar’a"
-],
-"country": "Турция",
-"items": 134,
-"first_seen": "2026-11-12T13:36:28Z",
-"last_seen": "2026-11-28T19:03:28Z"
-},
-{
-"id": "ent_cc536968c15118bb",
-"type": "компания",
-"name": "Lockheed Martin",
-"aliases": [
-"lockheed",
-"Lockheed Martin"
-],
-"country": "США",
-"items": 129,
-"first_seen": "2026-11-12T13:36:14Z",
-"last_seen": "2026-11-28T19:00:13Z"
-},
-{
 "id": "ent_0c36b0d6c4e30d69",
 "type": "локация",
 "name": "Берлин",
@@ -984,29 +971,22 @@
 "Берлину"
 ],
 "country": null,
-"items": 128,
+"items": 130,
 "first_seen": "2026-11-12T13:36:13Z",
-"last_seen": "2026-11-28T19:02:34Z"
+"last_seen": "2026-11-29T01:01:44Z"
 },
 {
-"id": "ent_7ca60072d6c35a72",
-"type": "локация",
-"name": "Калининград",
+"id": "ent_cc536968c15118bb",
+"type": "компания",
+"name": "Lockheed Martin",
 "aliases": [
-"Kaliningrad",
-"Калининград",
-"Калининграда",
-"Калининграде",
-"Калининградска",
-"Калининградская",
-"Калининградской",
-"Калининградскую",
-"Калининграду"
+"lockheed",
+"Lockheed Martin"
 ],
-"country": null,
-"items": 128,
-"first_seen": "2026-11-12T13:37:05Z",
-"last_seen": "2026-11-28T16:01:35Z"
+"country": "США",
+"items": 129,
+"first_seen": "2026-11-12T13:36:14Z",
+"last_seen": "2026-11-28T19:00:13Z"
 },
 {
 "id": "ent_eb8cb296fc293dc4",
@@ -1027,9 +1007,9 @@
 "одесского"
 ],
 "country": null,
-"items": 126,
+"items": 129,
 "first_seen": "2026-11-12T13:36:02Z",
-"last_seen": "2026-11-28T15:03:13Z"
+"last_seen": "2026-11-29T06:33:31Z"
 },
 {
 "id": "ent_16ae998a15fd862f",
@@ -1045,9 +1025,29 @@
 "Тегеранями"
 ],
 "country": null,
-"items": 125,
+"items": 129,
 "first_seen": "2026-11-12T13:36:20Z",
-"last_seen": "2026-11-28T19:01:52Z"
+"last_seen": "2026-11-29T06:31:48Z"
+},
+{
+"id": "ent_7ca60072d6c35a72",
+"type": "локация",
+"name": "Калининград",
+"aliases": [
+"Kaliningrad",
+"Калининград",
+"Калининграда",
+"Калининграде",
+"Калининградска",
+"Калининградская",
+"Калининградской",
+"Калининградскую",
+"Калининграду"
+],
+"country": null,
+"items": 128,
+"first_seen": "2026-11-12T13:37:05Z",
+"last_seen": "2026-11-28T16:01:35Z"
 },
 {
 "id": "ent_54a6fa8993794d9e",
@@ -1124,6 +1124,18 @@
 "last_seen": "2026-11-28T19:06:37Z"
 },
 {
+"id": "ent_ea737724a72411d4",
+"type": "изделие",
+"name": "Starshield",
+"aliases": [
+"Starshield"
+],
+"country": null,
+"items": 105,
+"first_seen": "2026-11-12T13:36:58Z",
+"last_seen": "2026-11-29T06:31:24Z"
+},
+{
 "id": "ent_e741f5958b08543d",
 "type": "локация",
 "name": "Южная Корея",
@@ -1144,18 +1156,6 @@
 "items": 104,
 "first_seen": "2026-11-12T13:36:06Z",
 "last_seen": "2026-11-28T15:01:29Z"
-},
-{
-"id": "ent_ea737724a72411d4",
-"type": "изделие",
-"name": "Starshield",
-"aliases": [
-"Starshield"
-],
-"country": null,
-"items": 100,
-"first_seen": "2026-11-12T13:36:58Z",
-"last_seen": "2026-11-28T15:01:47Z"
 },
 {
 "id": "ent_8fb86f78250fd022",
@@ -1196,9 +1196,23 @@
 "Австралия"
 ],
 "country": "Австралия",
-"items": 97,
+"items": 99,
 "first_seen": "2026-11-12T13:36:10Z",
-"last_seen": "2026-11-28T09:02:37Z"
+"last_seen": "2026-11-28T23:08:00Z"
+},
+{
+"id": "ent_a02f859093a4e63a",
+"type": "организация",
+"name": "СБУ",
+"aliases": [
+"SBU",
+"Security Service of Ukraine",
+"СБУ"
+],
+"country": null,
+"items": 96,
+"first_seen": "2026-11-12T13:36:19Z",
+"last_seen": "2026-11-28T23:02:56Z"
 },
 {
 "id": "ent_1299ca791a1d8196",
@@ -1216,20 +1230,6 @@
 "last_seen": "2026-11-27T16:03:04Z"
 },
 {
-"id": "ent_a02f859093a4e63a",
-"type": "организация",
-"name": "СБУ",
-"aliases": [
-"SBU",
-"Security Service of Ukraine",
-"СБУ"
-],
-"country": null,
-"items": 95,
-"first_seen": "2026-11-12T13:36:19Z",
-"last_seen": "2026-11-28T19:00:06Z"
-},
-{
 "id": "ent_f4de600127d3237b",
 "type": "изделие",
 "name": "JAS 39 Gripen",
@@ -1243,6 +1243,27 @@
 "items": 92,
 "first_seen": "2026-11-12T15:15:37Z",
 "last_seen": "2026-11-28T11:01:35Z"
+},
+{
+"id": "ent_9f72e91636eefa2e",
+"type": "локация",
+"name": "Татарстан (Алабуга / Елабуга)",
+"aliases": [
+"Alabuga",
+"Алабуга",
+"Алабуге",
+"Алабуги",
+"Елабуги",
+"Татарстан",
+"Татарстан (Алабуга / Елабуга)",
+"Татарстана",
+"Татарстане",
+"Татарстані"
+],
+"country": null,
+"items": 90,
+"first_seen": "2026-11-12T13:36:09Z",
+"last_seen": "2026-11-29T06:33:35Z"
 },
 {
 "id": "ent_0c7791d169d924d7",
@@ -1297,27 +1318,6 @@
 "items": 88,
 "first_seen": "2026-11-12T13:36:10Z",
 "last_seen": "2026-11-28T19:01:40Z"
-},
-{
-"id": "ent_9f72e91636eefa2e",
-"type": "локация",
-"name": "Татарстан (Алабуга / Елабуга)",
-"aliases": [
-"Alabuga",
-"Алабуга",
-"Алабуге",
-"Алабуги",
-"Елабуги",
-"Татарстан",
-"Татарстан (Алабуга / Елабуга)",
-"Татарстана",
-"Татарстане",
-"Татарстані"
-],
-"country": null,
-"items": 87,
-"first_seen": "2026-11-12T13:36:09Z",
-"last_seen": "2026-11-26T15:05:34Z"
 },
 {
 "id": "ent_e075b2ff37cd5b37",
@@ -1385,9 +1385,9 @@
 "talia'dan 2"
 ],
 "country": "Германия",
-"items": 83,
+"items": 84,
 "first_seen": "2026-11-12T13:36:13Z",
-"last_seen": "2026-11-28T13:02:16Z"
+"last_seen": "2026-11-29T05:02:57Z"
 },
 {
 "id": "ent_c4d02534cbe847ba",
@@ -1397,9 +1397,9 @@
 "SpaceX"
 ],
 "country": null,
-"items": 80,
+"items": 81,
 "first_seen": "2026-11-12T13:36:49Z",
-"last_seen": "2026-11-28T15:01:47Z"
+"last_seen": "2026-11-29T03:01:39Z"
 },
 {
 "id": "ent_fb9d115f2c2a9a7b",
@@ -1409,25 +1409,9 @@
 "UK Defence"
 ],
 "country": null,
-"items": 79,
+"items": 80,
 "first_seen": "2026-11-12T15:16:22Z",
-"last_seen": "2026-11-28T19:01:38Z"
-},
-{
-"id": "ent_86a408b5b14fa5a6",
-"type": "изделие",
-"name": "MIM-104 Patriot",
-"aliases": [
-"MIM-104 Patriot",
-"PAC-2",
-"PAC-3",
-"patriot",
-"ЗРК Patriot"
-],
-"country": null,
-"items": 78,
-"first_seen": "2026-11-12T13:36:04Z",
-"last_seen": "2026-11-28T19:00:11Z"
+"last_seen": "2026-11-29T05:01:34Z"
 },
 {
 "id": "ent_39d83ee9f5b177ce",
@@ -1445,9 +1429,25 @@
 "казахстанском"
 ],
 "country": "Казахстан",
-"items": 78,
+"items": 79,
 "first_seen": "2026-11-12T15:17:46Z",
-"last_seen": "2026-11-28T11:02:05Z"
+"last_seen": "2026-11-29T05:01:26Z"
+},
+{
+"id": "ent_86a408b5b14fa5a6",
+"type": "изделие",
+"name": "MIM-104 Patriot",
+"aliases": [
+"MIM-104 Patriot",
+"PAC-2",
+"PAC-3",
+"patriot",
+"ЗРК Patriot"
+],
+"country": null,
+"items": 78,
+"first_seen": "2026-11-12T13:36:04Z",
+"last_seen": "2026-11-28T19:00:11Z"
 },
 {
 "id": "ent_f7a9f659b73e4140",
@@ -1543,6 +1543,21 @@
 "last_seen": "2026-11-28T09:01:39Z"
 },
 {
+"id": "ent_07ff4090ab029069",
+"type": "изделие",
+"name": "Т-14 Армата",
+"aliases": [
+"Armata",
+"rmata",
+"армата",
+"Т-14 Армата"
+],
+"country": null,
+"items": 68,
+"first_seen": "2026-11-15T16:10:49Z",
+"last_seen": "2026-11-29T03:03:00Z"
+},
+{
 "id": "ent_648194e6a050cdd8",
 "type": "локация",
 "name": "Париж",
@@ -1561,19 +1576,21 @@
 "last_seen": "2026-11-28T19:00:11Z"
 },
 {
-"id": "ent_07ff4090ab029069",
-"type": "изделие",
-"name": "Т-14 Армата",
+"id": "ent_4dd10f19e652ad7c",
+"type": "локация",
+"name": "Сумская обл.",
 "aliases": [
-"Armata",
-"rmata",
-"армата",
-"Т-14 Армата"
+"Sumy",
+"суммы обл",
+"Сумская обл.",
+"Сумской",
+"Сумской обл",
+"сумском"
 ],
 "country": null,
-"items": 65,
-"first_seen": "2026-11-15T16:10:49Z",
-"last_seen": "2026-11-28T19:03:07Z"
+"items": 66,
+"first_seen": "2026-11-15T08:19:26Z",
+"last_seen": "2026-11-29T06:33:31Z"
 },
 {
 "id": "ent_9ab08c2213ed942f",
@@ -1584,9 +1601,9 @@
 "Хаймарсами"
 ],
 "country": null,
-"items": 60,
+"items": 63,
 "first_seen": "2026-11-12T13:36:36Z",
-"last_seen": "2026-11-28T11:01:24Z"
+"last_seen": "2026-11-29T03:01:26Z"
 },
 {
 "id": "ent_f604e339566c57c9",
@@ -1613,6 +1630,26 @@
 "items": 60,
 "first_seen": "2026-11-12T13:36:05Z",
 "last_seen": "2026-11-28T19:03:04Z"
+},
+{
+"id": "ent_d380c846b4a97fed",
+"type": "изделие",
+"name": "F-15",
+"aliases": [
+"F-15",
+"F-150",
+"F-15C",
+"F-15E",
+"F-15EX",
+"F-15EXs",
+"F-15J",
+"F-15K",
+"F-15s"
+],
+"country": null,
+"items": 57,
+"first_seen": "2026-11-12T15:15:56Z",
+"last_seen": "2026-11-28T21:01:05Z"
 },
 {
 "id": "ent_59965f590d8fcc04",
@@ -1643,43 +1680,6 @@
 "last_seen": "2026-11-28T15:01:29Z"
 },
 {
-"id": "ent_d380c846b4a97fed",
-"type": "изделие",
-"name": "F-15",
-"aliases": [
-"F-15",
-"F-150",
-"F-15C",
-"F-15E",
-"F-15EX",
-"F-15EXs",
-"F-15J",
-"F-15K",
-"F-15s"
-],
-"country": null,
-"items": 56,
-"first_seen": "2026-11-12T15:15:56Z",
-"last_seen": "2026-11-27T09:01:32Z"
-},
-{
-"id": "ent_4dd10f19e652ad7c",
-"type": "локация",
-"name": "Сумская обл.",
-"aliases": [
-"Sumy",
-"суммы обл",
-"Сумская обл.",
-"Сумской",
-"Сумской обл",
-"сумском"
-],
-"country": null,
-"items": 56,
-"first_seen": "2026-11-15T08:19:26Z",
-"last_seen": "2026-11-28T03:01:24Z"
-},
-{
 "id": "ent_82d695889d3fa2fa",
 "type": "организация",
 "name": "ВКС России",
@@ -1692,6 +1692,29 @@
 "items": 56,
 "first_seen": "2026-11-12T13:36:07Z",
 "last_seen": "2026-11-27T11:02:23Z"
+},
+{
+"id": "ent_a61a29f6fd9a57a6",
+"type": "локация",
+"name": "Пакистан",
+"aliases": [
+"Pakistan",
+"Pakistana",
+"Pakistani",
+"Pakistanlı",
+"pakistano",
+"PAKİSTAN",
+"Пакистан",
+"Пакистана",
+"пакистанец",
+"Пакистаном",
+"Пакистану",
+"пакистанцев"
+],
+"country": "Пакистан",
+"items": 55,
+"first_seen": "2026-11-12T15:15:37Z",
+"last_seen": "2026-11-29T05:03:01Z"
 },
 {
 "id": "ent_ed380c18bfbba014",
@@ -1725,29 +1748,6 @@
 "last_seen": "2026-11-28T16:01:25Z"
 },
 {
-"id": "ent_a61a29f6fd9a57a6",
-"type": "локация",
-"name": "Пакистан",
-"aliases": [
-"Pakistan",
-"Pakistana",
-"Pakistani",
-"Pakistanlı",
-"pakistano",
-"PAKİSTAN",
-"Пакистан",
-"Пакистана",
-"пакистанец",
-"Пакистаном",
-"Пакистану",
-"пакистанцев"
-],
-"country": "Пакистан",
-"items": 54,
-"first_seen": "2026-11-12T15:15:37Z",
-"last_seen": "2026-11-28T11:03:11Z"
-},
-{
 "id": "ent_7253ed019bbb7421",
 "type": "организация",
 "name": "Brave1",
@@ -1773,18 +1773,6 @@
 "last_seen": "2026-11-27T09:02:47Z"
 },
 {
-"id": "ent_b89569b4c89018bb",
-"type": "компания",
-"name": "Helsing",
-"aliases": [
-"Helsing"
-],
-"country": "Германия",
-"items": 50,
-"first_seen": "2026-11-12T13:36:40Z",
-"last_seen": "2026-11-25T13:01:32Z"
-},
-{
 "id": "ent_b13f51a44caf63cf",
 "type": "компания",
 "name": "Palantir Technologies",
@@ -1795,22 +1783,21 @@
 "Палантир"
 ],
 "country": "США",
-"items": 50,
+"items": 51,
 "first_seen": "2026-11-12T13:36:04Z",
-"last_seen": "2026-11-28T01:03:04Z"
+"last_seen": "2026-11-28T23:02:49Z"
 },
 {
-"id": "ent_2ea283e971c4fe16",
-"type": "изделие",
-"name": "IRIS-T",
+"id": "ent_b89569b4c89018bb",
+"type": "компания",
+"name": "Helsing",
 "aliases": [
-"IRIS-T",
-"rus gi"
+"Helsing"
 ],
-"country": null,
-"items": 47,
-"first_seen": "2026-11-12T15:17:41Z",
-"last_seen": "2026-11-26T19:05:15Z"
+"country": "Германия",
+"items": 50,
+"first_seen": "2026-11-12T13:36:40Z",
+"last_seen": "2026-11-25T13:01:32Z"
 },
 {
 "id": "ent_aabf628900541628",
@@ -1831,26 +1818,9 @@
 "Херсонська"
 ],
 "country": null,
-"items": 47,
+"items": 49,
 "first_seen": "2026-11-13T12:44:10Z",
-"last_seen": "2026-11-28T16:01:20Z"
-},
-{
-"id": "ent_3ee9da32705eeaab",
-"type": "локация",
-"name": "Шэньчжэнь",
-"aliases": [
-"Shenzhen",
-"Шэньчжэне",
-"Шэньчжэнем",
-"Шэньчжэнь",
-"Шэньчжэньской",
-"Шэньчжэня"
-],
-"country": null,
-"items": 47,
-"first_seen": "2026-11-15T08:19:49Z",
-"last_seen": "2026-11-28T09:03:12Z"
+"last_seen": "2026-11-29T03:01:28Z"
 },
 {
 "id": "ent_09ef8b4336d31ca0",
@@ -1870,9 +1840,39 @@
 "Генштабе ВСУ"
 ],
 "country": null,
-"items": 47,
+"items": 48,
 "first_seen": "2026-11-12T13:37:09Z",
-"last_seen": "2026-11-28T06:31:25Z"
+"last_seen": "2026-11-29T06:31:24Z"
+},
+{
+"id": "ent_2ea283e971c4fe16",
+"type": "изделие",
+"name": "IRIS-T",
+"aliases": [
+"IRIS-T",
+"rus gi"
+],
+"country": null,
+"items": 47,
+"first_seen": "2026-11-12T15:17:41Z",
+"last_seen": "2026-11-26T19:05:15Z"
+},
+{
+"id": "ent_3ee9da32705eeaab",
+"type": "локация",
+"name": "Шэньчжэнь",
+"aliases": [
+"Shenzhen",
+"Шэньчжэне",
+"Шэньчжэнем",
+"Шэньчжэнь",
+"Шэньчжэньской",
+"Шэньчжэня"
+],
+"country": null,
+"items": 47,
+"first_seen": "2026-11-15T08:19:49Z",
+"last_seen": "2026-11-28T09:03:12Z"
 },
 {
 "id": "ent_3fbad649a9f64883",
@@ -2062,6 +2062,21 @@
 "last_seen": "2026-11-26T19:04:44Z"
 },
 {
+"id": "ent_e55238bf82c70aa9",
+"type": "изделие",
+"name": "CV90",
+"aliases": [
+"CV 9035",
+"CV90",
+"CV90120",
+"CV9035"
+],
+"country": null,
+"items": 35,
+"first_seen": "2026-11-12T13:36:08Z",
+"last_seen": "2026-11-29T01:01:25Z"
+},
+{
 "id": "ent_fce3b323c92a6faf",
 "type": "изделие",
 "name": "TBF 8",
@@ -2096,21 +2111,6 @@
 "items": 35,
 "first_seen": "2026-11-12T13:36:15Z",
 "last_seen": "2026-11-27T19:00:54Z"
-},
-{
-"id": "ent_e55238bf82c70aa9",
-"type": "изделие",
-"name": "CV90",
-"aliases": [
-"CV 9035",
-"CV90",
-"CV90120",
-"CV9035"
-],
-"country": null,
-"items": 34,
-"first_seen": "2026-11-12T13:36:08Z",
-"last_seen": "2026-11-28T13:00:17Z"
 },
 {
 "id": "ent_df912e0929fe5a8d",
@@ -2280,9 +2280,9 @@
 "Donald Trump"
 ],
 "country": null,
-"items": 29,
+"items": 30,
 "first_seen": "2026-11-12T13:36:21Z",
-"last_seen": "2026-11-28T11:02:29Z"
+"last_seen": "2026-11-29T01:00:12Z"
 },
 {
 "id": "ent_259ba3b67a5c43a9",
@@ -2457,6 +2457,23 @@
 "last_seen": "2026-11-27T19:01:33Z"
 },
 {
+"id": "ent_00db16816dd5b08b",
+"type": "изделие",
+"name": "Т-80",
+"aliases": [
+"T-80",
+"T-80BVM",
+"Т-80",
+"Т-80БВ",
+"Т-80БВМ",
+"Т-80У"
+],
+"country": null,
+"items": 24,
+"first_seen": "2026-11-19T21:01:45Z",
+"last_seen": "2026-11-29T01:01:26Z"
+},
+{
 "id": "ent_f534fbe20a2a74ea",
 "type": "компания",
 "name": "Microavia",
@@ -2479,23 +2496,6 @@
 "items": 23,
 "first_seen": "2026-11-12T15:16:01Z",
 "last_seen": "2026-11-23T19:09:06Z"
-},
-{
-"id": "ent_00db16816dd5b08b",
-"type": "изделие",
-"name": "Т-80",
-"aliases": [
-"T-80",
-"T-80BVM",
-"Т-80",
-"Т-80БВ",
-"Т-80БВМ",
-"Т-80У"
-],
-"country": null,
-"items": 23,
-"first_seen": "2026-11-19T21:01:45Z",
-"last_seen": "2026-11-27T19:01:48Z"
 },
 {
 "id": "ent_d8a707bdf6697026",
@@ -4905,6 +4905,20 @@
 "last_seen": "2026-11-27T15:08:22Z"
 },
 {
+"id": "ent_28b9801619bed949",
+"type": "изделие",
+"name": "БМП-2",
+"aliases": [
+"BMP-2",
+"BMP-2MD",
+"БМП-2"
+],
+"country": null,
+"items": 7,
+"first_seen": "2026-11-15T08:21:15Z",
+"last_seen": "2026-11-29T01:01:25Z"
+},
+{
 "id": "ent_0851218d06279508",
 "type": "изделие",
 "name": "Москит-2",
@@ -5446,20 +5460,6 @@
 "last_seen": "2026-11-25T19:01:52Z"
 },
 {
-"id": "ent_28b9801619bed949",
-"type": "изделие",
-"name": "БМП-2",
-"aliases": [
-"BMP-2",
-"BMP-2MD",
-"БМП-2"
-],
-"country": null,
-"items": 6,
-"first_seen": "2026-11-15T08:21:15Z",
-"last_seen": "2026-11-27T13:01:32Z"
-},
-{
 "id": "ent_7a4bb4764431a41a",
 "type": "изделие",
 "name": "БТР-82",
@@ -5684,6 +5684,18 @@
 "last_seen": "2026-11-28T09:02:32Z"
 },
 {
+"id": "ent_6d4e4f6f884767e1",
+"type": "программа",
+"name": "Operation Epic Fury",
+"aliases": [
+"Operation Epic Fury"
+],
+"country": null,
+"items": 6,
+"first_seen": "2026-11-12T13:36:20Z",
+"last_seen": "2026-11-28T21:01:05Z"
+},
+{
 "id": "ent_5d358799f4ec5281",
 "type": "программа",
 "name": "Беспилотные авиационные системы",
@@ -5780,6 +5792,18 @@
 "items": 5,
 "first_seen": "2026-11-20T13:01:44Z",
 "last_seen": "2026-11-25T15:08:37Z"
+},
+{
+"id": "ent_02ae02fae2bb224f",
+"type": "изделие",
+"name": "Cirrus SR20",
+"aliases": [
+"Cirrus SR20"
+],
+"country": null,
+"items": 5,
+"first_seen": "2026-11-19T11:30:17Z",
+"last_seen": "2026-11-28T21:01:05Z"
 },
 {
 "id": "ent_8392938fd3074870",
@@ -6410,18 +6434,6 @@
 "last_seen": "2026-11-27T06:34:29Z"
 },
 {
-"id": "ent_6d4e4f6f884767e1",
-"type": "программа",
-"name": "Operation Epic Fury",
-"aliases": [
-"Operation Epic Fury"
-],
-"country": null,
-"items": 5,
-"first_seen": "2026-11-12T13:36:20Z",
-"last_seen": "2026-11-26T13:01:40Z"
-},
-{
 "id": "ent_6c1aad00276c3d2f",
 "type": "программа",
 "name": "Project Agincourt",
@@ -6617,18 +6629,6 @@
 "items": 4,
 "first_seen": "2026-11-12T13:36:53Z",
 "last_seen": "2026-11-21T15:03:50Z"
-},
-{
-"id": "ent_02ae02fae2bb224f",
-"type": "изделие",
-"name": "Cirrus SR20",
-"aliases": [
-"Cirrus SR20"
-],
-"country": null,
-"items": 4,
-"first_seen": "2026-11-19T11:30:17Z",
-"last_seen": "2026-11-28T15:01:00Z"
 },
 {
 "id": "ent_4df2048b04aa75a0",
@@ -7672,6 +7672,18 @@
 "last_seen": "2026-11-25T19:08:48Z"
 },
 {
+"id": "ent_6595daf1dca19fe8",
+"type": "персона",
+"name": "Вячеслав Федорищев",
+"aliases": [
+"Вячеслав Федорищев"
+],
+"country": null,
+"items": 4,
+"first_seen": "2026-11-25T01:01:44Z",
+"last_seen": "2026-11-29T05:01:44Z"
+},
+{
 "id": "ent_d7ffec694025756d",
 "type": "персона",
 "name": "Ленобласти Александр",
@@ -7694,6 +7706,18 @@
 "items": 4,
 "first_seen": "2026-11-15T19:02:16Z",
 "last_seen": "2026-11-17T10:25:22Z"
+},
+{
+"id": "ent_7d2cd04097dead59",
+"type": "персона",
+"name": "Олег Мельниченко",
+"aliases": [
+"Олег Мельниченко"
+],
+"country": null,
+"items": 4,
+"first_seen": "2026-11-15T08:25:23Z",
+"last_seen": "2026-11-29T06:31:43Z"
 },
 {
 "id": "ent_d23351572e73082b",
@@ -8452,6 +8476,18 @@
 "items": 3,
 "first_seen": "2026-11-15T08:21:36Z",
 "last_seen": "2026-11-15T08:25:22Z"
+},
+{
+"id": "ent_9960daa82ce3b362",
+"type": "изделие",
+"name": "TAM 2C",
+"aliases": [
+"TAM 2C"
+],
+"country": null,
+"items": 3,
+"first_seen": "2026-11-19T07:02:53Z",
+"last_seen": "2026-11-28T21:01:37Z"
 },
 {
 "id": "ent_2f8644a8b815d915",
@@ -9317,6 +9353,18 @@
 "last_seen": "2026-11-26T13:01:48Z"
 },
 {
+"id": "ent_a832d5991bd005d7",
+"type": "персона",
+"name": "Fox News",
+"aliases": [
+"Fox News"
+],
+"country": null,
+"items": 3,
+"first_seen": "2026-11-16T19:10:55Z",
+"last_seen": "2026-11-29T03:03:12Z"
+},
+{
 "id": "ent_14a8ca60873ad7dd",
 "type": "персона",
 "name": "John Lamontagne",
@@ -9461,6 +9509,18 @@
 "last_seen": "2026-11-18T09:12:08Z"
 },
 {
+"id": "ent_d360e74e562a5779",
+"type": "персона",
+"name": "Yahya Saree",
+"aliases": [
+"Yahya Saree"
+],
+"country": null,
+"items": 3,
+"first_seen": "2026-11-24T05:05:11Z",
+"last_seen": "2026-11-29T05:01:48Z"
+},
+{
 "id": "ent_ffeee403dce8b9af",
 "type": "персона",
 "name": "Администрации Президента",
@@ -9519,18 +9579,6 @@
 "items": 3,
 "first_seen": "2026-11-15T08:20:36Z",
 "last_seen": "2026-11-15T08:20:36Z"
-},
-{
-"id": "ent_6595daf1dca19fe8",
-"type": "персона",
-"name": "Вячеслав Федорищев",
-"aliases": [
-"Вячеслав Федорищев"
-],
-"country": null,
-"items": 3,
-"first_seen": "2026-11-25T01:01:44Z",
-"last_seen": "2026-11-28T11:01:36Z"
 },
 {
 "id": "ent_c1cfba8a8fe7035f",
@@ -9615,18 +9663,6 @@
 "items": 3,
 "first_seen": "2026-11-22T15:02:29Z",
 "last_seen": "2026-11-24T11:14:55Z"
-},
-{
-"id": "ent_7d2cd04097dead59",
-"type": "персона",
-"name": "Олег Мельниченко",
-"aliases": [
-"Олег Мельниченко"
-],
-"country": null,
-"items": 3,
-"first_seen": "2026-11-15T08:25:23Z",
-"last_seen": "2026-11-25T06:31:42Z"
 },
 {
 "id": "ent_cca4f1c6c2c999b5",
@@ -11884,6 +11920,18 @@
 "last_seen": "2026-11-17T15:01:52Z"
 },
 {
+"id": "ent_4533187ffce271e0",
+"type": "изделие",
+"name": "Peste 30",
+"aliases": [
+"Peste 30"
+],
+"country": null,
+"items": 2,
+"first_seen": "2026-11-28T23:02:56Z",
+"last_seen": "2026-11-28T23:03:06Z"
+},
+{
 "id": "ent_c95955e6dc7894bf",
 "type": "изделие",
 "name": "PIDtoolbox V094",
@@ -12470,18 +12518,6 @@
 "items": 2,
 "first_seen": "2026-11-12T13:36:43Z",
 "last_seen": "2026-11-18T21:03:51Z"
-},
-{
-"id": "ent_9960daa82ce3b362",
-"type": "изделие",
-"name": "TAM 2C",
-"aliases": [
-"TAM 2C"
-],
-"country": null,
-"items": 2,
-"first_seen": "2026-11-19T07:02:53Z",
-"last_seen": "2026-11-23T21:01:35Z"
 },
 {
 "id": "ent_1e6222b1d116fb90",
@@ -13964,6 +14000,18 @@
 "last_seen": "2026-11-21T19:03:40Z"
 },
 {
+"id": "ent_e960d12abaaa9580",
+"type": "компания",
+"name": "Iranian Defense",
+"aliases": [
+"Iranian Defense"
+],
+"country": null,
+"items": 2,
+"first_seen": "2026-11-24T01:08:16Z",
+"last_seen": "2026-11-29T03:07:53Z"
+},
+{
 "id": "ent_2ad85f628b25d239",
 "type": "компания",
 "name": "Israel Weapon Industries",
@@ -15348,18 +15396,6 @@
 "last_seen": "2026-11-26T15:00:52Z"
 },
 {
-"id": "ent_a832d5991bd005d7",
-"type": "персона",
-"name": "Fox News",
-"aliases": [
-"Fox News"
-],
-"country": null,
-"items": 2,
-"first_seen": "2026-11-16T19:10:55Z",
-"last_seen": "2026-11-24T01:03:31Z"
-},
-{
 "id": "ent_ad7b7331bb1802d9",
 "type": "персона",
 "name": "Frank Schnur",
@@ -15852,18 +15888,6 @@
 "last_seen": "2026-11-26T23:02:35Z"
 },
 {
-"id": "ent_d360e74e562a5779",
-"type": "персона",
-"name": "Yahya Saree",
-"aliases": [
-"Yahya Saree"
-],
-"country": null,
-"items": 2,
-"first_seen": "2026-11-24T05:05:11Z",
-"last_seen": "2026-11-24T06:34:49Z"
-},
-{
 "id": "ent_8adef5196f6a5cae",
 "type": "персона",
 "name": "Александр Авдеев",
@@ -15922,6 +15946,18 @@
 "items": 2,
 "first_seen": "2026-11-22T09:01:39Z",
 "last_seen": "2026-11-22T23:01:36Z"
+},
+{
+"id": "ent_7ded839eae474940",
+"type": "персона",
+"name": "Владислав Шапша",
+"aliases": [
+"Владислав Шапша"
+],
+"country": null,
+"items": 2,
+"first_seen": "2026-11-28T06:31:45Z",
+"last_seen": "2026-11-29T06:31:43Z"
 },
 {
 "id": "ent_47e18946ef635526",
@@ -20017,6 +20053,18 @@
 "last_seen": "2026-11-15T08:25:14Z"
 },
 {
+"id": "ent_da8ddc223f6f2033",
+"type": "изделие",
+"name": "CHARGES 2",
+"aliases": [
+"CHARGES 2"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-29T03:03:12Z",
+"last_seen": "2026-11-29T03:03:12Z"
+},
+{
 "id": "ent_3d4a548cda3ff56d",
 "type": "изделие",
 "name": "CHDHZ-311",
@@ -21637,6 +21685,18 @@
 "last_seen": "2026-11-15T08:23:29Z"
 },
 {
+"id": "ent_b25f4541ccfd8623",
+"type": "изделие",
+"name": "Disguise 2",
+"aliases": [
+"Disguise 2"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-29T01:07:43Z",
+"last_seen": "2026-11-29T01:07:43Z"
+},
+{
 "id": "ent_0ccc260118325fa5",
 "type": "изделие",
 "name": "District 12",
@@ -22679,6 +22739,18 @@
 "items": 1,
 "first_seen": "2026-11-15T08:21:23Z",
 "last_seen": "2026-11-15T08:21:23Z"
+},
+{
+"id": "ent_a39572856cbbbeb1",
+"type": "изделие",
+"name": "EVACUATES 13",
+"aliases": [
+"EVACUATES 13"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-29T03:03:12Z",
+"last_seen": "2026-11-29T03:03:12Z"
 },
 {
 "id": "ent_9a26e0a948af17cf",
@@ -26161,6 +26233,18 @@
 "last_seen": "2026-11-27T15:03:00Z"
 },
 {
+"id": "ent_2d653a1621664f49",
+"type": "изделие",
+"name": "Izrael 28",
+"aliases": [
+"Izrael 28"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-29T01:02:24Z",
+"last_seen": "2026-11-29T01:02:24Z"
+},
+{
 "id": "ent_9618a4a63bbd2c63",
 "type": "изделие",
 "name": "Izraelska 120",
@@ -27371,6 +27455,18 @@
 "items": 1,
 "first_seen": "2026-11-23T15:01:30Z",
 "last_seen": "2026-11-23T15:01:30Z"
+},
+{
+"id": "ent_06745417cbabc88c",
+"type": "изделие",
+"name": "Long Precision 26",
+"aliases": [
+"Long Precision 26"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-28T21:01:37Z",
+"last_seen": "2026-11-28T21:01:37Z"
 },
 {
 "id": "ent_af79a6651c92baef",
@@ -40299,18 +40395,6 @@
 "last_seen": "2026-11-24T19:41:19Z"
 },
 {
-"id": "ent_e960d12abaaa9580",
-"type": "компания",
-"name": "Iranian Defense",
-"aliases": [
-"Iranian Defense"
-],
-"country": null,
-"items": 1,
-"first_seen": "2026-11-24T01:08:16Z",
-"last_seen": "2026-11-24T01:08:16Z"
-},
-{
 "id": "ent_3d429c6940d40783",
 "type": "компания",
 "name": "IRIS Diehl Defence",
@@ -48266,6 +48350,18 @@
 "last_seen": "2026-11-12T13:37:04Z"
 },
 {
+"id": "ent_dad1e8d8ce7613f1",
+"type": "персона",
+"name": "Mike Haridopolos",
+"aliases": [
+"Mike Haridopolos"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-29T03:03:12Z",
+"last_seen": "2026-11-29T03:03:12Z"
+},
+{
 "id": "ent_5fd2d47d5bf87c3b",
 "type": "персона",
 "name": "Mikko Leino",
@@ -50594,16 +50690,16 @@
 "last_seen": "2026-11-15T08:20:16Z"
 },
 {
-"id": "ent_7ded839eae474940",
+"id": "ent_49c22f5ad49b0a76",
 "type": "персона",
-"name": "Владислав Шапша",
+"name": "Владислав Федорищев",
 "aliases": [
-"Владислав Шапша"
+"Владислав Федорищев"
 ],
 "country": null,
 "items": 1,
-"first_seen": "2026-11-28T06:31:45Z",
-"last_seen": "2026-11-28T06:31:45Z"
+"first_seen": "2026-11-29T05:02:23Z",
+"last_seen": "2026-11-29T05:02:23Z"
 },
 {
 "id": "ent_f7dd913f7dbbac17",
@@ -52116,6 +52212,18 @@
 "items": 1,
 "first_seen": "2026-11-26T09:01:29Z",
 "last_seen": "2026-11-26T09:01:29Z"
+},
+{
+"id": "ent_75b189519a905bc9",
+"type": "персона",
+"name": "Юрий Слюсар",
+"aliases": [
+"Юрий Слюсар"
+],
+"country": null,
+"items": 1,
+"first_seen": "2026-11-29T05:02:23Z",
+"last_seen": "2026-11-29T05:02:23Z"
 },
 {
 "id": "ent_72e57071ea2a1213",
