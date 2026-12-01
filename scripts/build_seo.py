@@ -44,6 +44,7 @@ NAV = [
     ("Актуальный отчёт", REPORT_HTML),
     ("ИИД-100", "iid/"),
     ("Таймлайн сюжетов", "iid/timeline/"),
+    ("Прогноз 15 суток", "forecast/"),  # t225u
     ("Новостная карта", "news-map/"),
     ("Карта реестра", "map/"),
     ("Граф связей", "graph/"),
@@ -154,6 +155,7 @@ def collect_sitemap_paths(staging: Path, repo: Path, as_of: str) -> list[tuple[s
         ("iid/", "daily"),
         ("iid/timeline/", "daily"),
         ("iid/timeline/text.html", "daily"),
+        ("forecast/", "daily"),  # t225u
         ("news-map/", "daily"),
         ("news-map/text.html", "daily"),
         ("map/", "weekly"),
