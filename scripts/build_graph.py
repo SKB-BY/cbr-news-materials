@@ -8,6 +8,8 @@
   map/contour.js (REG_CONTOUR: узлы node_links t167u-links-2, их материалы, связи контура между узлами)
   darpa-programs/data/darpa_programs.csv, darpa_orgs.csv, darpa_program_orgs.csv
   news-map/entities.json, news-map/relations.json (персоны и их связи с узлами)
+t234u: свежая сборка дополняет учётную книгу graph_ledger/ledger.json (накопление, даты первого/последнего появления,
+выбывшие узлы и связи сохраняются с act=false); метка среза — _data/asof.json первого каталога.
 Выход OUT: graph_data.js (window.CBR_GRAPH), graph.json, graph.graphml (весь граф), registry.graphml (весь реестр).
 
 Правила:
@@ -18,12 +20,12 @@
     с узлом графа (сопоставление по имени или алиасу, точное после нормализации).
 Только стандартная библиотека.
 """
-import csv, json, re, sys, unicodedata
+import csv, hashlib, json, os, re, sys, unicodedata
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from xml.sax.saxutils import escape as xesc, quoteattr
 
-VERSION = "t171u-graph-1"
+VERSION = "t234u-graph-2"
 COPY = "© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR"
 COMENTION_ENABLED = False   # GREEN t169s969: тип «названы в одном материале» не включать
 MINSK = timezone(timedelta(hours=3))
@@ -55,6 +57,97 @@ def find(roots, rel):
         if p.exists():
             return p
     raise FileNotFoundError(rel)
+
+
+# ---- t234u (GREEN): накопление графа между выгрузками. Свежая сборка из данных среза ДОПОЛНЯЕТ учётную книгу
+# (graph_ledger/ledger.json на сервере, вне репозитория): новые узлы и связи добавляются с датой первого появления,
+# уже виденные получают дату последнего появления, пропавшие из свежих данных НЕ удаляются — остаются в графе
+# с пометкой act=false (в последнем срезе не найдены) и прежними датами. Источник истины для связи — тот же URL-основание.
+LEDGER_KEEP_SLICES = 60
+
+
+def ledger_path():
+    p = os.environ.get("CBR_GRAPH_LEDGER")
+    return Path(p) if p else Path(__file__).resolve().parent.parent.parent / "graph_ledger" / "ledger.json"
+
+
+def slice_info(roots):
+    """Метка среза выгрузки (как в assets/asof.js): _data/asof.json первого каталога; иначе текущее время."""
+    for r in roots:
+        p = Path(r) / "_data" / "asof.json"
+        if p.exists():
+            try:
+                lab = json.loads(p.read_text(encoding="utf-8")).get("as_of") or ""
+                d = datetime.strptime(lab, "%d.%m.%Y %H:%M")
+                return lab, d.strftime("%Y-%m-%d %H:%M")
+            except Exception:
+                pass
+    d = datetime.now(MINSK)
+    return d.strftime("%d.%m.%Y %H:%M"), d.strftime("%Y-%m-%d %H:%M")
+
+
+def edge_key(e, seen):
+    base = [e["g"], e["s"], e["t"], e.get("type") or ""]
+    if e["g"] != "контур":   # у связей контура основание-URL меняется с новыми материалами — ключ без URL
+        base.append(e.get("url") or "")
+    k = hashlib.sha1("|".join(base).encode("utf-8")).hexdigest()[:16]
+    n = seen.get(k, 0)
+    seen[k] = n + 1
+    return k if n == 0 else "%s.%d" % (k, n)
+
+
+def accumulate(nodes, edges, sl_label, sl_iso):
+    """nodes: dict id→узел (свежие), edges: список свежих связей. Возвращает (узлы, связи, сведения, учётная книга)."""
+    lp = ledger_path()
+    L = {"since": sl_label, "since_iso": sl_iso, "nodes": {}, "edges": {}, "slices": []}
+    if lp.exists():
+        try:
+            L = json.loads(lp.read_text(encoding="utf-8"))
+        except Exception as ex:
+            raise SystemExit("graph ledger не читается: %s" % str(ex)[:120])
+    prevs = [s for s in L.get("slices") or [] if s.get("iso") != sl_iso]
+    prev = prevs[-1] if prevs else None
+    LN, LE = L["nodes"], L["edges"]
+    seen, fresh_keys = {}, {}
+    for nid, n in nodes.items():
+        old = LN.get(nid)
+        LN[nid] = {"first": old["first"] if old else sl_iso, "last": sl_iso, "rec": n}
+    for e in edges:
+        k = edge_key(e, seen)
+        fresh_keys[k] = e
+        old = LE.get(k)
+        LE[k] = {"first": old["first"] if old else sl_iso, "last": sl_iso, "id": e["id"], "rec": e}
+    out_n, out_e = [], []
+    for nid, r in LN.items():
+        n = dict(r["rec"])
+        n.update(first=r["first"], last=r["last"], act=(r["last"] == sl_iso))
+        out_n.append(n)
+    for k, r in LE.items():
+        e = dict(r["rec"])
+        e["id"] = r["id"] if r["last"] == sl_iso else "arc:" + k
+        e.update(first=r["first"], last=r["last"], act=(r["last"] == sl_iso))
+        out_e.append(e)
+    info = {"slice": sl_label, "slice_iso": sl_iso, "ledger_since": L.get("since"), "prev": prev,
+            "active_nodes": sum(1 for n in out_n if n["act"]), "active_edges": sum(1 for e in out_e if e["act"]),
+            "archived_nodes": sum(1 for n in out_n if not n["act"]), "archived_edges": sum(1 for e in out_e if not e["act"]),
+            "new_nodes": sum(1 for n in out_n if n["first"] == sl_iso and sl_iso != L.get("since_iso")),
+            "new_edges": sum(1 for e in out_e if e["first"] == sl_iso and sl_iso != L.get("since_iso"))}
+    return out_n, out_e, info, L
+
+
+def ledger_save(L, info, nodes_total, edges_total):
+    sl = [s for s in L.get("slices") or [] if s.get("iso") != info["slice_iso"]]
+    sl.append({"iso": info["slice_iso"], "slice": info["slice"], "nodes": nodes_total, "edges": edges_total,
+               "active_nodes": info["active_nodes"], "active_edges": info["active_edges"]})
+    L["slices"] = sl[-LEDGER_KEEP_SLICES:]
+    lp = ledger_path()
+    lp.parent.mkdir(parents=True, exist_ok=True)
+    if lp.exists():
+        (lp.parent / "ledger.prev.json").write_bytes(lp.read_bytes())
+    tmp = lp.with_suffix(".tmp")
+    tmp.write_text(json.dumps(L, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    os.replace(tmp, lp)
+
 
 
 def build(roots):
@@ -202,22 +295,34 @@ def build(roots):
     if COMENTION_ENABLED:  # pragma: no cover
         raise SystemExit("COMENTION_ENABLED: тип не утверждён GREEN")
 
+    # t234u: накопление — свежие узлы и связи дополняют учётную книгу, выбывшие не теряются
+    sl_label, sl_iso = slice_info(roots)
+    all_n, all_e, acc, ledger = accumulate(nodes, edges, sl_label, sl_iso)
     deg = {}
-    for e in edges:
+    for e in all_e:
         deg[e["s"]] = deg.get(e["s"], 0) + 1
         deg[e["t"]] = deg.get(e["t"], 0) + 1
-    for n in nodes.values():
+    for n in all_n:
         n["deg"] = deg.get(n["id"], 0)
+    edges = all_e
+    nodes = {n["id"]: n for n in all_n}
     meta = {"version": VERSION, "links_version": rc.get("links_version"), "oi_as_of": rc.get("oi_as_of"),
             "built_at": datetime.now(MINSK).isoformat(timespec="seconds"), "copyright": COPY,
             "rule": "t167u: связь только при реальной связи (основание с URL); совместные упоминания не включены",
-            "counts": {"nodes": len(nodes), "edges": len(edges), "persons": persons,
+            "counts": {"nodes": len(nodes), "edges": len(edges), "persons": sum(1 for n in nodes.values() if n["kind"] == "person"),
                        "darpa_programs": sum(1 for n in nodes.values() if n["kind"] == "darpa-program")}}
-    return {"meta": meta, "nodes": list(nodes.values()), "edges": edges}, md
+    hist = [dict(s) for s in (ledger.get("slices") or []) if s.get("iso") != sl_iso][-7:]
+    hist.append({"iso": sl_iso, "slice": sl_label, "nodes": len(nodes), "edges": len(edges),
+                 "active_nodes": acc["active_nodes"], "active_edges": acc["active_edges"]})
+    meta.update(slice=sl_label, slice_iso=sl_iso, ledger_since=acc["ledger_since"], prev=acc["prev"],
+                new_nodes=acc["new_nodes"], new_edges=acc["new_edges"], active_nodes=acc["active_nodes"], active_edges=acc["active_edges"],
+                archived_nodes=acc["archived_nodes"], archived_edges=acc["archived_edges"], history=hist,
+                accumulate="t234u: свежая сборка дополняет учётную книгу; пропавшие из данных узлы и связи сохраняются (act=false) с датами первого и последнего появления")
+    return {"meta": meta, "nodes": list(nodes.values()), "edges": edges}, md, (ledger, acc)
 
 
-NODE_KEYS = ["label", "kind", "country", "src", "n", "deg", "url", "role"]
-EDGE_KEYS = ["type", "g", "basis", "url", "date", "n", "s2", "s1"]
+NODE_KEYS = ["label", "kind", "country", "src", "n", "deg", "url", "role", "first", "last", "act"]
+EDGE_KEYS = ["type", "g", "basis", "url", "date", "n", "s2", "s1", "first", "last", "act"]
 
 
 def graphml(nodes, edges, meta, title):
@@ -242,7 +347,7 @@ def graphml(nodes, edges, meta, title):
 def main():
     *roots, out = sys.argv[1:]
     out = Path(out)
-    g, md = build(roots)
+    g, md, (ledger, acc) = build(roots)
     out.mkdir(parents=True, exist_ok=True)
     js = json.dumps(g, ensure_ascii=False, separators=(",", ":"))
     (out / "graph_data.js").write_text("/* %s. Граф связей «Контура» (%s). */\nwindow.CBR_GRAPH=%s;\n" % (COPY, VERSION, js), encoding="utf-8")
@@ -253,7 +358,10 @@ def main():
     re_ = [e for e in g["edges"] if e["s"] in regids and e["t"] in regids]
     rmeta = dict(g["meta"], counts={"nodes": len(rn), "edges": len(re_)}, scope="весь реестр (узлы map/data.js и связи между ними)")
     (out / "registry.graphml").write_text(graphml(rn, re_, rmeta, "КОНТУР — весь реестр"), encoding="utf-8")
-    print(json.dumps(g["meta"]["counts"] | {"registry_nodes": len(rn), "registry_edges": len(re_)}, ensure_ascii=False))
+    ledger_save(ledger, acc, len(g["nodes"]), len(g["edges"]))   # только после успешной записи всех файлов графа
+    m = g["meta"]
+    print(json.dumps(m["counts"] | {"registry_nodes": len(rn), "registry_edges": len(re_), "slice": m["slice"], "new_nodes": m["new_nodes"],
+                                    "new_edges": m["new_edges"], "archived_nodes": m["archived_nodes"], "archived_edges": m["archived_edges"]}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
