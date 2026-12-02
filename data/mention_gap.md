@@ -1,6 +1,6 @@
 # Упомянуто в новостях, но отсутствует в реестре — рабочий список
 
-Построен по живой базе на 02.12.2026 07:23 Europe/Minsk.
+Построен по живой базе на 02.12.2026 10:42 Europe/Minsk.
 
 Рабочий список кандидатов, **не проверенная перепись**. Названия извлечены регулярными выражениями из заголовков и вводных абзацев новостей и сравнены с реестром `companies.csv` (названия, псевдонимы, шаблоны упоминаний). Среди кандидатов есть ложные срабатывания (продукты, ведомства, общие слова). В реестр ничего автоматически не добавляется: строка вносится только после открытия официального сайта и источника.
 
@@ -120,6 +120,7 @@
 | Artillery Group | 2 | [Argentine Army confirms upcoming Israeli ATMOS 155mm howitzer delivery for 10th Artillery Group](https://armyrecognition.com/news/army-news/2026/argentine-army-confirms-upcoming-israeli-atmos-155mm-howitzer-delivery-for-10th-artillery-group); [Argentina to Equip 10th Artillery Group with Israeli ATMOS Howitzers](https://israeldefense.co.il/en/node/73309) |
 | Baltic Air Defence | 2 | [Italian NATO jet downs drone in Lithuania, minister says it probably came from Russia](https://c4isrnet.com/unmanned/2026/09/15/italian-nato-jet-downs-drone-in-lithuania-minister-says-it-probably-came-from-russia); [Belgian F-16s Are Defending the Baltic With Counter-Drone Guided Rockets](https://theaviationist.com/2026/11/22/belgian-f16s-baltic-rockets) |
 | Boeing Defence | 2 | [Boeing MQ-28 Ghost Bat combat drone completes first air-to-ground weapon test](https://aerotime.aero/articles/boeing-mq-28-ghost-bat-first-air-to-ground-strike); [Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test](https://defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test) |
+| Dropla Tech = Ukraine Dropla Tech; Unternehmen Dropla Tech | 2 | [Dänemark erhält Kampfeinheit aus Roboter mit Drohnen](https://soldat-und-technik.de/2026/11/streitkraefte/50899/d-roboter-drohne); [Uzbrojone lądowe systemy bezzałogowe dla Danii. We współpracy z Ukrainą](https://defence24.pl/sily-zbrojne/uzbrojone-ladowe-systemy-bezzalogowe-dla-danii-we-wspolpracy-z-ukraina) |
 | LMT Defence | 2 | [LMT Defence and Thales Italia join forces to advance counter-drone technologies](https://suasnews.com/2026/11/lmt-defence-and-thales-italia-join-forces-to-advance-counter-drone-technologies); [LMT Defence, Thales Italia to explore mobile networks for drone detection](https://army-technology.com/news/lmt-defence-thales-italia-drones) |
 | Oshkosh Defense | 2 | [🔥🇨🇳 Китай наносит новый удар по американскому ВПК](https://t.me/uav_tech/36495); [🇺🇸 Беспилотные грузоперевозки. БАС самолетного типа. Модели сотрудничества. США](https://t.me/proUAV/2062) |
 | Persistent Systems | 2 | [📝Спутник в кармане📝](https://t.me/uav_tech/36356); [Connecting the Coalition: Persistent Systems Helps Bring CJADC2 to Life](https://armadainternational.com/2026/11/connecting-the-coalition-persistent-systems-helps-bring-cjadc2-to-life) |
@@ -211,7 +212,6 @@
 | Portfolio Deep Tech | 2 | [A védelmi ipar húzhatja magával Európa technológiai fejlesztéseit](https://portfolio.hu/gazdasag/20261116/a-vedelmi-ipar-huzhatja-magaval-europa-technologiai-fejleszteseit-876684); [Olcsó drónok, drága célpontok: új korszakba lépett az európai védelmi ipar](https://portfolio.hu/uzlet/20261118/olcso-dronok-draga-celpontok-uj-korszakba-lepett-az-europai-vedelmi-ipar-877426) |
 | PV Labs | 2 | [Canada’s Scout fighter drone gains 12 partners, including Pratt & Whitney](https://aerotime.aero/articles/canadas-scout-fighter-drone-gains-12-partners-including-pratt-whitney); [Canada's Scout Combat Drone Signs 12 Partners Before It Has a Buyer](https://dronexl.co/2026/11/23/canada-scout-combat-drone-12-partners-pratt-whitney-no-buyer) |
 | RAMPF Composite Solutions | 2 | [Canada’s Scout fighter drone gains 12 partners, including Pratt & Whitney](https://aerotime.aero/articles/canadas-scout-fighter-drone-gains-12-partners-including-pratt-whitney); [Canada's Scout Combat Drone Signs 12 Partners Before It Has a Buyer](https://dronexl.co/2026/11/23/canada-scout-combat-drone-12-partners-pratt-whitney-no-buyer) |
-| RELATED Russian Aerospace | 2 | [Italian Rheinmetall technicians killed in Kuwaiti drone explosion](https://aerotime.aero/articles/italian-rheinmetall-technicians-killed-in-kuwaiti-drone-explosion); [Russia extends ban on jet fuel exports as Ukrainian drones strain production](https://aerotime.aero/articles/russia-extends-ban-on-jet-fuel-exports-as-ukrainian-drones-strain-production) |
 
 ## Российские организации — не кандидаты (27)
 

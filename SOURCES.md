@@ -1,6 +1,6 @@
 # Источники сбора
 
-Каталог источников живой базы «Контура» на 02.12.2026 07:32 Europe/Minsk: состояние сбора, КПД лент за 30 суток и архив. Журнал подключений и проверок (13–18.11.2026 и далее) — отдельно: [INGEST_LOG — журнал подключений](INGEST_LOG.html).
+Каталог источников живой базы «Контура» на 02.12.2026 10:51 Europe/Minsk: состояние сбора, КПД лент за 30 суток и архив. Журнал подключений и проверок (13–18.11.2026 и далее) — отдельно: [INGEST_LOG — журнал подключений](INGEST_LOG.html).
 
 Российские предприятия и холдинги, если встречаются ниже, используются только как **новостные источники**; в карту реестра и в реестр сил и компаний российские юрлица не включаются. Источники «только для расчёта ИИД-100» в каталог не выводятся.
 
@@ -8,10 +8,10 @@
 
 | показатель | значение |
 |---|---|
-| последний цикл сбора | начат 02.12.2026 06:52, завершён 02.12.2026 07:15; итог: с ошибкой |
-| последняя выгрузка в цикле | 02.12.2026 07:15 (выполнена) |
-| коллекторы последнего прохода | 395, с ошибкой — 2 (журнал harvest_log, 02.12.2026 06:08) |
-| сбор браузером (Docker cbr-browser) | последний приём 02.12.2026 06:09; файлов 3; источников 16; inserted 1, duplicate 4, skipped 153, archived 0, bad 0 |
+| последний цикл сбора | начат 02.12.2026 09:30, завершён 02.12.2026 09:48; итог: успешно |
+| последняя выгрузка в цикле | 02.12.2026 07:37 (выполнена) |
+| коллекторы последнего прохода | 260, с ошибкой — 1 (журнал harvest_log, 02.12.2026 09:35) |
+| сбор браузером (Docker cbr-browser) | последний приём 02.12.2026 09:37; файлов 1; источников 8; inserted 2, duplicate 0, skipped 23, archived 0, bad 0, iid_only_inserted 8, deferred 9 |
 | источников в сборе | 793 (из них с материалами за 30 суток — 428) |
 | в архиве (правило 2) | 68 |
 | прочие статусы | заблокирован — 263, корпоративный сайт — 1, недоступен — 8, отклонён — 75, псевдоним — 15, справочный — 12 |
@@ -24,37 +24,37 @@
 
 | источник | страна | тип | статус | материалов | прошли «Контур» | А1/Б1 | доля А1/Б1 | отметка |
 |---|---|---|---|---:|---:|---:|---:|---|
-| ТАСС (только по сферам) (`tass.ru`) | — | сайт / лента | в сборе | 1025 | 1024 | 261 | 25,5% | — |
-| Российская газета (только по теме) (`rg.ru`) | — | сайт / лента | в сборе | 456 | 453 | 149 | 32,7% | — |
-| РИА Новости (только по сферам) (`ria.ru`) | — | сайт / лента | в сборе | 422 | 421 | 112 | 26,5% | — |
-| РИА Новости (лента-архив; фильтр «Контура» Европа/НАТО) (`eu:ria.ru`) | Россия | сайт / лента | в сборе | 377 | 352 | 64 | 17,0% | — |
+| ТАСС (только по сферам) (`tass.ru`) | — | сайт / лента | в сборе | 1048 | 1047 | 261 | 24,9% | — |
+| Российская газета (только по теме) (`rg.ru`) | — | сайт / лента | в сборе | 462 | 459 | 149 | 32,3% | — |
+| РИА Новости (только по сферам) (`ria.ru`) | — | сайт / лента | в сборе | 434 | 433 | 112 | 25,8% | — |
+| РИА Новости (лента-архив; фильтр «Контура» Европа/НАТО) (`eu:ria.ru`) | Россия | сайт / лента | в сборе | 380 | 355 | 64 | 16,8% | — |
 | ВПК.name (`vpk.name`) | — | сайт / лента | в сборе | 370 | 370 | 127 | 34,3% | — |
 | DroneXL (`dronexl.co`) | — | сайт / лента | в сборе | 280 | 280 | 41 | 14,6% | — |
-| АрміяInform (только по сферам) (`armyinform.com.ua`) | — | сайт / лента | в сборе | 255 | 255 | 21 | 8,2% | — |
-| operativnoZSU (`tg:operativnoZSU`) | — | Telegram | в сборе | 219 | 219 | 0 | 0,0% | ниже 5% — кандидат в архив |
-| Военное обозрение (`topwar.ru`) | — | сайт / лента | в сборе | 204 | 204 | 53 | 26,0% | — |
-| Лента.ру (`lenta.ru`) | Россия | сайт / лента | в сборе | 196 | 184 | 28 | 14,3% | — |
+| АрміяInform (только по сферам) (`armyinform.com.ua`) | — | сайт / лента | в сборе | 257 | 257 | 21 | 8,2% | — |
+| operativnoZSU (`tg:operativnoZSU`) | — | Telegram | в сборе | 216 | 216 | 0 | 0,0% | ниже 5% — кандидат в архив |
+| Военное обозрение (`topwar.ru`) | — | сайт / лента | в сборе | 207 | 207 | 53 | 25,6% | — |
+| Лента.ру (`lenta.ru`) | Россия | сайт / лента | в сборе | 197 | 185 | 28 | 14,2% | — |
 | Телеканал «Звезда» (только по теме) (`tvzvezda.ru`) | — | сайт / лента | в сборе | 182 | 181 | 58 | 31,9% | — |
-| Defence24 (Polski) (`defence24.pl`) | — | сайт / лента | в сборе | 170 | 170 | 13 | 7,6% | — |
+| Defence24 (Polski) (`defence24.pl`) | — | сайт / лента | в сборе | 172 | 172 | 13 | 7,6% | — |
 | Бастион (bastion-karpenko.ru) (`bastion-karpenko.ru`) | — | сайт / лента | в сборе | 152 | 152 | 68 | 44,7% | — |
 | Unmanned Airspace (`unmannedairspace.info`) | — | сайт / лента | в сборе | 141 | 141 | 51 | 36,2% | — |
-| sbbytoday_by (`tg:sbbytoday_by`) | — | Telegram | в сборе | 139 | 63 | 18 | 12,9% | — |
+| sbbytoday_by (`tg:sbbytoday_by`) | — | Telegram | в сборе | 140 | 63 | 18 | 12,9% | — |
 | Defence Blog (`defence-blog.com`) | — | сайт / лента | в сборе | 138 | 138 | 52 | 37,7% | — |
-| Zona Militar (`zona-militar.com`) | — | сайт / лента | в сборе | 136 | 135 | 10 | 7,4% | — |
+| Zona Militar (`zona-militar.com`) | — | сайт / лента | в сборе | 137 | 136 | 10 | 7,3% | — |
 | Cyprus News (`cyprusnews.eu`) | Кипр | сайт / лента | в сборе | 130 | 120 | 16 | 12,3% | — |
-| Defense Express (`defence-ua.com`) | — | сайт / лента | в сборе | 124 | 124 | 3 | 2,4% | ниже 5% — кандидат в архив |
+| Defense Express (`defence-ua.com`) | — | сайт / лента | в сборе | 125 | 125 | 3 | 2,4% | ниже 5% — кандидат в архив |
+| uav_tech (`tg:uav_tech`) | — | Telegram | в сборе | 116 | 116 | 0 | 0,0% | ниже 5% — кандидат в архив |
 | newsby_btrc (`tg:newsby_btrc`) | — | Telegram | в сборе | 114 | 36 | 12 | 10,5% | — |
-| uav_tech (`tg:uav_tech`) | — | Telegram | в сборе | 114 | 114 | 0 | 0,0% | ниже 5% — кандидат в архив |
-| mod_russia (`tg:mod_russia`) | — | Telegram | в сборе | 108 | 108 | 24 | 22,2% | — |
-| news_uav (`tg:news_uav`) | — | Telegram | в сборе | 106 | 106 | 0 | 0,0% | ниже 5% — кандидат в архив |
-| Ukrainska Pravda — English (только по теме) (`pravda.com.ua-eng`) | — | сайт / лента | в сборе | 102 | 102 | 41 | 40,2% | — |
-| The Kyiv Independent (только по теме) (`kyivindependent.com`) | — | сайт / лента | в сборе | 101 | 101 | 24 | 23,8% | — |
+| mod_russia (`tg:mod_russia`) | — | Telegram | в сборе | 110 | 110 | 24 | 21,8% | — |
+| news_uav (`tg:news_uav`) | — | Telegram | в сборе | 107 | 107 | 0 | 0,0% | ниже 5% — кандидат в архив |
+| Ukrainska Pravda — English (только по теме) (`pravda.com.ua-eng`) | — | сайт / лента | в сборе | 103 | 103 | 41 | 39,8% | — |
+| The Kyiv Independent (только по теме) (`kyivindependent.com`) | — | сайт / лента | в сборе | 102 | 102 | 24 | 23,5% | — |
 | Kyiv Post (только по теме) (`kyivpost.com`) | — | сайт / лента | в сборе | 99 | 99 | 35 | 35,4% | — |
 | milinfolive (`tg:milinfolive`) | — | Telegram | в сборе | 94 | 94 | 0 | 0,0% | ниже 5% — кандидат в архив |
-| Warfiles (только по теме) (`warfiles.ru`) | — | сайт / лента | в сборе | 93 | 93 | 6 | 6,5% | — |
+| Warfiles (только по теме) (`warfiles.ru`) | — | сайт / лента | в сборе | 94 | 94 | 6 | 6,4% | — |
+| ФАКТИ.БГ (`fakti.bg`) | Болгария | сайт / лента | в сборе | 93 | 89 | 8 | 8,6% | — |
 | Israel Defense (`israeldefense.co.il`) | — | сайт / лента | заблокирован | 92 | 91 | 47 | 51,1% | — |
 | Anadolu Ajansı (госинформагентство Турции) (`aa.com.tr`) | Турция | сайт / лента | в сборе | 91 | 14 | 33 | 36,3% | — |
-| ФАКТИ.БГ (`fakti.bg`) | Болгария | сайт / лента | в сборе | 91 | 87 | 8 | 8,8% | — |
 | DroneLife (`dronelife.com`) | — | сайт / лента | в сборе | 89 | 89 | 26 | 29,2% | — |
 | OnAlert (`onalert.gr`) | Греция | сайт / лента | в сборе | 89 | 78 | 20 | 22,5% | — |
 | belta_telegramm (`tg:belta_telegramm`) | — | Telegram | в сборе | 89 | 49 | 19 | 21,3% | — |
@@ -62,20 +62,20 @@
 | Πτήση & Διάστημα (Ptisi) (`ptisidiastima.com`) | Греция | сайт / лента | в сборе | 81 | 68 | 15 | 18,5% | — |
 | БелВПО (`belvpo.com`) | — | сайт / лента | в сборе | 80 | 80 | 32 | 40,0% | — |
 | Defence Industry Europe (`defence-industry.eu`) | — | сайт / лента | в сборе | 79 | 79 | 45 | 57,0% | — |
-| vrv_radar (`tg:vrv_radar`) | — | Telegram | в сборе | 77 | 77 | 0 | 0,0% | ниже 5% — кандидат в архив |
-| UK Defence Journal (`ukdefencejournal.org.uk`) | — | сайт / лента | в сборе | 77 | 77 | 17 | 22,1% | — |
-| Белтелерадиокомпания — news.by (`news.by`) | — | сайт / лента | в сборе | 76 | 36 | 12 | 15,8% | — |
-| УНИАН (`unian.net`) | — | сайт / лента | заблокирован | 75 | 70 | 0 | 0,0% | ниже 5% |
+| Белтелерадиокомпания — news.by (`news.by`) | — | сайт / лента | в сборе | 78 | 36 | 12 | 15,4% | — |
+| UK Defence Journal (`ukdefencejournal.org.uk`) | — | сайт / лента | в сборе | 78 | 77 | 17 | 21,8% | — |
+| vrv_radar (`tg:vrv_radar`) | — | Telegram | в сборе | 76 | 76 | 0 | 0,0% | ниже 5% — кандидат в архив |
+| УНИАН (`unian.net`) | — | сайт / лента | заблокирован | 76 | 71 | 0 | 0,0% | ниже 5% |
 | Фокус (`focus.ua`) | — | сайт / лента | заблокирован | 74 | 71 | 8 | 10,8% | — |
+| Defensa.com (`defensa.com`) | — | сайт / лента | в сборе | 71 | 71 | 5 | 7,0% | — |
 | Stiri pe surse (`stiripesurse.ro`) | Румыния | сайт / лента | в сборе | 70 | 64 | 24 | 34,3% | — |
-| Defensa.com (`defensa.com`) | — | сайт / лента | в сборе | 69 | 69 | 5 | 7,2% | — |
 | Interfax-Ukraine (англ.) (`en.interfax.com.ua`) | — | сайт / лента | заблокирован | 69 | 69 | 24 | 34,8% | — |
 | Yeni Şafak (`yenisafak.com`) | Турция | сайт / лента | в сборе | 68 | 23 | 15 | 22,1% | — |
+| Mashregh News (مشرق) (`mashreghnews.ir`) | — | сайт / лента | в сборе | 67 | 67 | 0 | 0,0% | ниже 5% — кандидат в архив |
 | DefenseRomania (`defenseromania.ro`) | Румыния | сайт / лента | в сборе | 66 | 60 | 17 | 25,8% | — |
 | Digi 24 (`digi24.ro`) | Румыния | сайт / лента | в сборе | 65 | 62 | 25 | 38,5% | — |
-| Mashregh News (مشرق) (`mashreghnews.ir`) | — | сайт / лента | в сборе | 65 | 65 | 0 | 0,0% | ниже 5% — кандидат в архив |
 | Army Recognition — Aerospace (`armyrecognition.com-aerospace`) | — | сайт / лента | в сборе | 62 | 62 | 16 | 25,8% | — |
-| UAS Vision (`uasvision.com`) | — | сайт / лента | в сборе | 61 | 61 | 21 | 34,4% | — |
+| UAS Vision (`uasvision.com`) | — | сайт / лента | в сборе | 59 | 59 | 20 | 33,9% | — |
 | Antena 3 (`antena3.ro`) | Румыния | сайт / лента | в сборе | 58 | 55 | 17 | 29,3% | — |
 | Army Recognition — Land/Army (`armyrecognition.com-army`) | — | сайт / лента | в сборе | 58 | 58 | 19 | 32,8% | — |
 | Haber 7 (`haber7.com`) | Турция | сайт / лента | в сборе | 58 | 23 | 15 | 25,9% | — |
@@ -93,16 +93,16 @@
 | StirileProTV (`stirileprotv.ro`) | Румыния | сайт / лента | в сборе | 46 | 44 | 11 | 23,9% | — |
 | Sigmalive (`sigmalive.com`) | Кипр | сайт / лента | в сборе | 45 | 42 | 6 | 13,3% | — |
 | FPV_vyZOV (`tg:FPV_vyZOV`) | — | Telegram | в сборе | 45 | 45 | 0 | 0,0% | ниже 5% — кандидат в архив |
-| DroneDJ (`dronedj.com`) | — | сайт / лента | в сборе | 43 | 43 | 16 | 37,2% | — |
+| DroneDJ (`dronedj.com`) | — | сайт / лента | в сборе | 42 | 42 | 16 | 38,1% | — |
 | The Aviationist (`theaviationist.com`) | — | сайт / лента | в сборе | 38 | 38 | 9 | 23,7% | — |
 | БЕЛТА (только по сферам / ВПК) (`belta.by`) | — | сайт / лента | в сборе | 37 | 37 | 17 | 45,9% | — |
 | Jurnal.md (`jurnal.md`) | Молдова | сайт / лента | в сборе | 36 | 32 | 12 | 33,3% | — |
 | Military Times (только по сферам) (`militarytimes.com`) | — | сайт / лента | в сборе | 35 | 35 | 5 | 14,3% | — |
 | UNIMEDIA (`unimedia.info`) | Молдова | сайт / лента | в сборе | 35 | 33 | 11 | 31,4% | — |
 | European Defence Review (`edrmagazine.eu`) | — | сайт / лента | в сборе | 34 | 34 | 11 | 32,4% | — |
+| mod.gov.ua (`mod.gov.ua`) | — | сайт / лента | в сборе | 34 | 33 | 7 | 20,6% | — |
 | COS News (`cos-news.ru`) | — | сайт / лента | в сборе | 33 | 33 | 0 | 0,0% | ниже 5% — кандидат в архив |
 | DroneWatch (Europe) (`dronewatch.eu`) | — | сайт / лента | в сборе | 33 | 33 | 2 | 6,1% | — |
-| mod.gov.ua (`mod.gov.ua`) | — | сайт / лента | в сборе | 33 | 32 | 7 | 21,2% | — |
 | NOVA (`nova.bg`) | Болгария | сайт / лента | в сборе | 32 | 31 | 2 | 6,2% | — |
 | Khabar Online (خبرآنلاین) (`khabaronline.ir`) | — | сайт / лента | в сборе | 29 | 29 | 0 | 0,0% | ниже 5% — кандидат в архив |
 | Mehr News Agency (EN) (`en.mehrnews.com`) | — | сайт / лента | в сборе | 28 | 28 | 2 | 7,1% | — |
@@ -207,6 +207,7 @@
 | zloy_dron (`tg:zloy_dron`) | — | Telegram | в сборе | 10 | 10 | 0 | 0,0% | ниже 5% — кандидат в архив |
 | 24sata (`24sata.hr`) | Хорватия | сайт / лента | в сборе | 9 | 8 | 0 | 0,0% | мало материалов |
 | a1on.mk (`a1on.mk`) | Северная Македония | сайт / лента | в сборе | 9 | 9 | 0 | 0,0% | мало материалов |
+| Actu.fr (`actu.fr`) | Франция | сайт / лента | в сборе | 9 | 9 | 0 | 0,0% | мало материалов |
 | ANSA (`ansa.it`) | Италия | сайт / лента | в сборе | 9 | 9 | 0 | 0,0% | мало материалов |
 | BBC News World (только по теме) (`bbc-world`) | — | сайт / лента | в сборе | 9 | 9 | 2 | 22,2% | мало материалов |
 | DNOTICIAS.PT (`dnoticias.pt`) | Португалия | сайт / лента | в сборе | 9 | 9 | 0 | 0,0% | мало материалов |
@@ -218,7 +219,6 @@
 | Evening Standard (`standard.co.uk`) | Великобритания | сайт / лента | в сборе | 9 | 6 | 0 | 0,0% | мало материалов |
 | dronesrussia (`tg:dronesrussia`) | — | Telegram | в сборе | 9 | 9 | 0 | 0,0% | мало материалов |
 | Večer (`vecer.mk`) | Северная Македония | сайт / лента | в сборе | 9 | 9 | 0 | 0,0% | мало материалов |
-| Actu.fr (`actu.fr`) | Франция | сайт / лента | в сборе | 8 | 8 | 0 | 0,0% | мало материалов |
 | Aktualne.cz (`aktualne.cz`) | Чехия | сайт / лента | в сборе | 8 | 7 | 0 | 0,0% | мало материалов |
 | Albeu.com (`albeu.com`) | Албания | сайт / лента | в сборе | 8 | 7 | 0 | 0,0% | мало материалов |
 | Aripaev.ee (`aripaev.ee`) | Эстония | сайт / лента | в сборе | 8 | 0 | 0 | 0,0% | мало материалов |
@@ -232,6 +232,7 @@
 | Magyar Nemzet (`magyarnemzet.hu`) | Венгрия | сайт / лента | в сборе | 8 | 4 | 0 | 0,0% | мало материалов |
 | Полиция Польши (`pl-police-policja`) | Польша | сайт / лента | в сборе | 8 | 7 | 1 | 12,5% | мало материалов |
 | Република (`republika.mk`) | Северная Македония | сайт / лента | в сборе | 8 | 8 | 0 | 0,0% | мало материалов |
+| Resilience Media (`resiliencemedia.co`) | — | сайт / лента | в сборе | 8 | 8 | 0 | 0,0% | мало материалов |
 | СБ. Беларусь сегодня — тег БПЛА (`sb.by-bpla`) | — | сайт / лента | в сборе | 8 | 8 | 0 | 0,0% | мало материалов |
 | Soldat & Technik (`soldat-und-technik.de`) | — | сайт / лента | в сборе | 8 | 8 | 0 | 0,0% | мало материалов |
 | Sud Ouest (`sudouest.fr`) | Франция | сайт / лента | в сборе | 8 | 8 | 0 | 0,0% | мало материалов |
@@ -248,7 +249,6 @@
 | Escudo Digital (`escudodigital.com`) | Испания | сайт / лента | в сборе | 7 | 6 | 0 | 0,0% | мало материалов |
 | Правда Гомель (`gp.by`) | Беларусь | сайт / лента | в сборе | 7 | 1 | 0 | 0,0% | мало материалов |
 | Net.hr (`net.hr`) | Хорватия | сайт / лента | в сборе | 7 | 7 | 0 | 0,0% | мало материалов |
-| Resilience Media (`resiliencemedia.co`) | — | сайт / лента | в сборе | 7 | 7 | 0 | 0,0% | мало материалов |
 | Sabah (`sabah.com.tr`) | Турция | сайт / лента | в сборе | 7 | 0 | 0 | 0,0% | мало материалов |
 | Slobodna Dalmacija (`slobodnadalmacija.hr`) | Хорватия | сайт / лента | в сборе | 7 | 6 | 0 | 0,0% | мало материалов |
 | agatby (`tg:agatby`) | — | Telegram | в сборе | 7 | 1 | 4 | 57,1% | мало материалов |
@@ -374,7 +374,6 @@
 | Samhällsnytt (`samnytt.se`) | Швеция | сайт / лента | в сборе | 3 | 0 | 0 | 0,0% | мало материалов |
 | Sveriges Television (`svt.se`) | Швеция | сайт / лента | в сборе | 3 | 2 | 0 | 0,0% | мало материалов |
 | Министерство обороны Азербайджана (Telegram) (`tg:Azerbaijan_MOD`) | Азербайджан | Telegram | в сборе | 3 | 0 | 0 | 0,0% | мало материалов |
-| Military_engineer (`tg:Military_engineer`) | — | Telegram | в сборе | 3 | 3 | 0 | 0,0% | мало материалов |
 | ФТС России (Telegram) (`tg:customs_rf`) | Россия | Telegram | в сборе | 3 | 1 | 0 | 0,0% | мало материалов |
 | escadrone (`tg:escadrone`) | — | Telegram | в сборе | 3 | 3 | 0 | 0,0% | мало материалов |
 | sudoplatov_official (`tg:sudoplatov_official`) | — | Telegram | в сборе | 3 | 3 | 0 | 0,0% | мало материалов |
@@ -409,6 +408,7 @@
 | Nation.Cymru (`nation.cymru`) | Великобритания | сайт / лента | в сборе | 2 | 1 | 0 | 0,0% | мало материалов |
 | Redwire — Newsroom (`rdw.com-newsroom`) | — | сайт / лента | в сборе | 2 | 2 | 0 | 0,0% | мало материалов |
 | RFI (`rfi.fr`) | Франция | сайт / лента | в сборе | 2 | 1 | 0 | 0,0% | мало материалов |
+| Military_engineer (`tg:Military_engineer`) | — | Telegram | в сборе | 2 | 2 | 0 | 0,0% | мало материалов |
 | housegovby (`tg:housegovby`) | — | Telegram | в сборе | 2 | 2 | 1 | 50,0% | мало материалов |
 | xronikabpla (`tg:xronikabpla`) | — | Telegram | в сборе | 2 | 2 | 0 | 0,0% | мало материалов |
 | War on the Rocks (`warontherocks.com`) | — | сайт / лента | в сборе | 2 | 2 | 0 | 0,0% | мало материалов |
@@ -559,49 +559,49 @@
 
 | источник | страна | тип | последний сбор |
 |---|---|---|---|
-| Aerones — News (`aerones.com-news`) | — | сайт / лента | 02.12.2026 06:01 |
-| Airvolve — Resources (`airvolve.aero-resources`) | — | сайт / лента | 02.12.2026 06:01 |
-| Arms Control Association (только по сферам) (`armscontrol.org`) | — | сайт / лента | 02.12.2026 06:01 |
-| ASD Europe — News (`asd-europe.org-news`) | — | сайт / лента | 02.12.2026 06:02 |
-| Atlas Aerospace — News (`atlasuas.com-news`) | — | сайт / лента | 02.12.2026 06:02 |
-| AeroVironment (AV) — News (компания, США) (`avinc.com`) | — | сайт / лента | 02.12.2026 06:01 |
-| Bellingcat (только по теме) (`bellingcat.com`) | — | сайт / лента | 02.12.2026 06:00 |
-| BELSS — News (`belss.lv-news`) | — | сайт / лента | 02.12.2026 06:01 |
-| Bihus.Info — новини (только по теме) (`bihus.info`) | — | сайт / лента | 02.12.2026 06:02 |
-| Breaking Defense — Electronic Warfare (`breakingdefense.com-ew`) | — | сайт / лента | 02.12.2026 06:01 |
-| Cybernetica — News (`cyber.ee-news`) | — | сайт / лента | 02.12.2026 06:02 |
-| DARPA — News (official) (`darpa.mil`) | — | сайт / лента | 02.12.2026 06:01 |
-| DIU — Latest (official) (`diu.mil`) | — | сайт / лента | 02.12.2026 06:02 |
-| Dronamics — News (компания, Болгария) (`dronamics.com`) | — | сайт / лента | 02.12.2026 06:01 |
-| Drone Industry Insights (аналитика рынка БЛА, Германия) (`droneii.com`) | — | сайт / лента | 02.12.2026 06:01 |
-| DroneZon (`dronezon.com`) | — | сайт / лента | 02.12.2026 06:00 |
-| EASA — News (official, только по теме) (`easa.europa.eu`) | — | сайт / лента | 02.12.2026 06:01 |
-| Federal Register — «unmanned aircraft» (official) (`federalregister.gov-uas`) | — | сайт / лента | 02.12.2026 06:01 |
-| FIXAR — News (`fixar.lv-news`) | — | сайт / лента | 02.12.2026 06:01 |
-| FMI — Nyheder (Управление материально-технического обеспечения и закупок МО Дании) (`fmi.dk`) | — | сайт / лента | 02.12.2026 06:01 |
+| Aerones — News (`aerones.com-news`) | — | сайт / лента | 02.12.2026 09:31 |
+| Airvolve — Resources (`airvolve.aero-resources`) | — | сайт / лента | 02.12.2026 09:31 |
+| Arms Control Association (только по сферам) (`armscontrol.org`) | — | сайт / лента | 02.12.2026 09:31 |
+| ASD Europe — News (`asd-europe.org-news`) | — | сайт / лента | 02.12.2026 09:32 |
+| Atlas Aerospace — News (`atlasuas.com-news`) | — | сайт / лента | 02.12.2026 09:32 |
+| AeroVironment (AV) — News (компания, США) (`avinc.com`) | — | сайт / лента | 02.12.2026 09:31 |
+| Bellingcat (только по теме) (`bellingcat.com`) | — | сайт / лента | 02.12.2026 09:30 |
+| BELSS — News (`belss.lv-news`) | — | сайт / лента | 02.12.2026 09:31 |
+| Bihus.Info — новини (только по теме) (`bihus.info`) | — | сайт / лента | 02.12.2026 09:32 |
+| Breaking Defense — Electronic Warfare (`breakingdefense.com-ew`) | — | сайт / лента | 02.12.2026 09:31 |
+| Cybernetica — News (`cyber.ee-news`) | — | сайт / лента | 02.12.2026 09:32 |
+| DARPA — News (official) (`darpa.mil`) | — | сайт / лента | 02.12.2026 09:30 |
+| DIU — Latest (official) (`diu.mil`) | — | сайт / лента | 02.12.2026 09:32 |
+| Dronamics — News (компания, Болгария) (`dronamics.com`) | — | сайт / лента | 02.12.2026 09:31 |
+| Drone Industry Insights (аналитика рынка БЛА, Германия) (`droneii.com`) | — | сайт / лента | 02.12.2026 09:32 |
+| DroneZon (`dronezon.com`) | — | сайт / лента | 02.12.2026 09:30 |
+| EASA — News (official, только по теме) (`easa.europa.eu`) | — | сайт / лента | 02.12.2026 09:31 |
+| Federal Register — «unmanned aircraft» (official) (`federalregister.gov-uas`) | — | сайт / лента | 02.12.2026 09:31 |
+| FIXAR — News (`fixar.lv-news`) | — | сайт / лента | 02.12.2026 09:31 |
+| FMI — Nyheder (Управление материально-технического обеспечения и закупок МО Дании) (`fmi.dk`) | — | сайт / лента | 02.12.2026 09:31 |
 | fmn.dk (`fmn.dk`) | — | сайт / лента | — |
-| Frankenburg Technologies — News (`frankenburg.tech-news`) | — | сайт / лента | 02.12.2026 06:02 |
-| UK DASA — news (official) (`gov.uk-dasa`) | — | сайт / лента | 02.12.2026 06:01 |
-| UK Dstl — news (official) (`gov.uk-dstl`) | — | сайт / лента | 02.12.2026 06:01 |
-| Granta Autonomy — Newsroom (`grantaautonomy.com-newsroom`) | — | сайт / лента | 02.12.2026 06:01 |
-| HEIGHT Technologies — News (`heighttechnologies.com-news`) | — | сайт / лента | 02.12.2026 06:01 |
-| Huta Stalowa Wola (компания, Польша) (`hsw.pl`) | — | сайт / лента | 02.12.2026 06:01 |
-| LV-TEH — News (`lvteh.lv-news`) | — | сайт / лента | 02.12.2026 06:02 |
-| Microavia — News (`microavia.com`) | — | сайт / лента | 02.12.2026 06:03 |
+| Frankenburg Technologies — News (`frankenburg.tech-news`) | — | сайт / лента | 02.12.2026 09:32 |
+| UK DASA — news (official) (`gov.uk-dasa`) | — | сайт / лента | 02.12.2026 09:30 |
+| UK Dstl — news (official) (`gov.uk-dstl`) | — | сайт / лента | 02.12.2026 09:30 |
+| Granta Autonomy — Newsroom (`grantaautonomy.com-newsroom`) | — | сайт / лента | 02.12.2026 09:31 |
+| HEIGHT Technologies — News (`heighttechnologies.com-news`) | — | сайт / лента | 02.12.2026 09:31 |
+| Huta Stalowa Wola (компания, Польша) (`hsw.pl`) | — | сайт / лента | 02.12.2026 09:31 |
+| LV-TEH — News (`lvteh.lv-news`) | — | сайт / лента | 02.12.2026 09:32 |
+| Microavia — News (`microavia.com`) | — | сайт / лента | 02.12.2026 09:33 |
 | mil.be (`mil.be`) | — | сайт / лента | — |
-| Milrem Robotics — News (`milremrobotics.com-news`) | — | сайт / лента | 02.12.2026 06:01 |
-| Missile Defense Advocacy Alliance (`missiledefenseadvocacy.org`) | — | сайт / лента | 02.12.2026 06:01 |
-| МВД РБ (`mvd.gov.by`) | — | сайт / лента | 02.12.2026 06:01 |
-| МНС РБ (сайт) (`nalog.gov.by`) | — | сайт / лента | 02.12.2026 06:02 |
-| Nammo — News (компания, Норвегия/Финляндия) (`nammo.com`) | — | сайт / лента | 02.12.2026 06:01 |
-| NVIDIA Newsroom (official, только по ключам/сферам) (`nvidianews.nvidia.com`) | — | сайт / лента | 02.12.2026 06:01 |
-| OpenWorks Engineering — News (компания, Великобритания, C-UAS) (`openworksengineering.com`) | — | сайт / лента | 02.12.2026 06:01 |
-| Oryx (`oryxspioenkop.com`) | — | сайт / лента | 02.12.2026 06:01 |
-| Портал Президента РБ (`president.gov.by`) | — | сайт / лента | 02.12.2026 06:01 |
-| Генеральная прокуратура РБ (сайт) (`prokuratura.gov.by`) | — | сайт / лента | 02.12.2026 06:02 |
-| Redditum — Jaunumi (`redditum.lv-jaunumi`) | — | сайт / лента | 02.12.2026 06:01 |
-| RSI Europe — News (`rsieu.com-news`) | — | сайт / лента | 02.12.2026 06:01 |
-| Слідство.Інфо (только по теме) (`slidstvo.info`) | — | сайт / лента | 02.12.2026 06:01 |
+| Milrem Robotics — News (`milremrobotics.com-news`) | — | сайт / лента | 02.12.2026 09:31 |
+| Missile Defense Advocacy Alliance (`missiledefenseadvocacy.org`) | — | сайт / лента | 02.12.2026 09:31 |
+| МВД РБ (`mvd.gov.by`) | — | сайт / лента | 02.12.2026 09:31 |
+| МНС РБ (сайт) (`nalog.gov.by`) | — | сайт / лента | 02.12.2026 09:32 |
+| Nammo — News (компания, Норвегия/Финляндия) (`nammo.com`) | — | сайт / лента | 02.12.2026 09:31 |
+| NVIDIA Newsroom (official, только по ключам/сферам) (`nvidianews.nvidia.com`) | — | сайт / лента | 02.12.2026 09:31 |
+| OpenWorks Engineering — News (компания, Великобритания, C-UAS) (`openworksengineering.com`) | — | сайт / лента | 02.12.2026 09:31 |
+| Oryx (`oryxspioenkop.com`) | — | сайт / лента | 02.12.2026 09:31 |
+| Портал Президента РБ (`president.gov.by`) | — | сайт / лента | 02.12.2026 09:31 |
+| Генеральная прокуратура РБ (сайт) (`prokuratura.gov.by`) | — | сайт / лента | 02.12.2026 09:32 |
+| Redditum — Jaunumi (`redditum.lv-jaunumi`) | — | сайт / лента | 02.12.2026 09:31 |
+| RSI Europe — News (`rsieu.com-news`) | — | сайт / лента | 02.12.2026 09:31 |
+| Слідство.Інфо (только по теме) (`slidstvo.info`) | — | сайт / лента | 02.12.2026 09:30 |
 | Drones_Belarus (`tg:Drones_Belarus`) | — | Telegram | — |
 | INFRONT_Z (`tg:INFRONT_Z`) | — | Telegram | — |
 | KGB_BY_channel (`tg:KGB_BY_channel`) | — | Telegram | — |
@@ -626,13 +626,13 @@
 | texotdelBPLA (`tg:texotdelBPLA`) | — | Telegram | — |
 | toro_ua (`tg:toro_ua`) | — | Telegram | — |
 | y_everyday (`tg:y_everyday`) | — | Telegram | — |
-| Threod Systems — Events (`threod.com-events`) | — | сайт / лента | 02.12.2026 06:01 |
-| Threod Systems — Events (листинг) (`threod.com-events-listing`) | — | сайт / лента | 02.12.2026 06:02 |
-| Threod Systems — News (`threod.com-news`) | — | сайт / лента | 02.12.2026 06:01 |
-| Unmanned Defense Systems — News (`udefenses.com-news`) | — | сайт / лента | 02.12.2026 06:02 |
-| DJI Viewpoints — Newsroom (`viewpoints.dji.com`) | — | сайт / лента | 02.12.2026 06:01 |
-| Grupa WB — aktualności (компания, Польша) (`wbgroup.pl`) | — | сайт / лента | 02.12.2026 06:01 |
-| Windracers — News (компания, Великобритания) (`windracers.com`) | — | сайт / лента | 02.12.2026 06:01 |
+| Threod Systems — Events (`threod.com-events`) | — | сайт / лента | 02.12.2026 09:31 |
+| Threod Systems — Events (листинг) (`threod.com-events-listing`) | — | сайт / лента | 02.12.2026 09:32 |
+| Threod Systems — News (`threod.com-news`) | — | сайт / лента | 02.12.2026 09:31 |
+| Unmanned Defense Systems — News (`udefenses.com-news`) | — | сайт / лента | 02.12.2026 09:32 |
+| DJI Viewpoints — Newsroom (`viewpoints.dji.com`) | — | сайт / лента | 02.12.2026 09:31 |
+| Grupa WB — aktualności (компания, Польша) (`wbgroup.pl`) | — | сайт / лента | 02.12.2026 09:31 |
+| Windracers — News (компания, Великобритания) (`windracers.com`) | — | сайт / лента | 02.12.2026 09:31 |
 | ztem.by (`ztem.by`) | — | сайт / лента | — |
 | Гражданская защита Австрии (BMI) (`at-emergencies-bmi`) | Австрия | сайт / лента | — |
 | МВД Австрии (`at-interior-bmi`) | Австрия | сайт / лента | — |
