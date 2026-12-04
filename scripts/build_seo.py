@@ -48,7 +48,10 @@ NAV = [
     ("Новостная карта", "news-map/"),
     ("Карта реестра", "map/"),
     ("Граф связей", "graph/"),
+    ("Реестр сил и компаний", "companies.csv"),   # t246u: полный набор переходов, как в шапке остальных страниц
     ("ОИ 5×5", "OI_5x5.html"),
+    ("Данные ОИ 5×5", "data/oi5x5/"),
+    ("Разрыв упоминаний", "data/mention_gap.html"),
     ("Источники сбора", "SOURCES.html"),
     ("Программы DARPA", "darpa-programs/"),
     ("Поиск", "search.html"),
@@ -347,6 +350,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
         fav_ico = prefix + "assets/favicon.ico"
         apple = prefix + "assets/apple-touch-icon.png"
         asof_js = prefix + "assets/asof.js"
+        explain_js = prefix + "news-map/explain.js?v=t246u"
         rss = prefix + "rss.xml"
         atom = prefix + "atom.xml"
     else:
@@ -357,6 +361,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
         fav_ico = prefix + "assets/favicon.ico"
         apple = prefix + "assets/apple-touch-icon.png"
         asof_js = prefix + "assets/asof.js"
+        explain_js = prefix + "news-map/explain.js?v=t246u"
         rss = prefix + "rss.xml"
         atom = prefix + "atom.xml"
         if depth > 0:
@@ -416,7 +421,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
 <link rel="alternate" type="application/atom+xml" title="{html.escape(SITE_NAME)} — лента Atom" href="{html.escape(SITE + '/atom.xml')}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="{html.escape(css)}">
+<link rel="stylesheet" href="{html.escape(css)}?v=t246u">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {extra_head}
 </head>
@@ -426,7 +431,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
   <nav class="cbr-nav">
     {''.join(nav)}
   </nav>
-  <span class="cbr-asof" id="cbr-asof"><span class="cbr-last">последнее обновление <b>{html.escape(as_of or '—')} Europe/Minsk</b></span></span>
+  <span class="cbr-asof" id="cbr-asof" data-asof="{html.escape(as_of or '')}"><span class="cbr-last">последнее обновление <b>{html.escape(as_of or '—')} Europe/Minsk</b></span></span>
 </header>
 <main class="cbr-doc">
 {crumbs}
@@ -434,6 +439,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
 </main>
 <footer class="cbr-foot">{html.escape(SITE_NAME)} · сведения на {html.escape(as_of or '—')} Europe/Minsk · <a href="https://github.com/SKB-BY/cbr-news-materials">репозиторий</a><br>© 2026 {html.escape(AUTHOR)}. Все права защищены. Разработчик — {html.escape(AUTHOR)}. · новости — собственность их источников</footer>
 <script src="{html.escape(asof_js)}"></script>
+<script src="{html.escape(explain_js)}"></script>
 </body>
 </html>
 """

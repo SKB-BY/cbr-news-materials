@@ -1,6 +1,7 @@
 /* КОНТУР - I-OSINT BY — шапка (последнее обновление, актуально, СБОР ДАННЫХ, До следующего среза ЧЧ:ММ),
    справка по окрасу, субъективности и ОИ 5×5, честный таймер среза (t149u), разъяснение текущего значения при наведении (t72u, t83u, t113u, 14.11.2026);
-   t136u-1 (16.11.2026): значки окраса и субъективности из разметки отчёта. */
+   t136u-1 (16.11.2026): значки окраса и субъективности из разметки отчёта;
+   t246u (04.12.2026): боковая выезжающая панель — меню переходов и кнопки управления, одна на все страницы. */
 (function(){
 "use strict";
 var TZ="Europe/Minsk";
@@ -118,7 +119,8 @@ function visits(){
     if(n==null || isNaN(+n)) throw new Error("bad");
     text="Посещений: "+(+n).toLocaleString("ru-RU")+" (с 13.11.2026)";
     if(!pop.hidden) pop.textContent=text;
-  }).catch(function(){ text="счётчик недоступен"; if(!pop.hidden) pop.textContent=text; });
+    sideVisits(text);   /* t246u: то же число в боковой панели (на телефоне нет наведения) */
+  }).catch(function(){ text="счётчик недоступен"; if(!pop.hidden) pop.textContent=text; sideVisits("счётчик недоступен"); });
 }
 function chrome(){
   var el=document.getElementById("cbr-asof")||document.querySelector(".cbr-asof"); if(!el) return;
@@ -298,6 +300,112 @@ function enhanceReport(){
     });
   });
 }
-function init(){ chrome(); enhanceReport(); }
+// ---------- t246u (GREEN, 04.12.2026): боковая выезжающая панель — меню переходов и кнопки управления ----------
+// Единый список разделов для всех страниц (группы раскрыты, сворачиваются по нажатию). Без JavaScript остаётся прежнее меню в шапке.
+var SIDE_MENU=[
+  {t:"Главная",i:"home",u:""},
+  {g:"Отчёты и прогноз",i:"doc",items:[["Актуальный отчёт","%D0%90%D0%9A%D0%A2%D0%A3%D0%90%D0%9B%D0%AC%D0%9D%D0%AB%D0%99_%D0%9E%D0%A2%D0%A7%D0%81%D0%A2.html"],
+    ["ИИД-100","iid/"],["Таймлайн сюжетов","iid/timeline/"],["Прогноз 15 суток","forecast/"]]},
+  {g:"Карты и связи",i:"map",items:[["Новостная карта","news-map/"],["Карта реестра","map/"],["Граф связей","graph/"]]},
+  {g:"Реестр",i:"db",items:[["Реестр сил и компаний","companies.csv"],["Программы DARPA","darpa-programs/"],["Разрыв упоминаний","data/mention_gap.html"]]},
+  {g:"ОИ 5×5 и методика",i:"grid",items:[["ОИ 5×5","OI_5x5.html"],["Цветная матрица ОИ 5×5","oi-5x5/"],["Данные ОИ 5×5","data/oi5x5/"],
+    ["Методика ИИД-100","iid/IID_METHOD.html"],["Формулы прогноза","forecast/FORMULAS.html"]]},
+  {g:"Источники",i:"src",items:[["Источники сбора","SOURCES.html"],["Журнал подключений","INGEST_LOG.html"]]},
+  {t:"Поиск",i:"search",u:"search.html"}
+];
+var SIDE_ALT={"news-map/":["news-map/text.html","Текстовая версия"],"map/":["map/text.html","Текстовая версия"],"graph/":["graph/text.html","Текстовая версия"],
+  "iid/timeline/":["iid/timeline/text.html","Текстовая версия"],"news-map/text.html":["news-map/","Интерактивная версия"],"map/text.html":["map/","Интерактивная версия"],
+  "graph/text.html":["graph/","Интерактивная версия"],"iid/timeline/text.html":["iid/timeline/","Интерактивная версия"]};
+var ICO={home:"M3 11l9-7 9 7v9H15v-6H9v6H3z",doc:"M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7",map:"M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14",
+  db:"M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3",
+  grid:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",src:"M5 18.5h.01M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16",
+  search:"M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4.2-4.2",menu:"M4 6h16M4 12h16M4 18h16",x:"M6 6l12 12M18 6L6 18",
+  help:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.5 9.2a2.6 2.6 0 0 1 5 .9c0 1.8-2.5 2.2-2.5 3.9M12 17.2h.01",text:"M4 6h16M4 10h16M4 14h10M4 18h13",
+  up:"M12 19V5M5 12l7-7 7 7",arr:"M6 9l6 6 6-6",item:"M9 6l6 6-6 6"};
+function ico(n){ return '<svg class="cbr-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+ICO[n]+'"/></svg>'; }
+function sideRel(){
+  var p=location.pathname, b;
+  try{ b=new URL(BASE,location.href).pathname; }catch(e){ b="/cbr-news-materials/"; }
+  try{ p=decodeURIComponent(p); b=decodeURIComponent(b); }catch(e){}
+  if(p.indexOf(b)===0) p=p.slice(b.length); else p=p.replace(/^\//,"");
+  return p.replace(/(^|\/)index\.html$/,"$1").replace(/(^|\/)README\.html$/,"$1");
+}
+function sideUrl(u){ return BASE+u; }
+function sideCur(u,rel){ var d=u; try{ d=decodeURIComponent(u); }catch(e){} return d===rel; }
+function side(){
+  if(document.getElementById("cbr-side")) return;
+  var bar=document.querySelector(".cbr-bar"); if(!bar) return;
+  var rel=sideRel(), root=document.documentElement, uid=0;
+  function link(t,u,i,sub){ var on=sideCur(u,rel);
+    return '<li><a class="cbr-side-it'+(on?' on':'')+'" href="'+esc(sideUrl(u))+'"'+(on?' aria-current="page"':'')+(sub?'':' title="'+esc(t)+'"')+'>'+ico(i)+'<span class="cbr-side-lbl">'+esc(t)+'</span></a></li>'; }
+  var h='<div class="cbr-side-head"><button type="button" class="cbr-side-tg" aria-controls="cbr-side" aria-expanded="false" aria-label="Развернуть меню" title="Развернуть меню">'+ico("menu")+'</button>'+
+    '<a class="cbr-side-mark" href="'+esc(BASE)+'"><b>CBR</b><span>КОНТУР - I-OSINT BY</span></a>'+
+    '<button type="button" class="cbr-side-tg cbr-side-x" aria-controls="cbr-side" aria-label="Закрыть меню" title="Закрыть меню">'+ico("x")+'</button></div>'+
+    '<div class="cbr-side-body"><nav class="cbr-side-sec" aria-label="Разделы"><p class="cbr-side-h">Разделы</p><ul>';
+  SIDE_MENU.forEach(function(m){
+    if(!m.g){ h+=link(m.t,m.u,m.i); return; }
+    var id="cbr-side-g"+(++uid), has=m.items.some(function(x){ return sideCur(x[1],rel); });
+    h+='<li><button type="button" class="cbr-side-g'+(has?' has-on':'')+'" aria-expanded="true" aria-controls="'+id+'" title="'+esc(m.g)+'">'+ico(m.i)+
+       '<span class="cbr-side-lbl">'+esc(m.g)+'</span><svg class="cbr-ico cbr-side-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+ICO.arr+'"/></svg></button>'+
+       '<ul class="cbr-side-sub open" id="'+id+'">';   /* все разделы раскрыты: каждая кнопка перехода видна сразу */
+    m.items.forEach(function(x){ h+=link(x[0],x[1],"item",1); });
+    h+='</ul></li>';
+  });
+  h+='</ul></nav><section class="cbr-side-sec cbr-side-ctl" aria-label="Управление"><p class="cbr-side-h">Управление</p><ul>';
+  var alt=SIDE_ALT[rel];
+  if(alt) h+=link(alt[1],alt[0],"text");
+  h+='<li class="cbr-side-help"></li><li><button type="button" class="cbr-side-it cbr-side-up" title="Наверх страницы">'+ico("up")+'<span class="cbr-side-lbl">Наверх страницы</span></button></li></ul>'+
+     '<form class="cbr-side-q" role="search" method="get" action="'+esc(sideUrl("search.html"))+'"><input type="search" name="q" placeholder="Поиск по сайту" aria-label="Поиск по сайту"><button type="submit">НАЙТИ</button></form></section>'+
+     '<section class="cbr-side-sec cbr-side-st" aria-label="Состояние"><p class="cbr-side-h" style="margin-left:0">Состояние</p><div class="cbr-side-vis">Посещений: <b id="cbr-side-visits">—</b></div></section>'+
+     '</div><div class="cbr-side-foot">© 2026 GREEN-CBR. Все права защищены.</div>';
+  var aside=document.createElement("aside"); aside.id="cbr-side"; aside.className="cbr-side"; aside.setAttribute("aria-label","Меню КОНТУР"); aside.innerHTML=h;
+  var bg=document.createElement("div"); bg.className="cbr-side-bg";
+  var burger=document.createElement("button"); burger.type="button"; burger.className="cbr-burger"; burger.setAttribute("aria-controls","cbr-side");
+  burger.setAttribute("aria-expanded","false"); burger.setAttribute("aria-label","Открыть меню"); burger.title="Меню"; burger.innerHTML=ico("menu");
+  bar.insertBefore(burger,bar.firstChild);
+  document.body.appendChild(bg); document.body.appendChild(aside);
+  root.classList.add("cbr-side-on");
+  // кнопки управления из шапки — в панель (обработчики сохраняются)
+  var help=document.querySelector(".cbr-bar .cbr-help-btn"), slot=aside.querySelector(".cbr-side-help");
+  if(help){ help.innerHTML=ico("help")+'<span class="cbr-side-lbl">Справка: окрас, ОИ 5×5</span>'; help.title="Справка: окрас, субъективность, ОИ 5×5"; slot.appendChild(help); }
+  else slot.parentNode.removeChild(slot);
+  // строка состояния (обновление, «актуально», таймер среза): на узком экране шапка её скрывает — переносим в панель
+  var st=aside.querySelector(".cbr-side-st"), vis=aside.querySelector(".cbr-side-vis"), asof=document.getElementById("cbr-asof"), mark=document.createComment("cbr-asof");
+  var mqN=window.matchMedia("(max-width:900px)"), mqR=window.matchMedia("(min-width:1024px)");
+  if(asof){ asof.parentNode.insertBefore(mark,asof); }
+  function placeAsof(){ if(!asof) return; if(mqN.matches){ if(asof.parentNode!==st) st.insertBefore(asof,vis); } else if(asof.parentNode!==mark.parentNode) mark.parentNode.insertBefore(asof,mark.nextSibling); }
+  placeAsof();
+  var tgs=[burger].concat([].slice.call(aside.querySelectorAll(".cbr-side-tg"))), isOpen=false, lastFocus=null;
+  function setOpen(v,focusBack){
+    isOpen=!!v; aside.classList.toggle("open",isOpen); bg.classList.toggle("on",isOpen);
+    tgs.forEach(function(b){ if(!b.classList.contains("cbr-side-x")){ b.setAttribute("aria-expanded",isOpen?"true":"false"); b.setAttribute("aria-label",isOpen?"Закрыть меню":(b===burger?"Открыть меню":"Развернуть меню")); } });
+    if(isOpen){ aside.setAttribute("role","dialog"); aside.setAttribute("aria-modal","true"); root.classList.toggle("cbr-side-lock",!mqR.matches);
+      lastFocus=document.activeElement; var f=aside.querySelector(".cbr-side-it.on")||aside.querySelector(".cbr-side-x"); setTimeout(function(){ try{ f.focus({preventScroll:true}); }catch(e){} },30); }
+    else { aside.removeAttribute("role"); aside.removeAttribute("aria-modal"); root.classList.remove("cbr-side-lock");
+      if(focusBack!==false){ var b=mqR.matches? aside.querySelector(".cbr-side-tg") : burger; if(lastFocus&&lastFocus!==document.body&&document.contains(lastFocus)&&!aside.contains(lastFocus)) b=lastFocus; try{ b.focus({preventScroll:true}); }catch(e){} } }
+  }
+  tgs.forEach(function(b){ b.addEventListener("click",function(e){ e.stopPropagation(); setOpen(b.classList.contains("cbr-side-x")? false : !isOpen); }); });
+  bg.addEventListener("click",function(){ setOpen(false); });
+  document.addEventListener("keydown",function(e){
+    if(!isOpen) return;
+    if(e.key==="Escape"){ setOpen(false); return; }
+    if(e.key==="Tab"){ var f=[].slice.call(aside.querySelectorAll("a[href],button,input")).filter(function(x){ return x.offsetParent!==null; }); if(!f.length) return;
+      var a=f[0], z=f[f.length-1];
+      if(e.shiftKey&&(document.activeElement===a||!aside.contains(document.activeElement))){ e.preventDefault(); z.focus(); }
+      else if(!e.shiftKey&&(document.activeElement===z||!aside.contains(document.activeElement))){ e.preventDefault(); a.focus(); } }
+  });
+  [].slice.call(aside.querySelectorAll(".cbr-side-g")).forEach(function(g){ g.addEventListener("click",function(){
+    var sub=document.getElementById(g.getAttribute("aria-controls"));
+    if(mqR.matches&&!isOpen){ setOpen(true); g.setAttribute("aria-expanded","true"); sub.classList.add("open"); setTimeout(function(){ g.focus({preventScroll:true}); },40); return; }
+    var v=g.getAttribute("aria-expanded")!=="true"; g.setAttribute("aria-expanded",v?"true":"false"); sub.classList.toggle("open",v); }); });
+  aside.querySelector(".cbr-side-up").addEventListener("click",function(){ setOpen(false,false); window.scrollTo({top:0,behavior:"smooth"}); });
+  if(help) help.addEventListener("click",function(){ if(isOpen) setOpen(false,false); });
+  aside.addEventListener("click",function(e){ var a=e.target.closest&&e.target.closest("a[href]"); if(a&&isOpen&&a.getAttribute("href").indexOf("#")<0) setOpen(false,false); });
+  function onMq(){ placeAsof(); if(isOpen) root.classList.toggle("cbr-side-lock",!mqR.matches); }
+  [mqN,mqR].forEach(function(m){ if(m.addEventListener) m.addEventListener("change",onMq); else if(m.addListener) m.addListener(onMq); });
+  sideVisits(window.__cbrVisitsText);
+}
+function sideVisits(t){ window.__cbrVisitsText=t; var e=document.getElementById("cbr-side-visits"); if(e&&t) e.textContent=String(t).replace(/^Посещений:\s*/,""); }
+function init(){ chrome(); try{ side(); }catch(err){ if(window.console) console.warn("cbr-side",err); } enhanceReport(); }
 if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",init); else init();
 })();

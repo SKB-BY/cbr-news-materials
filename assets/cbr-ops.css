@@ -214,3 +214,83 @@ table.hm-t td.hm-nw{white-space:nowrap}
 .gs-st{font:11px var(--mono);color:var(--muted)} .gs-g{margin:12px 0 4px;font:600 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
 .gs-r{padding:5px 0;border-bottom:1px solid var(--line);font-size:13px} .gs-r .m{color:var(--muted);font:11px var(--mono)}
 @media (max-width:640px){.hm-big{font-size:22px}.hm-big.hm-sm{font-size:18px}.hm-tile{min-height:0}}
+
+/* ---------- t246u (GREEN, 04.12.2026): боковая выезжающая панель — меню переходов и кнопки управления ---------- */
+:root{--side-rail:56px;--side-w:288px}
+.cbr-burger,.cbr-side-tg{flex:none;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;margin:0;
+  background:transparent;border:1px solid var(--line-2);border-radius:2px;color:var(--text);cursor:pointer}
+.cbr-burger:hover,.cbr-side-tg:hover,.cbr-burger[aria-expanded=true]{border-color:var(--accent);color:var(--accent);background:var(--panel-2)}
+.cbr-burger:focus-visible,.cbr-side-tg:focus-visible,.cbr-side a:focus-visible,.cbr-side button:focus-visible,.cbr-side input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.cbr-ico{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html.cbr-side-on .cbr-bar > .cbr-nav{display:none}
+html.cbr-side-on .cbr-bar > .cbr-asof{margin-left:auto}
+.cbr-side-bg{position:fixed;inset:0;z-index:1990;background:rgba(4,6,9,.62);opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s linear .25s}
+.cbr-side-bg.on{opacity:1;visibility:visible;transition:opacity .25s ease}
+.cbr-side{position:fixed;top:0;left:0;bottom:0;z-index:2000;width:min(var(--side-w),86vw);display:flex;flex-direction:column;
+  background:linear-gradient(180deg,#12151a,#0d1014);border-right:1px solid var(--line);box-shadow:none;color:var(--text);
+  font:13px/1.35 var(--sans);transform:translateX(-102%);visibility:hidden;transition:transform .28s ease,width .28s ease,visibility 0s linear .28s}
+.cbr-side.open{transform:none;visibility:visible;box-shadow:8px 0 28px rgba(0,0,0,.45);transition:transform .28s ease,width .28s ease}
+.cbr-side-head{height:var(--bar);flex:none;display:flex;align-items:center;gap:10px;padding:0 10px 0 11px;border-bottom:1px solid var(--line)}
+.cbr-side-mark{display:flex;align-items:center;gap:9px;min-width:0;color:var(--text)!important;text-decoration:none!important}
+.cbr-side-mark b{font:600 12px/1 var(--mono);letter-spacing:.18em;padding:5px 7px;border:1px solid var(--accent);color:var(--accent);border-radius:2px}
+.cbr-side-mark span{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cbr-side-x{margin-left:auto}
+.cbr-side-body{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:6px 0 10px;scrollbar-width:thin}
+.cbr-side-sec{padding:4px 0;border-top:1px solid var(--line)}
+.cbr-side-sec:first-child{border-top:0}
+.cbr-side-h{margin:6px 14px 4px;font:600 10px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.cbr-side ul{list-style:none;margin:0;padding:0}
+.cbr-side-it,.cbr-side-g{display:flex;align-items:center;gap:12px;width:100%;min-height:38px;padding:7px 14px 7px 18px;border:0;border-left:2px solid transparent;
+  background:transparent;color:var(--muted);font:500 12px/1.3 var(--sans);letter-spacing:.04em;text-transform:uppercase;text-align:left;cursor:pointer;text-decoration:none!important}
+.cbr-side-it:hover,.cbr-side-g:hover{color:var(--text);background:var(--panel-2)}
+.cbr-side-it.on{color:var(--text);background:var(--panel-2);border-left-color:var(--accent)}
+.cbr-side-it.on .cbr-ico{color:var(--accent)}
+.cbr-side-g.has-on{color:var(--text)}
+.cbr-side-g .cbr-side-arr{margin-left:auto;transition:transform .2s ease}
+.cbr-side-g[aria-expanded=true] .cbr-side-arr{transform:rotate(180deg)}
+.cbr-side-sub{display:none;background:#0f1216;border-left:1px solid var(--line);margin:0 0 4px 27px}
+.cbr-side-sub.open{display:block}
+.cbr-side-sub .cbr-side-it{min-height:34px;padding:6px 12px 6px 16px;text-transform:none;letter-spacing:.01em;font-size:12.5px}
+.cbr-side-lbl{flex:1;min-width:0;white-space:normal}
+.cbr-side-q{display:flex;gap:6px;margin:6px 14px 4px}
+.cbr-side-q input{flex:1;min-width:0;height:32px;padding:0 9px;background:var(--bg);border:1px solid var(--line-2);border-radius:2px;color:var(--text);font:13px var(--sans)}
+.cbr-side-q button{height:32px;padding:0 10px;background:transparent;border:1px solid var(--accent-2);border-radius:2px;color:var(--accent);font:600 10.5px var(--mono);letter-spacing:.1em;cursor:pointer}
+.cbr-side-q button:hover{background:var(--panel-2);color:var(--text)}
+.cbr-side .cbr-help-btn{display:flex;align-items:center;gap:12px;width:100%;min-height:38px;padding:7px 14px 7px 18px;border:0;border-left:2px solid transparent;border-radius:0;
+  background:transparent;color:var(--muted);font:500 12px/1.3 var(--sans);letter-spacing:.04em;text-transform:uppercase;text-align:left}
+.cbr-side .cbr-help-btn:hover,.cbr-side .cbr-help-btn[aria-expanded=true]{color:var(--text);background:var(--panel-2)}
+.cbr-side-st{padding:4px 14px 8px}
+.cbr-side-st .cbr-asof{display:flex;flex-direction:column;align-items:flex-start;gap:7px;margin:4px 0 0;font:11px/1.35 var(--mono);white-space:normal}
+.cbr-side-st .cbr-asof > span{grid-row:auto;grid-column:auto;align-self:flex-start}
+.cbr-side-vis{margin-top:7px;font:11px/1.35 var(--mono);color:var(--muted)}
+.cbr-side-vis b{color:var(--text);font-weight:600}
+.cbr-side-foot{flex:none;padding:9px 14px;border-top:1px solid var(--line);font:10.5px/1.35 var(--mono);color:var(--muted);background:#0f1216}
+/* страницы со своими глобальными стилями кнопок (button{… !important}) не должны менять вид панели */
+.cbr-side button.cbr-side-g,.cbr-side button.cbr-side-it,.cbr-side button.cbr-help-btn{background:transparent!important;border:0!important;border-left:2px solid transparent!important;border-radius:0!important;color:var(--muted)!important}
+.cbr-side button.cbr-side-g:hover,.cbr-side button.cbr-side-it:hover,.cbr-side button.cbr-help-btn:hover,.cbr-side button.cbr-help-btn[aria-expanded=true]{background:var(--panel-2)!important;color:var(--text)!important}
+.cbr-side button.cbr-side-g.has-on{color:var(--text)!important}
+button.cbr-burger,.cbr-side button.cbr-side-tg{background:transparent!important;border:1px solid var(--line-2)!important;border-radius:2px!important;color:var(--text)!important;padding:0!important}
+button.cbr-burger:hover,button.cbr-burger[aria-expanded=true],.cbr-side button.cbr-side-tg:hover{background:var(--panel-2)!important;border-color:var(--accent)!important;color:var(--accent)!important}
+.cbr-side .cbr-side-q button{background:transparent!important;border:1px solid var(--accent-2)!important;border-radius:2px!important;color:var(--accent)!important;padding:0 10px!important}
+.cbr-side .cbr-side-q input{background:var(--bg)!important;border:1px solid var(--line-2)!important;border-radius:2px!important}
+html.cbr-side-lock,html.cbr-side-lock body{overflow:hidden}
+/* десктоп: узкая панель-рейка со значками всегда видна; кнопка раскрывает её на ширину меню поверх страницы */
+@media (min-width:1024px){
+  html.cbr-side-on body{padding-left:var(--side-rail)}
+  html.cbr-side-on .cbr-bar > .cbr-burger{display:none}
+  .cbr-side{transform:none;visibility:visible;width:var(--side-rail);transition:width .28s ease}
+  .cbr-side.open{width:var(--side-w)}
+  .cbr-side:not(.open) .cbr-side-arr,.cbr-side:not(.open) .cbr-side-h,
+  .cbr-side:not(.open) .cbr-side-q,.cbr-side:not(.open) .cbr-side-st,.cbr-side:not(.open) .cbr-side-foot,.cbr-side:not(.open) .cbr-side-x,
+  .cbr-side:not(.open) .cbr-side-sub{display:none}
+  .cbr-side:not(.open) .cbr-side-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .cbr-side:not(.open) .cbr-side-it,.cbr-side:not(.open) .cbr-side-g,.cbr-side:not(.open) .cbr-help-btn{justify-content:center;padding-left:0;padding-right:0}
+  .cbr-side:not(.open) .cbr-side-head{padding:0;justify-content:center}
+  .cbr-side:not(.open) .cbr-side-mark{display:none}
+  .cbr-side.open .cbr-side-tg:not(.cbr-side-x){display:none}
+  .cbr-side:not(.open) .cbr-side-sec{padding:2px 0}
+}
+@media (max-width:1023.98px){ .cbr-side-tg:not(.cbr-side-x){display:none} }
+@media (max-width:900px){ html.cbr-side-on .cbr-bar{gap:10px;padding:0 10px} html.cbr-side-on .cbr-mark{min-width:0} html.cbr-side-on .cbr-mark span{display:inline;overflow:hidden;text-overflow:ellipsis;font-size:12.5px} }
+@media (prefers-reduced-motion:reduce){ .cbr-side,.cbr-side.open,.cbr-side-bg,.cbr-side-g .cbr-side-arr{transition:none} }
+@media print{ .cbr-side,.cbr-side-bg,.cbr-burger{display:none!important} html.cbr-side-on body{padding-left:0} }

@@ -57,6 +57,7 @@ figure.ch figcaption{font:11px var(--sans);color:var(--muted)}
 .ch-me{fill:#e0a030;stroke:#fff;stroke-width:1}
 .spark polyline{stroke:#5aa0ff}
 @media (max-width:700px){
+  table.fc{display:block;max-width:100%;overflow-x:auto}  /* t246u: без горизонтальной прокрутки страницы на телефоне */
   .unit-card table.fc,.unit-card table.fc tbody,.unit-card table.fc tr,.unit-card table.fc td{display:block;width:100%;border:0}
   .unit-card table.fc tr{border-bottom:1px solid var(--line);margin:0 0 8px;padding:0 0 8px}
   .unit-card table.fc td{padding:4px 0}
@@ -70,10 +71,19 @@ figure.ch figcaption{font:11px var(--sans);color:var(--muted)}
     <a href="../%D0%90%D0%9A%D0%A2%D0%A3%D0%90%D0%9B%D0%AC%D0%9D%D0%AB%D0%99_%D0%9E%D0%A2%D0%A7%D0%81%D0%A2.html">Актуальный отчёт</a>
     <a href="../iid/">ИИД-100</a>
     <a href="../iid/timeline/">Таймлайн сюжетов</a>
-    <a class="is-active" href="./">Прогноз 15 суток</a>
-    <a href="../news-map/">Карта</a>
-    <a href="../graph/">Связи</a>
+    <a class="on" href="./">Прогноз 15 суток</a>
+    <a href="../news-map/">Новостная карта</a>
+    <a href="../map/">Карта реестра</a>
+    <a href="../graph/">Граф связей</a>
+    <a href="../companies.csv">Реестр сил и компаний</a>
+    <a href="../OI_5x5.html">ОИ 5×5</a>
+    <a href="../data/oi5x5/">Данные ОИ 5×5</a>
+    <a href="../data/mention_gap.html">Разрыв упоминаний</a>
+    <a href="../SOURCES.html">Источники сбора</a>
+    <a href="../darpa-programs/">Программы DARPA</a>
+    <a href="../search.html">Поиск</a>
   </nav>
+  <span class="cbr-asof" id="cbr-asof"><i></i></span><!-- t246u: строка состояния и таймер среза, как на остальных страницах -->
 </header>
 <main class="fc-wrap">
 <h1>Прогноз на 15 суток</h1>
@@ -140,7 +150,7 @@ figure.ch figcaption{font:11px var(--sans);color:var(--muted)}
 <tr><td>0.0–0.1</td><td>4.0% (n=8074, ДИ 4–4 %)</td><td>4.2% (n=6870, ДИ 4–5 %)</td><td>4.8% (n=4204, ДИ 4–6 %)</td></tr><tr><td>0.1–0.2</td><td>14.9% (n=5164, ДИ 14–16 %)</td><td>16.2% (n=4659, ДИ 15–17 %)</td><td>15.3% (n=3070, ДИ 14–17 %)</td></tr><tr><td>0.2–0.3</td><td>24.9% (n=1971, ДИ 23–27 %)</td><td>26.5% (n=2778, ДИ 25–28 %)</td><td>29.8% (n=2889, ДИ 28–31 %)</td></tr><tr><td>0.3–0.4</td><td>33.3% (n=873, ДИ 30–37 %)</td><td>31.9% (n=1253, ДИ 29–35 %)</td><td>33.8% (n=2303, ДИ 32–36 %)</td></tr><tr><td>0.4–0.5</td><td>38.9% (n=368, ДИ 34–44 %)</td><td>42.1% (n=653, ДИ 38–46 %)</td><td>46.8% (n=1360, ДИ 44–49 %)</td></tr><tr><td>0.5–0.6</td><td>43.3% (n=150, ДИ 36–51 %)</td><td>50.2% (n=305, ДИ 45–56 %)</td><td>50.7% (n=1128, ДИ 48–54 %)</td></tr><tr><td>0.6–0.7</td><td>40.5% (n=74, ДИ 30–52 %)</td><td>53.7% (n=123, ДИ 45–62 %)</td><td>58.7% (n=721, ДИ 55–62 %)</td></tr><tr><td>0.7–0.8</td><td class='muted'>n=31, скрыто</td><td>43.9% (n=57, ДИ 32–57 %)</td><td>71.4% (n=357, ДИ 67–76 %)</td></tr><tr><td>0.8–0.9</td><td class='muted'>n=5, скрыто</td><td class='muted'>n=12, скрыто</td><td>63.5% (n=197, ДИ 57–70 %)</td></tr><tr><td>0.9–1.0</td><td>—</td><td>—</td><td class='muted'>n=31, скрыто</td></tr>
 </table></div>
 
-<p class="small">Признаки новостной модели — только данные «Контура» (как в проверке 1.2/1.4): негатив за 7 и 28 суток, импульс доли, окрас, доля ОИ А–Б/1–2, давность события, прокси ИИД-100, объём сбора, логит обычной частоты. GDELT и рынки — отдельные модели (окна 1–7 сут). HAPI в расчёт не входит. EUR/USD — ряд ЕЦБ. Подробно — <a href="FORMULAS.md">FORMULAS.md</a> · <a href="live.json">live.json</a> · <a href="forecast_15d.json">forecast_15d.json</a>.</p>
+<p class="small">Признаки новостной модели — только данные «Контура» (как в проверке 1.2/1.4): негатив за 7 и 28 суток, импульс доли, окрас, доля ОИ А–Б/1–2, давность события, прокси ИИД-100, объём сбора, логит обычной частоты. GDELT и рынки — отдельные модели (окна 1–7 сут). HAPI в расчёт не входит. EUR/USD — ряд ЕЦБ. Подробно — <a href="FORMULAS.html">FORMULAS</a> · <a href="live.json">live.json</a> · <a href="forecast_15d.json">forecast_15d.json</a>.</p>
 
 <h2>4. Ограничения</h2>
 <ul>
@@ -153,6 +163,7 @@ figure.ch figcaption{font:11px var(--sans);color:var(--muted)}
 <p class="small muted">© 2026 GREEN-CBR. Все права защищены. КОНТУР - I-OSINT BY.</p>
 </main>
 <script src="../assets/asof.js?v=t143"></script>
+<script src="../news-map/explain.js?v=t246u"></script>
 <script>
 (function(){
   var chips=[].slice.call(document.querySelectorAll('.chip[data-f]'));
