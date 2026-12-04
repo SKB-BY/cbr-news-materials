@@ -31,11 +31,11 @@
 |---|---|---|---|---|
 | Steven Chambers | DARPA program manager |  | [https://www.darpa.mil/research/programs/albatross](https://www.darpa.mil/research/programs/albatross) | руководитель программы по странице darpa.mil (проверка 2026-11-13) |
 
-## Новости из хранилища (0)
+## Новости из хранилища (1)
 
 Совпадение по названию программы в тексте (правило — `../../ADD_PROGRAM.md`). Машиночитаемо: `../../data/darpa_item_tags.json`. Хранилище: live — `news.sqlite`, archive — `archive/news_archive.sqlite`.
 
-Совпадений нет.
+- 2026-12-04 [DARPA’s Albatross More Than Doubles UAV Range](https://c4defence.com/en/darpa-albatross-uav-range) — live
 
 ## Категория и сфера (t86u, проверка 2026-11-13)
 

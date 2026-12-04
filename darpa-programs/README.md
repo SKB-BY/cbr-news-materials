@@ -13,7 +13,7 @@
 | Офис | Программ | Действуют | Завершены | С исполнителями | С новостями |
 |---|---|---|---|---|---|
 | [Tactical Technology Office (TTO) — тактические технологии](#office-tto) | 76 | 22 | 54 | 48 | 14 |
-| [Strategic Technology Office (STO) — стратегические технологии](#office-sto) | 71 | 23 | 46 | 30 | 0 |
+| [Strategic Technology Office (STO) — стратегические технологии](#office-sto) | 71 | 23 | 46 | 30 | 1 |
 | [Information Processing Techniques Office (IPTO) — обработка информации](#office-ipto) | 137 | 37 | 100 | 48 | 0 |
 | [Multi X Office (MXO; расширение Microsystems Technology Office, MTO)](#office-mxo) | 128 | 44 | 84 | 62 | 3 |
 | [Defense Sciences Office (DSO) — оборонные науки](#office-dso) | 137 | 45 | 92 | 59 | 0 |
@@ -168,7 +168,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 | [ADAPT](programs/adaptable-sensor-system/README.md) | ADAPTable Sensor System | завершена |  | сенсоры/фотоника |  | 1: OTHER LAB, INC. | 0,5 | 0 |
 | [Advanced RF Mapping](programs/advance-rf-mapping/README.md) | Advanced RF Mapping | завершена |  | сенсоры/фотоника |  | 0 |  | 0 |
 | [Aerial Dragnet](programs/aerial-dragnet/README.md) | Aerial Dragnet | завершена | БПЛА |  |  | 1: [UNIVERSITY OF WASHINGTON](../graph/#node=usa-university-of-washington) | 12,6 | 0 |
-| [Albatross](programs/albatross/README.md) | Albatross | действует | авиация | ИИ/автономность | Steven Chambers | 0 |  | 0 |
+| [Albatross](programs/albatross/README.md) | Albatross | действует | авиация | ИИ/автономность | Steven Chambers | 0 |  | 1 |
 | [ANS](programs/adaptable-navigation-systems/README.md) | Adaptable Navigation Systems | завершена |  |  |  | 0 |  | 0 |
 | [ASIMOV](programs/autonomy-standards-and-ideals-with-military-operational-values/README.md) | Autonomy Standards and Ideals with Military Operational Values | завершена |  | ИИ/автономность |  | 0 |  | 0 |
 | [ASTARTE](programs/astarte/README.md) | Air Space Total Awareness for Rapid Tactical Execution | статус не установлен |  | космос |  | 1: [RTX (Raytheon)](../graph/#node=rtx) |  | 0 |
