@@ -40,7 +40,7 @@
 <style>
   * { box-sizing:border-box; }
   html,body { margin:0; height:100%; color:var(--text); font:14px/1.45 var(--sans); background:var(--bg); }
-  #wrap { display:flex; height:calc(100vh - var(--bar)); }
+  #wrap { display:flex; height:calc(100vh - var(--bar)); min-width:0; }
   #side { width:370px; min-width:300px; overflow:auto; padding:12px 16px; background:var(--panel); border-right:1px solid var(--line); }
   #side h2 { font-size:13px; margin:14px 0 6px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted,#8b98a8); }
   #side input[type=search], #side input[type=text], #side select { width:100%; padding:5px 7px; font:inherit; background:var(--bg-2); color:var(--text); border:1px solid var(--line-2); border-radius:3px; }
@@ -53,15 +53,21 @@
   /* t234u: штамп обновления графа */
   .gstamp { border:1px solid var(--line-2); border-left:3px solid #16a34a; border-radius:3px; background:var(--bg-2); padding:7px 10px; margin:6px 0 8px; font-size:12.5px; line-height:1.5; }
   .gstamp b { color:var(--text); } .gstamp .gn { color:#2fd36b; font-weight:600; } .gstamp .ga { color:var(--muted,#8b98a8); }
-  #main { flex:1; position:relative; }
+  #main { flex:1; position:relative; min-width:0; }
   #cy { position:absolute; inset:0; background:var(--bg); }
-  #card { position:absolute; right:10px; top:10px; width:420px; max-height:calc(100% - 20px); overflow:auto; background:var(--panel); border:1px solid var(--line-2); border-radius:4px; padding:10px 12px; display:none; font-size:13px; z-index:5; box-shadow:0 4px 18px #0006; }
+  #card { position:absolute; right:10px; top:10px; width:min(420px, calc(100% - 20px)); max-width:calc(100% - 20px); max-height:calc(100% - 20px); overflow:auto; background:var(--panel); border:1px solid var(--line-2); border-radius:4px; padding:10px 12px; display:none; font-size:13px; z-index:5; box-shadow:0 4px 18px #0006; }
   #card h3 { margin:0 26px 6px 0; font-size:15px; }
   #card .x { position:absolute; right:8px; top:6px; cursor:pointer; background:none; border:0; color:var(--text); font-size:18px; }
   #card ul { padding-left:16px; margin:4px 0; } #card li { margin:3px 0; }
   .tag { display:inline-block; padding:0 6px; border-radius:2px; color:#fff; font-size:11.5px; margin-right:4px; }
   .oi { display:inline-block; padding:0 5px; border-radius:2px; font:600 11.5px var(--mono); }
-  #status { position:absolute; left:10px; bottom:8px; z-index:4; font-size:12px; background:var(--panel); padding:3px 8px; border:1px solid var(--line); border-radius:3px; }
+  #status { position:absolute; left:10px; bottom:8px; z-index:4; font-size:12px; background:var(--panel); padding:3px 8px; border:1px solid var(--line); border-radius:3px; max-width:calc(100% - 20px); }
+  /* t247u: на узком экране колонка фильтров сверху, граф на всю ширину — без горизонтальной прокрутки (как news-map/map) */
+  @media (max-width:760px){
+    #wrap{flex-direction:column; min-width:0; overflow:hidden;}
+    #side{width:100%; min-width:0; max-height:42vh; border-right:none; border-bottom:1px solid var(--line);}
+    #main{flex:1; min-height:0; width:100%;}
+  }
   #path ol { padding-left:18px; margin:4px 0; font-size:12.5px; } #path li { cursor:pointer; }
   a { color:var(--accent,#5aa9ff); }
   footer.cbr-copy { font-size:11.5px; padding:10px 0; color:var(--muted,#8b98a8); }

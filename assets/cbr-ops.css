@@ -294,3 +294,5 @@ html.cbr-side-lock,html.cbr-side-lock body{overflow:hidden}
 @media (max-width:900px){ html.cbr-side-on .cbr-bar{gap:10px;padding:0 10px} html.cbr-side-on .cbr-mark{min-width:0} html.cbr-side-on .cbr-mark span{display:inline;overflow:hidden;text-overflow:ellipsis;font-size:12.5px} }
 @media (prefers-reduced-motion:reduce){ .cbr-side,.cbr-side.open,.cbr-side-bg,.cbr-side-g .cbr-side-arr{transition:none} }
 @media print{ .cbr-side,.cbr-side-bg,.cbr-burger{display:none!important} html.cbr-side-on body{padding-left:0} }
+/* t246u: длинные неразрываемые строки (формулы, ключи) не расширяют страницу на телефоне; таблицы прокручиваются сами */
+.cbr-doc{overflow-wrap:anywhere}.cbr-doc table{overflow-wrap:normal}
