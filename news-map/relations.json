@@ -5,32 +5,32 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 722,
+"evidence_count": 728,
 "evidence": [
 {
-"url": "https://tass.ru/armiya-i-opk/28388473",
-"published_at": "2026-12-06T03:02:39Z",
-"quote": "Группировка \"Север\" за ночь уничтожила 37 беспилотников ВСУ"
+"url": "https://tvzvezda.ru/news/20261261143-XbZB5.html",
+"published_at": "2026-12-06T08:53:08Z",
+"quote": "Минувшей ночью на подлете к Москве средства ПВО уничтожили 91 беспилотник ВСУ."
 },
 {
-"url": "https://tass.ru/armiya-i-opk/28388475",
-"published_at": "2026-12-06T03:01:04Z",
-"quote": "Артиллерия \"Севера\" поразила станцию \"Дамба\" ВСУ под Харьковом и Сумами"
+"url": "https://tass.ru/armiya-i-opk/28388831",
+"published_at": "2026-12-06T08:44:20Z",
+"quote": "Средства ПВО за сутки сбили 885 дронов ВСУ"
 },
 {
-"url": "https://tass.ru/armiya-i-opk/28388459",
-"published_at": "2026-12-06T02:32:24Z",
-"quote": "Боец Шанхай рассказал, как за час уничтожил два разведывательных БПЛА ВСУ"
+"url": "https://warfiles.ru/274455-hornet-sdalsja-vo-sne-specialisty-ckbr-vskryli-protokoly-udarnogo-drona-vsu.html",
+"published_at": "2026-12-06T08:35:14Z",
+"quote": "Hornet сдался во сне: специалисты ЦКБР вскрыли протоколы ударного дрона ВСУ"
 },
 {
-"url": "https://tass.ru/armiya-i-opk/28388429",
-"published_at": "2026-12-06T02:03:25Z",
-"quote": "Группировка \"Запад\" за сутки сбила 230 беспилотников ВСУ"
+"url": "https://tass.ru/armiya-i-opk/28388741",
+"published_at": "2026-12-06T07:14:37Z",
+"quote": "Расчеты \"Варяга\" сбили дроны ВСУ \"Рубака\" и Hornet над трассой \"Новороссия\""
 },
 {
-"url": "https://tass.ru/armiya-i-opk/28388441",
-"published_at": "2026-12-06T02:01:23Z",
-"quote": "Дрон \"Князь Вандал\" уничтожил замаскированный пункт управления БПЛА ВСУ"
+"url": "https://tass.ru/armiya-i-opk/28388687",
+"published_at": "2026-12-06T07:01:56Z",
+"quote": "Операторы \"Рубикона\" поразили танк Leopard 1A5 ВСУ в зоне СВО"
 }
 ],
 "sentiment": {
@@ -45,8 +45,18 @@
 "to": "ent_28fea1c77915c37a",
 "type": "применение",
 "event_date": null,
-"evidence_count": 214,
+"evidence_count": 216,
 "evidence": [
+{
+"url": "https://tvzvezda.ru/news/20261261143-XbZB5.html",
+"published_at": "2026-12-06T08:53:08Z",
+"quote": "Накануне армия России за сутки уничтожила тысячу боевиков ВСУ и девять тысяч дронов в зоне СВО."
+},
+{
+"url": "https://lenta.ru/news/2026/12/06/minoborony-rossii-otchitalos-o-sbityh-za-noch-bespilotnikah-vsu",
+"published_at": "2026-12-06T05:50:39Z",
+"quote": "Минобороны России отчиталось о сбитых за ночь беспилотниках ВСУ"
+},
 {
 "url": "https://eadaily.com/ru/news/2026/12/06/sily-pvo-sbili-332-drona-nad-regionami-rossii",
 "published_at": "2026-12-06T01:00:00Z",
@@ -61,16 +71,6 @@
 "url": "https://tass.ru/armiya-i-opk/28387259",
 "published_at": "2026-12-05T11:08:57Z",
 "quote": "Средства ПВО РФ сбили за сутки 324 беспилотника ВСУ"
-},
-{
-"url": "https://tvzvezda.ru/news/2026125105-8tTEm.html",
-"published_at": "2026-12-05T07:19:56Z",
-"quote": "Армия России за неделю уничтожила тысячу боевиков ВСУ и девять тысяч дронов"
-},
-{
-"url": "https://tvzvezda.ru/news/2026125931-uyDIj.html",
-"published_at": "2026-12-05T06:45:48Z",
-"quote": "ВС РФ ударили по \"Хладокомбинату\" в Киеве, где собирали дроны для ВСУ"
 }
 ],
 "sentiment": {
@@ -85,8 +85,23 @@
 "to": "ent_28fea1c77915c37a",
 "type": "применение",
 "event_date": null,
-"evidence_count": 150,
+"evidence_count": 153,
 "evidence": [
+{
+"url": "https://tass.ru/armiya-i-opk/28388741",
+"published_at": "2026-12-06T07:14:37Z",
+"quote": "ВС РФ также уничтожили БПЛА RZR-01, \"Чаклун-В\", \"Костыль\", дальнобойные FP-1 и дроны-приманки \"Майя\", сообщили в Минобороны"
+},
+{
+"url": "https://tass.ru/armiya-i-opk/28388687",
+"published_at": "2026-12-06T07:01:56Z",
+"quote": "ВС РФ также уничтожили бронемашины, наземные робототехнические комплексы, полевой пункт хранения материальных средств противника, сообщили в Минобороны"
+},
+{
+"url": "https://t.me/mod_russia/69640",
+"published_at": "2026-12-06T06:56:28Z",
+"quote": "❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по объектам энергетики, логистической инфраструктуры и морским судам, задейст..."
+},
 {
 "url": "https://tass.ru/armiya-i-opk/28388429",
 "published_at": "2026-12-06T02:03:25Z",
@@ -96,21 +111,6 @@
 "url": "https://t.me/mod_russia/69626",
 "published_at": "2026-12-05T14:27:44Z",
 "quote": "❗️ Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по объектам энергетической инфраструктуры и морскому судну, задействованным в интересах ..."
-},
-{
-"url": "https://focus.ua/voennye-novosti/777250-operaciya-kit-dshv-vpervye-primenili-podvodnye-mosty-video",
-"published_at": "2026-12-05T14:00:19Z",
-"quote": "ВС РФ не заметили ни одной переправы: ДШВ применили подводные мосты в операции \"Кит\" (видео)"
-},
-{
-"url": "https://t.me/mod_russia/69624",
-"published_at": "2026-12-05T11:27:48Z",
-"quote": "✈️ Оперативно-тактической авиацией, ударными беспилотными летательными аппаратами, ракетными войсками и артиллерией группировок войск Вооруженных Сил Российской Федерации нанесено поражение объекта..."
-},
-{
-"url": "https://tvzvezda.ru/news/2026125931-uyDIj.html",
-"published_at": "2026-12-05T06:45:48Z",
-"quote": "ВС РФ ударили по \"Хладокомбинату\" в Киеве, где собирали дроны для ВСУ"
 }
 ],
 "sentiment": {
@@ -205,8 +205,13 @@
 "to": "ent_28fea1c77915c37a",
 "type": "применение",
 "event_date": null,
-"evidence_count": 66,
+"evidence_count": 67,
 "evidence": [
+{
+"url": "https://lenta.ru/news/2026/12/06/minoborony-rossii-otchitalos-o-sbityh-za-noch-bespilotnikah-vsu",
+"published_at": "2026-12-06T05:50:39Z",
+"quote": "Минобороны России отчиталось о сбитых за ночь беспилотниках ВСУ"
+},
 {
 "url": "https://rg.ru/2026/12/06/reg-cfo/sobianin-58-bespilotnikov-unichtozheny-pvo-minoborony-rf-na-podlete-k-moskve.html",
 "published_at": "2026-12-06T04:00:00Z",
@@ -226,11 +231,6 @@
 "url": "https://tvzvezda.ru/news/20261241130-jZn4a.html",
 "published_at": "2026-12-04T10:52:36Z",
 "quote": "Минобороны России сообщило об уничтожении пункта временной дислокации боевиков ВСУ."
-},
-{
-"url": "https://belvpo.com/bojczy-vojsk-rhbz-unichtozhili-opornye-punkty-vsu-v-harkovskoj-oblasti",
-"published_at": "2026-12-04T03:07:09Z",
-"quote": "Экипаж тяжелой огнеметной системы ТОС-1А «Солнцепек» группировки войск «Север» уничтожил опорные пункты и скопления живой силы подразделений ВСУ в Харьковской области в ночное время суток, сообщило Минобороны России «Один из экипажей тяжелы"
 }
 ],
 "sentiment": {
@@ -285,8 +285,13 @@
 "to": "ent_e66a2be7fe38d473",
 "type": "судебный спор",
 "event_date": null,
-"evidence_count": 37,
+"evidence_count": 38,
 "evidence": [
+{
+"url": "https://t.me/mod_russia/69640",
+"published_at": "2026-12-06T06:56:28Z",
+"quote": "❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по объектам энергетики, логистической инфраструктуры и морским судам, задействованным в интересах ВСУ."
+},
 {
 "url": "https://t.me/mod_russia/69626",
 "published_at": "2026-12-05T14:27:44Z",
@@ -306,11 +311,6 @@
 "url": "https://t.me/mod_russia/69580",
 "published_at": "2026-12-04T05:48:14Z",
 "quote": "❗️ Сегодня ночью Вооруженные Силы Российской Федерации продолжили нанесение ударов беспилотными летательными аппаратами по объектам энергетической инфраструктуры и морским судам, задействованным в интересах ВСУ."
-},
-{
-"url": "https://t.me/mod_russia/69569",
-"published_at": "2026-12-03T14:27:10Z",
-"quote": "❗️ Сегодня днем Вооруженными Силами Российской Федерации нанесены удары беспилотными летательными аппаратами по центру обработки данных, объектам энергетической инфраструктуры, цехам производства БПЛА и местам хранения БЭК, а также морским "
 }
 ],
 "sentiment": {
@@ -445,8 +445,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 25,
+"evidence_count": 26,
 "evidence": [
+{
+"url": "https://lenta.ru/news/2026/12/06/minoborony-rossii-otchitalos-o-sbityh-za-noch-bespilotnikah-vsu",
+"published_at": "2026-12-06T05:50:39Z",
+"quote": "Минобороны России отчиталось о сбитых за ночь беспилотниках ВСУ"
+},
 {
 "url": "https://eadaily.com/ru/news/2026/12/06/sily-pvo-sbili-332-drona-nad-regionami-rossii",
 "published_at": "2026-12-06T01:00:00Z",
@@ -466,11 +471,6 @@
 "url": "https://tvzvezda.ru/news/20261231715-oNYOV.html",
 "published_at": "2026-12-03T15:47:02Z",
 "quote": "Минобороны России сообщило об уничтожении украинских диверсионно-разведывательных групп ВСУ на территории Запорожской области."
-},
-{
-"url": "https://tvzvezda.ru/news/2026123119-eV2Ah.html",
-"published_at": "2026-12-03T08:38:41Z",
-"quote": "Минобороны России сообщило об уничтожении дроноводов ВСУ в зоне проведения специальной военной операции."
 }
 ],
 "sentiment": {
@@ -560,6 +560,46 @@
 }
 },
 {
+"id": "rel_1a30761eec3bd5b1",
+"from": "ent_ff878af017a8077e",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 19,
+"evidence": [
+{
+"url": "https://unian.net/war/tverskaya-oblast-vzyry-drony-atakovali-proizvoditelya-topliva-dlya-raket-h-101-13582170.html",
+"published_at": "2026-12-06T06:31:00Z",
+"quote": "У Ормузского пролива разбился американский F-16: пилот катапультировался"
+},
+{
+"url": "https://ria.ru/20261206/samolet-2136452926.html",
+"published_at": "2026-12-05T23:45:55Z",
+"quote": "СМИ: F-16 ВВС США могли сбить дружественным огнем"
+},
+{
+"url": "https://aero.telegraf.rs/vojna-avijacija/4445997-americki-f-16-pao-kod-ormuskog-moreuza-pilota-spasilo-besposadno-plovilo",
+"published_at": "2026-12-05T13:58:27Z",
+"quote": "F-16 pilot after the fighter jet was shot down near the strategically vital Strait of Hormuz, according to two U."
+},
+{
+"url": "https://ru.irna.ir/news/86341289/%D0%A3%D0%BF%D0%B0%D0%B2%D1%88%D0%B8%D0%B9-%D0%B2-%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5-%D0%9E%D1%80%D0%BC%D1%83%D0%B7%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%BE%D0%BB%D0%B8%D0%B2%D0%B0-F-16-%D0%B1%D1%8B%D0%BB-%D1%81%D0%B1%D0%B8%D1%82-%D0%B8%D1%81%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%BC",
+"published_at": "2026-12-05T10:26:55Z",
+"quote": "Упавший в районе Ормузского пролива F-16 был сбит истребителем США"
+},
+{
+"url": "https://bastion-karpenko.ru/%d0%bf%d0%b5%d0%bd%d1%82%d0%b0%d0%b3%d0%be%d0%bd-%d0%bd%d0%b5-%d0%b8%d1%81%d0%ba%d0%bb%d1%8e%d1%87%d0%b0%d0%b5%d1%82-%d1%87%d1%82%d0%be-%d0%b0%d0%bc%d0%b5%d1%80%d0%b8%d0%ba%d0%b0%d0%bd%d1%81%d0%ba",
+"published_at": "2026-12-05T08:56:12Z",
+"quote": "ПЕНТАГОН НЕ ИСКЛЮЧАЕТ, ЧТО АМЕРИКАНСКИЙ ИСТРЕБИТЕЛЬ СБИТ ИРАНОМ ПЕНТАГОН НЕ ИСКЛЮЧАЕТ, ЧТО АМЕРИКАНСКИЙ ИСТРЕБИТЕЛЬ СБИТ ИРАНОМ В министерстве войны США не исключают, что истребитель F-16, потерпевший крушение в районе Ормузского пролива, м"
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_36dc9b13ddf1a45c",
 "from": "ent_76aae9f116d88191",
 "to": "ent_ff878af017a8077e",
@@ -597,46 +637,6 @@
 "score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_1a30761eec3bd5b1",
-"from": "ent_ff878af017a8077e",
-"to": "ent_b677547c4bb180c5",
-"type": "применение",
-"event_date": null,
-"evidence_count": 18,
-"evidence": [
-{
-"url": "https://ria.ru/20261206/samolet-2136452926.html",
-"published_at": "2026-12-05T23:45:55Z",
-"quote": "СМИ: F-16 ВВС США могли сбить дружественным огнем"
-},
-{
-"url": "https://aero.telegraf.rs/vojna-avijacija/4445997-americki-f-16-pao-kod-ormuskog-moreuza-pilota-spasilo-besposadno-plovilo",
-"published_at": "2026-12-05T13:58:27Z",
-"quote": "F-16 pilot after the fighter jet was shot down near the strategically vital Strait of Hormuz, according to two U."
-},
-{
-"url": "https://ru.irna.ir/news/86341289/%D0%A3%D0%BF%D0%B0%D0%B2%D1%88%D0%B8%D0%B9-%D0%B2-%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5-%D0%9E%D1%80%D0%BC%D1%83%D0%B7%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%BE%D0%BB%D0%B8%D0%B2%D0%B0-F-16-%D0%B1%D1%8B%D0%BB-%D1%81%D0%B1%D0%B8%D1%82-%D0%B8%D1%81%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%BC",
-"published_at": "2026-12-05T10:26:55Z",
-"quote": "Упавший в районе Ормузского пролива F-16 был сбит истребителем США"
-},
-{
-"url": "https://bastion-karpenko.ru/%d0%bf%d0%b5%d0%bd%d1%82%d0%b0%d0%b3%d0%be%d0%bd-%d0%bd%d0%b5-%d0%b8%d1%81%d0%ba%d0%bb%d1%8e%d1%87%d0%b0%d0%b5%d1%82-%d1%87%d1%82%d0%be-%d0%b0%d0%bc%d0%b5%d1%80%d0%b8%d0%ba%d0%b0%d0%bd%d1%81%d0%ba",
-"published_at": "2026-12-05T08:56:12Z",
-"quote": "ПЕНТАГОН НЕ ИСКЛЮЧАЕТ, ЧТО АМЕРИКАНСКИЙ ИСТРЕБИТЕЛЬ СБИТ ИРАНОМ ПЕНТАГОН НЕ ИСКЛЮЧАЕТ, ЧТО АМЕРИКАНСКИЙ ИСТРЕБИТЕЛЬ СБИТ ИРАНОМ В министерстве войны США не исключают, что истребитель F-16, потерпевший крушение в районе Ормузского пролива, м"
-},
-{
-"url": "https://t.me/belta_telegramm/406645",
-"published_at": "2026-12-05T08:53:58Z",
-"quote": "Американский истребитель F-16 разбился в районе Ормузского пролива"
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -1720,6 +1720,46 @@
 }
 },
 {
+"id": "rel_72ffa192f848e759",
+"from": "ent_7af60e51312772aa",
+"to": "ent_461f895cd3ecdc32",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 10,
+"evidence": [
+{
+"url": "https://t.me/Belarus_VPO/90720",
+"published_at": "2026-12-06T08:41:01Z",
+"quote": "👍 Новые беспилотники в первую очередь для немецкой бригады в Литве Мюнхенская компания 24 Industries сообщила о получении крупного госзаказа на поставки беспилотных систем Бундесверу."
+},
+{
+"url": "https://edrmagazine.eu/framework-contract-with-definite-call-off-rheinmetall-to-supply-the-bundeswehr-with-30mm-training-ammunition-order-value-in-higher-double-digit-million-euro-range",
+"published_at": "2026-12-04T11:17:09Z",
+"quote": "Rheinmetall has once again been awarded a contract by the Bundeswehr to supply 30mm ammunition."
+},
+{
+"url": "https://bastion-karpenko.ru/%d0%b3%d0%b5%d1%80%d0%bc%d0%b0%d0%bd%d0%b8%d1%8f-%d0%bf%d0%b5%d1%80%d0%b5%d0%b4%d0%b0%d1%81%d1%82-%d1%83%d0%ba%d1%80%d0%b0%d0%b8%d0%bd%d0%b5-%d0%b7%d0%b5%d0%bd%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%80",
+"published_at": "2026-12-04T09:00:05Z",
+"quote": "ГЕРМАНИЯ ПЕРЕДАСТ УКРАИНЕ ЗЕНИТНЫЕ РАКЕТЫ ДЛЯ СИСТЕМ ПВО IRIS-T SLM Германия в кратчайшие сроки передаст Украине дополнительные зенитные ракеты для систем ПВО IRIS-T SLM из запасов бундесвера."
+},
+{
+"url": "https://defenseromania.ro/industrie-de-apararegermania-imprumuta-ucrainei-rachete-iris-t-slm-din-stocurile-bundeswehr-cu-returnare-programata-pentru-2027-pariu-pe-incheierea-razboiului-sau-artificiu-logistic-al-germanilor-652830.html",
+"published_at": "2026-12-04T07:06:00Z",
+"quote": "Germania va transfera de urgență Ucrainei rachete suplimentare pentru sistemele de apărare antiaeriană cu rază medie IRIS-T SLM direct din stocurile proprii ale Bundeswehr, urmând ca partea ucraineană să compenseze aceste cantități în cursu"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28382619",
+"published_at": "2026-12-03T19:45:29Z",
+"quote": "Вооружения будут поставляться из запасов Бундесвера, сообщило Министерство обороны ФРГ"
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_2bcc88cf443447c9",
 "from": "ent_f7a9f659b73e4140",
 "to": "ent_76aae9f116d88191",
@@ -2077,46 +2117,6 @@
 "score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_72ffa192f848e759",
-"from": "ent_7af60e51312772aa",
-"to": "ent_461f895cd3ecdc32",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 9,
-"evidence": [
-{
-"url": "https://edrmagazine.eu/framework-contract-with-definite-call-off-rheinmetall-to-supply-the-bundeswehr-with-30mm-training-ammunition-order-value-in-higher-double-digit-million-euro-range",
-"published_at": "2026-12-04T11:17:09Z",
-"quote": "Rheinmetall has once again been awarded a contract by the Bundeswehr to supply 30mm ammunition."
-},
-{
-"url": "https://bastion-karpenko.ru/%d0%b3%d0%b5%d1%80%d0%bc%d0%b0%d0%bd%d0%b8%d1%8f-%d0%bf%d0%b5%d1%80%d0%b5%d0%b4%d0%b0%d1%81%d1%82-%d1%83%d0%ba%d1%80%d0%b0%d0%b8%d0%bd%d0%b5-%d0%b7%d0%b5%d0%bd%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%80",
-"published_at": "2026-12-04T09:00:05Z",
-"quote": "ГЕРМАНИЯ ПЕРЕДАСТ УКРАИНЕ ЗЕНИТНЫЕ РАКЕТЫ ДЛЯ СИСТЕМ ПВО IRIS-T SLM Германия в кратчайшие сроки передаст Украине дополнительные зенитные ракеты для систем ПВО IRIS-T SLM из запасов бундесвера."
-},
-{
-"url": "https://defenseromania.ro/industrie-de-apararegermania-imprumuta-ucrainei-rachete-iris-t-slm-din-stocurile-bundeswehr-cu-returnare-programata-pentru-2027-pariu-pe-incheierea-razboiului-sau-artificiu-logistic-al-germanilor-652830.html",
-"published_at": "2026-12-04T07:06:00Z",
-"quote": "Germania va transfera de urgență Ucrainei rachete suplimentare pentru sistemele de apărare antiaeriană cu rază medie IRIS-T SLM direct din stocurile proprii ale Bundeswehr, urmând ca partea ucraineană să compenseze aceste cantități în cursu"
-},
-{
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28382619",
-"published_at": "2026-12-03T19:45:29Z",
-"quote": "Вооружения будут поставляться из запасов Бундесвера, сообщило Министерство обороны ФРГ"
-},
-{
-"url": "https://resiliencemedia.co/24-industries-snaps-up-e25m-deal-to-supply-and-train-germanys-bundeswehr-on-its-low-cost-drones",
-"published_at": "2026-12-02T16:55:24Z",
-"quote": "24 Industries snaps up €25M deal to supply and train Germany’s Bundeswehr on its low-cost drones"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -4200,6 +4200,46 @@
 }
 },
 {
+"id": "rel_c08f23a6c3bbfd45",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_5ef06d4929a4484b",
+"type": "применение",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/20261261143-XbZB5.html",
+"published_at": "2026-12-06T08:53:08Z",
+"quote": "Минувшей ночью на подлете к Москве средства ПВО уничтожили 91 беспилотник ВСУ."
+},
+{
+"url": "https://unian.net/war/okkupanty-otvlekayut-ukrainskie-drony-lozhnymi-celyami-ekspert-obyasnil-pochemu-eto-nenadolgo-13572276.html",
+"published_at": "2026-11-26T13:30:00Z",
+"quote": "Напомним, пресс-секретарь ВМС ВСУ Дмитрий Плетенчук сообщил, что после поражения Керченского (Крымского) моста, который был незаконно построен Москвой, железнодорожное сообщение по нему, вероятно, осуществляется в ограниченном режиме."
+},
+{
+"url": "https://eadaily.com/ru/news/2026/11/18/nalet-184-dronov-na-krym-i-kuban-i-udar-po-suhogruzu-nochnaya-svodka-minoborony",
+"published_at": "2026-11-18T09:28:00Z",
+"quote": "Следует отметить, что на фоне вчерашней атаки на Крымский мост реакция Москвы оказалась максимально сдержанной — вместо ожидаемого сокрушительного удара возмездия по центрам принятия решений в Киеве российское командование ограничилось план"
+},
+{
+"url": "https://lenta.ru/news/2026/11/16/pochti-20-dronov-vsu-sbili-na-podlete-k-moskve",
+"published_at": "2026-11-16T17:17:00Z",
+"quote": "Почти 20 дронов ВСУ сбили на подлете к Москве"
+},
+{
+"url": "https://t.me/uav_tech/36026",
+"published_at": "2026-04-27T12:20:13Z",
+"quote": "Конечно, Москва должна отвечать на такое именно ударами по конкретным предприятиям европейской военной промышленности, которые работают в интересах ВСУ: вначале точечно, а потом по нарастающей, если европейские союзники Украины продолжат ей"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_b6d89c0b49d2e82c",
 "from": "ent_b0bba4c8f275ffd0",
 "to": "ent_76aae9f116d88191",
@@ -5655,41 +5695,6 @@
 }
 },
 {
-"id": "rel_c08f23a6c3bbfd45",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_5ef06d4929a4484b",
-"type": "применение",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://unian.net/war/okkupanty-otvlekayut-ukrainskie-drony-lozhnymi-celyami-ekspert-obyasnil-pochemu-eto-nenadolgo-13572276.html",
-"published_at": "2026-11-26T13:30:00Z",
-"quote": "Напомним, пресс-секретарь ВМС ВСУ Дмитрий Плетенчук сообщил, что после поражения Керченского (Крымского) моста, который был незаконно построен Москвой, железнодорожное сообщение по нему, вероятно, осуществляется в ограниченном режиме."
-},
-{
-"url": "https://eadaily.com/ru/news/2026/11/18/nalet-184-dronov-na-krym-i-kuban-i-udar-po-suhogruzu-nochnaya-svodka-minoborony",
-"published_at": "2026-11-18T09:28:00Z",
-"quote": "Следует отметить, что на фоне вчерашней атаки на Крымский мост реакция Москвы оказалась максимально сдержанной — вместо ожидаемого сокрушительного удара возмездия по центрам принятия решений в Киеве российское командование ограничилось план"
-},
-{
-"url": "https://lenta.ru/news/2026/11/16/pochti-20-dronov-vsu-sbili-na-podlete-k-moskve",
-"published_at": "2026-11-16T17:17:00Z",
-"quote": "Почти 20 дронов ВСУ сбили на подлете к Москве"
-},
-{
-"url": "https://t.me/uav_tech/36026",
-"published_at": "2026-04-27T12:20:13Z",
-"quote": "Конечно, Москва должна отвечать на такое именно ударами по конкретным предприятиям европейской военной промышленности, которые работают в интересах ВСУ: вначале точечно, а потом по нарастающей, если европейские союзники Украины продолжат ей"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_b389a96449de5b8b",
 "from": "ent_7c4278bb1c2365e3",
 "to": "ent_b677547c4bb180c5",
@@ -5886,6 +5891,41 @@
 "url": "https://israeldefense.co.il/en/node/73090",
 "published_at": "2026-11-22T00:00:00Z",
 "quote": "sharing Germany Successfully Tests Two Types of Loitering Munitions STARK's VIRTUS and Helsing's HX-2 systems destroyed target tanks in Meppen ahead of operational readiness certification and planned delivery to Lithuania next year."
+},
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/11/16/europe-hunts-for-palantir-alternatives-as-militaries-seek-to-limit-us-dependence",
+"published_at": "2026-11-16T18:00:00Z",
+"quote": "Helsing said it could supply an initial version of its Clarity software within a matter of months to the German military’s Lithuania brigade, widely viewed as the Bundeswehr unit most likely to see frontline combat in the event of a conflic"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_fd502ed279b6c82b",
+"from": "ent_7af60e51312772aa",
+"to": "ent_9e51a7ee6340af7b",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://t.me/Belarus_VPO/90720",
+"published_at": "2026-12-06T08:41:01Z",
+"quote": "👍 Новые беспилотники в первую очередь для немецкой бригады в Литве Мюнхенская компания 24 Industries сообщила о получении крупного госзаказа на поставки беспилотных систем Бундесверу."
+},
+{
+"url": "https://vpk.name/news/1174163_vs_germanii_proveli_pervye_ispytaniya_dronov-kamikadze_na_ucheniyah_v_litve.html",
+"published_at": "2026-11-23T21:00:01Z",
+"quote": "Вооруженные силы Германии (Бундесвер) впервые провели испытания дронов-камикадзе производства немецких компаний Helsing и Stark в рамках учений в Литве, передает \"РИА Новости\" со ссылкой на агентство Рейтер."
+},
+{
+"url": "https://israeldefense.co.il/en/node/73090",
+"published_at": "2026-11-22T00:00:00Z",
+"quote": "The German military procurement office told Defense News that operational readiness certification procedures for the systems have not yet concluded, while the Bundeswehr is simultaneously preparing to supply them to Lithuania next year as p"
 },
 {
 "url": "https://militarytimes.com/industry/techwatch/2026/11/16/europe-hunts-for-palantir-alternatives-as-militaries-seek-to-limit-us-dependence",
@@ -7856,36 +7896,6 @@
 "url": "https://tvzvezda.ru/news/202611161533-EeDWp.html",
 "published_at": "2026-11-16T12:49:01Z",
 "quote": "Во время воздушной разведки расчеты 56-го отдельного батальона специального назначения 51-й гвардейской общевойсковой армии обнаружили место размещения ВСУ в частном доме."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_fd502ed279b6c82b",
-"from": "ent_7af60e51312772aa",
-"to": "ent_9e51a7ee6340af7b",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://vpk.name/news/1174163_vs_germanii_proveli_pervye_ispytaniya_dronov-kamikadze_na_ucheniyah_v_litve.html",
-"published_at": "2026-11-23T21:00:01Z",
-"quote": "Вооруженные силы Германии (Бундесвер) впервые провели испытания дронов-камикадзе производства немецких компаний Helsing и Stark в рамках учений в Литве, передает \"РИА Новости\" со ссылкой на агентство Рейтер."
-},
-{
-"url": "https://israeldefense.co.il/en/node/73090",
-"published_at": "2026-11-22T00:00:00Z",
-"quote": "The German military procurement office told Defense News that operational readiness certification procedures for the systems have not yet concluded, while the Bundeswehr is simultaneously preparing to supply them to Lithuania next year as p"
-},
-{
-"url": "https://militarytimes.com/industry/techwatch/2026/11/16/europe-hunts-for-palantir-alternatives-as-militaries-seek-to-limit-us-dependence",
-"published_at": "2026-11-16T18:00:00Z",
-"quote": "Helsing said it could supply an initial version of its Clarity software within a matter of months to the German military’s Lithuania brigade, widely viewed as the Bundeswehr unit most likely to see frontline combat in the event of a conflic"
 }
 ],
 "sentiment": {
@@ -56967,6 +56977,86 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_7e0b3539f09c58f1",
+"from": "ent_e66a2be7fe38d473",
+"to": "ent_6aee24b109474859",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tass.ru/armiya-i-opk/28388741",
+"published_at": "2026-12-06T07:14:37Z",
+"quote": "ВС РФ также уничтожили БПЛА RZR-01, \"Чаклун-В\", \"Костыль\", дальнобойные FP-1 и дроны-приманки \"Майя\", сообщили в Минобороны"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_203762c0a5d7153f",
+"from": "ent_6aee24b109474859",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tass.ru/armiya-i-opk/28388741",
+"published_at": "2026-12-06T07:14:37Z",
+"quote": "ВС РФ также уничтожили БПЛА RZR-01, \"Чаклун-В\", \"Костыль\", дальнобойные FP-1 и дроны-приманки \"Майя\", сообщили в Минобороны"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_01f286fff097544b",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_d24513ea05f00b76",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tass.ru/armiya-i-opk/28388687",
+"published_at": "2026-12-06T07:01:56Z",
+"quote": "Операторы \"Рубикона\" поразили танк Leopard 1A5 ВСУ в зоне СВО"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_9aff87ce27bfd2ac",
+"from": "ent_d24513ea05f00b76",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tass.ru/armiya-i-opk/28388687",
+"published_at": "2026-12-06T07:01:56Z",
+"quote": "Операторы \"Рубикона\" поразили танк Leopard 1A5 ВСУ в зоне СВО"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 }
 ]
