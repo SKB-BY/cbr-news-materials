@@ -54,6 +54,9 @@ NAV = [
     ("Разрыв упоминаний", "data/mention_gap.html"),
     ("Источники сбора", "SOURCES.html"),
     ("Программы DARPA", "darpa-programs/"),
+    ("Разборы прогноза", "forecast/CASES.html"),       # t248u
+    ("Почему: триггеры", "forecast/WHY.html"),          # t248u
+    ("Аудит и ограничения", "AUDIT.html"),              # t248u
     ("Поиск", "search.html"),
 ]
 
@@ -159,6 +162,9 @@ def collect_sitemap_paths(staging: Path, repo: Path, as_of: str) -> list[tuple[s
         ("iid/timeline/", "daily"),
         ("iid/timeline/text.html", "daily"),
         ("forecast/", "daily"),  # t225u
+        ("forecast/CASES.html", "daily"),  # t248u
+        ("forecast/WHY.html", "daily"),    # t248u
+        ("AUDIT.html", "daily"),           # t248u
         ("news-map/", "daily"),
         ("news-map/text.html", "daily"),
         ("map/", "weekly"),
@@ -350,7 +356,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
         fav_ico = prefix + "assets/favicon.ico"
         apple = prefix + "assets/apple-touch-icon.png"
         asof_js = prefix + "assets/asof.js"
-        explain_js = prefix + "news-map/explain.js?v=t246u"
+        explain_js = prefix + "news-map/explain.js?v=t248u"
         rss = prefix + "rss.xml"
         atom = prefix + "atom.xml"
     else:
@@ -361,7 +367,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
         fav_ico = prefix + "assets/favicon.ico"
         apple = prefix + "assets/apple-touch-icon.png"
         asof_js = prefix + "assets/asof.js"
-        explain_js = prefix + "news-map/explain.js?v=t246u"
+        explain_js = prefix + "news-map/explain.js?v=t248u"
         rss = prefix + "rss.xml"
         atom = prefix + "atom.xml"
         if depth > 0:
@@ -421,7 +427,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
 <link rel="alternate" type="application/atom+xml" title="{html.escape(SITE_NAME)} — лента Atom" href="{html.escape(SITE + '/atom.xml')}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="{html.escape(css)}?v=t246u">
+<link rel="stylesheet" href="{html.escape(css)}?v=t248u">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {extra_head}
 </head>
@@ -437,7 +443,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
 {crumbs}
 {body}
 </main>
-<footer class="cbr-foot">{html.escape(SITE_NAME)} · сведения на {html.escape(as_of or '—')} Europe/Minsk · <a href="https://github.com/SKB-BY/cbr-news-materials">репозиторий</a><br>© 2026 {html.escape(AUTHOR)}. Все права защищены. Разработчик — {html.escape(AUTHOR)}. · новости — собственность их источников</footer>
+<footer class="cbr-foot">{html.escape(SITE_NAME)} · сведения на {html.escape(as_of or '—')} Europe/Minsk · <a href="https://github.com/SKB-BY/cbr-news-materials">репозиторий</a> · <a href="https://github.com/SKB-BY/cbr-news-materials/issues/new/choose" rel="noopener">обратная связь</a><br>© 2026 {html.escape(AUTHOR)}. Все права защищены. Разработчик — {html.escape(AUTHOR)}. · новости — собственность их источников</footer>
 <script src="{html.escape(asof_js)}"></script>
 <script src="{html.escape(explain_js)}"></script>
 </body>
@@ -445,13 +451,31 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
 """
 
 
+NOTFOUND_JS = r"""<p id="cbr-404-fix" hidden>Похоже, адрес искажён — открываем нужную страницу…</p>
+<script>/* t248u: искажённые адреса (кодировка, регистр, Ё/Е, лишний «/», .md, шаблон «${…}» из исходника) → нужная страница */
+(function(){var B="/cbr-news-materials/",p=location.pathname;if(p.indexOf(B)!==0)return;var r=p.slice(B.length),d=r;
+try{for(var i=0;i<3&&/%[0-9A-Fa-f]{2}/.test(d);i++)d=decodeURIComponent(d);}catch(e){}
+try{d=d.normalize("NFC");}catch(e){}
+var K=__KNOWN__,t=null,lc=function(x){return x.toLowerCase().replace(/ё/g,"е");};
+if(/[{}]/.test(d)){t=d.replace(/[^\/]*[{}$].*$/,"");}
+else{var x=d.replace(/\/+$/,""),y=x.replace(/\.md$/i,".html");
+ for(var k=0;k<K.length;k++){var c=K[k];if(lc(c)===lc(d)||lc(c)===lc(x+"/")||lc(c)===lc(y)||lc(c)===lc(x+".html")){t=c;break;}}
+ if(t===null&&/(^|\/)(report|отч[её]т|актуальн)/i.test(d))t=__REPORT__;}
+if(t!==null&&t!==r&&t!==d){document.getElementById("cbr-404-fix").hidden=false;location.replace(B+encodeURI(t)+location.hash);}})();</script>"""
+
+
 def page_404(as_of: str) -> str:
+    known = json.dumps([p for _, p in NAV] + ["iid/timeline/text.html", "news-map/text.html", "map/text.html", "graph/text.html",
+                        "forecast/FORMULAS.html", "iid/IID_METHOD.html", "oi-5x5/", "data/oi5x5/", "INGEST_LOG.html", "report/"], ensure_ascii=False)
+    report = json.dumps(REPORT_HTML, ensure_ascii=False)
+    js_fix = NOTFOUND_JS.replace("__KNOWN__", known).replace("__REPORT__", report)
     body = f"""<h1>Страница не найдена</h1>
 <p>Такой страницы в «Контуре» нет. Перейдите в один из разделов:</p>
 <ul>
 {chr(10).join(f'<li><a href="/cbr-news-materials/{html.escape(p)}">{html.escape(n)}</a></li>' for n,p in NAV)}
 </ul>
 <p>Либо откройте <a href="/cbr-news-materials/search.html">поиск</a> или <a href="/cbr-news-materials/sitemap.xml">карту сайта</a>.</p>
+{js_fix}
 """
     return chrome(PAGES["404.html"]["title"], PAGES["404.html"]["desc"], abs_url("404.html"),
                   as_of, body, robots="noindex,follow")
@@ -784,6 +808,15 @@ def main(argv: list[str] | None = None) -> int:
     md = md_path.read_text(encoding="utf-8") if md_path else ""
     day_items = extract_day_items(md)
     bullets = extract_news_bullets(md)
+
+    # t248u: разборы прогноза, триггеры, аудит, ограничения, ASCII-адрес отчёта — до sitemap (ошибка не срывает SEO)
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import build_t248u
+        t248 = build_t248u.run(staging, templates, repo, as_of)
+    except Exception as e:  # noqa: BLE001
+        t248 = {"ok": False, "err": str(e)[:200]}
+    log("t248u " + json.dumps(t248, ensure_ascii=False)[:900])
 
     # robots, sitemap, rss, atom, indexnow
     write(staging / "robots.txt", robots_txt())

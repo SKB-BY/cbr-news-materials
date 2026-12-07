@@ -162,6 +162,7 @@ function legendHtml(){
   var h='<div class="cbr-legend">';
   h+='<h4>Окрас</h4>';
   h+='<p>Окрас — тональность материала, упоминания или связи. Контур ставит Окрас по правилам на тексте материала (версия расчёта t60u-contour-1). Это не оценка человека.</p>';
+  h+='<p><b>С 07.12.2026 окрас материала — гибрид t248u-sent-3:</b> языковые модели multilingual-e5-small-aligned-sentiment (MIT), mmBERT multilingual-sentiment-small (Apache-2.0), rubert-tiny2-russian-sentiment (MIT) и словарный Sentiment Score объединяет логистическая регрессия (обучена на 242 размеченных материалах). Знак — по модели, ±2 — только при сильных признаках словаря; Sentiment Score = P(позитив) − P(негатив) в рамках категории. Проверка (242 материала, 23 языка, разметка ассистента): верно негатив/нейтр./позитив — словарь 55%, гибрид 72%; категория −2…+2 — 47% и 62%. Окрас упоминаний и связей — по словарю (ниже).</p>';
   h+='<p>Шкала гибридная: категория, целое число −2…+2 и Sentiment Score −1.0…+1.0 с шагом 0.1. Края Sentiment Score: −1.0 — наиболее негативный, +1.0 — наиболее позитивный.</p>';
   h+='<table><tr><th></th><th>окрас</th><th>число</th><th>Sentiment Score</th><th>цвет</th></tr>';
   OKR.forEach(function(o){ h+='<tr><td><span class="cbr-sw" style="background:'+o[4]+'"></span></td><td>'+o[1]+'</td><td class="mono">'+sgn(o[0])+'</td><td class="mono">'+o[2]+'</td><td>'+o[3]+'</td></tr>'; });
@@ -181,6 +182,7 @@ function legendHtml(){
   h+='<p>Как читать число: Sentiment Score — положение на шкале −1.0…+1.0; целое число −2…+2 и подпись — категория из таблицы.</p>';
   h+='<p class="m">Ограничения. Окрас ставит контур по правилам и словарю признаков, не человек. Слова вне словаря на расчёт не влияют. Окрас упоминания и связи считается не по всему материалу, а по предложению (предложениям), где они названы.</p>';
   h+='<h4>Субъективность / манипулятивность</h4>';
+  h+='<p><b>С 07.12.2026 субъективность материала — гибрид t248u-sent-3:</b> модель mdeberta-v3-base-subjectivity-multilingual (AIWizards, CC BY 4.0) и словарное значение (ниже), гребневая регрессия на 242 размеченных материалах; шкала 0.1…1.0. Различение субъективных (≥ 0.3): AUC словарь 0.65, гибрид 0.78.</p>';
   h+='<p>Субъективность / манипулятивность — положение материала на шкале оценочной, восклицательной или перволичной подачи и заглавных слов в заголовке. Показывается число.</p>';
   h+='<p>Шкала 0…+1 с шагом 0.1. 0 — нижний край шкалы: субъективность / манипулятивность наименьшая. 1 — верхний край шкалы: субъективность / манипулятивность наибольшая. Промежуточное значение — положение материала между этими краями. Контур начинает с 0.1, поэтому у текста без признаков значение 0.1, а не 0.</p>';
   h+='<p><b>Как считается.</b> Контур считает значение по правилам на тексте материала (заголовок входит в текст; «!!!» и заглавные слова проверяются по заголовку):</p>';
@@ -233,11 +235,11 @@ function tipOkr(el,D){
   var what={doc:"материала",rel:"связи",ment:"упоминания"}[lvl]||"материала";
   var t='<b>Окрас '+what+': '+o[1]+' ('+sgn(o[0])+')</b>'+(s1!=null&&s1!==""?' · Sentiment Score <b>'+sgn1(s1)+'</b>':"")+
         '<div>Категория «'+o[1]+'»: число '+sgn(o[0])+', Sentiment Score '+o[2]+', цвет — '+o[3]+'.</div>'+
-        '<div>Окрас ставит контур по словарю признаков на тексте (версия t60u-contour-1). Для упоминания и связи — по предложению, где они названы. Пример: 1 сильный позитивный и 1 негативный признак дают Sentiment Score (2 − 1) / (3 + 2) = 0.2, категория «умеренно позитивный». Полное описание с примерами — кнопка «СПРАВКА».</div>';
+        '<div>Окрас материала с 07.12.2026 — гибрид языковых моделей и словаря (t248u-sent-3); упоминания и связи — по словарю признаков на тексте. Для упоминания и связи — по предложению, где они названы. Пример: 1 сильный позитивный и 1 негативный признак дают Sentiment Score (2 − 1) / (3 + 2) = 0.2, категория «умеренно позитивный». Полное описание с примерами — кнопка «СПРАВКА».</div>';
   var nn=+(el.getAttribute("data-n")||0);
   if(ev) t+='<div class="b"><u>'+(lvl==="rel"&&nn>1?'Предложение-основание (одно из '+nn+', окрас связи — среднее по ним)':'Предложение-основание')+'</u>: '+q(ev)+'</div>';
   else if(lvl==="doc"){ var h=hashOf(el,D), x=h&&D.X[h];
-    t+='<div class="b">Окрас материала вычислен контуром по правилам на тексте материала (t60u-contour-1); отдельная цитата-основание для окраса материала в контуре не записана.'+(x&&x[3]&&x[3].length?' Маркеры рисков в тексте: '+esc(x[3].join(", "))+'.':"")+'</div>'; }
+    t+='<div class="b">Окрас материала вычислен гибридом языковых моделей и словаря (t248u-sent-3, с 07.12.2026); отдельная цитата-основание для окраса материала в контуре не записана.'+(x&&x[3]&&x[3].length?' Маркеры рисков в тексте: '+esc(x[3].join(", "))+'.':"")+'</div>'; }
   else t+='<div class="b">Окрас вычислен контуром по правилам на тексте; цитата-основание не записана.</div>';
   return t;
 }
@@ -305,13 +307,15 @@ function enhanceReport(){
 var SIDE_MENU=[
   {t:"Главная",i:"home",u:""},
   {g:"Отчёты и прогноз",i:"doc",items:[["Актуальный отчёт","%D0%90%D0%9A%D0%A2%D0%A3%D0%90%D0%9B%D0%AC%D0%9D%D0%AB%D0%99_%D0%9E%D0%A2%D0%A7%D0%81%D0%A2.html"],
-    ["ИИД-100","iid/"],["Таймлайн сюжетов","iid/timeline/"],["Прогноз 15 суток","forecast/"]]},
+    ["ИИД-100","iid/"],["Таймлайн сюжетов","iid/timeline/"],["Прогноз 15 суток","forecast/"],
+    ["Почему: триггеры","forecast/WHY.html"],["Разборы прогноза","forecast/CASES.html"]]},
   {g:"Карты и связи",i:"map",items:[["Новостная карта","news-map/"],["Карта реестра","map/"],["Граф связей","graph/"]]},
   {g:"Реестр",i:"db",items:[["Реестр сил и компаний","companies.csv"],["Программы DARPA","darpa-programs/"],["Разрыв упоминаний","data/mention_gap.html"]]},
   {g:"ОИ 5×5 и методика",i:"grid",items:[["ОИ 5×5","OI_5x5.html"],["Цветная матрица ОИ 5×5","oi-5x5/"],["Данные ОИ 5×5","data/oi5x5/"],
-    ["Методика ИИД-100","iid/IID_METHOD.html"],["Формулы прогноза","forecast/FORMULAS.html"]]},
+    ["Методика ИИД-100","iid/IID_METHOD.html"],["Формулы прогноза","forecast/FORMULAS.html"],["Аудит и ограничения","AUDIT.html"]]},
   {g:"Источники",i:"src",items:[["Источники сбора","SOURCES.html"],["Журнал подключений","INGEST_LOG.html"]]},
-  {t:"Поиск",i:"search",u:"search.html"}
+  {t:"Поиск",i:"search",u:"search.html"},
+  {t:"Обратная связь",i:"chat",u:"https://github.com/SKB-BY/cbr-news-materials/issues/new/choose"}   /* t248u: GitHub Issues, без контактов */
 ];
 var SIDE_ALT={"news-map/":["news-map/text.html","Текстовая версия"],"map/":["map/text.html","Текстовая версия"],"graph/":["graph/text.html","Текстовая версия"],
   "iid/timeline/":["iid/timeline/text.html","Текстовая версия"],"news-map/text.html":["news-map/","Интерактивная версия"],"map/text.html":["map/","Интерактивная версия"],
@@ -321,7 +325,7 @@ var ICO={home:"M3 11l9-7 9 7v9H15v-6H9v6H3z",doc:"M6 3h9l4 4v14H6zM14 3v5h5M9 13
   grid:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",src:"M5 18.5h.01M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16",
   search:"M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4.2-4.2",menu:"M4 6h16M4 12h16M4 18h16",x:"M6 6l12 12M18 6L6 18",
   help:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.5 9.2a2.6 2.6 0 0 1 5 .9c0 1.8-2.5 2.2-2.5 3.9M12 17.2h.01",text:"M4 6h16M4 10h16M4 14h10M4 18h13",
-  up:"M12 19V5M5 12l7-7 7 7",arr:"M6 9l6 6 6-6",item:"M9 6l6 6-6 6"};
+  up:"M12 19V5M5 12l7-7 7 7",chat:"M4 5h16v11H9l-5 4z",arr:"M6 9l6 6 6-6",item:"M9 6l6 6-6 6"};
 function ico(n){ return '<svg class="cbr-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+ICO[n]+'"/></svg>'; }
 function sideRel(){
   var p=location.pathname, b;
@@ -330,14 +334,14 @@ function sideRel(){
   if(p.indexOf(b)===0) p=p.slice(b.length); else p=p.replace(/^\//,"");
   return p.replace(/(^|\/)index\.html$/,"$1").replace(/(^|\/)README\.html$/,"$1");
 }
-function sideUrl(u){ return BASE+u; }
+function sideUrl(u){ return /^https?:/.test(u)? u : BASE+u; }
 function sideCur(u,rel){ var d=u; try{ d=decodeURIComponent(u); }catch(e){} return d===rel; }
 function side(){
   if(document.getElementById("cbr-side")) return;
   var bar=document.querySelector(".cbr-bar"); if(!bar) return;
   var rel=sideRel(), root=document.documentElement, uid=0;
   function link(t,u,i,sub){ var on=sideCur(u,rel);
-    return '<li><a class="cbr-side-it'+(on?' on':'')+'" href="'+esc(sideUrl(u))+'"'+(on?' aria-current="page"':'')+(sub?'':' title="'+esc(t)+'"')+'>'+ico(i)+'<span class="cbr-side-lbl">'+esc(t)+'</span></a></li>'; }
+    return '<li><a class="cbr-side-it'+(on?' on':'')+'" href="'+esc(sideUrl(u))+'"'+(/^https?:/.test(u)?' target="_blank" rel="noopener"':'')+(on?' aria-current="page"':'')+(sub?'':' title="'+esc(t)+'"')+'>'+ico(i)+'<span class="cbr-side-lbl">'+esc(t)+'</span></a></li>'; }
   var h='<div class="cbr-side-head"><button type="button" class="cbr-side-tg" aria-controls="cbr-side" aria-expanded="false" aria-label="Развернуть меню" title="Развернуть меню">'+ico("menu")+'</button>'+
     '<a class="cbr-side-mark" href="'+esc(BASE)+'"><b>CBR</b><span>КОНТУР - I-OSINT BY</span></a>'+
     '<button type="button" class="cbr-side-tg cbr-side-x" aria-controls="cbr-side" aria-label="Закрыть меню" title="Закрыть меню">'+ico("x")+'</button></div>'+
@@ -364,6 +368,11 @@ function side(){
   burger.setAttribute("aria-expanded","false"); burger.setAttribute("aria-label","Открыть меню"); burger.title="Меню"; burger.innerHTML=ico("menu");
   bar.insertBefore(burger,bar.firstChild);
   document.body.appendChild(bg); document.body.appendChild(aside);
+  /* t248u: ссылка «Обратная связь» в подвале страниц, где её нет в шаблоне */
+  try{ var FB="https://github.com/SKB-BY/cbr-news-materials/issues/new/choose";
+    [].forEach.call(document.querySelectorAll("footer"),function(f){ if(f.querySelector('a[href*="/issues"]')) return;
+      var a=document.createElement("a"); a.href=FB; a.target="_blank"; a.rel="noopener"; a.textContent="обратная связь";
+      f.appendChild(document.createTextNode(" · ")); f.appendChild(a); }); }catch(e){}
   root.classList.add("cbr-side-on");
   // кнопки управления из шапки — в панель (обработчики сохраняются)
   var help=document.querySelector(".cbr-bar .cbr-help-btn"), slot=aside.querySelector(".cbr-side-help");

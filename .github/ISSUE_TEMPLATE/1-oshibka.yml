@@ -1,0 +1,48 @@
+name: Ошибка
+description: Неверные сведения, код ОИ 5×5, окрас, битая ссылка или сбой страницы
+title: "[Ошибка] "
+labels: ["ошибка"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Сообщите, что не так. **Не указывайте телефоны, почту, адреса и другие персональные данные** — сообщения публичные.
+        © GREEN-CBR. «КОНТУР - I-OSINT BY» — узкоспециализированный инструмент, не фактчекинг отдельных новостей.
+  - type: input
+    id: url
+    attributes:
+      label: Страница или файл
+      description: Адрес на skb-by.github.io/cbr-news-materials или путь в репозитории
+      placeholder: https://skb-by.github.io/cbr-news-materials/...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Что не так
+      options:
+        - Страница не открывается / битая ссылка
+        - Неверный код ОИ 5×5
+        - Неверный окрас или субъективность
+        - Неверное место на карте / связь / узел реестра
+        - Ошибка в прогнозе или его объяснении
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Описание
+      description: Что ожидали и что увидели. Для материала — ссылка на источник.
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: Когда заметили (Europe/Minsk)
+      placeholder: 07.12.2026 12:00
+  - type: input
+    id: device
+    attributes:
+      label: Устройство и браузер (необязательно)
+      placeholder: телефон / Chrome

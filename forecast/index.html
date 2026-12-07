@@ -14,7 +14,7 @@
 <meta name="copyright" content="© 2026 GREEN-CBR. Все права защищены.">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../assets/cbr-ops.css?v=t143">
+<link rel="stylesheet" href="../assets/cbr-ops.css?v=t248u">
 <style>
 .fc-wrap{max-width:1280px;margin:0 auto;padding:18px}
 table.fc{width:100%;border-collapse:collapse;font-size:13px}
@@ -86,7 +86,7 @@ figure.ch figcaption{font:11px var(--sans);color:var(--muted)}
   <span class="cbr-asof" id="cbr-asof"><i></i></span><!-- t246u: строка состояния и таймер среза, как на остальных страницах -->
 </header>
 <main class="fc-wrap">
-<h1>Прогноз на 15 суток</h1>
+<h1>Прогноз на 15 суток</h1><p class="t248u-links" style="margin:.4em 0 .8em"><b>Почему и насколько верно:</b> <a href="WHY.html">Почему: триггеры</a> · <a href="CASES.html">Разборы прогноза</a> · <a href="../AUDIT.html">Аудит и воспроизводимость</a> · <a href="../#limits">Ограничения</a> · <a href="https://github.com/SKB-BY/cbr-news-materials/issues/new/choose" rel="noopener" target="_blank">Обратная связь</a></p>
 <p>Прогнозируются всплески негативной повестки, а не сами события. Расчёт 2026-12-07T10:02:05+03:00 (Europe/Minsk), версия forecast-1.5. Данные «Контура» с 01.01.2023 по 06.12.2026 (медиана 53 материалов в сутки, минимум 5).</p>
 <div class="fc-note"><b>Честная точность</b> (walk-forward; BSS — выигрыш к частоте прошлого года; BSS_best — к сильнейшей из баз климатология / константа / инерция; p≥50% — доля сбывшихся среди таких прогнозов, со знаменателем числа таких прогнозов, не всего n). Вероятности <b>выше 60 % завышены</b>: без достаточного числа наблюдений в бине (n&lt;97) публикуем как 60 %. Негатив «Контура» (W1–W3, с 01.07.2023) — 1–3 сут: BSS к климат. +3.0 п.п., BSS_best +2.9 п.п., AUC 0.762, p≥50% 46.2 % (120/260), ДИ 40–52 %, полнота 5.6 % (навык подтверждён); 4–7 сут: BSS к климат. +2.7 п.п., BSS_best +2.7 п.п., AUC 0.761, p≥50% 51.5 % (256/497), ДИ 47–56 %, полнота 9.4 % (навык подтверждён); 8–15 сут: BSS к климат. +1.9 п.п., BSS_best +1.9 п.п., AUC 0.770, p≥50% 57.5 % (1402/2437), ДИ 56–59 %, полнота 32.1 % (навык не подтверждён). Конфликт GDELT (только 1–7 сут) — 1–3 сут: BSS к климат. +9.3 п.п., BSS_best +7.0 п.п., AUC 0.687, p≥50% 53.6 % (739/1380), ДИ 51–56 %, полнота 9.1 % (навык подтверждён); 4–7 сут: BSS к климат. +6.3 п.п., BSS_best +4.5 п.п., AUC 0.634, p≥50% 53.9 % (465/863), ДИ 51–57 %, полнота 4.7 % (навык подтверждён). Резкое движение рынков (только 1–7 сут) — 1–3 сут: BSS к климат. +6.2 п.п., BSS_best +6.2 п.п., AUC 0.683, p≥50% 56.9 % (128/225), ДИ 50–63 %, полнота 6.0 % (навык подтверждён); 4–7 сут: BSS к климат. +5.6 п.п., BSS_best +5.6 п.п., AUC 0.668, p≥50% 53.1 % (156/294), ДИ 47–59 %, полнота 7.6 % (навык подтверждён). Окно 8–15 суток для GDELT и рынков не публикуем. Плановые строки — по официальному календарю, вероятность не считается.</div>
 <div class="fc-note"><b>Живая точность.</b> Сверка истекших окон: n=64, Brier=0.0978.</div>
@@ -156,7 +156,7 @@ figure.ch figcaption{font:11px var(--sans);color:var(--muted)}
 <p class="small muted">© 2026 GREEN-CBR. Все права защищены. КОНТУР - I-OSINT BY.</p>
 </main>
 <script src="../assets/asof.js?v=t143"></script>
-<script src="../news-map/explain.js?v=t246u"></script>
+<script src="../news-map/explain.js?v=t248u"></script>
 <script>
 (function(){
   var chips=[].slice.call(document.querySelectorAll('.chip[data-f]'));

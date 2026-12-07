@@ -1,0 +1,43 @@
+name: Кейс прогноза
+description: Прогноз сбылся, не сбылся или всплеск был пропущен — разбор конкретного случая
+title: "[Кейс] "
+labels: ["кейс прогноза"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Разборы, которые уже собраны автоматически: https://skb-by.github.io/cbr-news-materials/forecast/CASES.html
+        **Не указывайте персональные данные.**
+  - type: input
+    id: row
+    attributes:
+      label: Строка прогноза
+      description: Направление, единица и окно, как на странице прогноза
+      placeholder: "Негатив: Украина · 1–3 сут"
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Дата выпуска прогноза (Europe/Minsk)
+      placeholder: 06.12.2026
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Что произошло
+      options:
+        - Сбылся
+        - Ложное срабатывание
+        - Пропущенный всплеск
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Основания
+      description: Ссылки на открытые материалы и краткое пояснение
+    validations:
+      required: true
