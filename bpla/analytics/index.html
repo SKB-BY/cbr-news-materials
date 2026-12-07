@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="GREEN-CBR">
+<meta name="copyright" content="© 2026 GREEN-CBR. Все права защищены.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>КОНТУР - I-OSINT BY — Аналитика</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../map/vendor/leaflet.css?v=t27">
+<link rel="stylesheet" href="../../assets/cbr-ops.css?v=t251u">
+<style>
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; color:var(--text); font:14px/1.45 var(--sans); background:var(--bg); }
+  #wrap { display:flex; height:calc(100vh - var(--bar)); }
+  #side { width:440px; min-width:300px; display:flex; flex-direction:column; background:var(--panel); border-right:1px solid var(--line); }
+  #side .scroll { flex:1; overflow:auto; padding:16px 18px 8px; }
+  #side footer { padding:8px 18px 10px; border-top:1px solid var(--line); font-size:11.5px; color:var(--muted); }
+  #map { flex:1; }
+  h1 { font-size:15px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; margin:0 0 6px; }
+  h2 { color:var(--muted); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; border-top:1px solid var(--line); padding-top:10px; margin:16px 0 6px; }
+  h3 { font-size:13px; margin:0 0 4px; }
+  .muted { color:var(--muted); font-size:12.5px; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .warn { background:#3a1416; border:1px solid #7a2a2e; color:#ffb3b5; padding:6px 8px; border-radius:2px; margin:8px 0 0; font-size:12.5px; }
+  .sv { list-style:none; padding:0; margin:6px 0 0; }
+  .sv li { padding:5px 0; border-top:1px solid var(--line); font-size:12.5px; word-break:break-word; }
+  .sv .m { font:11px var(--mono); color:var(--muted); }
+  .ok1 { color:#8ad48f; } .ok0 { color:#9aa4b1; } .ng1 { color:#e0a050; }
+  table.t { width:100%; border-collapse:collapse; font-size:12px; margin:6px 0; }
+  table.t th, table.t td { border-bottom:1px solid var(--line); padding:4px 4px; text-align:left; vertical-align:top; }
+  table.t th { color:var(--muted); font-weight:500; font-size:11px; }
+  .sw2 { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; vertical-align:baseline; }
+  .bars { display:flex; gap:4px; align-items:flex-end; height:110px; margin:6px 0; overflow-x:auto; }
+  .bar { display:flex; flex-direction:column; justify-content:flex-end; align-items:center; min-width:30px; font:10px var(--mono); color:var(--muted); }
+  .bar span { width:16px; display:block; } .b-ru { background:#e0a050; } .b-ua { background:#4ea1ff; }
+  .bar i { font-style:normal; } .bar em { font-style:normal; opacity:.8; }
+  details.eps > summary { cursor:pointer; color:var(--accent); font-size:12.5px; margin:6px 0; }
+  .hyp { border:1px solid var(--line); background:var(--bg-2); border-radius:2px; padding:8px 10px; margin:8px 0; font-size:12.5px; }
+  .hyp p { margin:4px 0; }
+  .tiles-muted { filter:grayscale(.35) contrast(.96) brightness(1.02); }
+  .tiles-dark { filter:invert(1) hue-rotate(180deg) grayscale(.6) brightness(.9) contrast(.9); }
+  .leaflet-container { background:#0b0d10 !important; }
+  .leaflet-control-attribution { display:none !important; }
+  .leaflet-bar a, .leaflet-control-layers { background:var(--panel) !important; color:var(--text) !important; border-color:var(--line) !important; }
+  .leaflet-popup-content-wrapper, .leaflet-popup-tip { background:var(--panel) !important; color:var(--text) !important; border:1px solid var(--line-2); border-radius:3px !important; }
+  .leaflet-popup-content { margin:10px 12px; width:min(360px,70vw) !important; max-height:50vh; overflow:auto; font-size:12.5px; }
+  .leaflet-tooltip.lbl { background:var(--panel); color:var(--text); border:1px solid var(--line-2); padding:1px 5px; font-size:11px; box-shadow:none; }
+  /* вход */
+  #gate { max-width:420px; width:calc(100% - 24px); margin:12vh auto 0; padding:22px 22px 18px; background:var(--panel); border:1px solid var(--line); border-radius:3px; }
+  #gate h1 { margin-bottom:10px; }
+  #gate label { display:block; font-size:12px; color:var(--muted); margin:10px 0 4px; }
+  #gate input.k { width:100%; padding:9px 10px; background:var(--bg-2); color:var(--text); border:1px solid var(--line); border-radius:2px;
+    font:15px var(--mono); letter-spacing:.06em; text-transform:uppercase; -webkit-text-security:disc; }
+  #gate input.k.show { -webkit-text-security:none; }
+  #gate .row { display:flex; align-items:center; gap:8px; margin:8px 0; font-size:12.5px; color:var(--muted); }
+  #gate button { padding:8px 16px; background:var(--accent); color:#fff; border:0; border-radius:2px; font:600 13px var(--sans); cursor:pointer; letter-spacing:.06em; }
+  #gate .err { color:#ffb3b5; font-size:12.5px; min-height:18px; margin-top:8px; }
+  #out { display:none; padding:4px 8px; margin:0 0 8px; background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:2px; cursor:pointer; font-size:11.5px; }
+  .locked #wrap { display:none; } .open #gate { display:none; } .open #out { display:inline-block; }
+  @media (max-width:760px){ #wrap{flex-direction:column;height:auto;} #side{width:100%;min-width:0;border-right:none;border-bottom:1px solid var(--line);} #side .scroll{overflow:visible;} #map{height:70vh;min-height:360px;} }
+</style>
+</head>
+<body class="locked">
+<header class="cbr-bar">
+  <a class="cbr-mark" href="../../"><b class="cbr-logo" tabindex="0">CBR</b><span>КОНТУР - I-OSINT BY</span></a>
+  <nav class="cbr-nav">
+    <a href="../../%D0%90%D0%9A%D0%A2%D0%A3%D0%90%D0%9B%D0%AC%D0%9D%D0%AB%D0%99_%D0%9E%D0%A2%D0%A7%D0%81%D0%A2.html">Актуальный отчёт</a>
+    <a href="../../iid/">ИИД-100</a>
+    <a href="../../forecast/">Прогноз 15 суток</a>
+    <a href="../../news-map/">Новостная карта</a>
+    <a href="../../map/">Карта реестра</a>
+    <a href="../../graph/">Граф связей</a>
+    <a class="on" href="./">Аналитика</a>
+  </nav>
+  <span class="cbr-asof" id="cbr-asof"><i></i></span>
+</header>
+<form id="gate" autocomplete="off">
+  <h1>Аналитика</h1>
+  <p class="muted">Раздел открывается по персональному ключу доступа. Ключ выдаёт администратор.</p>
+  <label for="k">Ключ доступа</label>
+  <input class="k" id="k" name="k" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX">
+  <div class="row"><label style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" id="sh"> показать</label>
+    <label style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" id="rm"> помнить на этом устройстве</label></div>
+  <button type="submit" id="go">ОТКРЫТЬ</button>
+  <div class="err" id="err" role="status" aria-live="polite"></div>
+</form>
+<div id="wrap">
+  <aside id="side">
+    <div class="scroll"><button type="button" id="out">Закрыть раздел на этом устройстве</button><div id="body"></div></div>
+    <footer id="credit">© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. <a href="https://github.com/SKB-BY/cbr-news-materials/blob/main/LICENSE" target="_blank" rel="noopener">Лицензия</a>.<br>Подложка: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">участники OpenStreetMap</a> (ODbL). Карта: <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a> 1.9.4.</footer>
+  </aside>
+  <div id="map"></div>
+</div>
+<script src="../../map/vendor/leaflet.js?v=t27"></script>
+<script src="../../assets/asof.js?v=t81"></script>
+<script src="../../news-map/explain.js?v=t251u"></script>
+<script>
+(function(){
+"use strict";
+var ALPH="ABCDEFGHJKMNPQRSTUVWXYZ23456789", SK="cbr-ak", enc=new TextEncoder();
+function norm(s){ s=String(s||"").toUpperCase(); var o=""; for(var i=0;i<s.length;i++){ if(ALPH.indexOf(s[i])>=0) o+=s[i]; } return o; }
+function ub(b){ var s=atob(b), u=new Uint8Array(s.length); for(var i=0;i<s.length;i++) u[i]=s.charCodeAt(i); return u; }
+function $(id){ return document.getElementById(id); }
+var store={ get:function(){ try{ return sessionStorage.getItem(SK)||localStorage.getItem(SK)||""; }catch(e){ return ""; } },
+  set:function(k,rem){ try{ sessionStorage.setItem(SK,k); if(rem) localStorage.setItem(SK,k); }catch(e){} },
+  clr:function(){ try{ sessionStorage.removeItem(SK); localStorage.removeItem(SK); }catch(e){} } };
+async function gunzip(u8){
+  if(typeof DecompressionStream==="undefined") throw new Error("old");
+  var ds=new DecompressionStream("gzip"); var s=new Blob([u8]).stream().pipeThrough(ds);
+  return new Uint8Array(await new Response(s).arrayBuffer());
+}
+async function openVault(key){
+  var r=await fetch("vault.json?t="+Date.now(),{cache:"no-store"}); if(!r.ok) throw new Error("net");
+  var v=await r.json(), id=key.slice(0,5), w=null;
+  for(var i=0;i<v.w.length;i++) if(v.w[i].i===id) w=v.w[i];
+  if(!w || key.length!==25) throw new Error("key");
+  var base=await crypto.subtle.importKey("raw",enc.encode(key),"PBKDF2",false,["deriveKey"]);
+  var kek=await crypto.subtle.deriveKey({name:"PBKDF2",hash:"SHA-256",salt:ub(w.s),iterations:v.kdf.it},base,{name:"AES-GCM",length:256},false,["decrypt"]);
+  var dkRaw;
+  try{ dkRaw=await crypto.subtle.decrypt({name:"AES-GCM",iv:ub(w.n),additionalData:enc.encode("w1:"+w.i)},kek,ub(w.c)); }catch(e){ throw new Error("key"); }
+  var dk=await crypto.subtle.importKey("raw",dkRaw,"AES-GCM",false,["decrypt"]);
+  var z=await crypto.subtle.decrypt({name:"AES-GCM",iv:ub(v.d.n),additionalData:enc.encode("d1")},dk,ub(v.d.c));
+  var u=await gunzip(new Uint8Array(z));
+  return JSON.parse(new TextDecoder().decode(u));
+}
+var map=null;
+function render(P){
+  document.body.className="open";
+  $("body").innerHTML=P.html;
+  if(map){ map.remove(); map=null; }
+  map=L.map("map",{attributionControl:false,zoomControl:false,minZoom:4,maxZoom:12});
+  L.control.zoom({position:"topleft"}).addTo(map); L.control.scale({position:"bottomleft",imperial:false}).addTo(map);
+  var osm="https://tile.openstreetmap.org/{z}/{x}/{y}.png", to={maxZoom:19,crossOrigin:true};
+  var base={"Стандартная (OpenStreetMap)":L.tileLayer(osm,to),"Светлая (OpenStreetMap, приглушённая)":L.tileLayer(osm,Object.assign({className:"tiles-muted"},to)),
+    "Тёмная (OpenStreetMap, инверсия)":L.tileLayer(osm,Object.assign({className:"tiles-dark"},to))};
+  base["Тёмная (OpenStreetMap, инверсия)"].addTo(map);
+  var G={}, M=P.map;
+  function grp(n){ return G[n]||(G[n]=L.layerGroup()); }
+  (M.lines||[]).forEach(function(l){
+    var pl=L.polyline(l.pts,{color:l.color,weight:l.w||3,opacity:l.op==null?.8:l.op,dashArray:l.dash||null}); if(l.pop) pl.bindPopup(l.pop); pl.addTo(grp(l.g));
+    if(l.arrow){ var e=l.pts[l.pts.length-1]; L.circleMarker(e,{radius:4,color:l.color,fillColor:l.color,fillOpacity:.9,weight:1}).bindPopup(l.pop||"").addTo(grp(l.g)); }
+  });
+  (M.pts||[]).forEach(function(p){
+    var m=L.circleMarker(p.ll,{radius:p.r||6,color:p.sq?"#1a1f2b":p.color,fillColor:p.color,fillOpacity:p.perm?.9:.35,weight:p.sq?2:1.5});
+    if(p.pop) m.bindPopup(p.pop); if(p.lbl) m.bindTooltip(p.lbl,{permanent:!!p.perm,direction:"right",className:"lbl"}); m.addTo(grp(p.g));
+  });
+  var ov={}; Object.keys(G).forEach(function(n){ ov[n]=G[n]; if((M.on||[]).indexOf(n)>=0) G[n].addTo(map); });
+  L.control.layers(base,ov,{position:"topright",collapsed:true}).addTo(map);
+  map.setView(M.center,M.zoom);
+  setTimeout(function(){ map.invalidateSize(); },150);
+}
+async function tryKey(k,rem,silent){
+  var key=norm(k); $("err").textContent=silent?"":"Проверка…"; $("go").disabled=true;
+  try{ var P=await openVault(key); store.set(key,rem); $("err").textContent=""; render(P); }
+  catch(e){ if(!silent) $("err").textContent= e.message==="old"? "Браузер устарел: обновите его, чтобы открыть раздел." :
+      e.message==="net"? "Не удалось загрузить раздел. Повторите позже." : "Ключ не подошёл или больше не действует.";
+    if(silent) store.clr(); }
+  finally{ $("go").disabled=false; }
+}
+$("gate").addEventListener("submit",function(ev){ ev.preventDefault(); tryKey($("k").value,$("rm").checked,false); });
+$("sh").addEventListener("change",function(){ $("k").classList.toggle("show",this.checked); });
+$("out").addEventListener("click",function(){ store.clr(); location.reload(); });
+if(!(window.crypto&&crypto.subtle)){ $("err").textContent="Нужен современный браузер (WebCrypto)."; }
+else { var s=store.get(); if(s) tryKey(s,false,true); }
+})();
+</script>
+</body>
+</html>
