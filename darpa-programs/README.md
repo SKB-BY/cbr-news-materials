@@ -168,7 +168,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 | [ADAPT](programs/adaptable-sensor-system/README.md) | ADAPTable Sensor System | завершена |  | сенсоры/фотоника |  | 1: OTHER LAB, INC. | 0,5 | 0 |
 | [Advanced RF Mapping](programs/advance-rf-mapping/README.md) | Advanced RF Mapping | завершена |  | сенсоры/фотоника |  | 0 |  | 0 |
 | [Aerial Dragnet](programs/aerial-dragnet/README.md) | Aerial Dragnet | завершена | БПЛА |  |  | 1: [UNIVERSITY OF WASHINGTON](../graph/#node=usa-university-of-washington) | 12,6 | 0 |
-| [Albatross](programs/albatross/README.md) | Albatross | действует | авиация | ИИ/автономность | Steven Chambers | 0 |  | 1 |
+| [Albatross](programs/albatross/README.md) | Albatross | действует | авиация | ИИ/автономность | Steven Chambers | 0 |  | 2 |
 | [ANS](programs/adaptable-navigation-systems/README.md) | Adaptable Navigation Systems | завершена |  |  |  | 0 |  | 0 |
 | [ASIMOV](programs/autonomy-standards-and-ideals-with-military-operational-values/README.md) | Autonomy Standards and Ideals with Military Operational Values | завершена |  | ИИ/автономность |  | 0 |  | 0 |
 | [ASTARTE](programs/astarte/README.md) | Air Space Total Awareness for Rapid Tactical Execution | статус не установлен |  | космос |  | 1: [RTX (Raytheon)](../graph/#node=rtx) |  | 0 |
