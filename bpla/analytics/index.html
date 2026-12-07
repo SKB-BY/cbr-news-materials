@@ -78,6 +78,7 @@
   #slbar input[type=date] { color-scheme:dark; }
   #slbar button { cursor:pointer; font-size:12px; } #slbar button:hover { border-color:var(--accent); } #slbar button:disabled { opacity:.4; cursor:default; }
   #slbar button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .nm-slider { display:flex; align-items:center; gap:6px; font-size:12px; flex-wrap:wrap; } .nm-slider input[type=range] { flex:1; min-width:120px; }
   .newbox { border:1px solid #2f6b36; background:#10200f; border-radius:2px; padding:7px 10px; margin:8px 0; font-size:12.5px; }
   .nw { font:600 9.5px var(--mono); letter-spacing:.06em; padding:1px 5px; border-radius:2px; background:#2f6b36; color:#fff; } .nw.u { background:#6b5a2e; }
   li.new { background:#10200f; }
@@ -164,7 +165,7 @@ function drawSlbar(){
     h+='</select><button type="button" id="sln" title="Следующий (новее)">▶</button><button type="button" id="sll">актуальный</button></div>';
   }
   h+='<h2>Карта</h2><div class="row"><button type="button" data-fly="55.2,29.5,6">Беларусь</button><button type="button" data-fly="55.75,37.6,7">Москва</button><button type="button" data-fly="53.5,25,5">Европа</button></div>';
-  h+='<h2>Период (дата события; иначе дата публикации)</h2><div class="row"><input type="date" id="d1"> — <input type="date" id="d2"></div><div class="row" id="presets"></div>';
+  h+='<h2>Период (дата события; иначе дата публикации)</h2><div class="row"><input type="date" id="d1"> — <input type="date" id="d2"></div><div class="row" id="presets"></div><div class="row nm-slider" id="nmslider"></div>';
   $("slbar").innerHTML=h;
   if(SL.length>1){
     $("sls").onchange=function(){ showSlice(+this.value); };
@@ -180,6 +181,14 @@ function drawSlbar(){
     b.onclick=function(){ Array.prototype.forEach.call(pr.querySelectorAll("button"),function(y){y.className="";}); b.className="on"; PD.d1=x[1](); PD.d2=mx; d1.value=PD.d1; d2.value=PD.d2; applyP(); }; pr.appendChild(b); });
   function ch(){ PD.d1=d1.value||mn; PD.d2=d2.value||mx; Array.prototype.forEach.call(pr.querySelectorAll("button"),function(y){y.className="";}); applyP(); }
   d1.onchange=ch; d2.onchange=ch;
+  /* окно по дням — как в news-map: «Окно», ползунок, ▶ */
+  var box=$("nmslider"), D0=new Date(mn+"T00:00:00Z"), nd=Math.max(0,Math.round((new Date(mx+"T00:00:00Z")-D0)/864e5));
+  box.innerHTML='<span>Окно</span><select id="nmwin"><option value="1">1 сутки</option><option value="7" selected>7 суток</option><option value="30">30 суток</option></select><input type="range" id="nmrange" min="0" max="'+nd+'" value="'+nd+'"><button type="button" id="nmplay" title="Прокрутить по дням">▶</button><span id="nmrl"></span>';
+  var r=$("nmrange"), w=$("nmwin"), lb=$("nmrl"), pb=$("nmplay"), tm=null;
+  function ap(){ var end=addDays(mn,+r.value), start=addDays(end,-(+w.value)+1); PD.d1=start<mn?mn:start; PD.d2=end; d1.value=PD.d1; d2.value=PD.d2; lb.textContent=dmy(PD.d1)+" — "+dmy(PD.d2); Array.prototype.forEach.call(pr.querySelectorAll("button"),function(y){y.className="";}); applyP(); }
+  r.addEventListener("input",ap); w.addEventListener("change",ap);
+  pb.onclick=function(){ if(tm){ clearInterval(tm); tm=null; pb.textContent="▶"; return; } if(+r.value>=nd) r.value=Math.max(0,nd-60); pb.textContent="❚❚";
+    tm=setInterval(function(){ if(+r.value>=nd){ clearInterval(tm); tm=null; pb.textContent="▶"; return; } r.value=+r.value+1; ap(); },700); };
 }
 function applyP(){
   Array.prototype.forEach.call($("body").querySelectorAll("[data-d]"),function(el){ el.style.display=inP(el.getAttribute("data-d"))?"":"none"; });
