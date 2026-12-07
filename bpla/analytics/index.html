@@ -65,6 +65,22 @@
   #out { display:none; padding:4px 8px; margin:0 0 8px; background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:2px; cursor:pointer; font-size:11.5px; }
   .locked #wrap { display:none; } .open #gate { display:none; } .open #out { display:inline-block; }
   @media (max-width:760px){ #wrap{flex-direction:column;height:auto;} #side{width:100%;min-width:0;border-right:none;border-bottom:1px solid var(--line);} #side .scroll{overflow:visible;} #map{height:70vh;min-height:360px;} }
+  /* t261u: срезы (по схеме news-map) */
+  #slbar { border:1px solid var(--line); background:var(--bg-2); border-radius:2px; padding:8px 10px; margin:0 0 10px; font-size:12.5px; }
+  #slbar .sl-h { font-size:14px; } #slbar .sl-h b { font-weight:600; }
+  #slbar .sl-tag { font:600 10px var(--mono); letter-spacing:.08em; text-transform:uppercase; margin-left:8px; padding:1px 6px; border:1px solid var(--line); border-radius:2px; color:var(--muted); }
+  #slbar .sl-tag.live { color:#8ad48f; border-color:#2f6b36; } #slbar .sl-tag.rec { color:#e0a050; border-color:#6b5a2e; }
+  #slbar .sl-m { color:var(--muted); font-size:12px; margin:3px 0; }
+  #slbar h2 { margin:10px 0 4px; padding-top:8px; }
+  #slbar .row { display:flex; align-items:center; gap:6px; margin:4px 0; flex-wrap:wrap; }
+  #slbar select, #slbar input[type=date], #slbar button { background:var(--bg-2); color:var(--text); border:1px solid var(--line); border-radius:2px; font:inherit; font-size:12.5px; padding:4px 8px; }
+  #slbar select { max-width:100%; flex:1 1 180px; min-width:0; }
+  #slbar input[type=date] { color-scheme:dark; }
+  #slbar button { cursor:pointer; font-size:12px; } #slbar button:hover { border-color:var(--accent); } #slbar button:disabled { opacity:.4; cursor:default; }
+  #slbar button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .newbox { border:1px solid #2f6b36; background:#10200f; border-radius:2px; padding:7px 10px; margin:8px 0; font-size:12.5px; }
+  .nw { font:600 9.5px var(--mono); letter-spacing:.06em; padding:1px 5px; border-radius:2px; background:#2f6b36; color:#fff; } .nw.u { background:#6b5a2e; }
+  li.new { background:#10200f; }
 </style>
 </head>
 <body class="locked">
@@ -93,7 +109,7 @@
 </form>
 <div id="wrap">
   <aside id="side">
-    <div class="scroll"><button type="button" id="out">Закрыть раздел на этом устройстве</button><div id="body"></div></div>
+    <div class="scroll"><button type="button" id="out">Закрыть раздел на этом устройстве</button><div id="slbar"></div><div id="body"></div></div>
     <footer id="credit">© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. <a href="https://github.com/SKB-BY/cbr-news-materials/blob/main/LICENSE" target="_blank" rel="noopener">Лицензия</a>.<br>Подложка: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">участники OpenStreetMap</a> (ODbL). Карта: <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a> 1.9.4.</footer>
   </aside>
   <div id="map"></div>
@@ -130,30 +146,80 @@ async function openVault(key){
   var u=await gunzip(new Uint8Array(z));
   return JSON.parse(new TextDecoder().decode(u));
 }
-var map=null;
-function render(P){
-  document.body.className="open";
-  $("body").innerHTML=P.html;
-  if(map){ map.remove(); map=null; }
-  map=L.map("map",{attributionControl:false,zoomControl:false,minZoom:4,maxZoom:12});
-  L.control.zoom({position:"topleft"}).addTo(map); L.control.scale({position:"bottomleft",imperial:false}).addTo(map);
-  var osm="https://tile.openstreetmap.org/{z}/{x}/{y}.png", to={maxZoom:19,crossOrigin:true};
-  var base={"Стандартная (OpenStreetMap)":L.tileLayer(osm,to),"Светлая (OpenStreetMap, приглушённая)":L.tileLayer(osm,Object.assign({className:"tiles-muted"},to)),
-    "Тёмная (OpenStreetMap, инверсия)":L.tileLayer(osm,Object.assign({className:"tiles-dark"},to))};
-  base["Тёмная (OpenStreetMap, инверсия)"].addTo(map);
-  var G={}, M=P.map;
+var map=null, SL=[], ci=0, G={}, lc=null, onSet=null, PD={d1:"",d2:"",mn:"",mx:""};
+function dmy(iso){ return iso? iso.slice(8,10)+"."+iso.slice(5,7)+"."+iso.slice(0,4):""; }
+function dmyhm(iso){ return iso? dmy(iso)+" "+iso.slice(11,16):""; }
+function addDays(s,n){ var d=new Date(s+"T00:00:00Z"); d.setUTCDate(d.getUTCDate()+n); return d.toISOString().slice(0,10); }
+function inP(d){ return !d || (d>=PD.d1 && d<=PD.d2); }
+function sliceLabel(s,i){ var n=s.new||{}; return "Срез "+dmyhm(s.as_of)+(i===0?" · актуальный":(s.recon?" · реконструкция":""))+(n.first?"":" · +"+(n.eps||0)+" эпиз."); }
+function drawSlbar(){
+  var s=SL[ci], n=s.new||{}, h='';
+  h+='<div class="sl-h"><b>Срез '+dmyhm(s.as_of)+' Минск</b><span class="sl-tag '+(ci===0?'live">актуальный':(s.recon?'rec">реконструкция':'">архив'))+'</span></div>';
+  h+='<div class="sl-m">Окно среза: '+(s.win_from? 'с '+dmyhm(s.win_from)+' по '+dmyhm(s.as_of): 'первый срез раздела (данные с '+dmy(s.from)+')')+' Europe/Minsk · данные с '+dmy(s.from)+'</div>';
+  h+='<div class="sl-m">'+(n.first?'Новое за срез: первый срез — сравнение не с чем.':'Новое за срез: эпизодов <b>+'+(n.eps||0)+'</b>, дополнено <b>'+(n.upd||0)+'</b>, сообщений <b>+'+(n.posts||0)+'</b>')+
+     (s.recon?' · восстановлен по сообщениям, имевшимся на момент среза':'')+'</div>';
+  if(SL.length>1){
+    h+='<h2>Срезы (архив)</h2><div class="row"><button type="button" id="slp" title="Предыдущий (старее)">◀</button><select id="sls">';
+    SL.forEach(function(x,i){ h+='<option value="'+i+'"'+(i===ci?' selected':'')+'>'+sliceLabel(x,i)+'</option>'; });
+    h+='</select><button type="button" id="sln" title="Следующий (новее)">▶</button><button type="button" id="sll">актуальный</button></div>';
+  }
+  h+='<h2>Карта</h2><div class="row"><button type="button" data-fly="55.2,29.5,6">Беларусь</button><button type="button" data-fly="55.75,37.6,7">Москва</button><button type="button" data-fly="53.5,25,5">Европа</button></div>';
+  h+='<h2>Период (дата события; иначе дата публикации)</h2><div class="row"><input type="date" id="d1"> — <input type="date" id="d2"></div><div class="row" id="presets"></div>';
+  $("slbar").innerHTML=h;
+  if(SL.length>1){
+    $("sls").onchange=function(){ showSlice(+this.value); };
+    $("slp").disabled=ci>=SL.length-1; $("sln").disabled=ci<=0; $("sll").disabled=ci===0;
+    $("slp").onclick=function(){ showSlice(ci+1); }; $("sln").onclick=function(){ showSlice(ci-1); }; $("sll").onclick=function(){ showSlice(0); };
+  }
+  Array.prototype.forEach.call($("slbar").querySelectorAll("[data-fly]"),function(b){ b.onclick=function(){ var v=b.getAttribute("data-fly").split(","); if(map) map.setView([+v[0],+v[1]],+v[2]); }; });
+  var d1=$("d1"), d2=$("d2"), mx=s.as_of.slice(0,10), mn=s.from||mx;
+  PD.mn=mn; PD.mx=mx; PD.d1=mn; PD.d2=mx; d1.value=mn; d2.value=mx; d1.min=d2.min=mn; d1.max=d2.max=mx;
+  var pr=$("presets");
+  [["за 7 дней",function(){return addDays(mx,-6);}],["за 30 дней",function(){return addDays(mx,-29);}],["с 01.09.2026",function(){return "2026-09-01";}],["весь срез",function(){return mn;}]].forEach(function(x,k){
+    var b=document.createElement("button"); b.type="button"; b.textContent=x[0]; if(k===3) b.className="on";
+    b.onclick=function(){ Array.prototype.forEach.call(pr.querySelectorAll("button"),function(y){y.className="";}); b.className="on"; PD.d1=x[1](); PD.d2=mx; d1.value=PD.d1; d2.value=PD.d2; applyP(); }; pr.appendChild(b); });
+  function ch(){ PD.d1=d1.value||mn; PD.d2=d2.value||mx; Array.prototype.forEach.call(pr.querySelectorAll("button"),function(y){y.className="";}); applyP(); }
+  d1.onchange=ch; d2.onchange=ch;
+}
+function applyP(){
+  Array.prototype.forEach.call($("body").querySelectorAll("[data-d]"),function(el){ el.style.display=inP(el.getAttribute("data-d"))?"":"none"; });
+  drawLayers();
+}
+function showSlice(i){
+  ci=i; var s=SL[i]; $("body").innerHTML=s.html; drawSlbar(); applyP(); try{ $("side").querySelector(".scroll").scrollTop=0; }catch(e){}
+}
+function drawLayers(){
+  if(!map) return; var M=SL[ci].map;
+  if(lc){ map.removeControl(lc); lc=null; }
+  Object.keys(G).forEach(function(n){ map.removeLayer(G[n]); }); G={};
   function grp(n){ return G[n]||(G[n]=L.layerGroup()); }
-  (M.lines||[]).forEach(function(l){
+  (M.lines||[]).forEach(function(l){ if(!inP(l.d)) return;
     var pl=L.polyline(l.pts,{color:l.color,weight:l.w||3,opacity:l.op==null?.8:l.op,dashArray:l.dash||null}); if(l.pop) pl.bindPopup(l.pop); pl.addTo(grp(l.g));
     if(l.arrow){ var e=l.pts[l.pts.length-1]; L.circleMarker(e,{radius:4,color:l.color,fillColor:l.color,fillOpacity:.9,weight:1}).bindPopup(l.pop||"").addTo(grp(l.g)); }
   });
-  (M.pts||[]).forEach(function(p){
-    var m=L.circleMarker(p.ll,{radius:p.r||6,color:p.sq?"#1a1f2b":p.color,fillColor:p.color,fillOpacity:p.perm?.9:.35,weight:p.sq?2:1.5});
+  (M.pts||[]).forEach(function(p){ if(!inP(p.d)) return;
+    var nn=null; if(p.byd){ nn=0; Object.keys(p.byd).forEach(function(k){ if(inP(k)) nn+=p.byd[k]; }); if(!nn) return; p=Object.assign({},p,{r:6+Math.min(18,nn),lbl:(p.lbl||"").replace("{n}",nn),pop:(p.pop||"").replace("{n}",nn)}); }
+    var m=L.circleMarker(p.ll,{radius:p.r||6,color:p.ring?"#ffffff":(p.sq?"#1a1f2b":p.color),fillColor:p.color,fillOpacity:p.ring?0:(p.perm?.9:.35),weight:p.ring?2.5:(p.sq?2:1.5),dashArray:p.ring?"3 4":null});
     if(p.pop) m.bindPopup(p.pop); if(p.lbl) m.bindTooltip(p.lbl,{permanent:!!p.perm,direction:"right",className:"lbl"}); m.addTo(grp(p.g));
   });
-  var ov={}; Object.keys(G).forEach(function(n){ ov[n]=G[n]; if((M.on||[]).indexOf(n)>=0) G[n].addTo(map); });
-  L.control.layers(base,ov,{position:"topright",collapsed:true}).addTo(map);
-  map.setView(M.center,M.zoom);
+  if(!onSet){ onSet={}; (M.on||[]).forEach(function(n){ onSet[n]=1; }); }
+  var ov={}; Object.keys(G).forEach(function(n){ ov[n]=G[n]; if(onSet[n]) G[n].addTo(map); });
+  lc=L.control.layers(BASE,ov,{position:"topright",collapsed:true}).addTo(map);
+}
+var BASE=null;
+function render(P){
+  document.body.className="open";
+  SL=(P.slices&&P.slices.length)?P.slices:[{id:"x",as_of:P.as_of,from:(P.as_of||"").slice(0,10),html:P.html,map:P.map,counts:P.counts,new:{first:true}}];
+  if(map){ map.remove(); map=null; } G={}; lc=null; onSet=null;
+  map=L.map("map",{attributionControl:false,zoomControl:false,minZoom:4,maxZoom:12});
+  L.control.zoom({position:"topleft"}).addTo(map); L.control.scale({position:"bottomleft",imperial:false}).addTo(map);
+  var osm="https://tile.openstreetmap.org/{z}/{x}/{y}.png", to={maxZoom:19,crossOrigin:true};
+  BASE={"Стандартная (OpenStreetMap)":L.tileLayer(osm,to),"Светлая (OpenStreetMap, приглушённая)":L.tileLayer(osm,Object.assign({className:"tiles-muted"},to)),
+    "Тёмная (OpenStreetMap, инверсия)":L.tileLayer(osm,Object.assign({className:"tiles-dark"},to))};
+  BASE["Тёмная (OpenStreetMap, инверсия)"].addTo(map);
+  map.on("overlayadd",function(e){ onSet[e.name]=1; }); map.on("overlayremove",function(e){ onSet[e.name]=0; });
+  var M0=SL[0].map; map.setView(M0.center,M0.zoom);
+  showSlice(0);
   setTimeout(function(){ map.invalidateSize(); },150);
 }
 async function tryKey(k,rem,silent){
