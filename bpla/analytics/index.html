@@ -156,15 +156,15 @@ function sliceLabel(s,i){ var n=s.new||{}; return "Срез "+dmyhm(s.as_of)+(i=
 function drawSlbar(){
   var s=SL[ci], n=s.new||{}, h='';
   h+='<div class="sl-h"><b>Срез '+dmyhm(s.as_of)+' Минск</b><span class="sl-tag '+(ci===0?'live">актуальный':(s.recon?'rec">реконструкция':'">архив'))+'</span></div>';
-  h+='<div class="sl-m">Окно среза: '+(s.win_from? 'с '+dmyhm(s.win_from)+' по '+dmyhm(s.as_of): 'первый срез раздела (данные с '+dmy(s.from)+')')+' Europe/Minsk · данные с '+dmy(s.from)+'</div>';
-  h+='<div class="sl-m">'+(n.first?'Новое за срез: первый срез — сравнение не с чем.':'Новое за срез: эпизодов <b>+'+(n.eps||0)+'</b>, дополнено <b>'+(n.upd||0)+'</b>, сообщений <b>+'+(n.posts||0)+'</b>')+
+  h+='<div class="sl-m">Окно среза: '+(s.win_from? 'с '+dmyhm(s.win_from)+' по '+dmyhm(s.as_of): 'первый срез раздела (данные с '+dmy(s.from)+')')+' Europe/Minsk · анализ событий с '+dmy(s.from)+' (фактический охват каждого источника — в разделе «1. Сбор данных»)</div>';
+  h+='<div class="sl-m">'+(n.first?'Новое за срез: первый срез — сравнение не с чем.':'Новое за срез: эпизодов <b>+'+(n.eps||0)+'</b>, дополнено <b>'+(n.upd||0)+'</b>, сообщений <b>+'+(n.posts||0)+'</b>, Москва <b>+'+(n.msk||0)+'</b>, СПб и Лен. обл. <b>+'+(n.spb||0)+'</b>')+
      (s.recon?' · восстановлен по сообщениям, имевшимся на момент среза':'')+'</div>';
   if(SL.length>1){
     h+='<h2>Срезы (архив)</h2><div class="row"><button type="button" id="slp" title="Предыдущий (старее)">◀</button><select id="sls">';
     SL.forEach(function(x,i){ h+='<option value="'+i+'"'+(i===ci?' selected':'')+'>'+sliceLabel(x,i)+'</option>'; });
     h+='</select><button type="button" id="sln" title="Следующий (новее)">▶</button><button type="button" id="sll">актуальный</button></div>';
   }
-  h+='<h2>Карта</h2><div class="row"><button type="button" data-fly="55.2,29.5,6">Беларусь</button><button type="button" data-fly="55.75,37.6,7">Москва</button><button type="button" data-fly="53.5,25,5">Европа</button></div>';
+  h+='<h2>Карта</h2><div class="row"><button type="button" data-fly="55.2,29.5,6">Беларусь</button><button type="button" data-fly="55.75,37.6,7">Москва</button><button type="button" data-fly="59.9,30.3,8">Санкт-Петербург</button><button type="button" data-fly="53.5,25,5">Европа</button></div>';
   h+='<h2>Период (дата события; иначе дата публикации)</h2><div class="row"><input type="date" id="d1"> — <input type="date" id="d2"></div><div class="row" id="presets"></div><div class="row nm-slider" id="nmslider"></div>';
   $("slbar").innerHTML=h;
   if(SL.length>1){
@@ -176,7 +176,7 @@ function drawSlbar(){
   var d1=$("d1"), d2=$("d2"), mx=s.as_of.slice(0,10), mn=s.from||mx;
   PD.mn=mn; PD.mx=mx; PD.d1=mn; PD.d2=mx; d1.value=mn; d2.value=mx; d1.min=d2.min=mn; d1.max=d2.max=mx;
   var pr=$("presets");
-  [["за 7 дней",function(){return addDays(mx,-6);}],["за 30 дней",function(){return addDays(mx,-29);}],["с 01.09.2026",function(){return "2026-09-01";}],["весь срез",function(){return mn;}]].forEach(function(x,k){
+  [["за 7 дней",function(){return addDays(mx,-6);}],["за 30 дней",function(){return addDays(mx,-29);}],["с 01.01.2026",function(){return "2026-01-01";}],["с 01.01.2023",function(){return mn;}]].forEach(function(x,k){
     var b=document.createElement("button"); b.type="button"; b.textContent=x[0]; if(k===3) b.className="on";
     b.onclick=function(){ Array.prototype.forEach.call(pr.querySelectorAll("button"),function(y){y.className="";}); b.className="on"; PD.d1=x[1](); PD.d2=mx; d1.value=PD.d1; d2.value=PD.d2; applyP(); }; pr.appendChild(b); });
   function ch(){ PD.d1=d1.value||mn; PD.d2=d2.value||mx; Array.prototype.forEach.call(pr.querySelectorAll("button"),function(y){y.className="";}); applyP(); }
