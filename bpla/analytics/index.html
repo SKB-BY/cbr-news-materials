@@ -148,6 +148,14 @@ async function openVault(key){
   return JSON.parse(new TextDecoder().decode(u));
 }
 var map=null, SL=[], ci=0, G={}, lc=null, onSet=null, PD={d1:"",d2:"",mn:"",mx:""};
+var EF={t:"",r:""};   /* t271u: фильтры по типу события и региону */
+var EV_T=[["","все типы"],["pvo","сбит / перехвачен (ПВО, ВВС, РЭБ)"],["atk","атака и последствия"],["inc","залёт / пролёт / нарушение"]];
+var EV_R=[["","все регионы"],["РБ","Беларусь"],["Москва","Москва и обл."],["СПб и Лен. обл.","Санкт-Петербург и Лен. обл."],["Регионы РФ","другие регионы РФ"],["Зона боевых действий","зона боевых действий"],["Украина","Украина"],["Ближний Восток","Ближний Восток"],["Европа","Европа"],["регион не определён","регион не определён"]];
+function gMeta(g){ g=g||"";
+  if(/^Эпизоды|^Области РБ/.test(g)) return ["inc","РБ"]; if(/^Москва/.test(g)) return ["inc","Москва"];
+  if(/^Санкт-Петербург/.test(g)) return ["inc","СПб и Лен. обл."]; if(/^Европа/.test(g)) return ["inc","Европа"]; return [null,null]; }
+function inF(et,er){ if(EF.t && et && String(et).split("|").indexOf(EF.t)<0) return false; if(EF.r && er && String(er).split("|").indexOf(EF.r)<0) return false; return true; }
+function inFx(o){ var m=(o.et||o.er)?[o.et,o.er]:gMeta(o.g); if(m[0]===null && m[1]===null) return true; return inF(m[0],m[1]); }
 function dmy(iso){ return iso? iso.slice(8,10)+"."+iso.slice(5,7)+"."+iso.slice(0,4):""; }
 function dmyhm(iso){ return iso? dmy(iso)+" "+iso.slice(11,16):""; }
 function addDays(s,n){ var d=new Date(s+"T00:00:00Z"); d.setUTCDate(d.getUTCDate()+n); return d.toISOString().slice(0,10); }
@@ -166,7 +174,12 @@ function drawSlbar(){
   }
   h+='<h2>Карта</h2><div class="row"><button type="button" data-fly="55.2,29.5,6">Беларусь</button><button type="button" data-fly="55.75,37.6,7">Москва</button><button type="button" data-fly="59.9,30.3,8">Санкт-Петербург</button><button type="button" data-fly="53.5,25,5">Европа</button></div>';
   h+='<h2>Период (дата события; иначе дата публикации)</h2><div class="row"><input type="date" id="d1"> — <input type="date" id="d2"></div><div class="row" id="presets"></div><div class="row nm-slider" id="nmslider"></div>';
+  h+='<h2>Фильтры событий</h2><div class="row"><select id="fet" title="Тип события">'+EV_T.map(function(x){return '<option value="'+x[0]+'"'+(EF.t===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join("")+'</select>'+
+     '<select id="fer" title="Регион">'+EV_R.map(function(x){return '<option value="'+x[0]+'"'+(EF.r===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join("")+'</select></div>'+
+     '<div class="sl-m">Фильтр действует на карту и на списки с типом события; зарубежные слои по умолчанию выключены — выбор региона включает его слой.</div>';
   $("slbar").innerHTML=h;
+  $("fet").onchange=function(){ EF.t=this.value; applyP(); };
+  $("fer").onchange=function(){ EF.r=this.value; if(EF.r && onSet){ Object.keys(G).forEach(function(n){ if(n.indexOf("Зарубежье: "+EF.r)===0 || (EF.r==="Регионы РФ" && n.indexOf("Регионы РФ")===0)) onSet[n]=1; }); } applyP(); };
   if(SL.length>1){
     $("sls").onchange=function(){ showSlice(+this.value); };
     $("slp").disabled=ci>=SL.length-1; $("sln").disabled=ci<=0; $("sll").disabled=ci===0;
@@ -191,7 +204,8 @@ function drawSlbar(){
     tm=setInterval(function(){ if(+r.value>=nd){ clearInterval(tm); tm=null; pb.textContent="▶"; return; } r.value=+r.value+1; ap(); },700); };
 }
 function applyP(){
-  Array.prototype.forEach.call($("body").querySelectorAll("[data-d]"),function(el){ el.style.display=inP(el.getAttribute("data-d"))?"":"none"; });
+  Array.prototype.forEach.call($("body").querySelectorAll("[data-d],[data-er]"),function(el){ var d=el.getAttribute("data-d");
+    el.style.display=((d===null||inP(d)) && inF(el.getAttribute("data-et"),el.getAttribute("data-er")))?"":"none"; });
   drawLayers();
 }
 function showSlice(i){
@@ -202,11 +216,11 @@ function drawLayers(){
   if(lc){ map.removeControl(lc); lc=null; }
   Object.keys(G).forEach(function(n){ map.removeLayer(G[n]); }); G={};
   function grp(n){ return G[n]||(G[n]=L.layerGroup()); }
-  (M.lines||[]).forEach(function(l){ if(!inP(l.d)) return;
+  (M.lines||[]).forEach(function(l){ if(!inP(l.d) || !inFx(l)) return;
     var pl=L.polyline(l.pts,{color:l.color,weight:l.w||3,opacity:l.op==null?.8:l.op,dashArray:l.dash||null}); if(l.pop) pl.bindPopup(l.pop); pl.addTo(grp(l.g));
     if(l.arrow){ var e=l.pts[l.pts.length-1]; L.circleMarker(e,{radius:4,color:l.color,fillColor:l.color,fillOpacity:.9,weight:1}).bindPopup(l.pop||"").addTo(grp(l.g)); }
   });
-  (M.pts||[]).forEach(function(p){ if(!inP(p.d)) return;
+  (M.pts||[]).forEach(function(p){ if(!inP(p.d) || !inFx(p)) return;
     var nn=null; if(p.byd){ nn=0; Object.keys(p.byd).forEach(function(k){ if(inP(k)) nn+=p.byd[k]; }); if(!nn) return; p=Object.assign({},p,{r:6+Math.min(18,nn),lbl:(p.lbl||"").replace("{n}",nn),pop:(p.pop||"").replace("{n}",nn)}); }
     var m=L.circleMarker(p.ll,{radius:p.r||6,color:p.ring?"#ffffff":(p.sq?"#1a1f2b":p.color),fillColor:p.color,fillOpacity:p.ring?0:(p.perm?.9:.35),weight:p.ring?2.5:(p.sq?2:1.5),dashArray:p.ring?"3 4":null});
     if(p.pop) m.bindPopup(p.pop); if(p.lbl) m.bindTooltip(p.lbl,{permanent:!!p.perm,direction:"right",className:"lbl"}); m.addTo(grp(p.g));
