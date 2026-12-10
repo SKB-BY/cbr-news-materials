@@ -82,6 +82,25 @@
   .newbox { border:1px solid #2f6b36; background:#10200f; border-radius:2px; padding:7px 10px; margin:8px 0; font-size:12.5px; }
   .nw { font:600 9.5px var(--mono); letter-spacing:.06em; padding:1px 5px; border-radius:2px; background:#2f6b36; color:#fff; } .nw.u { background:#6b5a2e; }
   li.new { background:#10200f; }
+  /* t279u: локальные фильтры, диаграммы, подсветка на карте, легенда */
+  .lf { display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; margin:6px 0; padding:6px 8px; border:1px dashed var(--line); border-radius:2px; font-size:12px; color:var(--muted); }
+  .lf select { background:var(--bg-2); color:var(--text); border:1px solid var(--line); border-radius:2px; font:inherit; padding:2px 6px; max-width:210px; }
+  .lf .muted { font-size:11px; flex-basis:100%; }
+  .cap { font-size:11.5px; color:var(--muted); margin:10px 0 2px; }
+  .hb { margin:4px 0; } .hbr { display:grid; grid-template-columns:150px 1fr 40px; gap:6px; align-items:center; font-size:11.5px; margin:2px 0; }
+  .hbt { background:var(--bg-2); height:9px; border-radius:2px; overflow:hidden; } .hbv { display:block; height:100%; } .hbr b { font:600 11px var(--mono); text-align:right; }
+  .vs { margin:4px 0 8px; } .vsb { display:flex; align-items:flex-end; gap:2px; height:96px; }
+  .vsc { flex:1 1 0; min-width:6px; display:flex; flex-direction:column; justify-content:flex-end; font:9px var(--mono); color:var(--muted); text-align:center; }
+  .vsc span { display:block; } .vsc i { font-style:normal; font-size:8.5px; } .vsc em { font-style:normal; height:11px; white-space:nowrap; overflow:visible; }
+  .lg { display:flex; flex-wrap:wrap; gap:4px 10px; font-size:11px; color:var(--muted); } .lg i { display:inline-block; width:9px; height:9px; margin-right:4px; border-radius:2px; }
+  .mb { display:flex; height:4px; margin-top:3px; background:var(--bg-2); border-radius:2px; overflow:hidden; max-width:160px; } .mb span { display:block; height:100%; }
+  table.t td + td { white-space:nowrap; } table.kv td, #eusec table.t td, #hypsec table.t td, #fcsec table.t td:first-child { white-space:normal !important; }
+  .pb { display:inline-block; width:44px; height:7px; background:var(--bg-2); border-radius:2px; overflow:hidden; margin-right:6px; vertical-align:middle; } .pb span { display:block; height:100%; }
+  [data-hl] { cursor:pointer; } [data-hl]:hover { background:rgba(255,209,102,.07); } .hlsel { background:rgba(255,209,102,.16) !important; outline:1px solid #6b5a2e; }
+  table.nt td.pos { color:#8ad48f; font-weight:600; } table.nt td.z { color:var(--muted); } .newbox .m { font:11px var(--mono); color:var(--muted); margin-top:4px; }
+  .dirb { border-left:2px solid var(--line); padding-left:8px; margin:10px 0; } .dirb h3 { margin-top:6px; }
+  .mlg { background:var(--panel); border:1px solid var(--line); padding:5px 8px; font-size:11px; color:var(--text); line-height:1.55; max-width:240px; }
+  .mlg summary { cursor:pointer; color:var(--accent); } .mlg i { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:5px; vertical-align:middle; }
 </style>
 </head>
 <body class="locked">
@@ -165,7 +184,7 @@ function drawSlbar(){
   var s=SL[ci], n=s.new||{}, h='';
   h+='<div class="sl-h"><b>Срез '+dmyhm(s.as_of)+' Минск</b><span class="sl-tag '+(ci===0?'live">актуальный':(s.recon?'rec">реконструкция':'">архив'))+'</span></div>';
   h+='<div class="sl-m">Окно среза: '+(s.win_from? 'с '+dmyhm(s.win_from)+' по '+dmyhm(s.as_of): 'первый срез раздела (данные с '+dmy(s.from)+')')+' Europe/Minsk · анализ событий с '+dmy(s.from)+' (фактический охват каждого источника — в разделе «1. Сбор данных»)</div>';
-  h+='<div class="sl-m">'+(n.first?'Новое за срез: первый срез — сравнение не с чем.':'Новое за срез: эпизодов <b>+'+(n.eps||0)+'</b>, дополнено <b>'+(n.upd||0)+'</b>, сообщений <b>+'+(n.posts||0)+'</b>, Москва <b>+'+(n.msk||0)+'</b>, СПб и Лен. обл. <b>+'+(n.spb||0)+'</b>')+
+  h+='<div class="sl-m">'+(n.first?'Новое за срез: первый срез — сравнение не с чем.':'С прошлого среза: эпизодов РБ <b>+'+(n.eps||0)+'</b>, сообщений <b>+'+(n.posts||0)+'</b>, Москва <b>+'+(n.msk||0)+'</b>, СПб и Лен. обл. <b>+'+(n.spb||0)+'</b>, события (сбит / атака / залёт) <b>+'+(n.ev||0)+'</b> · таблица «Новое» — в начале раздела')+
      (s.recon?' · восстановлен по сообщениям, имевшимся на момент среза':'')+'</div>';
   if(SL.length>1){
     h+='<h2>Срезы (архив)</h2><div class="row"><button type="button" id="slp" title="Предыдущий (старее)">◀</button><select id="sls">';
@@ -203,13 +222,38 @@ function drawSlbar(){
   pb.onclick=function(){ if(tm){ clearInterval(tm); tm=null; pb.textContent="▶"; return; } if(+r.value>=nd) r.value=Math.max(0,nd-60); pb.textContent="❚❚";
     tm=setInterval(function(){ if(+r.value>=nd){ clearInterval(tm); tm=null; pb.textContent="▶"; return; } r.value=+r.value+1; ap(); },700); };
 }
+/* t279u: локальные фильтры разделов (.lf → .fr строки / .fc варианты диаграмм) */
+var LF={};
+function lfInit(){ LF={};
+  Array.prototype.forEach.call($("body").querySelectorAll(".lf"),function(b){ var id=b.getAttribute("data-box"); LF[id]=LF[id]||{};
+    Array.prototype.forEach.call(b.querySelectorAll("select[data-k]"),function(sel){ var k=sel.getAttribute("data-k"); LF[id][k]=sel.value;
+      sel.onchange=function(){ LF[id][k]=sel.value; applyP(); }; }); }); }
+function inLF(el){ var ok=true;
+  Object.keys(LF).forEach(function(id){ if(!ok) return; var box=document.getElementById(id); if(!box||!box.contains(el)) return; var f=LF[id];
+    Object.keys(f).forEach(function(k){ if(!ok) return; var a=el.getAttribute("data-f-"+k); if(a===null) return; var v=f[k];
+      if(el.classList.contains("fc")){ if(a!==(v||"*")) ok=false; } else if(v && a.split("|").indexOf(v)<0) ok=false; }); });
+  return ok; }
 function applyP(){
-  Array.prototype.forEach.call($("body").querySelectorAll("[data-d],[data-er]"),function(el){ var d=el.getAttribute("data-d");
-    el.style.display=((d===null||inP(d)) && inF(el.getAttribute("data-et"),el.getAttribute("data-er")))?"":"none"; });
+  Array.prototype.forEach.call($("body").querySelectorAll("[data-d],[data-er],.fr,.fc"),function(el){ var d=el.getAttribute("data-d");
+    el.style.display=((d===null||d===""||inP(d)) && inF(el.getAttribute("data-et"),el.getAttribute("data-er")) && inLF(el))?"":"none"; });
   drawLayers();
 }
+/* t279u: подсветка выбранного элемента на карте (data-hl="lat,lon;…", data-hlt подпись, data-hlc цвет, data-hll линия) */
+var HL=null, HLel=null;
+function clearHL(){ if(HL&&map) map.removeLayer(HL); HL=null; if(HLel) HLel.classList.remove("hlsel"); HLel=null; }
+function doHL(el){ if(!map) return; if(HLel===el){ clearHL(); return; } clearHL();
+  var pts=el.getAttribute("data-hl").split(";").map(function(x){ var v=x.split(","); return [+v[0],+v[1]]; });
+  var c=el.getAttribute("data-hlc")||"#ffd166", t=el.getAttribute("data-hlt")||"";
+  HL=L.layerGroup();
+  if(el.getAttribute("data-hll") && pts.length>1){ L.polyline(pts,{color:"#ffffff",weight:9,opacity:.3}).addTo(HL); L.polyline(pts,{color:c,weight:4,opacity:1}).addTo(HL); }
+  pts.forEach(function(p,i){ var m=L.circleMarker(p,{radius:i===0?11:7,color:"#ffffff",weight:3,fillColor:c,fillOpacity:.85});
+    if(i===0 && t) m.bindTooltip(t,{permanent:true,direction:"right",className:"lbl"}); m.addTo(HL); });
+  HL.addTo(map); HLel=el; el.classList.add("hlsel");
+  if(pts.length>1) map.fitBounds(L.latLngBounds(pts).pad(0.25),{maxZoom:8}); else map.setView(pts[0],Math.max(map.getZoom(),6));
+  if(window.innerWidth<=760){ try{ $("map").scrollIntoView({behavior:"smooth"}); }catch(e){} } }
+$("body").addEventListener("click",function(ev){ if(ev.target.closest("a,select,summary,input,button,label")) return; var el=ev.target.closest("[data-hl]"); if(el) doHL(el); });
 function showSlice(i){
-  ci=i; var s=SL[i]; $("body").innerHTML=s.html; drawSlbar(); applyP(); try{ $("side").querySelector(".scroll").scrollTop=0; }catch(e){}
+  ci=i; var s=SL[i]; clearHL(); $("body").innerHTML=s.html; lfInit(); drawSlbar(); applyP(); try{ $("side").querySelector(".scroll").scrollTop=0; }catch(e){}
 }
 function drawLayers(){
   if(!map) return; var M=SL[ci].map;
@@ -222,7 +266,7 @@ function drawLayers(){
   });
   (M.pts||[]).forEach(function(p){ if(!inP(p.d) || !inFx(p)) return;
     var nn=null; if(p.byd){ nn=0; Object.keys(p.byd).forEach(function(k){ if(inP(k)) nn+=p.byd[k]; }); if(!nn) return; p=Object.assign({},p,{r:6+Math.min(18,nn),lbl:(p.lbl||"").replace("{n}",nn),pop:(p.pop||"").replace("{n}",nn)}); }
-    var m=L.circleMarker(p.ll,{radius:p.r||6,color:p.ring?"#ffffff":(p.sq?"#1a1f2b":p.color),fillColor:p.color,fillOpacity:p.ring?0:(p.perm?.9:.35),weight:p.ring?2.5:(p.sq?2:1.5),dashArray:p.ring?"3 4":null});
+    var m=L.circleMarker(p.ll,{radius:p.r||6,color:p.ring?"#ffffff":(p.sq?"#1a1f2b":p.color),fillColor:p.color,fillOpacity:p.ring?0:(p.perm?.9:(p.fo!=null?p.fo:.35)),opacity:p.fo!=null?Math.min(1,p.fo+.15):1,weight:p.ring?2.5:(p.sq?2:1.5),dashArray:p.ring?"3 4":(p.dq?"2 3":null)});
     if(p.pop) m.bindPopup(p.pop); if(p.lbl) m.bindTooltip(p.lbl,{permanent:!!p.perm,direction:"right",className:"lbl"}); m.addTo(grp(p.g));
   });
   if(!onSet){ onSet={}; (M.on||[]).forEach(function(n){ onSet[n]=1; }); }
@@ -236,6 +280,14 @@ function render(P){
   if(map){ map.remove(); map=null; } G={}; lc=null; onSet=null;
   map=L.map("map",{attributionControl:false,zoomControl:false,minZoom:4,maxZoom:12});
   L.control.zoom({position:"topleft"}).addTo(map); L.control.scale({position:"bottomleft",imperial:false}).addTo(map);
+  var lg=L.control({position:"bottomright"}); lg.onAdd=function(){ var d=L.DomUtil.create("div","mlg");   /* t279u: легенда достоверности */
+    d.innerHTML='<details'+(window.innerWidth>760?' open':'')+'><summary>Легенда</summary><b>Достоверность эпизодов РБ</b><br>'+
+      '<i style="background:#f2555a;opacity:.9"></i>вероятно (балл ≥0,7)<br><i style="background:#f2555a;opacity:.55"></i>возможно (0,45–0,7)<br>'+
+      '<i style="background:rgba(242,85,90,.25);border:1px dashed #f2555a"></i>не подтверждено (&lt;0,45)<br>'+
+      '<span style="color:var(--muted)">Линии: сплошная — балл ≥0,45, пунктир — ниже; яркость — балл; цвет — коридор.</span><br>'+
+      '<b>События</b><br><i style="background:#38bdf8"></i>сбит / перехвачен<br><i style="background:#f97316"></i>атака и последствия<br><i style="background:#a78bfa"></i>залёт / нарушение<br>'+
+      '<i style="background:#ffd166;border:2px solid #fff"></i>выбрано в списке слева</details>';
+    L.DomEvent.disableClickPropagation(d); return d; }; lg.addTo(map);
   var osm="https://tile.openstreetmap.org/{z}/{x}/{y}.png", to={maxZoom:19,crossOrigin:true};
   BASE={"Стандартная (OpenStreetMap)":L.tileLayer(osm,to),"Светлая (OpenStreetMap, приглушённая)":L.tileLayer(osm,Object.assign({className:"tiles-muted"},to)),
     "Тёмная (OpenStreetMap, инверсия)":L.tileLayer(osm,Object.assign({className:"tiles-dark"},to))};
