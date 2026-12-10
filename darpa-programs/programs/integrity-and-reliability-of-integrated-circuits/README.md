@@ -39,11 +39,11 @@
 |---|---|---|---|---|
 | — | — | — | — | не подтверждены |
 
-## Новости из хранилища (0)
+## Новости из хранилища (1)
 
 Совпадение по названию программы в тексте (правило — `../../ADD_PROGRAM.md`). Машиночитаемо: `../../data/darpa_item_tags.json`. Хранилище: live — `news.sqlite`, archive — `archive/news_archive.sqlite`.
 
-Совпадений нет.
+- 2026-12-10 [Neuer Flugabwehrraketenpanzer für Heer erstmals präsentiert](https://soldat-und-technik.de/2026/12/bewaffnung/51051/flugabwehrraketenpz) — live
 
 ## Категория и сфера (t86u, проверка 2026-11-13)
 

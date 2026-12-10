@@ -12,10 +12,10 @@
 
 | Офис | Программ | Действуют | Завершены | С исполнителями | С новостями |
 |---|---|---|---|---|---|
-| [Tactical Technology Office (TTO) — тактические технологии](#office-tto) | 76 | 22 | 54 | 48 | 14 |
+| [Tactical Technology Office (TTO) — тактические технологии](#office-tto) | 76 | 22 | 54 | 48 | 15 |
 | [Strategic Technology Office (STO) — стратегические технологии](#office-sto) | 71 | 23 | 46 | 30 | 1 |
 | [Information Processing Techniques Office (IPTO) — обработка информации](#office-ipto) | 137 | 37 | 100 | 48 | 0 |
-| [Multi X Office (MXO; расширение Microsystems Technology Office, MTO)](#office-mxo) | 128 | 44 | 84 | 62 | 3 |
+| [Multi X Office (MXO; расширение Microsystems Technology Office, MTO)](#office-mxo) | 128 | 44 | 84 | 62 | 4 |
 | [Defense Sciences Office (DSO) — оборонные науки](#office-dso) | 137 | 45 | 92 | 59 | 0 |
 | [Biological Technologies Office (BTO) — биологические технологии](#office-bto) | 110 | 41 | 69 | 44 | 1 |
 | [Small Business Programs Office (SBPO) — программы малого бизнеса](#office-sbpo) | 50 | 0 | 50 | 0 | 0 |
@@ -25,7 +25,7 @@
 <div class="dp-filt" id="dp-filt"><b>Фильтр по всем офисам:</b>
 <input type="search" id="dp-q" placeholder="Программа, руководитель, исполнитель…">
 <select id="dp-st"><option value="">статус: любой</option><option>действует</option><option>завершена</option><option>статус не установлен</option></select>
-<select id="dp-tag"><option value="">сфера или технология: любая</option><option>вооружение</option><option>бронетехника</option><option>армейские джипы</option><option>артиллерийские системы</option><option>системы ПВО и РВСН</option><option>авиация</option><option>средства связи и коммуникаций</option><option>программное обеспечение специального назначения</option><option>тактика и стратегия</option><option>БПЛА</option><option>ИИ/автономность</option><option>кибербезопасность</option><option>сенсоры/фотоника</option><option>квантовые технологии</option><option>микроэлектроника</option><option>биотехнологии</option><option>космос</option><option>гиперзвук</option><option>энергетика</option></select>
+<select id="dp-tag"><option value="">сфера или технология: любая</option><option>вооружение</option><option>бронетехника</option><option>армейские джипы</option><option>артиллерийские системы</option><option>системы ПВО и РВСН</option><option>авиация</option><option>флот</option><option>средства связи и коммуникаций</option><option>программное обеспечение специального назначения</option><option>тактика и стратегия</option><option>БПЛА</option><option>ИИ/автономность</option><option>кибербезопасность</option><option>сенсоры/фотоника</option><option>квантовые технологии</option><option>микроэлектроника</option><option>биотехнологии</option><option>космос</option><option>гиперзвук</option><option>энергетика</option></select>
 <label><input type="checkbox" id="dp-news"> с новостями</label>
 <label><input type="checkbox" id="dp-exec"> с исполнителями</label>
 <label><input type="checkbox" id="dp-fund"> с суммой USAspending</label>
@@ -66,6 +66,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 | артиллерийские системы | 0 |
 | системы ПВО и РВСН | 0 |
 | авиация | 12 |
+| флот | 0 |
 | средства связи и коммуникаций | 6 |
 | программное обеспечение специального назначения | 1 |
 | тактика и стратегия | 6 |
@@ -83,7 +84,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 | [ACTUV](programs/anti-submarine-warfare/README.md) | Anti-Submarine Warfare (ASW) Continuous Trail Unmanned Vessel | завершена | БПЛА |  |  | 3: QinetiQ North America / Foster-Miller, [THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC](../graph/#node=usa-johns-hopkins-university-applied-physics-laboratory), SONALYSTS INC | 5,0 | 0 |
 | [AFRE](programs/advanced-full-range-engine/README.md) | Advanced Full Range Engine | завершена |  |  |  | 1: [THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC](../graph/#node=usa-johns-hopkins-university-applied-physics-laboratory) | 4,0 | 0 |
 | [ALASA](programs/airborne-launch-assist-space-access/README.md) | Airborne Launch Assist Space Access | завершена |  | космос |  | 3: ALLIANT TECHSYSTEMS OPERATIONS LLC, ASTRA SPACE OPERATIONS, LLC, SPACE INFORMATION LABORATORIES, LLC | 3,9 | 0 |
-| [ALIAS](programs/aircrew-labor-in-cockpit-automation-system/README.md) | Aircrew Labor In-Cockpit Automation System | действует | авиация |  | Matthew Sambora | 2: [Lockheed Martin](../graph/#node=lockheed), [AURORA FLIGHT SCIENCES CORPORATION](../graph/#node=usa-aurora-flight-sciences) | 24,2 | 0 |
+| [ALIAS](programs/aircrew-labor-in-cockpit-automation-system/README.md) | Aircrew Labor In-Cockpit Automation System | действует | авиация |  | Matthew Sambora | 2: [Lockheed Martin](../graph/#node=lockheed), [AURORA FLIGHT SCIENCES CORPORATION](../graph/#node=usa-aurora-flight-sciences) | 24,2 | 1 |
 | [ALTA](programs/adaptable-lighter-than-air/README.md) | Adaptable Lighter Than Air | завершена |  |  |  | 0 |  | 0 |
 | [ANCILLARY](programs/ancillary/README.md) | AdvaNced airCraft Infrastructure-Less Launch And RecoverY | действует | БПЛА, авиация |  | Phillip Smith | 3: [AeroVironment](../graph/#node=aerovironment), [Leidos](../graph/#node=leidos), [Northrop Grumman](../graph/#node=northrop) |  | 4 |
 | [Anzio](programs/anzio/README.md) | Anzio | действует |  | космос | Matthew Sambora | 0 |  | 0 |
@@ -441,7 +442,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 | [ICECool](programs/intrachip-interchip-enhanced-cooling/README.md) | Intrachip/Interchip Enhanced Cooling | завершена |  |  |  | 1: [INTERNATIONAL BUSINESS MACHINES CORPORATION](../graph/#node=usa-international-business-machines) | 3,0 | 0 |
 | [IDEA](programs/intelligent-design-of-electronic-assets/README.md) | Intelligent Design of Electronic Assets | завершена |  | микроэлектроника |  | 1: [Northrop Grumman](../graph/#node=northrop) | 3,7 | 0 |
 | [INSPIRED](programs/intensity-squeezed-photonic/README.md) | Intensity-Squeezed Photonic Integration for Revolutionary Detectors | действует |  | сенсоры/фотоника, квантовые технологии | Justin Cohen | 3: BBN Technologies (Raytheon BBN), [THE LELAND STANFORD JUNIOR UNIVERSITY](../graph/#node=usa-leland-stanford-junior-university), [RECTOR & VISITORS OF THE UNIVERSITY OF VIRGINIA](../graph/#node=usa-rector-visitors-of-university-of-virginia) | 15,9 | 0 |
-| [IRIS](programs/integrity-and-reliability-of-integrated-circuits/README.md) | Integrity and Reliability of Integrated Circuits | завершена |  | микроэлектроника |  | 9: [Boeing](../graph/#node=boeing), [SRI International](../graph/#node=sri), AYASDI GOVERNMENT SERVICES, INC. и ещё 6 | 45,6 | 0 |
+| [IRIS](programs/integrity-and-reliability-of-integrated-circuits/README.md) | Integrity and Reliability of Integrated Circuits | завершена |  | микроэлектроника |  | 9: [Boeing](../graph/#node=boeing), [SRI International](../graph/#node=sri), AYASDI GOVERNMENT SERVICES, INC. и ещё 6 | 45,6 | 1 |
 | [JUMP](programs/joint-university-microelectronics-program/README.md) | Joint University Microelectronics Program | завершена |  | микроэлектроника |  | 2: [CARNEGIE-MELLON UNIVERSITY](../graph/#node=usa-carnegie-mellon-university), [GEORGIA TECH RESEARCH CORP](../graph/#node=usa-georgia-tech-research) | 0,8 | 0 |
 | [JUMP 2.0](programs/jump/README.md) | Joint University Microelectronics Program | действует |  | микроэлектроника | Jonathan Hoffman | 2: [CARNEGIE-MELLON UNIVERSITY](../graph/#node=usa-carnegie-mellon-university), [GEORGIA TECH RESEARCH CORP](../graph/#node=usa-georgia-tech-research) | 0,8 | 0 |
 | [L2M](programs/lifelong-learning-machines/README.md) | Lifelong Learning Machines | завершена |  | ИИ/автономность |  | 1: [THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC](../graph/#node=usa-johns-hopkins-university-applied-physics-laboratory) | 4,5 | 0 |

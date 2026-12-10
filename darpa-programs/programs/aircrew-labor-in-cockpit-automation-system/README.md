@@ -32,11 +32,11 @@
 |---|---|---|---|---|
 | Matthew Sambora | DARPA program manager |  | [https://www.darpa.mil/research/programs/aircrew-labor-in-cockpit-automation-system](https://www.darpa.mil/research/programs/aircrew-labor-in-cockpit-automation-system) | руководитель программы по странице darpa.mil (проверка 2026-11-13) |
 
-## Новости из хранилища (0)
+## Новости из хранилища (1)
 
 Совпадение по названию программы в тексте (правило — `../../ADD_PROGRAM.md`). Машиночитаемо: `../../data/darpa_item_tags.json`. Хранилище: live — `news.sqlite`, archive — `archive/news_archive.sqlite`.
 
-Совпадений нет.
+- 2026-12-10 [U.S. Army Demonstrates Black Hawk Autonomously Flying End-to-End Operational Profile](https://theaviationist.com/2026/12/10/u-s-army-demonstrates-black-hawk-autonomously-flying) — live
 
 ## Категория и сфера (t86u, проверка 2026-11-13)
 
