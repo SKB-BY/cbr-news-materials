@@ -5,7 +5,7 @@ description: Пакет для независимой проверки «Кон�
 
 # Аудит и воспроизводимость
 
-Пакет для **независимой проверки** методики, бэктеста и качества данных «Контура». Собирается автоматически при каждой выгрузке (t248u); срез 13.12.2026 22:30 Europe/Minsk. Внешний аудит на эту дату **не проводился** — все метрики ниже посчитаны самим проектом и открыты для проверки.
+Пакет для **независимой проверки** методики, бэктеста и качества данных «Контура». Собирается автоматически при каждой выгрузке (t248u); срез 14.12.2026 10:41 Europe/Minsk. Внешний аудит на эту дату **не проводился** — все метрики ниже посчитаны самим проектом и открыты для проверки.
 
 ## Что проверять
 
@@ -22,21 +22,21 @@ description: Пакет для независимой проверки «Кон�
 |---|---|---:|---|
 | [`forecast/backtest.json`](forecast/backtest.json) | JSON | 1,2 МБ | метрики бэктеста walk-forward по направлениям и окнам, калибровка, история «вероятность → исход» (`hist_by_unit`) |
 | [`forecast/forecast_15d.json`](forecast/forecast_15d.json) | JSON | 1,6 МБ | текущий выпуск прогноза: строки, вероятность, обычный уровень, вклад признаков, основания; `release_id`, `sha256` |
-| [`forecast/forecast_15d.csv`](forecast/forecast_15d.csv) | CSV | 68 КБ | те же строки прогноза таблицей |
+| [`forecast/forecast_15d.csv`](forecast/forecast_15d.csv) | CSV | 67 КБ | те же строки прогноза таблицей |
 | [`forecast/live.json`](forecast/live.json) | JSON | 17 КБ | живая сверка: истекшие окна ранее опубликованных выпусков |
 | [`forecast/models.json`](forecast/models.json) | JSON | 15 КБ | коэффициенты моделей и нормировка признаков |
 | [`forecast/planned_events.json`](forecast/planned_events.json) | JSON | 8 КБ | реестр плановых событий со ссылками |
 | [`forecast/FORMULAS.md`](forecast/FORMULAS.html) | Markdown | 14 КБ | формулы, определения всплеска, таблицы проверки |
-| [`data/oi5x5/news_oi_2026.csv`](data/oi5x5/news_oi_2026.csv) | CSV | 12,9 МБ | коды ОИ 5×5 по материалам 2026 г. (без текстов); то же за 2023–2025 |
+| [`data/oi5x5/news_oi_2026.csv`](data/oi5x5/news_oi_2026.csv) | CSV | 13,1 МБ | коды ОИ 5×5 по материалам 2026 г. (без текстов); то же за 2023–2025 |
 | [`data/oi5x5/links_news.csv`](data/oi5x5/links_news.csv) | CSV | 3,9 МБ | связи новость–новость, на которых строится «ОИ со временем» |
 | [`companies.csv`](companies.csv) | CSV | 128 КБ | реестр сил и компаний (без российских юрлиц и контактов) |
 | [`map/links.json`](map/links.json) | JSON | 59 КБ | связи карты реестра с URL источника |
 | [`graph/graph.json`](graph/graph.json) | JSON | 2,6 МБ | граф связей; также GraphML |
-| [`iid/iid.json`](iid/iid.json) | JSON | 484 КБ | ИИД-100: значения и вклад |
+| [`iid/iid.json`](iid/iid.json) | JSON | 486 КБ | ИИД-100: значения и вклад |
 | [`iid/IID_METHOD.md`](iid/IID_METHOD.md) | Markdown | 14 КБ | методика ИИД-100 |
 | [`iid/IID_DICTIONARIES.md`](iid/IID_DICTIONARIES.md) | Markdown | 157 КБ | словари окраса и давления |
 | [`OI_5x5.md`](OI_5x5.html) | Markdown | 26 КБ | методика ОИ 5×5, окрас, субъективность |
-| [`SOURCES.md`](SOURCES.html) | Markdown | 238 КБ | источники: объём, периодичность, Crawl-delay, распределение ОИ |
+| [`SOURCES.md`](SOURCES.html) | Markdown | 237 КБ | источники: объём, периодичность, Crawl-delay, распределение ОИ |
 
 Все файлы — в репозитории [SKB-BY/cbr-news-materials](https://github.com/SKB-BY/cbr-news-materials) (ветка `main`) и на сайте по тем же путям. Тексты материалов не публикуются — только заголовки, URL и коды; полные тексты — у источников.
 
@@ -61,7 +61,7 @@ for fam, wins in bt['families'].items():
               'полнота@0.5=%s' % (('%.1f%%' % (100 * tp / ev)) if ev else '—'))
 ```
 
-Сравните результат с таблицей «Итоги по последним проверочным суткам» на странице [разборов](forecast/CASES.html) (те же данные) и с полными метриками в `backtest.json` (`families.<направление>.<окно>.model_platt`). Определения признаков, всплеска и окон — в [FORMULAS](forecast/FORMULAS.html); коэффициенты — `models.json`. Контрольная сумма текущего выпуска прогноза (`sha256` в `forecast_15d.json`): `b9f8c5b28ef29dbab7fdb0f0a58f03497277165ccf3df34fc0ba213396de52dc`.
+Сравните результат с таблицей «Итоги по последним проверочным суткам» на странице [разборов](forecast/CASES.html) (те же данные) и с полными метриками в `backtest.json` (`families.<направление>.<окно>.model_platt`). Определения признаков, всплеска и окон — в [FORMULAS](forecast/FORMULAS.html); коэффициенты — `models.json`. Контрольная сумма текущего выпуска прогноза (`sha256` в `forecast_15d.json`): `0fcafa59a06c43f3d53a1e97d5086e9b855c4c205bc5143642f99d2338123f78`.
 
 ## Назначение
 
