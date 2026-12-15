@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|
 | [Tactical Technology Office (TTO) — тактические технологии](#office-tto) | 76 | 22 | 54 | 48 | 15 |
 | [Strategic Technology Office (STO) — стратегические технологии](#office-sto) | 71 | 23 | 46 | 30 | 1 |
-| [Information Processing Techniques Office (IPTO) — обработка информации](#office-ipto) | 137 | 37 | 100 | 48 | 0 |
+| [Information Processing Techniques Office (IPTO) — обработка информации](#office-ipto) | 137 | 37 | 100 | 48 | 1 |
 | [Multi X Office (MXO; расширение Microsystems Technology Office, MTO)](#office-mxo) | 128 | 44 | 84 | 62 | 4 |
 | [Defense Sciences Office (DSO) — оборонные науки](#office-dso) | 137 | 45 | 92 | 59 | 0 |
 | [Biological Technologies Office (BTO) — биологические технологии](#office-bto) | 110 | 41 | 69 | 44 | 1 |
@@ -351,7 +351,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 | [RSDN](programs/resilient-supply-demand/README.md) | Resilient Supply-and-Demand Networks | действует |  |  | David Dewhurst | 6: BBN Technologies (Raytheon BBN), ACCENTURE FEDERAL SERVICES LLC, CANADIAN COMMERCIAL CORPORATION и ещё 3 | 22,4 | 0 |
 | [SABER](programs/saber/README.md) | Securing Autonomy for Battlefield Effective Robustness | действует |  | ИИ/автономность | Nathaniel Bastian | 2: [Lockheed Martin](../graph/#node=lockheed), [THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC](../graph/#node=usa-johns-hopkins-university-applied-physics-laboratory) | 3,1 | 0 |
 | [SafeDocs](programs/safe-documents/README.md) | Safe Documents | завершена |  |  |  | 7: [Lockheed Martin](../graph/#node=lockheed), [Northrop Grumman](../graph/#node=northrop), [SRI International](../graph/#node=sri) и ещё 4 | 47,4 | 0 |
-| [SAFER](programs/safer-warfighter-communications/README.md) | Safer Warfighter Communications | завершена |  |  |  | 0 |  | 0 |
+| [SAFER](programs/safer-warfighter-communications/README.md) | Safer Warfighter Communications | завершена |  |  |  | 0 |  | 1 |
 | [SafeWare](programs/safeware/README.md) | SafeWare | завершена |  |  |  | 0 |  | 0 |
 | [SciFy](programs/scientific-feasibility/README.md) | Scientific Feasibility | действует |  |  | Victoria Romero | 5: [GEORGIA TECH APPLIED RESEARCH CORP](../graph/#node=usa-georgia-tech-applied-research), [THE JOHNS HOPKINS UNIVERSITY](../graph/#node=usa-johns-hopkins-university), [SYSTEMS & TECHNOLOGY RESEARCH LLC](../graph/#node=usa-systems-technology-research) и ещё 2 | 17,8 | 0 |
 | [SD2](programs/synergistic-discovery-and-design/README.md) | Synergistic Discovery and Design | завершена |  |  |  | 2: GINKGO BIOWORKS, INC., [UNIVERSITY OF WASHINGTON](../graph/#node=usa-university-of-washington) | 18,4 | 0 |

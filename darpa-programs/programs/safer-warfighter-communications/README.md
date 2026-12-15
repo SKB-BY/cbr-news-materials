@@ -31,11 +31,11 @@
 |---|---|---|---|---|
 | — | — | — | — | не подтверждены |
 
-## Новости из хранилища (0)
+## Новости из хранилища (1)
 
 Совпадение по названию программы в тексте (правило — `../../ADD_PROGRAM.md`). Машиночитаемо: `../../data/darpa_item_tags.json`. Хранилище: live — `news.sqlite`, archive — `archive/news_archive.sqlite`.
 
-Совпадений нет.
+- 2026-12-15 [Texas A&M University and Near Earth Autonomy Partner on Autonomous Firefighting Helicopters](https://armadainternational.com/2026/12/texas-am-university-and-near-earth-autonomy-partner-on-autonomous-firefighting-helicopters) — live
 
 ## Категория и сфера (t86u, проверка 2026-11-13)
 
