@@ -365,6 +365,9 @@ def build(roots):
         n["deg"] = deg.get(n["id"], 0)
     edges = all_e
     nodes = {n["id"]: n for n in all_n}
+    # t299u: после дедупликации t300u счётчики активных/архивных — по итоговому графу (иначе meta расходится с данными)
+    acc = dict(acc, active_nodes=sum(1 for n in all_n if n.get("act")), active_edges=sum(1 for e in all_e if e.get("act")),
+               archived_nodes=sum(1 for n in all_n if not n.get("act")), archived_edges=sum(1 for e in all_e if not e.get("act")))
     meta = {"version": VERSION, "links_version": rc.get("links_version"), "oi_as_of": rc.get("oi_as_of"),
             "built_at": datetime.now(MINSK).isoformat(timespec="seconds"), "copyright": COPY,
             "rule": "t167u: связь только при реальной связи (основание с URL); совместные упоминания не включены",

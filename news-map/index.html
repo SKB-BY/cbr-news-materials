@@ -143,22 +143,8 @@
   #nmsets-b div { display:flex; gap:6px; align-items:center; margin:3px 0; font-size:12px; }
   .ent-pt { width:12px; height:12px; background:var(--accent); border:2px solid #fff; transform:rotate(45deg); box-shadow:0 0 8px var(--accent); }
 </style>
-<style id="t296u-kgate-css">
-  body.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:none !important; }
-  body:not(.cbr-locked) #kgate { display:none; }
-  #kgate { max-width:420px; width:calc(100% - 24px); margin:12vh auto 0; padding:22px 22px 18px; background:var(--panel); border:1px solid var(--line); border-radius:3px; }
-  #kgate h1 { margin-bottom:10px; }
-  #kgate label { display:block; font-size:12px; color:var(--muted); margin:10px 0 4px; }
-  #kgate input.k { width:100%; padding:9px 10px; background:var(--bg-2); color:var(--text); border:1px solid var(--line); border-radius:2px;
-    font:15px var(--mono); letter-spacing:.06em; text-transform:uppercase; -webkit-text-security:disc; box-sizing:border-box; }
-  #kgate input.k.show { -webkit-text-security:none; }
-  #kgate .row { display:flex; align-items:center; gap:8px; margin:8px 0; font-size:12.5px; color:var(--muted); }
-  #kgate button { padding:8px 16px; background:var(--accent); color:#fff; border:0; border-radius:2px; font:600 13px var(--sans); cursor:pointer; letter-spacing:.06em; }
-  #kgate .err { color:#ffb3b5; font-size:12.5px; min-height:18px; margin-top:8px; }
-  #kgout { margin-left:8px; padding:3px 8px; background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:2px; cursor:pointer; font-size:11px; }
-</style>
 </head>
-<body class="cbr-locked">
+<body>
 <header class="cbr-bar">
   <a class="cbr-mark" href="../"><b class="cbr-logo" tabindex="0">CBR</b><span>КОНТУР - I-OSINT BY</span></a>
   <nav class="cbr-nav">
@@ -179,17 +165,6 @@
   </nav>
   <span class="cbr-asof" id="cbr-asof"><i></i></span>
 </header>
-<form id="kgate" autocomplete="off">
-  <h1>Новостная карта</h1>
-  <p class="muted">Раздел открывается по персональному ключу доступа. Ключ выдаёт администратор.</p>
-  <label for="kgk">Ключ доступа</label>
-  <input class="k" id="kgk" name="k" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX">
-  <div class="row"><label style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" id="kgsh"> показать</label>
-    <label style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" id="kgrm"> помнить на этом устройстве</label></div>
-  <button type="submit" id="kggo">ОТКРЫТЬ</button>
-  <div class="err" id="kgerr" role="status" aria-live="polite"></div>
-</form>
-
 <noscript><p class="cbr-seo-noscript">Для интерактивной страницы нужен JavaScript. Откройте <a href="text.html">текстовая версия Новостной карты</a> — тот же состав сведений списком.</p></noscript>
 <div id="wrap">
   <aside id="side">
@@ -260,10 +235,8 @@
 <script src="vendor/leaflet.js?v=t62"></script>
 <script src="data.js?v=t62"></script>
 <script src="../darpa-programs/data/news_tags.js?v=t86"></script>
-<!-- t296u-kgate: данные открываются ключом «Аналитики» -->
-<script>window.CBR_KG_CFG={"base": "../", "static": ["../map/node_index.vault.json"], "dyn": []};</script>
-<script src="../map/kgate.js?v=t296u"></script>
-<!-- t167u: связи материал → узлы Карты реестра -->
+<!-- t299u-nmap: открытая Новостная карта; слой узлов Карты реестра — только с сохранённым ключом -->
+<script src="../map/nmap_layer.js?v=t299u"></script><!-- t167u: связи материал → узлы Карты реестра -->
 <script src="contour.js?v=t62"></script>
 <script src="../assets/asof.js?v=t81"></script>
 <script src="explain.js?v=t248u"></script>
