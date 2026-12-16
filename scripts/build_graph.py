@@ -170,6 +170,10 @@ def build(roots):
     for x in md.get("external") or []:
         add_node(x["id"], label=x.get("name") or x["id"], kind="external", country=x.get("country") or "",
                  src="реестр (внешний узел)", n=0, url="", role=x.get("note") or "", reg=False)
+    # t300u (16.12.2026): все узлы Карты реестра (map/data.js), даже если их нет в map/contour.js
+    for x in md.get("nodes") or []:
+        add_node(x["id"], label=x.get("name") or x["id"], kind=x.get("kind") or "company", country=x.get("country") or "",
+                 src="реестр", n=0, url=x.get("url") or "", role=x.get("role_focus") or "", reg=True)
     byname = {}
     for nid, n in nodes.items():
         byname.setdefault(norm(n["label"]), nid)
@@ -295,9 +299,64 @@ def build(roots):
     if COMENTION_ENABLED:  # pragma: no cover
         raise SystemExit("COMENTION_ENABLED: тип не утверждён GREEN")
 
+    # t300u (16.12.2026): дедупликация графа по тем же правилам, что Карта реестра — узлы с пометкой dup в map/contour.js
+    # (слитые t293u/t295u) не показываются отдельно, их связи переносятся на основной узел; петли и повторы убираются.
+    DUP = {}
+    for nid, v in rc["nodes"].items():
+        d = v.get("dup")
+        if d and d != nid:
+            DUP[nid] = d
+    def _canon(x):
+        seen_ = set()
+        while x in DUP and x not in seen_:
+            seen_.add(x); x = DUP[x]
+        return x
+    dd_nodes = sum(1 for nid in list(nodes) if _canon(nid) != nid)
+    for nid in list(nodes):
+        if _canon(nid) != nid:
+            nodes.pop(nid, None)
+    dd_edges, dd_loops, _seen_e = 0, 0, set()
+    _out_e = []
+    for e in edges:
+        e = dict(e)
+        e["s"], e["t"] = _canon(e["s"]), _canon(e["t"])
+        if e["s"] == e["t"]:
+            dd_loops += 1
+            continue
+        k_ = (e["g"], frozenset((e["s"], e["t"])) if e["g"] != "контур" else (e["s"], e["t"]), e.get("type") or "")
+        if k_ in _seen_e:
+            dd_edges += 1
+            continue
+        _seen_e.add(k_)
+        if e["s"] in nodes and e["t"] in nodes:
+            _out_e.append(e)
+    edges = _out_e
+
     # t234u: накопление — свежие узлы и связи дополняют учётную книгу, выбывшие не теряются
     sl_label, sl_iso = slice_info(roots)
     all_n, all_e, acc, ledger = accumulate(nodes, edges, sl_label, sl_iso)
+    # t300u: слитые дубли, оставшиеся в учётной книге от прошлых срезов, тоже не показываются
+    all_n = [n for n in all_n if _canon(n["id"]) == n["id"]]
+    _ids_ok = {n["id"] for n in all_n}
+    _keep_e, _seen_a = [], set()
+    for e in all_e:
+        s_, t_ = _canon(e["s"]), _canon(e["t"])
+        if s_ == t_ or s_ not in _ids_ok or t_ not in _ids_ok:
+            continue
+        if (s_, t_) != (e["s"], e["t"]):
+            e = dict(e, s=s_, t=t_)
+            ka = (e["g"], s_, t_, e.get("type") or "")
+            if ka in _seen_a:
+                continue
+            _seen_a.add(ka)
+        _keep_e.append(e)
+    all_e = _keep_e
+    # t300u: новые с прошлого среза (как на Карте реестра) — узлы и связи, впервые появившиеся в этом срезе
+    _prev = (acc.get("prev") or {}).get("iso")
+    for n in all_n:
+        n["nw"] = bool(_prev and n.get("first") == sl_iso and n.get("first") != _prev)
+    for e in all_e:
+        e["nw"] = bool(_prev and e.get("first") == sl_iso and e.get("first") != _prev)
     deg = {}
     for e in all_e:
         deg[e["s"]] = deg.get(e["s"], 0) + 1

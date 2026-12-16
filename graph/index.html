@@ -235,7 +235,7 @@ function visibleSet(){
   else if(focus && hop>0){ ids = new Set([focus]); let fr=[focus];
     for(let i=0;i<hop;i++){ const nx=[]; fr.forEach(id=>(adj[id]||[]).forEach(e=>{ if(!edgeOn(e)) return; const o=e.s===id?e.t:e.s; if(!ids.has(o)){ ids.add(o); nx.push(o); } })); fr=nx; } }
   else { ids = new Set(); const iso=document.getElementById("iso").checked;
-    G.nodes.forEach(n=>{ if(!fk[n.kind] || !archOn(n)) return; if(iso || (adj[n.id]||[]).some(edgeOn)) ids.add(n.id); }); }
+    G.nodes.forEach(n=>{ if(!fk[n.kind] || !archOn(n)) return; if(iso || n.nw || (adj[n.id]||[]).some(edgeOn)) ids.add(n.id); /* t300u: новые с прошлого среза видны и без связей */ }); }
   if(pathIds) pathIds.forEach(id=>ids.add(id));
   const es = E.filter(e=>ids.has(e.s)&&ids.has(e.t)&&(edgeOn(e) || (pathIds&&pathIds.has(e.s)&&pathIds.has(e.t)&&pathEdges.has(e.id))));
   return {ids, es}; }
@@ -245,6 +245,7 @@ const cy = cytoscape({ container:document.getElementById("cy"), wheelSensitivity
   style:[
     {selector:"node", style:{"background-color":"data(c)", shape:"data(sh)", width:"data(sz)", height:"data(sz)", label:"data(lb)", "font-size":"data(fs)", color:"#c9d3df", "text-outline-color":"#0b0f14", "text-outline-width":2, "text-valign":"bottom", "text-margin-y":3, "min-zoomed-font-size":9}},
     {selector:"edge", style:{width:1.3, "line-color":"data(c)", "target-arrow-color":"data(c)", "target-arrow-shape":"triangle", "arrow-scale":0.6, "curve-style":"bezier", opacity:0.75}},
+    {selector:"node.newn", style:{"border-width":4, "border-color":"#ffd400"}}, /* t300u: новые с прошлого среза — жёлтая обводка, как на Карте реестра */
     {selector:"node.arch", style:{"border-width":1.5, "border-style":"dashed", "border-color":"#8b98a8", opacity:0.65}},
     {selector:"edge.arch", style:{"line-style":"dashed", opacity:0.45}},
     {selector:".path", style:{width:4, "line-color":"#ffd400", "target-arrow-color":"#ffd400", opacity:1, "z-index":9}},
@@ -256,7 +257,7 @@ function draw(relayout){
   const {ids, es} = visibleSet();
   cy.startBatch(); cy.elements().remove();
   const els = [];
-  ids.forEach(id=>{ const n=N[id]; const k=KIND[n.kind]||KIND.company; els.push({group:"nodes", classes:(n.act===false?"arch":""), data:{id, lb:n.label.length>38?n.label.slice(0,36)+"…":n.label, c:k.color, sh:k.shape, sz:Math.min(46, 10+Math.sqrt(n.deg||0)*4), fs:Math.min(26, 8+Math.sqrt(n.deg||0)*1.6)}}); });
+  ids.forEach(id=>{ const n=N[id]; const k=KIND[n.kind]||KIND.company; els.push({group:"nodes", classes:(n.act===false?"arch":"")+(n.nw?" newn":""), data:{id, lb:n.label.length>38?n.label.slice(0,36)+"…":n.label, c:k.color, sh:k.shape, sz:Math.min(46, 10+Math.sqrt(n.deg||0)*4), fs:Math.min(26, 8+Math.sqrt(n.deg||0)*1.6)}}); });
   es.forEach(e=>els.push({group:"edges", classes:(e.act===false?"arch":""), data:{id:"e|"+e.id, source:e.s, target:e.t, c:eColor(e)}}));
   cy.add(els);
   if(pathIds){ cy.nodes().filter(n=>pathIds.has(n.id())).addClass("path"); cy.edges().filter(x=>pathEdges.has(x.id().slice(2))).addClass("path"); }
