@@ -157,6 +157,25 @@ def ledger_save(L, info, nodes_total, edges_total):
 
 
 
+
+# ---- t303u (17.12.2026, HSBC-46): ручные слияния узлов с подписью ключом «Аналитики» (@uavs_news_bot /merge_nodes).
+# Правила — graph_ledger/node_merges.sqlite (node_merges.py рядом с учётной книгой). Применяются ПОВЕРХ готового графа
+# (учётная книга не переписывается — откат слияния возвращает граф как был). Нет базы/модуля — без изменений.  t303u-merge
+def _t303u_merges(all_n, all_e):
+    try:
+        import importlib.util
+        p = Path(os.environ.get("CBR_NODE_MERGES_PY") or (Path(__file__).resolve().parent.parent.parent / "graph_ledger" / "node_merges.py"))
+        if not p.exists():
+            return all_n, all_e, 0
+        spec = importlib.util.spec_from_file_location("node_merges_t303u", p)
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        return m.apply_to_graph(all_n, all_e)
+    except Exception as ex:   # слияния не должны ломать выгрузку
+        print("t303u: ручные слияния не применены: %s" % str(ex)[:200], file=sys.stderr)
+        return all_n, all_e, 0
+
+
 def build(roots):
     md = js_obj(find(roots, "map/data.js"))
     rc = js_obj(find(roots, "map/contour.js"))
@@ -469,6 +488,7 @@ def build(roots):
             _seen_a.add(ka)
         _keep_e.append(e)
     all_e = _keep_e
+    all_n, all_e, _t303u_n = _t303u_merges(all_n, all_e)   # t303u-merge: ручные слияния (подпись ключом)
     # t300u: новые с прошлого среза (как на Карте реестра) — узлы и связи, впервые появившиеся в этом срезе
     _prev = (acc.get("prev") or {}).get("iso")
     for n in all_n:
@@ -498,6 +518,8 @@ def build(roots):
                 new_nodes=acc["new_nodes"], new_edges=acc["new_edges"], active_nodes=acc["active_nodes"], active_edges=acc["active_edges"],
                 archived_nodes=acc["archived_nodes"], archived_edges=acc["archived_edges"], history=hist,
                 accumulate="t234u: свежая сборка дополняет учётную книгу; пропавшие из данных узлы и связи сохраняются (act=false) с датами первого и последнего появления")
+    if _t303u_n:   # t303u-merge
+        meta["manual_merges"] = _t303u_n
     return {"meta": meta, "nodes": list(nodes.values()), "edges": edges}, md, (ledger, acc)
 
 

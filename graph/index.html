@@ -75,6 +75,7 @@
   .g3top ol { margin:4px 0; padding-left:20px; } .g3top li { cursor:pointer; } .g3top li:hover { text-decoration:underline; }
   .g3cl { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:4px; vertical-align:middle; }
   /* t234u: граф накапливается между выгрузками (first/last/act) */
+  /* t303u-merge */ #mmbox .mmrow{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin:2px 0} #mmbox .mmx{padding:0 6px} #mmbox .mmwarn{color:#f0b429} #mmtog.on{outline:1px solid #ffd400} #card .mmline{color:#ffd400} #card .mmline code{font-size:11px}
 </style>
 <style id="t296u-kgate-css">
   body.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:none !important; }
@@ -308,6 +309,7 @@ function showNode(id){ const n=N[id]; if(!n) return; const k=KIND[n.kind]||KIND.
   if(n.role) h+=`<div class="m">${esc(n.role)}</div>`;
   h+=`<div class="m">Связей: ${es.length}${n.n?` · материалов: ${n.n}`:""}</div>`;
   h+=fl(n);
+  if(n.merged_from&&n.merged_from.length) h+=`<div class="m mmline" title="${esc('слиты: '+n.merged_from.map(x=>x.label).join('; '))}">Слито вручную (${n.merged_from.length})${(n.merge_keys||[]).length?' · ключ '+n.merge_keys.map(k=>'<code>'+esc(k.k)+'</code>').join(', ')+' · '+esc(fdt(String(n.merge_keys[n.merge_keys.length-1].at).replace('T',' '))):''}${n.label0?' · прежнее название: '+esc(n.label0):''}</div>`; /* t303u-merge */
   const links=[]; if(n.url) links.push(`<a href="${esc(n.url)}" target="_blank" rel="noopener">официальный сайт / источник</a>`);
   if(inReg && n.kind!=="external") links.push(`<a href="../map/#node=${encodeURIComponent(id)}">на Карте реестра</a>`);
   if(n.page) links.push(`<a href="${esc(n.page)}">карточка программы DARPA</a>`);
@@ -469,7 +471,112 @@ $g("g3svg").onclick=()=>{ const ns=cy.nodes(), bb=cy.elements().boundingBox({inc
 { const mm=/^#node=(.+)$/.exec(location.hash||""); if(mm){ focus=decodeURIComponent(mm[1]); document.getElementById("hop").value="1"; } }
 draw();
 if(focus) setTimeout(()=>showNode(focus),300);
-window.CBR_GRAPH_VIEW={cy, bfs, visibleSet};
+window.CBR_GRAPH_VIEW={cy, bfs, visibleSet, select, findId}; /* t303u-merge: + select/findId для режима «Слияние узлов» */
+})();
+</script>
+<script type="text/cbr-deferred">
+/* © 2026 GREEN-CBR. Все права защищены. t303u-merge (17.12.2026, HSBC-46): ручное слияние узлов Графа.
+   Страница собирает запрос и подписывает его HMAC-SHA256 ключом, выведенным из ключа «Аналитики» (PBKDF2-SHA256, соль из vault).
+   Сам ключ никуда не передаётся; применяет слияние только владелец через @uavs_news_bot (/merge_nodes). */
+(function(){
+"use strict";
+var ALPH="ABCDEFGHJKMNPQRSTUVWXYZ23456789", SK="cbr-ak", FIELDS=["canon","dups","key_id","label","nonce","ts","v"];
+var NM={};
+NM.normKey=function(s){ s=String(s||"").toUpperCase(); var o=""; for(var i=0;i<s.length;i++){ if(ALPH.indexOf(s[i])>=0) o+=s[i]; } return o; };
+NM.normLabel=function(s){ return String(s==null?"":s).normalize("NFC").replace(/\p{C}/gu,"").split(/\s+/).filter(Boolean).join(" "); };
+NM.canonical=function(p){ var o={}; FIELDS.forEach(function(k){ o[k]=p[k]; }); return JSON.stringify(o); };   /* ключи по алфавиту = Python sort_keys */
+NM.ub64=function(b){ var s=atob(b), u=new Uint8Array(s.length); for(var i=0;i<s.length;i++) u[i]=s.charCodeAt(i); return u; };
+NM.hex=function(buf){ return Array.prototype.map.call(new Uint8Array(buf),function(x){ return ("0"+x.toString(16)).slice(-2); }).join(""); };
+NM.b64url=function(str){ var u=new TextEncoder().encode(str), s=""; for(var i=0;i<u.length;i++) s+=String.fromCharCode(u[i]); return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,""); };
+NM.tsMinsk=function(d){ d=d||new Date(); return new Date(d.getTime()+3*3600e3).toISOString().slice(0,19)+"+03:00"; };
+NM.nonce=function(){ var u=new Uint8Array(16); crypto.getRandomValues(u); return NM.hex(u); };
+NM.hmac=async function(key, saltB64, it, msg){
+  var enc=new TextEncoder();
+  var base=await crypto.subtle.importKey("raw",enc.encode(key),"PBKDF2",false,["deriveBits"]);
+  var bits=await crypto.subtle.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:NM.ub64(saltB64),iterations:it},base,256);
+  var hk=await crypto.subtle.importKey("raw",bits,{name:"HMAC",hash:"SHA-256"},false,["sign"]);
+  return NM.hex(await crypto.subtle.sign("HMAC",hk,enc.encode(msg)));
+};
+NM.findWrap=function(vaults, kid){ for(var j=0;j<vaults.length;j++){ var v=vaults[j]; if(!v) continue; var w=(v.w||[]).filter(function(x){ return x.i===kid; })[0]; if(w) return {s:w.s, it:(v.kdf||{}).it}; } return null; };
+/* opt: {key, canon, dups[], label, vaults[], ts?, nonce?} -> {payload, cmd} */
+NM.build=async function(opt){
+  var key=NM.normKey(opt.key); if(key.length!==25) throw new Error("нет ключа «Аналитики» на устройстве");
+  var kid=key.slice(0,5), w=NM.findWrap(opt.vaults||[], kid);
+  if(!w||!w.s||!w.it) throw new Error("ключ №"+kid+" не найден в текущей выгрузке");
+  var dups=(opt.dups||[]).filter(function(x){ return x!==opt.canon; });
+  if(!opt.canon||!dups.length) throw new Error("нужны основной узел и хотя бы один дубль");
+  var label=NM.normLabel(opt.label); if(!label) throw new Error("пустое итоговое название");
+  var p={v:1, canon:String(opt.canon), dups:dups.map(String), label:label, key_id:kid, ts:opt.ts||NM.tsMinsk(), nonce:opt.nonce||NM.nonce()};
+  p.sig=await NM.hmac(key, w.s, w.it, NM.canonical(p));
+  var o={}; FIELDS.concat(["sig"]).forEach(function(k){ o[k]=p[k]; });
+  return {payload:o, cmd:"/merge_nodes "+NM.b64url(JSON.stringify(o))};
+};
+window.CBR_NM=NM;
+
+/* ---- интерфейс: только после расшифровки графа (скрипт отложен kgate) и при сохранённом ключе ---- */
+if(typeof document==="undefined") return;
+var V=window.CBR_GRAPH_VIEW, G=window.CBR_GRAPH;
+function getKey(){ var k=""; try{ k=sessionStorage.getItem(SK)||localStorage.getItem(SK)||""; }catch(e){} k=NM.normKey(k); return k.length===25?k:""; }
+if(!V||!G||!G.nodes||!getKey()||!(window.crypto&&crypto.subtle)) return;
+var byId={}; G.nodes.forEach(function(n){ byId[n.id]=n; });
+function e(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function $(id){ return document.getElementById(id); }
+var KL={agency:"ведомство",program:"программа","darpa-program":"программа DARPA",company:"компания",research:"НИИ",person:"лицо",external:"внешний"};
+var S={on:false, ids:[], canon:null, labelTouched:false};
+var box=document.createElement("div"); box.id="mmbox";
+box.innerHTML='<h2>Слияние узлов</h2><div class="row"><button type="button" id="mmtog" title="объединить дубли в один узел (подпись ключом, применяет владелец в @uavs_news_bot)">Слияние узлов</button></div>'+
+  '<div id="mmp" style="display:none"><div class="m">Щёлкайте по узлам графа или добавляйте из поиска. Отметьте основной узел (●) — остальные будут слиты в него.</div>'+
+  '<div class="row"><input type="text" id="mmq" list="names" placeholder="Добавить узел по названию…" style="flex:1;min-width:120px"><button type="button" id="mmadd">Добавить</button></div>'+
+  '<div id="mmlist" class="m">узлы не выбраны</div>'+
+  '<label class="m" for="mmlab">Итоговое название основного узла</label><input type="text" id="mmlab" maxlength="300" style="width:100%">'+
+  '<div id="mmwarn" class="m mmwarn"></div>'+
+  '<div class="row"><button type="button" id="mmsign">Подписать запрос</button><button type="button" id="mmclr">Очистить</button></div>'+
+  '<div id="mmres" style="display:none"><textarea id="mmout" readonly rows="4" style="width:100%;font-size:11px"></textarea>'+
+  '<div class="row"><button type="button" id="mmcopy">Скопировать для @uavs_news_bot</button></div>'+
+  '<div class="m">Отправьте команду боту @uavs_news_bot в личном чате — он покажет предпросмотр и кнопки «Применить» / «Отмена». Запрос действует 24 ч. Слияние появится на Графе после ближайшей выгрузки.</div></div>'+
+  '<div id="mmst" class="m" role="status" aria-live="polite"></div></div>';
+var anchor=$("names"); if(anchor&&anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling); else $("side").appendChild(box);
+function render(){
+  var L=$("mmlist");
+  if(!S.ids.length){ L.innerHTML="узлы не выбраны"; }
+  else L.innerHTML=S.ids.map(function(id){ var n=byId[id]||{}; return '<div class="mmrow"><label><input type="radio" name="mmc" value="'+e(id)+'"'+(id===S.canon?" checked":"")+'> '+
+    (id===S.canon?"<b>"+e(n.label||id)+"</b> (основной)":e(n.label||id))+'</label> <span class="m">'+e(KL[n.kind]||n.kind||"")+' · связей '+(n.deg||0)+'</span> <button type="button" class="mmx" data-id="'+e(id)+'" title="убрать">×</button></div>'; }).join("");
+  if(S.canon && !S.labelTouched) $("mmlab").value=(byId[S.canon]||{}).label||"";
+  var kinds={}; S.ids.forEach(function(id){ kinds[(byId[id]||{}).kind||""]=1; });
+  $("mmwarn").textContent=Object.keys(kinds).length>1?"⚠ Узлы разных видов: "+Object.keys(kinds).map(function(k){ return KL[k]||k; }).join(", ")+" — проверьте, что это одна сущность.":"";
+  $("mmres").style.display="none";
+}
+function add(id){ if(!byId[id]||S.ids.indexOf(id)>=0) return; S.ids.push(id); if(!S.canon) S.canon=id; render(); $("mmst").textContent="Добавлен: "+(byId[id].label||id); }
+function find(v){ v=String(v||"").trim().toLowerCase(); if(!v) return null; var best=null;
+  G.nodes.forEach(function(n){ var l=String(n.label||"").toLowerCase(); if(l===v && (!best||(n.deg||0)>(best.deg||0))) best=n; });
+  if(best) return best.id;
+  G.nodes.forEach(function(n){ var l=String(n.label||"").toLowerCase(); if(l.indexOf(v)>=0 && (!best||(n.deg||0)>(best.deg||0))) best=n; });
+  return best?best.id:null; }
+$("mmtog").addEventListener("click",function(){ S.on=!S.on; $("mmp").style.display=S.on?"block":"none"; this.classList.toggle("on",S.on); this.textContent=S.on?"Слияние узлов: включено":"Слияние узлов"; });
+$("mmadd").addEventListener("click",function(){ var id=find($("mmq").value); if(id){ add(id); $("mmq").value=""; } else $("mmst").textContent="Узел не найден"; });
+$("mmlist").addEventListener("change",function(ev){ if(ev.target.name==="mmc"){ S.canon=ev.target.value; S.labelTouched=false; render(); } });
+$("mmlist").addEventListener("click",function(ev){ var b=ev.target.closest(".mmx"); if(!b) return; var id=b.getAttribute("data-id"); S.ids=S.ids.filter(function(x){ return x!==id; }); if(S.canon===id) S.canon=S.ids[0]||null; S.labelTouched=false; render(); });
+$("mmlab").addEventListener("input",function(){ S.labelTouched=true; $("mmres").style.display="none"; });
+$("mmclr").addEventListener("click",function(){ S.ids=[]; S.canon=null; S.labelTouched=false; $("mmlab").value=""; $("mmst").textContent=""; render(); });
+if(V.cy) V.cy.on("tap","node",function(ev){ if(S.on) add(ev.target.id()); });
+async function getJSON(u){ var r=await fetch(u+(u.indexOf("?")<0?"?":"&")+"t="+Date.now(),{cache:"no-store"}); if(!r.ok) throw new Error("net"); return r.json(); }
+$("mmsign").addEventListener("click",async function(){
+  var st=$("mmst"), btn=this; if(S.ids.length<2||!S.canon){ st.textContent="Выберите не меньше двух узлов и отметьте основной."; return; }
+  btn.disabled=true; st.textContent="Подпись… (несколько секунд)";
+  try{
+    var key=getKey(), vs=[];
+    try{ vs.push(await getJSON("graph_data.vault.json")); }catch(x){}
+    if(!NM.findWrap(vs,key.slice(0,5))){ try{ vs.push(await getJSON("../bpla/analytics/vault.json")); }catch(x){} }
+    var r=await NM.build({key:key, canon:S.canon, dups:S.ids.filter(function(x){ return x!==S.canon; }), label:$("mmlab").value||(byId[S.canon]||{}).label, vaults:vs});
+    key=null;
+    $("mmout").value=r.cmd; $("mmres").style.display="block";
+    st.textContent="Запрос подписан ключом №"+r.payload.key_id+" · "+r.payload.ts.replace("T"," ").slice(0,16)+" (Минск). Ключ в запрос не входит.";
+  }catch(err){ st.textContent="Не удалось подписать: "+(err&&err.message==="net"?"нет связи":(err&&err.message)||err); }
+  finally{ btn.disabled=false; }
+});
+$("mmcopy").addEventListener("click",async function(){ var t=$("mmout").value, st=$("mmst");
+  try{ await navigator.clipboard.writeText(t); st.textContent="Скопировано — вставьте в чат @uavs_news_bot."; }
+  catch(x){ $("mmout").select(); try{ document.execCommand("copy"); st.textContent="Скопировано — вставьте в чат @uavs_news_bot."; }catch(y){ st.textContent="Скопируйте текст вручную."; } } });
 })();
 </script>
 </body>
