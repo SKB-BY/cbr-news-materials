@@ -5,7 +5,7 @@ description: Пакет для независимой проверки «Кон�
 
 # Аудит и воспроизводимость
 
-Пакет для **независимой проверки** методики, бэктеста и качества данных «Контура». Собирается автоматически при каждой выгрузке (t248u); срез 17.12.2026 17:31 Europe/Minsk. Внешний аудит на эту дату **не проводился** — все метрики ниже посчитаны самим проектом и открыты для проверки.
+Пакет для **независимой проверки** методики, бэктеста и качества данных «Контура». Собирается автоматически при каждой выгрузке (t248u); срез 17.12.2026 22:33 Europe/Minsk. Внешний аудит на эту дату **не проводился** — все метрики ниже посчитаны самим проектом и открыты для проверки.
 
 ## Что проверять
 
@@ -23,15 +23,15 @@ description: Пакет для независимой проверки «Кон�
 | [`forecast/backtest.json`](forecast/backtest.json) | JSON | 1,2 МБ | метрики бэктеста walk-forward по направлениям и окнам, калибровка, история «вероятность → исход» (`hist_by_unit`) |
 | [`forecast/forecast_15d.json`](forecast/forecast_15d.json) | JSON | 1,5 МБ | текущий выпуск прогноза: строки, вероятность, обычный уровень, вклад признаков, основания; `release_id`, `sha256` |
 | [`forecast/forecast_15d.csv`](forecast/forecast_15d.csv) | CSV | 65 КБ | те же строки прогноза таблицей |
-| [`forecast/live.json`](forecast/live.json) | JSON | 17 КБ | живая сверка: истекшие окна ранее опубликованных выпусков |
+| [`forecast/live.json`](forecast/live.json) | JSON | 1 КБ | живая сверка: истекшие окна ранее опубликованных выпусков |
 | [`forecast/models.json`](forecast/models.json) | JSON | 15 КБ | коэффициенты моделей и нормировка признаков |
 | [`forecast/planned_events.json`](forecast/planned_events.json) | JSON | 8 КБ | реестр плановых событий со ссылками |
 | [`forecast/FORMULAS.md`](forecast/FORMULAS.html) | Markdown | 14 КБ | формулы, определения всплеска, таблицы проверки |
-| [`data/oi5x5/news_oi_2026.csv`](data/oi5x5/news_oi_2026.csv) | CSV | 14,4 МБ | коды ОИ 5×5 по материалам 2026 г. (без текстов); то же за 2023–2025 |
+| [`data/oi5x5/news_oi_2026.csv`](data/oi5x5/news_oi_2026.csv) | CSV | 14,5 МБ | коды ОИ 5×5 по материалам 2026 г. (без текстов); то же за 2023–2025 |
 | [`data/oi5x5/links_news.csv`](data/oi5x5/links_news.csv) | CSV | 3,9 МБ | связи новость–новость, на которых строится «ОИ со временем» |
 | [`map/links.json`](map/links.json) | JSON | 59 КБ | связи карты реестра с URL источника |
 | [`graph/graph.json`](graph/graph.json) | JSON | 3,5 МБ | граф связей; также GraphML |
-| [`iid/iid.json`](iid/iid.json) | JSON | 515 КБ | ИИД-100: значения и вклад |
+| [`iid/iid.json`](iid/iid.json) | JSON | 523 КБ | ИИД-100: значения и вклад |
 | [`iid/IID_METHOD.md`](iid/IID_METHOD.md) | Markdown | 14 КБ | методика ИИД-100 |
 | [`iid/IID_DICTIONARIES.md`](iid/IID_DICTIONARIES.md) | Markdown | 157 КБ | словари окраса и давления |
 | [`OI_5x5.md`](OI_5x5.html) | Markdown | 26 КБ | методика ОИ 5×5, окрас, субъективность |
