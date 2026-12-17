@@ -41,11 +41,11 @@
 |---|---|---|---|---|
 | Timothy Chung | DARPA program manager |  | [https://www.darpa.mil/news/2021/offset-swarms-take-flight](https://www.darpa.mil/news/2021/offset-swarms-take-flight) |  |
 
-## Новости из хранилища (0)
+## Новости из хранилища (1)
 
 Совпадение по названию программы в тексте (правило — `../../ADD_PROGRAM.md`). Машиночитаемо: `../../data/darpa_item_tags.json`. Хранилище: live — `news.sqlite`, archive — `archive/news_archive.sqlite`.
 
-Совпадений нет.
+- 2026-12-17 [Rajant Says One Operator Flew 71 Drones at Once in Kentucky](https://dronexl.co/2026/12/17/rajant-71-drones-three-autonomous-missions-one-operator-kentucky) — live
 
 ## Категория и сфера (t86u, проверка 2026-11-13)
 

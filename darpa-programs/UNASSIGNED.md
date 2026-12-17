@@ -2,6 +2,7 @@
 
 Кандидаты на новую программу (правило — `ADD_PROGRAM.md`). Программа не назначается без названия в тексте.
 
+- 2026-12-17 [⚡️  ДРОН, КОТОРОМУ НЕ НУЖНО ПОСТОЯННО ТРАТИТЬ ЗАРЯД НА ПОЛЁТ](https://t.me/zadrony/2113) — live
 - 2026-12-14 [The Story Of The Next Generation Air Dominance Program That Gave Birth To The F-47 From Its Creator](https://twz.com/air/the-story-of-the-next-generation-air-dominance-program-that-gave-birth-to-the-f-47-from-its-creator) — live
 - 2026-12-08 [Autonomous Black Hawk navigates, lands without assistance](https://militarytimes.com/industry/techwatch/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance) — live
 - 2026-12-06 [⚡️ DARPA увеличила дальность беспилотников более чем вдвое](https://t.me/zadrony/2097) — live

@@ -12,7 +12,7 @@
 
 | Офис | Программ | Действуют | Завершены | С исполнителями | С новостями |
 |---|---|---|---|---|---|
-| [Tactical Technology Office (TTO) — тактические технологии](#office-tto) | 76 | 22 | 54 | 48 | 15 |
+| [Tactical Technology Office (TTO) — тактические технологии](#office-tto) | 76 | 22 | 54 | 48 | 16 |
 | [Strategic Technology Office (STO) — стратегические технологии](#office-sto) | 71 | 23 | 46 | 30 | 1 |
 | [Information Processing Techniques Office (IPTO) — обработка информации](#office-ipto) | 137 | 37 | 100 | 48 | 1 |
 | [Multi X Office (MXO; расширение Microsystems Technology Office, MTO)](#office-mxo) | 128 | 44 | 84 | 62 | 4 |
@@ -127,7 +127,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 | [MFP](programs/mobile-force-protection/README.md) | Mobile Force Protection | завершена | БПЛА |  |  | 0 |  | 1 |
 | [MOHAWC](programs/mohawc/README.md) | More Opportunities with HAWC | действует |  |  | Clark McGehee | 0 |  | 0 |
 | [NOMARS](programs/no-manning-required-ship/README.md) | No Manning Required Ship | действует |  | ИИ/автономность | Mark Rice | 4: THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC, SERCO INC, SIEMENS CORPORATION и ещё 1 | 19,3 | 2 |
-| [OFFSET](programs/offset/README.md) | OFFensive Swarm-Enabled Tactics | завершена | тактика и стратегия | ИИ/автономность |  | 8: BBN Technologies (Raytheon BBN), Charles River Analytics, Lockheed Martin и ещё 5 | 4,0 | 0 |
+| [OFFSET](programs/offset/README.md) | OFFensive Swarm-Enabled Tactics | завершена | тактика и стратегия | ИИ/автономность |  | 8: BBN Technologies (Raytheon BBN), Charles River Analytics, Lockheed Martin и ещё 5 | 4,0 | 1 |
 | [OpFires](programs/operational-fires/README.md) | Operational Fires | завершена |  | гиперзвук |  | 2: Lockheed Martin, THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC | 120,9 | 0 |
 | [Otter](programs/otter/README.md) | Otter | действует |  | космос | Michael Mulqueen | 0 |  | 0 |
 | [Oversight](programs/oversight/README.md) | Oversight | действует |  | космос | John Main | 0 |  | 0 |
