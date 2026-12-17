@@ -263,13 +263,6 @@ def build(roots):
         for nm in [e.get("name")] + list(e.get("aliases") or []):
             if nm and norm(nm) in byname and nodes[byname[norm(nm)]]["kind"] != "person":
                 return byname[norm(nm)]
-        # t301u (17.12.2026): организация лица из контура (компания/организация с цитатой) — свой узел, если её нет в реестре/контуре карты
-        if e.get("type") in ("компания", "организация") and e.get("name"):
-            nid = "c:" + eid
-            add_node(nid, label=e.get("name"), kind="company" if e.get("type") == "компания" else "agency", country=e.get("country") or "",
-                     src="контур (организация лица)", n=int(e.get("items") or 0), url="", role="", reg=False)
-            byname.setdefault(norm(e.get("name")), nid)
-            return nid
         return None
     persons = 0
     for r in json.loads(find(roots, "news-map/relations.json").read_text(encoding="utf-8")):
@@ -344,8 +337,6 @@ def build(roots):
     all_n, all_e, acc, ledger = accumulate(nodes, edges, sl_label, sl_iso)
     # t300u: слитые дубли, оставшиеся в учётной книге от прошлых срезов, тоже не показываются
     all_n = [n for n in all_n if _canon(n["id"]) == n["id"]]
-    # t301u: персоны, слитые фонетической сверкой или удалённые как мусор (нет в news-map/entities.json), из книги не показываются
-    all_n = [n for n in all_n if not (n["id"].startswith("person:") and n["id"][7:] not in ents)]
     _ids_ok = {n["id"] for n in all_n}
     _keep_e, _seen_a = [], set()
     for e in all_e:
