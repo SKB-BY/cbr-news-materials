@@ -66,6 +66,13 @@ def find(roots, rel):
 LEDGER_KEEP_SLICES = 60
 
 
+def sealed_dir():
+    """t302u: непубличные файлы выгрузки контура (российские юрлица, слияния) — public-export/map-inputs/pub на сервере."""
+    p = os.environ.get("CBR_T302U_SEALED")
+    p = Path(p) if p else Path(__file__).resolve().parent.parent.parent / "map-inputs" / "pub"
+    return p if (p / "entities_sealed.json").exists() else None
+
+
 def ledger_path():
     p = os.environ.get("CBR_GRAPH_LEDGER")
     return Path(p) if p else Path(__file__).resolve().parent.parent.parent / "graph_ledger" / "ledger.json"
@@ -232,11 +239,33 @@ def build(roots):
                               basis="страница программы на darpa.mil" + ((" · офис " + p["office"]) if p.get("office") else ""),
                               url=p["darpa_url"], date="", n=1))
     omap = {}
+    try:   # t302u: «GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.» = узел «General Atomics Aeronautical Systems»
+        from t293u_norm import org_key as _ok
+    except Exception:
+        _ok = None
+    okidx = {}
+    if _ok:
+        for nid, n in nodes.items():
+            if n["kind"] not in ("person", "darpa-program", "external") and not nid.startswith("darpa-org:"):
+                k = _ok(n["label"])
+                if len(k) >= 5:
+                    okidx.setdefault(k, set()).add(nid)
+    _used_po = {}
     for oid, o in orgs.items():
         if oid in nodes:
             omap[oid] = oid
         elif norm(o.get("name")) in byname:
             omap[oid] = byname[norm(o.get("name"))]
+        elif _ok and len(okidx.get(_ok(o.get("name") or ""), ())) == 1:
+            omap[oid] = next(iter(okidx[_ok(o.get("name") or "")]))
+            _used_po[oid] = omap[oid]
+    # t302u: если на узел уже сведена другая организация DARPA — не сливать (иначе пары программа–исполнитель схлопнутся)
+    _tc = {}
+    for oid, t_ in omap.items():
+        _tc[t_] = _tc.get(t_, 0) + 1
+    for oid, t_ in list(_used_po.items()):
+        if _tc.get(t_, 0) > 1:
+            omap.pop(oid, None)
     for i, r in enumerate(csv.DictReader(open(find(roots, "darpa-programs/data/darpa_program_orgs.csv"), encoding="utf-8"))):
         if not r.get("evidence_url"):
             continue
@@ -256,6 +285,30 @@ def build(roots):
 
     # 5) персоны: только публичные лица из публичных материалов; связь — из relations.json с цитатами
     ents = {e["id"]: e for e in json.loads(find(roots, "news-map/entities.json").read_text(encoding="utf-8"))}
+    # t302u (GREEN 17.12.2026): российские юрлица и их связи — только в закрытом ключом графе (непубличные файлы выгрузки)
+    sealed_rels, MERGES, MSIG = [], {}, {}
+    _sp = sealed_dir()
+    try:
+        if _sp:
+            for e in json.loads((_sp / "entities_sealed.json").read_text(encoding="utf-8")):
+                ents.setdefault(e["id"], e)
+            sealed_rels = json.loads((_sp / "relations_sealed.json").read_text(encoding="utf-8"))
+            _mj = json.loads((_sp / "merges_sealed.json").read_text(encoding="utf-8"))
+            MERGES, MSIG = _mj.get("map") or {}, _mj.get("sig") or {}
+    except Exception as _ex:
+        print("t302u sealed: " + str(_ex)[:200], file=sys.stderr)
+    # t302u: сопоставление организации с узлом графа по вариантам названия (основа до « — », сокращение в скобках,
+    # без орг.-правовой формы и кавычек) — «Госкомвоенпром» -> узел реестра goskomvoenprom, а не отдельный узел
+    try:
+        from t293u_norm import variants_keys as _vk
+    except Exception:
+        _vk = lambda x: set()
+    vidx = {}
+    for nid, n in nodes.items():
+        if n["kind"] in ("person", "darpa-program"):
+            continue
+        for k in _vk(n["label"]) | {norm(n["label"].split(" — ")[0])}:
+            vidx.setdefault(k, set()).add(nid)
     def ent_node(eid):
         if "c:" + eid in nodes:
             return "c:" + eid
@@ -263,16 +316,25 @@ def build(roots):
         for nm in [e.get("name")] + list(e.get("aliases") or []):
             if nm and norm(nm) in byname and nodes[byname[norm(nm)]]["kind"] != "person":
                 return byname[norm(nm)]
+        for nm in [e.get("name")] + list(e.get("aliases") or []):
+            hits = set()
+            for k in (_vk(nm or "") | {norm((nm or "").split(" — ")[0])}) - {""}:
+                hits |= vidx.get(k, set())
+            if len(hits) == 1:
+                return next(iter(hits))
         # t301u (17.12.2026): организация лица из контура (компания/организация с цитатой) — свой узел, если её нет в реестре/контуре карты
         if e.get("type") in ("компания", "организация") and e.get("name"):
             nid = "c:" + eid
-            add_node(nid, label=e.get("name"), kind="company" if e.get("type") == "компания" else "agency", country=e.get("country") or "",
+            add_node(nid, label=e.get("name"), kind="company" if e.get("type") == "компания" else "agency",
+                     country=e.get("country") or ("Россия" if e.get("ru") else ""),
                      src="контур (организация лица)", n=int(e.get("items") or 0), url="", role="", reg=False)
             byname.setdefault(norm(e.get("name")), nid)
+            for k in _vk(e.get("name")):
+                vidx.setdefault(k, set()).add(nid)
             return nid
         return None
     persons = 0
-    for r in json.loads(find(roots, "news-map/relations.json").read_text(encoding="utf-8")):
+    for r in json.loads(find(roots, "news-map/relations.json").read_text(encoding="utf-8")) + sealed_rels:
         fa, fb = ents.get(r["from"], {}), ents.get(r["to"], {})
         pe, other = (fa, r["to"]) if fa.get("type") == "персона" else ((fb, r["from"]) if fb.get("type") == "персона" else (None, None))
         if not pe:
@@ -318,6 +380,49 @@ def build(roots):
         while x in DUP and x not in seen_:
             seen_.add(x); x = DUP[x]
         return x
+    # t302u: узлы, слитые в контуре (t301u/t302u, с подписью), и организации лиц, совпавшие с узлом реестра, —
+    # не отдельные узлы (в т.ч. в учётной книге прошлых срезов); узлы Карты реестра (map/contour.js) не трогаются
+    def _t302_target(x):
+        if x in rc["nodes"]:
+            return None
+        if x.startswith("darpa-org:") and x not in nodes:
+            t_ = omap.get(x[10:])
+            return t_ if t_ and t_ in nodes else None
+        if x.startswith("person:"):
+            k = MERGES.get(x[7:])
+            return ("person:" + k) if k and k != x[7:] else None
+        if x.startswith("c:"):
+            eid = x[2:]
+            k = MERGES.get(eid, eid)
+            if k in ents:
+                t_ = ent_node(k)
+                return t_ if t_ and t_ != x else None
+        return None
+    _lp = ledger_path()
+    _cand = set(nodes)
+    _llab = {}
+    try:
+        if _lp.exists():
+            for _k, _v in json.loads(_lp.read_text(encoding="utf-8")).get("nodes", {}).items():
+                _cand.add(_k); _llab[_k] = ((_v.get("rec") or {}).get("label") or "")
+    except Exception:
+        pass
+    T302 = {}
+    for x in _cand:
+        if x in DUP:
+            continue
+        t_ = _t302_target(x)
+        if t_:
+            DUP[x] = t_; T302[x] = t_
+    # сведения о слиянии (кто слит, основание, подпись) — у основного узла
+    for d_, t_ in T302.items():
+        tn = nodes.get(_canon(t_))
+        if tn is not None:
+            sg = MSIG.get(d_.split(":", 1)[1], {})
+            tn.setdefault("mg", [])
+            if len(tn["mg"]) < 12:
+                tn["mg"].append([d_, sg.get("dup_name") or (nodes.get(d_) or {}).get("label") or _llab.get(d_) or d_, sg.get("reason") or "совпадение с узлом реестра",
+                                 sg.get("signed_by") or "auto:t302u"])
     dd_nodes = sum(1 for nid in list(nodes) if _canon(nid) != nid)
     for nid in list(nodes):
         if _canon(nid) != nid:
@@ -348,6 +453,10 @@ def build(roots):
     all_n = [n for n in all_n if not (n["id"].startswith("person:") and n["id"][7:] not in ents)]
     _ids_ok = {n["id"] for n in all_n}
     _keep_e, _seen_a = [], set()
+    # t302u: связь, переадресованная слиянием, не дублирует уже существующую связь той же пары и типа
+    for e in all_e:
+        if (_canon(e["s"]), _canon(e["t"])) == (e["s"], e["t"]):
+            _seen_a.add((e["g"], e["s"], e["t"], e.get("type") or ""))
     for e in all_e:
         s_, t_ = _canon(e["s"]), _canon(e["t"])
         if s_ == t_ or s_ not in _ids_ok or t_ not in _ids_ok:
