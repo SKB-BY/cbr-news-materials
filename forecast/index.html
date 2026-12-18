@@ -40,6 +40,105 @@ table.fc ul{margin:0;padding-left:16px}
 .ok{color:#1a7;font:600 11px var(--mono)}
 .no{color:var(--muted);font:600 11px var(--mono)}
 details.fresh,details.low{margin:12px 0}
+
+/* t325u: визуализатор «Свежесть и здоровье данных» */
+.fh{--fh-ok:#52c96c;--fh-mid:#14b8a6;--fh-mid2:#e0a030;--fh-hi:#f05a19;--fh-hi2:#e0607a;--fh-bg:#15181d;--fh-card:#1b1f26;--fh-line:#2a313c;
+  margin:10px 0 4px;color:#e7ecf1;font:13px/1.45 var(--sans)}
+.fh .nm,.fh-kpi .v,.fh-card-h b,.fh-cut-row .nm,.fh-grow .lg{color:#e7ecf1}
+.fh-day.calc{color:#0e1115}
+.fh-top{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
+.fh-pills{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--fh-bg);border:1px solid var(--fh-line);border-radius:12px;padding:10px 14px}
+.fh-pill,.fh-badge{display:inline-block;border:1px solid #343c48;background:#1a1e25;border-radius:999px;padding:6px 14px;font:600 13px var(--sans);color:#e7ecf1;white-space:nowrap}
+.fh-pill-ok{color:#6fdc86;border-color:#2f6b3d;background:#14241a}
+.fh-h-ok{color:#6fdc86;border-color:#2f6b3d;background:#14241a}
+.fh-h-warn{color:#f0c35a;border-color:#7a6426;background:#26200f}
+.fh-h-bad{color:#ff8a80;border-color:#7a2d2d;background:#2a1414}
+.fh-h-na{color:var(--muted)}
+.fh-top{align-items:center}
+.fh-mode{display:flex;flex-direction:column;gap:6px;flex:1 1 380px;max-width:480px;min-width:min(100%,300px)}
+.fh-mode label{color:#8fa0b8;font:500 15px var(--sans)}
+.fh-mode select{appearance:none;-webkit-appearance:none;background:#1a1e25 url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'><path d='M3 5l4 4 4-4' fill='none' stroke='%238fa0b8' stroke-width='1.6'/></svg>") no-repeat right 14px center;
+  color:#e7ecf1;border:1px solid #5b8fd6;border-radius:10px;padding:12px 40px 12px 16px;font:500 16px var(--sans);box-shadow:0 0 0 3px rgba(61,142,255,.18);cursor:pointer;width:100%}
+.fh-mode select:focus{outline:2px solid var(--accent)}
+.fh-meta{margin:10px 2px 8px;color:var(--muted);font-size:12.5px}
+.fh-view{background:var(--fh-bg);border:1px solid var(--fh-line);border-radius:12px;padding:16px}
+.fh-view svg{display:block;max-width:100%;height:auto}
+.fh-nojs{overflow-x:auto}
+.fh-legend{display:flex;flex-wrap:wrap;gap:22px;align-items:center;margin:4px 0 14px;color:#cfd7e0}
+.fh-legend span{display:inline-flex;align-items:center;gap:8px}
+.fh-legend i{display:inline-block;width:12px;height:12px;border-radius:50%}
+.fh-legend i.sq{border-radius:3px;width:13px;height:13px}
+.fh-legend i.dia{border-radius:2px;transform:rotate(45deg);width:11px;height:11px}
+.fh-tip{position:fixed;z-index:5000;pointer-events:none;background:#0e1218;color:#e7ecf1;border:1px solid #3a4350;border-radius:6px;padding:6px 9px;font:12px var(--sans);box-shadow:0 6px 20px #000a;display:none;max-width:280px}
+.fh-thead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin:0 0 12px;color:#aab6c6;font-size:14px}
+.fh-switch{display:inline-flex;align-items:center;gap:10px;cursor:pointer;user-select:none}
+.fh-switch input{position:absolute;opacity:0;width:0;height:0}
+.fh-switch .tr{width:46px;height:24px;border-radius:999px;background:#3a4350;position:relative;transition:background .15s}
+.fh-switch .tr:after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#0e1115;transition:left .15s}
+.fh-switch input:checked+.tr{background:#8fb8f0}
+.fh-switch input:checked+.tr:after{left:25px}
+.fh-switch input:focus-visible+.tr{outline:2px solid var(--accent)}
+.fh-tbl{width:100%;border-collapse:separate;border-spacing:0 8px}
+.fh-tbl td{background:#181c22;border-top:1px solid #262d37;border-bottom:1px solid #262d37;padding:12px 12px;vertical-align:middle}
+.fh-tbl td:first-child{border-left:1px solid #262d37;border-radius:10px 0 0 10px}
+.fh-tbl td:last-child{border-right:1px solid #262d37;border-radius:0 10px 10px 0}
+.fh-tbl .nm{font-weight:600;font-size:15px;width:14%}
+.fh-tbl .dt{color:#aab6c6;white-space:nowrap;width:12%}
+.fh-tbl .src{color:#aab6c6;font-size:12.5px}
+.fh-lagcell{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.fh-track{flex:1;min-width:70px;max-width:150px;height:10px;border-radius:999px;background:#2a313c;overflow:hidden;display:inline-block}
+.fh-track b{display:block;height:100%;border-radius:999px}
+.fh-st{display:inline-block;border-radius:999px;padding:4px 12px;font-size:13px;border:1px solid;white-space:nowrap}
+.fh-st.ok{color:#7fdc92;border-color:#2f5d3a;background:#17271b}
+.fh-st.mid{color:#e8b46a;border-color:#6b4f24;background:#2a2114}
+.fh-st.hi{color:#f08a9a;border-color:#6e2f3c;background:#2b171c}
+.fh-st.na{color:var(--muted);border-color:#3a4350}
+.fh-groups{display:flex;flex-direction:column;gap:14px}
+.fh-grp{border:1px solid #262d37;border-radius:12px;padding:12px;background:#14171c}
+.fh-grp-h{display:flex;justify-content:space-between;align-items:center;margin:0 4px 10px;font-weight:600;font-size:15px;color:#d6dee8}
+.fh-cnt{min-width:26px;height:26px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;border:1px solid;padding:0 6px}
+.fh-cnt.ok{color:#7fdc92;border-color:#2f5d3a;background:#17271b}
+.fh-cnt.mid{color:#e8b46a;border-color:#6b4f24;background:#2a2114}
+.fh-cnt.hi{color:#f08a9a;border-color:#6e2f3c;background:#2b171c}
+.fh-grow{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#181c22;border:1px solid #262d37;border-radius:10px;padding:10px 14px;margin-top:8px}
+.fh-grow .nm{font-weight:600;font-size:15px}
+.fh-grow .dt{color:#8b98a8;font-size:12.5px}
+.fh-grow .rt{text-align:right}
+.fh-grow .lg{font-weight:600}
+.fh-empty{color:var(--muted);padding:6px 4px}
+.fh-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.fh-kpi{background:#181c22;border:1px solid #262d37;border-radius:12px;padding:16px}
+.fh-kpi .t{color:#aab6c6;font-size:14px}
+.fh-kpi .v{font-size:24px;font-weight:700;margin:8px 0 6px}
+.fh-kpi .s{color:#aab6c6;font-size:13px}
+.fh-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:14px}
+.fh-card{background:#181c22;border:1px solid #262d37;border-radius:12px;padding:16px}
+.fh-card-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px}
+.fh-card-h b{font-size:17px}
+.fh-sum{width:100%;border-collapse:collapse}
+.fh-sum td{padding:6px 4px;vertical-align:top}
+.fh-sum td.r{text-align:right;font-weight:600;white-space:nowrap}
+.fh-cal-wrap{display:grid;grid-template-columns:minmax(280px,1.1fr) minmax(260px,1fr);gap:14px;margin-top:10px}
+.fh-cal,.fh-cut{background:#14171c;border:1px solid #262d37;border-radius:12px;padding:14px}
+.fh-cal h4,.fh-cut h4{margin:0 0 10px;font-size:15px;font-weight:600;color:#d6dee8}
+.fh-cal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.fh-cal-nav button{background:#1a1e25;color:#cfd7e0;border:1px solid #343c48;border-radius:6px;cursor:pointer;padding:2px 9px}
+.fh-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.fh-grid .wd{color:#8b98a8;font-size:12.5px;padding:4px 0}
+.fh-day{position:relative;min-height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#5f6b7a;font-size:14px}
+.fh-day.in{color:#cfd7e0}
+.fh-day.has{cursor:pointer;font-weight:700;color:#e7ecf1}
+.fh-day.has:hover{background:#1f252e}
+.fh-day.sel{box-shadow:inset 0 0 0 2px #cfd7e0}
+.fh-day.calc{background:#9cc3f5;color:#0e1115;font-weight:700;border-radius:50%;width:40px;justify-self:center}
+.fh-day .dot{position:absolute;bottom:5px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%}
+.fh-cut-h{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.fh-cut-row{display:flex;justify-content:space-between;gap:10px;background:#181c22;border:1px solid #262d37;border-radius:10px;padding:10px 14px;margin-top:8px}
+.fh-cut-row .nm{font-weight:600}
+.fh-cut-row .src{color:#aab6c6;font-size:12.5px}
+.fh-cut-row .cat{color:#cfd7e0;white-space:nowrap}
+@media (max-width:760px){.fh-cal-wrap{grid-template-columns:1fr}.fh-tbl .src{display:none}.fh-tbl.tick .src{display:none}.fh-mode{min-width:100%}}
+
 .about{border-left:2px solid var(--line);padding:2px 0 2px 8px;margin:0 0 6px}
 details.proof{margin:6px 0}
 details.proof summary{cursor:pointer;color:var(--accent,#5aa0ff);font:600 12px var(--sans)}
@@ -89,13 +188,15 @@ figure.ch figcaption{font:11px var(--sans);color:var(--muted)}
 <p>Прогнозируются всплески негативной повестки, а не сами события. Расчёт 2026-12-18T09:49:54+03:00 (Europe/Minsk), версия forecast-1.5. Данные «Контура» с 01.01.2023 по 17.12.2026 (медиана 54 материалов в сутки, минимум 5).</p>
 <div class="fc-note"><b>Честная точность</b> (walk-forward; BSS — выигрыш к частоте прошлого года; BSS_best — к сильнейшей из баз климатология / константа / инерция; p≥50% — доля сбывшихся среди таких прогнозов, со знаменателем числа таких прогнозов, не всего n). Вероятности <b>выше 60 % завышены</b>: без достаточного числа наблюдений в бине (n&lt;97) публикуем как 60 %. Негатив «Контура» (W1–W3, с 01.07.2023) — 1–3 сут: BSS к климат. +3.0 п.п., BSS_best +2.8 п.п., AUC 0.763, p≥50% 46.3 % (120/259), ДИ 40–52 %, полнота 5.5 % (навык подтверждён); 4–7 сут: BSS к климат. +2.8 п.п., BSS_best +2.8 п.п., AUC 0.762, p≥50% 51.0 % (260/510), ДИ 47–55 %, полнота 9.5 % (навык подтверждён); 8–15 сут: BSS к климат. +2.1 п.п., BSS_best +2.1 п.п., AUC 0.770, p≥50% 57.7 % (1418/2457), ДИ 56–60 %, полнота 32.2 % (навык не подтверждён). Конфликт GDELT (только 1–7 сут) — 1–3 сут: BSS к климат. +9.3 п.п., BSS_best +6.9 п.п., AUC 0.688, p≥50% 53.5 % (741/1386), ДИ 51–56 %, полнота 9.1 % (навык подтверждён); 4–7 сут: BSS к климат. +6.4 п.п., BSS_best +4.5 п.п., AUC 0.635, p≥50% 53.9 % (465/863), ДИ 51–57 %, полнота 4.7 % (навык подтверждён). Резкое движение рынков (только 1–7 сут) — 1–3 сут: BSS к климат. +6.3 п.п., BSS_best +6.3 п.п., AUC 0.684, p≥50% 56.6 % (129/228), ДИ 50–63 %, полнота 6.0 % (навык подтверждён); 4–7 сут: BSS к климат. +5.6 п.п., BSS_best +5.6 п.п., AUC 0.669, p≥50% 52.9 % (156/295), ДИ 47–59 %, полнота 7.6 % (навык подтверждён). Окно 8–15 суток для GDELT и рынков не публикуем. Плановые строки — по официальному календарю, вероятность не считается.</div>
 <div class="fc-note"><b>Живая точность.</b> Сверка истекших окон: n=612, Brier=0.1037.</div>
-<p class="small muted">GDELT 1.0: 3982 суток, сбоев 20, период 2016-01-01…2026-12-15. Рынки: нефть Brent до 2026-12-08 (лаг 10 сут; FRED DCOILBRENTEU); EUR/BYN до 2026-12-05 (лаг 13 сут; НБРБ API Cur_ID=451); RUB/BYN до 2026-12-05 (лаг 13 сут; НБРБ API Cur_ID=456 (за 1 RUB)); USD/BYN до 2026-12-05 (лаг 13 сут; НБРБ API Cur_ID=431); EUR/USD до 2026-12-04 (лаг 14 сут; ECB Data Portal EXR/D.USD.EUR.SP00.A (долларов за 1 евро)); S&amp;P 500 до 2026-12-15 (лаг 3 сут; FRED SP500); USD/RUB до 2026-12-05 (лаг 13 сут; ЦБ РФ XML_dynamic R01235); VIX до 2026-12-15 (лаг 3 сут; FRED VIXCLS). HDX HAPI собираем как фон (11946 строк, 2016-01–2026-11), в модель и таблицу не входит. Прямой API ACLED не используется.</p>
-
-<details class="fresh"><summary><b>Свежесть и здоровье данных</b></summary>
-<table class="fc"><tr><th>Ряд</th><th>as_of</th><th>лаг, сут</th><th>источник / примечание</th></tr>
-<tr><td>нефть Brent</td><td>2026-12-08</td><td>10</td><td>FRED DCOILBRENTEU</td></tr><tr><td>EUR/BYN</td><td>2026-12-05</td><td>13</td><td>НБРБ API Cur_ID=451</td></tr><tr><td>RUB/BYN</td><td>2026-12-05</td><td>13</td><td>НБРБ API Cur_ID=456 (за 1 RUB)</td></tr><tr><td>USD/BYN</td><td>2026-12-05</td><td>13</td><td>НБРБ API Cur_ID=431</td></tr><tr><td>EUR/USD</td><td>2026-12-04</td><td>14</td><td>ECB Data Portal EXR/D.USD.EUR.SP00.A (долларов за 1 евро)</td></tr><tr><td>S&amp;P 500</td><td>2026-12-15</td><td>3</td><td>FRED SP500</td></tr><tr><td>USD/RUB</td><td>2026-12-05</td><td>13</td><td>ЦБ РФ XML_dynamic R01235</td></tr><tr><td>VIX</td><td>2026-12-15</td><td>3</td><td>FRED VIXCLS</td></tr><tr><td>GDELT 1.0</td><td>2026-12-15</td><td>3</td><td>суток 3982, сбоев (fail) 20</td></tr><tr><td>«Контур»</td><td>2026-12-17</td><td>1</td><td>данные по вчера включительно</td></tr>
-</table>
+<details class='fresh fh-details' open><summary><b>Свежесть и здоровье данных</b></summary>
+<section class='fh' id='fh-fresh'>
+<div class='fh-top'><div class='fh-pills'><span class='fh-pill'>Расчёт: 18.12.2026</span><span class='fh-pill'>Рядов: 10</span><span class='fh-pill fh-pill-ok'>До 3 сут: 4</span><span class='fh-badge fh-h-ok' title='Успешно: 3 962 из 3 982 сут'>Здоровье GDELT: 99,5% (сбоев: 20)</span></div><div class='fh-mode'><label for='fh-mode-sel'>Визуализация</label><select id='fh-mode-sel' aria-label='Визуализация блока свежести данных'><option value='bar'>Бар-чарт лагов по SLA</option><option value='table'>Таблица с прогресс-барами</option><option value='groups'>Группировка по свежести</option><option value='matrix'>Матрица «Здоровье конвейера»</option><option value='calendar' id='fh-opt-cal'>Календарь отсечек</option></select></div></div>
+<div class='fh-meta'>Фон: HDX HAPI (11 946 строк, в модель не входит) · ACLED: отключён</div>
+<div class='fh-view' id='fh-view'><noscript><table class='fc fh-static'><tr><th>Ряд</th><th>as_of</th><th>лаг, сут</th><th>статус</th><th>источник / примечание</th></tr><tr><td>«Контур»</td><td>17.12.2026</td><td>1</td><td>Актуально</td><td>данные по вчера включительно</td></tr><tr><td>GDELT 1.0</td><td>15.12.2026</td><td>3</td><td>Актуально</td><td>суток 3982, сбоев (fail) 20</td></tr><tr><td>S&amp;P 500</td><td>15.12.2026</td><td>3</td><td>Актуально</td><td>FRED SP500</td></tr><tr><td>VIX</td><td>15.12.2026</td><td>3</td><td>Актуально</td><td>FRED VIXCLS</td></tr><tr><td>нефть Brent</td><td>08.12.2026</td><td>10</td><td>Умеренный лаг</td><td>FRED DCOILBRENTEU</td></tr><tr><td>EUR/BYN</td><td>05.12.2026</td><td>13</td><td>Повышенный лаг</td><td>НБРБ API Cur_ID=451</td></tr><tr><td>RUB/BYN</td><td>05.12.2026</td><td>13</td><td>Повышенный лаг</td><td>НБРБ API Cur_ID=456 (за 1 RUB)</td></tr><tr><td>USD/BYN</td><td>05.12.2026</td><td>13</td><td>Повышенный лаг</td><td>НБРБ API Cur_ID=431</td></tr><tr><td>USD/RUB</td><td>05.12.2026</td><td>13</td><td>Повышенный лаг</td><td>ЦБ РФ XML_dynamic R01235</td></tr><tr><td>EUR/USD</td><td>04.12.2026</td><td>14</td><td>Повышенный лаг</td><td>ECB Data Portal EXR/D.USD.EUR.SP00.A (долларов за 1 евро)</td></tr></table></noscript><div class='fh-nojs' aria-hidden='false'><table class='fc fh-static'><tr><th>Ряд</th><th>as_of</th><th>лаг, сут</th><th>статус</th><th>источник / примечание</th></tr><tr><td>«Контур»</td><td>17.12.2026</td><td>1</td><td>Актуально</td><td>данные по вчера включительно</td></tr><tr><td>GDELT 1.0</td><td>15.12.2026</td><td>3</td><td>Актуально</td><td>суток 3982, сбоев (fail) 20</td></tr><tr><td>S&amp;P 500</td><td>15.12.2026</td><td>3</td><td>Актуально</td><td>FRED SP500</td></tr><tr><td>VIX</td><td>15.12.2026</td><td>3</td><td>Актуально</td><td>FRED VIXCLS</td></tr><tr><td>нефть Brent</td><td>08.12.2026</td><td>10</td><td>Умеренный лаг</td><td>FRED DCOILBRENTEU</td></tr><tr><td>EUR/BYN</td><td>05.12.2026</td><td>13</td><td>Повышенный лаг</td><td>НБРБ API Cur_ID=451</td></tr><tr><td>RUB/BYN</td><td>05.12.2026</td><td>13</td><td>Повышенный лаг</td><td>НБРБ API Cur_ID=456 (за 1 RUB)</td></tr><tr><td>USD/BYN</td><td>05.12.2026</td><td>13</td><td>Повышенный лаг</td><td>НБРБ API Cur_ID=431</td></tr><tr><td>USD/RUB</td><td>05.12.2026</td><td>13</td><td>Повышенный лаг</td><td>ЦБ РФ XML_dynamic R01235</td></tr><tr><td>EUR/USD</td><td>04.12.2026</td><td>14</td><td>Повышенный лаг</td><td>ECB Data Portal EXR/D.USD.EUR.SP00.A (долларов за 1 евро)</td></tr></table></div></div>
+<script type='application/json' id='fh-data'>{"calc": "2026-12-18", "rows": [{"key": "contour", "name": "«Контур»", "as_of": "2026-12-17", "lag": 1, "src": "данные по вчера включительно", "grp": "contour", "cat": "Медиа"}, {"key": "gdelt", "name": "GDELT 1.0", "as_of": "2026-12-15", "lag": 3, "src": "суток 3982, сбоев (fail) 20", "grp": "gdelt", "cat": "События"}, {"key": "sp500", "name": "S\u0026P 500", "as_of": "2026-12-15", "lag": 3, "src": "FRED SP500", "grp": "us", "cat": "Рынки"}, {"key": "vix", "name": "VIX", "as_of": "2026-12-15", "lag": 3, "src": "FRED VIXCLS", "grp": "us", "cat": "Рынки"}, {"key": "brent", "name": "нефть Brent", "as_of": "2026-12-08", "lag": 10, "src": "FRED DCOILBRENTEU", "grp": "brent", "cat": "Рынки"}, {"key": "byneur", "name": "EUR/BYN", "as_of": "2026-12-05", "lag": 13, "src": "НБРБ API Cur_ID=451", "grp": "fx", "cat": "Рынки"}, {"key": "bynrub", "name": "RUB/BYN", "as_of": "2026-12-05", "lag": 13, "src": "НБРБ API Cur_ID=456 (за 1 RUB)", "grp": "fx", "cat": "Рынки"}, {"key": "bynusd", "name": "USD/BYN", "as_of": "2026-12-05", "lag": 13, "src": "НБРБ API Cur_ID=431", "grp": "fx", "cat": "Рынки"}, {"key": "usdrub", "name": "USD/RUB", "as_of": "2026-12-05", "lag": 13, "src": "ЦБ РФ XML_dynamic R01235", "grp": "fx", "cat": "Рынки"}, {"key": "eurusd", "name": "EUR/USD", "as_of": "2026-12-04", "lag": 14, "src": "ECB Data Portal EXR/D.USD.EUR.SP00.A (долларов за 1 евро)", "grp": "fx", "cat": "Рынки"}], "gdelt": {"days": 3982, "fail": 20, "ok_days": 3962, "health": 99.49773982923155, "min": "2016-01-01", "max": "2026-12-15"}, "hapi": {"ok": true, "rows": 11946, "span": ["2016-01", "2026-11"]}, "acled": {"enabled": false}}</script>
+</section>
 </details>
+
 
 <div class="filters" id="filters">
   <span class="chip on" data-f="all">все типы</span>
@@ -170,5 +271,252 @@ figure.ch figcaption{font:11px var(--sans);color:var(--muted)}
     });
   });
 })();
+</script>
+<script>
+
+(function(){
+  var root=document.getElementById('fh-fresh'); if(!root) return;
+  var dataEl=document.getElementById('fh-data'); var D;
+  try{ D=JSON.parse(dataEl.textContent); }catch(e){ return; }
+  var view=document.getElementById('fh-view'); var sel=document.getElementById('fh-mode-sel');
+  var rows=(D.rows||[]).slice().sort(function(a,b){
+    var la=a.lag==null?1e9:a.lag, lb=b.lag==null?1e9:b.lag;
+    if(la!==lb) return la-lb;
+    return String(a.name).localeCompare(String(b.name),'ru');
+  });
+  var MON_GEN=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+  var MON_NOM=['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function pd(s){ if(!s||String(s).length<10) return null; var p=String(s).slice(0,10).split('-'); return new Date(Date.UTC(+p[0],+p[1]-1,+p[2])); }
+  function dmy(s){ s=String(s||''); return s.length>=10&&s[4]==='-' ? s.slice(8,10)+'.'+s.slice(5,7)+'.'+s.slice(0,4) : (s||'—'); }
+  function dm(s){ s=String(s||''); return s.length>=10 ? s.slice(8,10)+'.'+s.slice(5,7) : s; }
+  function iso(d){ return d.toISOString().slice(0,10); }
+  function th(n){ if(n==null) return '—'; return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' '); }
+  function pct1(x){ return (Math.round(x*10)/10).toFixed(1).replace('.',','); }
+  function lvl(l){ if(l==null) return 'na'; return l<=3?'ok':(l<=10?'mid':'hi'); }
+  var COL={ok:'#52c96c',mid:'#14b8a6',hi:'#f05a19',na:'#6b7684'};
+  var COLT={ok:'#52c96c',mid:'#e0a030',hi:'#e0607a',na:'#6b7684'};
+  var ST={ok:'Актуально',mid:'Умеренный лаг',hi:'Повышенный лаг',na:'нет данных'};
+  function lagTxt(l){ return l==null?'—':l+' сут'; }
+  var calc=pd(D.calc);
+  var tip=document.createElement('div'); tip.className='fh-tip'; document.body.appendChild(tip);
+  function bindTips(scope){
+    scope.querySelectorAll('[data-tip]').forEach(function(el){
+      el.addEventListener('mousemove',function(ev){ tip.innerHTML=el.getAttribute('data-tip'); tip.style.display='block';
+        var x=ev.clientX+14, y=ev.clientY+14; if(x+tip.offsetWidth>window.innerWidth-8) x=ev.clientX-tip.offsetWidth-10;
+        tip.style.left=x+'px'; tip.style.top=y+'px'; });
+      el.addEventListener('mouseleave',function(){ tip.style.display='none'; });
+    });
+  }
+  function rowTip(r){ return '<b>'+esc(r.name)+'</b><br>as_of: '+esc(dmy(r.as_of))+'<br>лаг: '+esc(lagTxt(r.lag))+'<br>'+esc(ST[lvl(r.lag)])+(r.src?'<br>'+esc(r.src):''); }
+
+  // 1. Бар-чарт лагов по SLA
+  function renderBar(){
+    var W=1000, L=150, R=40, T=10, rh=50, n=rows.length;
+    var maxLag=0; rows.forEach(function(r){ if(r.lag!=null&&r.lag>maxLag) maxLag=r.lag; });
+    var XM=Math.max(14, Math.ceil(maxLag/2)*2);
+    var H=T+n*rh+50, PW=W-L-R;
+    function X(v){ return L+v/XM*PW; }
+    var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Бар-чарт лагов по SLA">';
+    [3,10].forEach(function(v){ if(v<=XM){ var x=X(v); s+='<line x1="'+x+'" y1="'+T+'" x2="'+x+'" y2="'+(T+n*rh)+'" stroke="'+(v===3?'#52c96c':'#f05a19')+'" stroke-width="1.5" stroke-dasharray="4,4" opacity=".85"/>'; } });
+    rows.forEach(function(r,i){
+      var cy=T+i*rh+rh/2, lv=lvl(r.lag), c=COL[lv];
+      s+='<text x="'+(L-22)+'" y="'+(cy+5)+'" text-anchor="end" fill="#d6dee8" font-size="15">'+esc(r.name)+'</text>';
+      var w=r.lag==null?0:Math.max(X(r.lag)-L,4);
+      s+='<g data-tip="'+esc(rowTip(r)).replace(/"/g,'&quot;')+'" style="cursor:default">';
+      s+='<rect x="'+L+'" y="'+(cy-rh/2)+'" width="'+PW+'" height="'+rh+'" fill="transparent"/>';
+      s+='<rect x="'+L+'" y="'+(cy-10)+'" width="'+w+'" height="20" rx="6" fill="'+c+'"/>';
+      s+='</g>';
+    });
+    var ay=T+n*rh;
+    s+='<line x1="'+L+'" y1="'+ay+'" x2="'+(L+PW)+'" y2="'+ay+'" stroke="#3a4350"/>';
+    var ticks=[0]; for(var v=3; v<XM; v+=3){ if(v!==XM) ticks.push(v); } if(ticks.indexOf(XM)<0) ticks.push(XM);
+    if(XM>=10 && ticks.indexOf(10)<0) ticks.push(10);
+    ticks.sort(function(a,b){return a-b;});
+    ticks.forEach(function(v){ var x=X(v); s+='<line x1="'+x+'" y1="'+ay+'" x2="'+x+'" y2="'+(ay+6)+'" stroke="#3a4350"/>';
+      s+='<text x="'+x+'" y="'+(ay+24)+'" text-anchor="middle" fill="#8b98a8" font-size="13">'+v+' сут</text>'; });
+    s+='</svg>';
+    var lg='<div class="fh-legend"><span><i style="background:#52c96c"></i>До 3 сут (норма)</span>'+
+      '<span><i class="sq" style="background:#14b8a6"></i>4–10 сут (умеренный)</span>'+
+      '<span><i class="dia" style="background:#f05a19"></i>Более 10 сут (повышенный)</span></div>';
+    view.innerHTML=lg+s; bindTips(view);
+  }
+
+  // 2. Таблица с прогресс-барами
+  var tickers=true;
+  function renderTable(){
+    var maxLag=0; rows.forEach(function(r){ if(r.lag!=null&&r.lag>maxLag) maxLag=r.lag; });
+    var XM=Math.max(14,maxLag);
+    var h='<div class="fh-thead"><span>Шкала лага относительно '+esc(dmy(D.calc))+'</span>'+
+      '<label class="fh-switch">Технические тикеры <input type="checkbox" id="fh-tick"'+(tickers?' checked':'')+'><span class="tr"></span></label></div>';
+    h+='<div style="overflow-x:auto"><table class="fh-tbl'+(tickers?' tick':'')+'"><tbody>';
+    rows.forEach(function(r){
+      var lv=lvl(r.lag), c=COLT[lv], w=r.lag==null?0:Math.max(6, Math.round(r.lag/XM*100));
+      h+='<tr data-tip="'+esc(rowTip(r))+'"><td class="nm">'+esc(r.name)+'</td><td class="dt">'+esc(dmy(r.as_of))+'</td>'+
+        '<td><div class="fh-lagcell"><span class="fh-track"><b style="width:'+w+'%;background:'+c+'"></b></span><span>'+esc(lagTxt(r.lag))+'</span></div></td>'+
+        '<td><span class="fh-st '+lv+'">'+ST[lv]+'</span></td>'+
+        (tickers?'<td class="src">'+esc(r.src)+'</td>':'')+'</tr>';
+    });
+    h+='</tbody></table></div>';
+    view.innerHTML=h; bindTips(view);
+    var cb=document.getElementById('fh-tick');
+    cb.addEventListener('change',function(){ tickers=cb.checked; renderTable(); });
+  }
+
+  // 3. Группировка по свежести
+  function rangeTxt(list){
+    var ls=list.map(function(r){return r.lag;}).filter(function(x){return x!=null;});
+    if(!ls.length) return '';
+    var a=Math.min.apply(null,ls), b=Math.max.apply(null,ls);
+    return a===b ? a+' сут' : a+'–'+b+' сут';
+  }
+  function renderGroups(){
+    var G=[
+      {k:'ok', t:'Актуальные', d:'до 3 сут', f:function(r){return r.lag!=null&&r.lag<=3;}},
+      {k:'mid', t:'Умеренный лаг', d:'4–10 сут', f:function(r){return r.lag!=null&&r.lag>=4&&r.lag<=10;}},
+      {k:'hi', t:'Повышенный лаг', d:'>10 сут', f:function(r){return r.lag!=null&&r.lag>10;}},
+      {k:'na', t:'Без даты', d:'', f:function(r){return r.lag==null;}}
+    ];
+    var h='<div class="fh-groups">';
+    G.forEach(function(g){
+      var list=rows.filter(g.f);
+      if(g.k==='na'&&!list.length) return;
+      var rg=rangeTxt(list);
+      var title=g.t+' ('+(rg||g.d)+')';
+      h+='<div class="fh-grp"><div class="fh-grp-h"><span>'+esc(title)+'</span><span class="fh-cnt '+(g.k==='na'?'':g.k)+'">'+list.length+'</span></div>';
+      if(!list.length) h+='<div class="fh-empty">нет рядов</div>';
+      list.forEach(function(r){
+        h+='<div class="fh-grow" data-tip="'+esc(rowTip(r))+'"><div><div class="nm">'+esc(r.name)+'</div><div class="dt">'+esc(dmy(r.as_of))+'</div></div>'+
+          '<div class="rt"><div class="lg">'+esc(lagTxt(r.lag))+'</div><div class="dt">'+esc(r.src)+'</div></div></div>';
+      });
+      h+='</div>';
+    });
+    h+='</div>';
+    view.innerHTML=h; bindTips(view);
+  }
+
+  // 4. Матрица «Здоровье конвейера»
+  function spanLag(list){
+    var ds=list.map(function(r){return r.as_of;}).filter(Boolean).sort();
+    var ls=list.map(function(r){return r.lag;}).filter(function(x){return x!=null;});
+    var dtxt='—';
+    if(ds.length){ var a=ds[0], b=ds[ds.length-1]; dtxt = a===b ? 'по '+dmy(a) : (a.slice(0,7)===b.slice(0,7) ? dm(a)+'–'+dmy(b) : dmy(a)+'–'+dmy(b)); }
+    var ltxt='';
+    if(ls.length){ var x=Math.min.apply(null,ls), y=Math.max.apply(null,ls); ltxt=' ('+(x===y?x:x+'–'+y)+' сут)'; }
+    return dtxt+ltxt;
+  }
+  function renderMatrix(){
+    var gd=D.gdelt||{}, hp=D.hapi||{}, ac=D.acled||{};
+    var failPct = gd.days ? pct1(gd.fail/gd.days*100) : '—';
+    var hpSpan = (hp.span&&hp.span.length>=2) ? hp.span[0]+' — '+hp.span[hp.span.length-1] : '—';
+    var h='<div class="fh-kpis">'+
+      '<div class="fh-kpi"><div class="t">Покрытие GDELT 1.0</div><div class="v">'+th(gd.days)+' сут</div><div class="s">'+esc(dmy(gd.min))+' —<br>'+esc(dmy(gd.max))+'</div></div>'+
+      '<div class="fh-kpi"><div class="t">Сбои загрузки (fail)</div><div class="v">'+th(gd.fail)+' <span style="font-size:16px;font-weight:600">('+failPct+' %)</span></div><div class="s">Успешно: '+th(gd.ok_days)+' из<br>'+th(gd.days)+' сут</div></div>'+
+      '<div class="fh-kpi"><div class="t">Фоновый буфер HDX<br>HAPI</div><div class="v">'+(hp.rows==null?'—':th(hp.rows)+' строк')+'</div><div class="s">Период '+esc(hpSpan)+'</div></div>'+
+      '<div class="fh-kpi"><div class="t">Прямой API ACLED</div><div class="v" style="font-size:20px">'+(ac.enabled?'Используется':'Не используется')+'</div><div class="s">'+(ac.enabled?'В контуре расчёта':'Исключён из контура<br>расчёта')+'</div></div>'+
+      '</div>';
+    var groups=[
+      {t:'Медиа «Контур»', f:function(r){return r.grp==='contour';}},
+      {t:'События GDELT 1.0 и индексы США', f:function(r){return r.grp==='gdelt'||r.grp==='us';}},
+      {t:'Нефть Brent (FRED)', f:function(r){return r.grp==='brent';}},
+      {t:'Валютные курсы (НБРБ, ЦБ РФ, ECB)', f:function(r){return r.grp==='fx';}},
+      {t:'Прочие рыночные ряды', f:function(r){return r.grp==='mkt';}}
+    ];
+    h+='<div class="fh-two"><div class="fh-card"><div class="fh-card-h"><b>Активный контур<br>модели</b><span class="fh-cnt ok" style="border-radius:999px;padding:3px 12px;height:auto;font-weight:600">'+rows.length+' рядов в модели</span></div><table class="fh-sum">';
+    groups.forEach(function(g){ var list=rows.filter(g.f); if(!list.length) return;
+      h+='<tr><td>'+esc(g.t)+'</td><td class="r">'+esc(spanLag(list))+'</td></tr>'; });
+    h+='</table></div>';
+    h+='<div class="fh-card"><div class="fh-card-h"><b>Внемодельные и фоновые<br>источники</b><span class="fh-pill" style="color:#9cc3f5;border-color:#34507a;background:#16202e">Не в таблице</span></div><table class="fh-sum">'+
+      '<tr><td style="font-weight:600;white-space:nowrap">HDX<br>HAPI</td><td class="s" style="color:#aab6c6">'+(hp.ok?('Собирается как фон ('+(hp.rows==null?'—':th(hp.rows)+' строк')+', '+esc((hp.span||[]).join('–'))+'), в модель и таблицу не входит'):'Сбор включён, в модель не входит')+'</td></tr>'+
+      '<tr><td style="font-weight:600">ACLED</td><td style="color:#aab6c6">'+(ac.enabled?'Прямой API используется':'Прямой API отключён и не используется')+'</td></tr>'+
+      '</table></div></div>';
+    view.innerHTML=h;
+  }
+
+  // 5. Календарь отсечек
+  var calSel=null, calMonth=null;
+  function cutoffs(){
+    var map={};
+    rows.forEach(function(r){ if(!r.as_of) return; (map[r.as_of]=map[r.as_of]||[]).push(r); });
+    return map;
+  }
+  function renderCalendar(){
+    if(!calc){ view.innerHTML='<div class="fh-empty">нет даты расчёта</div>'; return; }
+    var map=cutoffs(), keys=Object.keys(map).sort();
+    if(!calSel || !map[calSel]){
+      // по умолчанию — самая поздняя отсечка с наибольшим числом рядов среди актуальных, иначе последняя
+      calSel = keys.length ? keys[keys.length-1] : null;
+      var best=null; keys.forEach(function(k){ if(map[k].length>=3 && (!best || map[k].length>map[best].length)) best=k; });
+      if(best) calSel=best;
+    }
+    if(!calMonth){ var base=calSel?pd(calSel):calc; calMonth={y:calc.getUTCFullYear(), m:calc.getUTCMonth()}; }
+    var start=new Date(Date.UTC(calc.getUTCFullYear(), calc.getUTCMonth(), 1));
+    keys.forEach(function(k){ var d=pd(k); if(d<start) start=d; });
+    var end=calc, xc0=X(calc); var span=Math.max(1, Math.round((end-start)/864e5));
+    var W=1000, L=60, R=60, y=62, PW=W-L-R;
+    function X(d){ return L+Math.round((d-start)/864e5)/span*PW; }
+    var s='<svg viewBox="0 0 '+W+' 120" role="img" aria-label="Временная ось отсечек">';
+    s+='<line x1="'+L+'" y1="'+y+'" x2="'+(L+PW)+'" y2="'+y+'" stroke="#3a4350" stroke-width="2"/>';
+    for(var i=0;i<=span;i++){ var dd=new Date(start.getTime()+i*864e5); var x=X(dd);
+      s+='<line x1="'+x+'" y1="'+(y-7)+'" x2="'+x+'" y2="'+(y+7)+'" stroke="#4a5462"/>'; }
+    keys.forEach(function(k){
+      var d=pd(k), x=X(d), list=map[k], lv=lvl(list[0].lag), c=COLT[lv];
+      var sel=(k===calSel);
+      s+='<g data-cut="'+k+'" data-tip="'+esc('<b>Отсечка '+dmy(k)+'</b><br>'+list.map(function(r){return esc(r.name);}).join(', '))+'" style="cursor:pointer">';
+      s+='<circle cx="'+x+'" cy="'+y+'" r="16" fill="transparent"/>';
+      if(sel) s+='<circle cx="'+x+'" cy="'+y+'" r="15" fill="none" stroke="#cfd7e0" stroke-width="2.5"/>';
+      s+='<circle cx="'+x+'" cy="'+y+'" r="'+(sel?10:7)+'" fill="'+c+'"/>';
+      s+='<text x="'+x+'" y="'+(y-24)+'" text-anchor="middle" fill="#e7ecf1" font-size="15" font-weight="700">'+list.length+'</text>';
+      var near=(xc0-x)<72 && (xc0-x)>-72 && k!==D.calc;
+      s+='<text x="'+(near?x-6:x)+'" y="'+(y+(near?52:34))+'" text-anchor="middle" fill="#cfd7e0" font-size="13">'+dm(k)+'</text></g>';
+    });
+    var xc=X(calc);
+    s+='<circle cx="'+xc+'" cy="'+y+'" r="7" fill="#52c96c" stroke="#bff0c9" stroke-width="2"/>';
+    s+='<text x="'+xc+'" y="'+(y-24)+'" text-anchor="middle" fill="#e7ecf1" font-size="15" font-weight="700">Расчёт</text>';
+    s+='<text x="'+xc+'" y="'+(y+34)+'" text-anchor="middle" fill="#cfd7e0" font-size="13">'+dm(D.calc)+'</text>';
+    s+='</svg>';
+    // календарь месяца
+    var Y=calMonth.y, M=calMonth.m;
+    var first=new Date(Date.UTC(Y,M,1)), nd=new Date(Date.UTC(Y,M+1,0)).getUTCDate();
+    var off=(first.getUTCDay()+6)%7;
+    var g='<div class="fh-cal"><div class="fh-cal-nav"><button type="button" data-nav="-1" aria-label="Предыдущий месяц">‹</button><h4>'+MON_NOM[M]+' '+Y+' <span style="color:#8b98a8;font-weight:400">(нажмите на дату отсечки)</span></h4><button type="button" data-nav="1" aria-label="Следующий месяц">›</button></div><div class="fh-grid">';
+    ['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].forEach(function(w){ g+='<div class="wd">'+w+'</div>'; });
+    for(var j=0;j<off;j++) g+='<div class="fh-day"></div>';
+    for(var dnum=1; dnum<=nd; dnum++){
+      var k=iso(new Date(Date.UTC(Y,M,dnum))), cls='fh-day in', dot='';
+      var isCalc=(k===D.calc), has=!!map[k];
+      if(isCalc) cls+=' calc';
+      if(has){ cls+=' has'; if(k===calSel) cls+=' sel'; dot='<i class="dot" style="background:'+COLT[lvl(map[k][0].lag)]+'"></i>'; }
+      g+='<div class="'+cls+'"'+(has?' data-cut="'+k+'" role="button" tabindex="0"':'')+'>'+dnum+dot+'</div>';
+    }
+    g+='</div></div>';
+    var p='<div class="fh-cut">';
+    if(calSel){
+      var list=map[calSel], lv=lvl(list[0].lag);
+      p+='<div class="fh-cut-h"><h4 style="margin:0">Отсечка '+esc(dmy(calSel))+'</h4><span class="fh-st '+lv+'">Лаг '+esc(lagTxt(list[0].lag))+'</span></div>';
+      list.forEach(function(r){ p+='<div class="fh-cut-row"><div><div class="nm">'+esc(r.name)+'</div><div class="src">'+esc(r.src)+'</div></div><div class="cat">'+esc(r.cat)+'</div></div>'; });
+    } else p+='<div class="fh-empty">нет отсечек</div>';
+    p+='</div>';
+    view.innerHTML=s+'<div class="fh-cal-wrap">'+g+p+'</div>';
+    bindTips(view);
+    view.querySelectorAll('[data-cut]').forEach(function(el){
+      function pick(){ calSel=el.getAttribute('data-cut'); var d=pd(calSel); calMonth={y:d.getUTCFullYear(), m:d.getUTCMonth()}; renderCalendar(); }
+      el.addEventListener('click',pick);
+      el.addEventListener('keydown',function(ev){ if(ev.key==='Enter'||ev.key===' '){ ev.preventDefault(); pick(); } });
+    });
+    view.querySelectorAll('[data-nav]').forEach(function(b){
+      b.addEventListener('click',function(){ var n=+b.getAttribute('data-nav'); var d=new Date(Date.UTC(calMonth.y, calMonth.m+n, 1)); calMonth={y:d.getUTCFullYear(), m:d.getUTCMonth()}; renderCalendar(); });
+    });
+  }
+
+  var R={bar:renderBar, table:renderTable, groups:renderGroups, matrix:renderMatrix, calendar:renderCalendar};
+  function show(){ var v=sel.value; try{ localStorage.setItem('fh-mode-t325u', v); }catch(e){} (R[v]||renderBar)(); }
+  var oc=document.getElementById('fh-opt-cal');
+  if(oc&&calc) oc.textContent='Календарь отсечек '+MON_GEN[calc.getUTCMonth()]+' '+calc.getUTCFullYear();
+  try{ var saved=localStorage.getItem('fh-mode-t325u'); if(saved&&R[saved]) sel.value=saved; }catch(e){}
+  sel.addEventListener('change', show);
+  show();
+})();
+
 </script>
 </body></html>

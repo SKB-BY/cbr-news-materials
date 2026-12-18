@@ -69,6 +69,69 @@ h2{margin-top:28px;border-bottom:1px solid var(--line);padding-bottom:4px}
 .io-sp:focus-visible{outline:2px solid var(--accent,#3d8bfd);outline-offset:2px}
 .io-sp.on,.io-sp.io-sp-open{filter:none;background:rgba(140,150,160,.18);user-select:text;-webkit-user-select:text;cursor:pointer}
 .io-label{font-style:normal}
+
+/* t323u/t324u: интерактивные визуализаторы разделов 2 и 8 */
+.iv-box{background:var(--panel,#1c1f26);border:1px solid var(--line,#2e3340);border-radius:10px;padding:18px 20px;margin:14px 0 16px;color:var(--text,#e6e9ef)}
+.iv-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid var(--line,#2e3340)}
+.iv-title{font:500 13px/1.3 var(--sans);color:var(--muted,#9aa3b2);margin-bottom:4px}
+.iv-big-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.iv-big{font:600 32px/1.1 var(--sans);letter-spacing:-.02em;color:var(--text,#f3f5f8)}
+.iv-pill{font:500 12px/1 var(--sans);color:var(--muted,#b6becb);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:5px 11px}
+.iv-formula{font:400 12.5px/1.5 var(--mono);color:var(--muted,#9aa3b2);text-align:right}
+.iv-meta{display:flex;gap:16px;flex-wrap:wrap;align-items:center;font:400 13px/1.4 var(--sans);color:var(--muted,#9aa3b2)}
+.iv-meta b{color:var(--text,#f0f3f8);font-weight:600}
+.iv-ctrl-sec{padding:14px 0;border-bottom:1px solid var(--line,#2e3340)}
+.iv-ctrl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
+.iv-field label{display:block;font:500 12.5px/1.3 var(--sans);color:var(--muted,#a2abb9);margin:0 0 6px;padding:0;border:0;background:none}
+.iv-select{width:100%;font:500 14px/1.3 var(--sans);color:var(--text,#f0f3f8);background:var(--panel-2,#232732);border:1px solid var(--line-2,#394050);border-radius:8px;padding:9px 12px;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.iv-select:hover{border-color:#5a657a}
+.iv-select:focus{outline:none;border-color:#8abcf5;box-shadow:0 0 0 2px rgba(138,188,245,.25)}
+.iv-desc{margin:10px 0 0;font:400 13px/1.5 var(--sans);color:var(--muted,#a8b0be)}
+.iv-sliders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin-top:14px}
+.iv-range-row{display:flex;align-items:center;gap:12px}
+.iv-range{flex:1;accent-color:#8abcf5;cursor:pointer;height:5px}
+.iv-range-val{min-width:26px;text-align:right;font:600 14px var(--mono);color:var(--text,#f0f3f8)}
+.iv-body{padding-top:16px}
+.iv-legend{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 14px;font:400 13px/1.3 var(--sans);color:var(--muted,#b6becb)}
+.iv-leg-item{display:inline-flex;align-items:center;gap:7px}
+.iv-leg-item b{color:var(--text,#f0f3f8);font-weight:600;font-family:var(--mono)}
+.iv-dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex-shrink:0}
+.iv-sq{width:9px;height:9px;border-radius:2px;display:inline-block;flex-shrink:0}
+.iv-dia{width:8px;height:8px;border-radius:1px;transform:rotate(45deg);display:inline-block;flex-shrink:0}
+.iv-line-ic{width:14px;height:2.5px;border-radius:2px;display:inline-block;flex-shrink:0}
+.iv-svg{width:100%;height:auto;display:block;overflow:visible}
+.iv-svg text.iv-ax{fill:var(--muted,#9aa3b2);font:400 11px var(--mono)}
+.iv-svg text.iv-lbl{fill:var(--text,#dce2ec);font:500 12px var(--sans)}
+.iv-svg text.iv-val{fill:var(--text,#eef2f7);font:600 11.5px var(--mono)}
+.iv-svg text.iv-in{fill:#ffffff;font:600 11.5px var(--mono)}
+.iv-svg text.iv-sub{fill:var(--muted,#9aa3b2);font:400 11px var(--sans)}
+.iv-hover{transition:opacity .15s;cursor:pointer}
+.iv-hover:hover{opacity:.86}
+.iv-donut-wrap{display:grid;grid-template-columns:minmax(220px,280px) 1fr;gap:24px;align-items:center}
+.iv-donut-leg{display:grid;gap:12px}
+.iv-donut-row{display:flex;align-items:flex-start;gap:9px;font:400 13px/1.35 var(--sans);color:var(--muted,#b6becb)}
+.iv-donut-row .iv-dot{margin-top:4px}
+.iv-donut-row b{color:var(--text,#f0f3f8);font-family:var(--mono);font-size:14px}
+.iv-sparks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.iv-spark-card{background:rgba(255,255,255,.025);border:1px solid var(--line,#2e3340);border-radius:8px;padding:12px 14px}
+.iv-spark-hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.iv-spark-ttl{display:inline-flex;align-items:center;gap:7px;font:500 12.5px var(--sans);color:var(--muted,#c0c7d3)}
+.iv-spark-stat{font:600 15px var(--mono);color:var(--text,#f3f5f8)}
+.iv-spark-stat span{font:400 12px var(--mono);color:var(--muted,#8f98a8);margin-left:5px}
+.iv-tbl-wrap{max-height:440px;overflow-y:auto;overflow-x:auto;border:1px solid var(--line,#2e3340);border-radius:8px}
+table.iv-tbl{width:100%;border-collapse:collapse;font:400 12.5px/1.35 var(--mono);margin:0}
+table.iv-tbl thead th{position:sticky;top:0;z-index:2;background:var(--panel-2,#232732);color:var(--muted,#a2abb9);font:500 12px var(--sans);padding:9px 8px;border-bottom:1px solid var(--line,#2e3340);text-align:right;white-space:nowrap}
+table.iv-tbl thead th:first-child,table.iv-tbl tbody td:first-child{text-align:left;padding-left:12px}
+table.iv-tbl thead th:nth-child(2),table.iv-tbl tbody td:nth-child(2),table.iv-tbl thead th:nth-child(3),table.iv-tbl tbody td:nth-child(3){text-align:center}
+table.iv-tbl tbody td{padding:7px 8px;border-bottom:1px solid rgba(255,255,255,.05);text-align:right;color:var(--text,#e6e9ef);white-space:nowrap}
+table.iv-tbl tbody tr:hover td{background-image:linear-gradient(rgba(255,255,255,.04),rgba(255,255,255,.04))}
+.iv-badge{display:inline-block;min-width:30px;padding:2px 7px;border-radius:5px;font:600 12px var(--mono);text-align:center}
+.iv-tip{position:fixed;pointer-events:none;z-index:9999;background:rgba(16,19,26,.96);border:1px solid #3c4354;border-radius:6px;padding:7px 10px;font:12px/1.45 var(--mono);color:#eef2f7;box-shadow:0 8px 24px rgba(0,0,0,.45);display:none;max-width:300px;white-space:pre-line}
+@media (max-width:680px){
+  .iv-box{padding:14px}
+  .iv-ctrl-grid,.iv-sliders,.iv-sparks,.iv-donut-wrap{grid-template-columns:1fr}
+  .iv-formula{text-align:left}
+}
 </style>
 <style id="t296u-kgate-css">
   body.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:none !important; }
@@ -128,6 +191,7 @@ h2{margin-top:28px;border-bottom:1px solid var(--line);padding-bottom:4px}
 <h2>2. Составляющие (расчётные сутки)</h2>
 <p class="small muted">ИИД = округление(100 × (wV·kV + wO·kO + wS·kS + wR·kR + wC·kC)). Сумма вкладов равна индексу.</p>
 <p class="iid-wbar" id="iid-wbar"></p>
+<div id="iid-viz2"></div>
 <table class="iid" id="iid-parts"></table>
 
 <h2>3. Страны источников × сферы</h2>
@@ -181,7 +245,7 @@ h2{margin-top:28px;border-bottom:1px solid var(--line);padding-bottom:4px}
 </ul>
 <div id="iid-repro"></div>
 <p class="small">Выгрузка суточного ряда: <a href="#" id="iid-csv">CSV</a> · <a href="#" id="iid-json">JSON</a></p>
-<details><summary>Суточный ряд с промежуточными суммами</summary><div style="overflow-x:auto"><table class="iid" id="iid-series"></table></div></details>
+<details open id="iid-series-details"><summary>Суточный ряд с промежуточными суммами</summary><div id="iid-viz8"></div><details style="margin-top:10px"><summary class="small muted">Полная таблица промежуточных сумм (N, M30, B, Σn, |M⁻|, ΣSubj, Σr, Σc)</summary><div style="overflow-x:auto"><table class="iid" id="iid-series"></table></div></details></details>
 </main>
 <footer class="cbr-copy">© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. · <a href="https://github.com/SKB-BY/cbr-news-materials/blob/main/LICENSE">Лицензия</a> · Новости — собственность их источников.</footer>
 <!-- t296u-kgate: данные открываются ключом «Аналитики» -->
@@ -321,6 +385,621 @@ function heat(){
  const dl=(name,type,txt)=>{const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([txt],{type})); a.download=name; document.body.appendChild(a); a.click(); a.remove();};
  $("iid-csv").addEventListener("click",e=>{e.preventDefault(); const h=Object.keys(rows[0]||{}); dl("iid_series.csv","text/csv;charset=utf-8","\ufeff"+[h.join(",")].concat(rows.map(r=>h.map(k=>r[k]==null?"":String(r[k]).replace(/,/g,";")).join(","))).join("\n"));});
  $("iid-json").addEventListener("click",e=>{e.preventDefault(); dl("iid_series.json","application/json",JSON.stringify({method_version:I.method_version,computed_at:I.computed_at,series:rows},null,1));});})();
+
+/* t323u / t324u: интерактивные визуализаторы разделов 2 и 8 (inline SVG + vanilla JS) */
+(function(){
+  const F_KEYS=["V","O","S","R","C"];
+  const F_META={
+    V:{key:"V",name:"Объём V",short:"Объём",radar:"Объём (V)",color:"#8abcf5",rgb:"138,188,245"},
+    O:{key:"O",name:"Окрас O",short:"Окрас",radar:"Окрас (O)",color:"#f05a19",rgb:"240,90,25"},
+    S:{key:"S",name:"Субъективность S",short:"Субъективность",radar:"Субъективность (S)",color:"#14b8a6",rgb:"20,184,166"},
+    R:{key:"R",name:"Вес по ОИ R",short:"Вес по ОИ",radar:"Вес по ОИ (R)",color:"#a78bfa",rgb:"167,139,250"},
+    C:{key:"C",name:"Согласованность C",short:"Согласованность",radar:"Согласованность (C)",color:"#52c96c",rgb:"82,201,108"}
+  };
+  const dm=s=>s.slice(8,10)+"."+s.slice(5,7);
+  const fInt=v=>String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g,"\u00a0");
+  const niceCeil=(v,step)=>Math.max(step,Math.ceil((v||0)/step)*step);
+  const smoothPath=pts=>{
+    if(!pts.length) return "";
+    if(pts.length===1) return `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+    let d=`M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+    for(let i=0;i<pts.length-1;i++){
+      const p0=pts[Math.max(0,i-1)], p1=pts[i], p2=pts[i+1], p3=pts[Math.min(pts.length-1,i+2)];
+      const c1x=p1[0]+(p2[0]-p0[0])/6, c1y=p1[1]+(p2[1]-p0[1])/6;
+      const c2x=p2[0]-(p3[0]-p1[0])/6, c2y=p2[1]-(p3[1]-p1[1])/6;
+      d+=` C${c1x.toFixed(1)},${c1y.toFixed(1)} ${c2x.toFixed(1)},${c2y.toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
+    }
+    return d;
+  };
+  // Shared floating tooltip
+  let tipEl=document.getElementById("iv-tooltip");
+  if(!tipEl){
+    tipEl=document.createElement("div");
+    tipEl.id="iv-tooltip";
+    tipEl.className="iv-tip";
+    document.body.appendChild(tipEl);
+  }
+  const bindTips=root=>{
+    if(!root||root.__ivTipBound) return;
+    root.__ivTipBound=true;
+    root.addEventListener("mousemove",e=>{
+      const t=e.target&&e.target.closest?e.target.closest("[data-iv-tip]"):null;
+      if(!t){tipEl.style.display="none";return;}
+      tipEl.textContent=t.getAttribute("data-iv-tip")||"";
+      tipEl.style.display="block";
+      const pad=12, vw=window.innerWidth||1200, vh=window.innerHeight||800;
+      const tw=tipEl.offsetWidth||200, th=tipEl.offsetHeight||48;
+      let lx=e.clientX+pad, ly=e.clientY+pad;
+      if(lx+tw>vw-8) lx=Math.max(8,e.clientX-tw-pad);
+      if(ly+th>vh-8) ly=Math.max(8,e.clientY-th-pad);
+      tipEl.style.left=lx+"px"; tipEl.style.top=ly+"px";
+    });
+    root.addEventListener("mouseleave",()=>{tipEl.style.display="none";});
+  };
+
+  /* ========== РАЗДЕЛ 2: Интерактивный визуализатор составляющих (6 типов) ========== */
+  (function(){
+    const host=$("iid-viz2");
+    if(!host||!D||!I.config||!I.config.weights) return;
+    const w=I.config.weights;
+    const items=F_KEYS.map(k=>{
+      const m=F_META[k], weight=Number(w[k]||0), kv=Number(D.k[k]||0), pts=Number(D.points[k]||0), maxP=weight*100;
+      return {key:k,name:m.name,short:m.short,radar:m.radar,color:m.color,rgb:m.rgb,w:weight,k:kv,pts,max:maxP,reserve:Math.max(0,maxP-pts)};
+    });
+    const totalExact=items.reduce((a,b)=>a+b.pts,0);
+    const totalRound=D.iid!=null?D.iid:Math.round(totalExact);
+    const rem100=Math.max(0,100-totalExact);
+
+    const MODES=[
+      ["bullet","Буллет-графики вклада с учётом максимума"],
+      ["progress","Составная шкала прогресса до 100"],
+      ["waterfall","Каскадная диаграмма накопления индекса"],
+      ["radar","Лепестковая диаграмма коэффициентов K"],
+      ["mekko","Диаграмма Мекко (площадная матрица вес × K)"],
+      ["donut","Кольцевая диаграмма структуры вклада"]
+    ];
+
+    host.innerHTML=`<div class="iv-box">
+      <div class="iv-head">
+        <div>
+          <div class="iv-title">Индекс информационного давления (ИИД)</div>
+          <div class="iv-big-row">
+            <span class="iv-big">${nf(totalExact,2)}</span>
+            <span class="iv-pill">округлённо ${totalRound} из 100</span>
+          </div>
+        </div>
+        <div class="iv-formula">ИИД = 100 × (wV·kV + wO·kO + wS·kS + wR·kR + wC·kC)</div>
+      </div>
+      <div class="iv-ctrl-sec">
+        <div class="iv-field">
+          <label for="v2-mode">Тип диаграммы</label>
+          <select id="v2-mode" class="iv-select">${MODES.map(m=>`<option value="${m[0]}">${m[1]}</option>`).join("")}</select>
+        </div>
+        <p class="iv-desc" id="v2-desc"></p>
+      </div>
+      <div class="iv-body">
+        <div class="iv-legend" id="v2-leg"></div>
+        <div id="v2-canvas"></div>
+      </div>
+    </div>`;
+
+    const sel=$("v2-mode"), descEl=$("v2-desc"), legEl=$("v2-leg"), canEl=$("v2-canvas");
+    const legHtml=items.map(it=>`<span class="iv-leg-item"><span class="iv-dot" style="background:${it.color}"></span>${esc(it.name)} <b>${nf(it.pts,2)}</b></span>`).join("");
+
+    function descFor(mode){
+      const byRes=[...items].sort((a,b)=>b.reserve-a.reserve);
+      const byPts=[...items].sort((a,b)=>b.pts-a.pts);
+      const byK=[...items].sort((a,b)=>b.k-a.k);
+      const pctOf=(v,tot)=>tot>0?nf(v/tot*100,1):"0,0";
+      if(mode==="bullet"){
+        return `Показывает набранные пункты каждого компонента на фоне его индивидуального потолка (макс. 25, 20 или 15 п.), подсвечивая наибольший резерв роста у ${byRes[0].name} (${nf(byRes[0].reserve,2)} п.) и ${byRes[1].name} (${nf(byRes[1].reserve,2)} п.).`;
+      }
+      if(mode==="progress"){
+        return `Отображает плотность заполнения единой 100-балльной шкалы: суммарный вклад ${nf(totalExact,2)} п. занимает ${nf(totalExact,1)}% шкалы, оставляя ${nf(rem100,2)} п. свободного диапазона.`;
+      }
+      if(mode==="waterfall"){
+        const share2=totalExact>0?nf((byPts[0].pts+byPts[1].pts)/totalExact*100,1):"0,0";
+        return `Пошагово складывает вклады пяти факторов от 0 до итоговых ${nf(totalExact,2)} п., наглядно демонстрируя, что ${byPts[0].name} (+${nf(byPts[0].pts,2)} п.) и ${byPts[1].name} (+${nf(byPts[1].pts,2)} п.) формируют ${share2}% индекса.`;
+      }
+      if(mode==="radar"){
+        return `Сравнивает нормированные коэффициенты K (от 0 до 1) без искажения весами: наивысшая интенсивность наблюдается у ${byK[0].name} (${nf(byK[0].k,3)}) и ${byK[1].name} (${nf(byK[1].k,3)}).`;
+      }
+      if(mode==="mekko"){
+        return `Двумерная матрица, где ширина столбца равна весу W, высота — коэффициенту K, а площадь прямоугольника точно соответствует вкладу 100 × W × K в итоговый индекс.`;
+      }
+      return `Раскрывает долевое распределение внутри набранных ${nf(totalExact,2)} п.: лидерство удерживает ${byPts[0].name} (${pctOf(byPts[0].pts,totalExact)}% от суммы), далее следует ${byPts[1].name} (${pctOf(byPts[1].pts,totalExact)}%).`;
+    }
+
+    function svgBullet(){
+      const W=760, H=255, L=155, R=82, T=16, B=34, pw=W-L-R;
+      const maxAxis=Math.max(25,Math.ceil(Math.max(...items.map(i=>i.max))/5)*5);
+      const x=v=>L+(v/maxAxis)*pw;
+      let s=`<svg class="iv-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Буллет-графики вклада">`;
+      for(let g=0;g<=maxAxis;g+=5){
+        const gx=x(g);
+        s+=`<line x1="${gx}" y1="${T}" x2="${gx}" y2="${H-B}" stroke="rgba(255,255,255,.08)" stroke-dasharray="${g===0?'':'3,4'}"/>`;
+        s+=`<text class="iv-ax" x="${gx}" y="${H-12}" text-anchor="middle">${g}</text>`;
+      }
+      const rowH=(H-T-B)/items.length;
+      items.forEach((it,idx)=>{
+        const cy=T+idx*rowH+rowH/2;
+        const trackH=20, barH=10;
+        const mx=x(it.max), vx=x(it.pts);
+        const tip=`${it.name}\nВклад: ${nf(it.pts,3)} из ${nf(it.max,0)} п.\nK = ${nf(it.k,3)} · вес W = ${nf(it.w,2)}\nРезерв: ${nf(it.reserve,2)} п.`;
+        s+=`<g class="iv-hover" data-iv-tip="${esc(tip)}">`;
+        s+=`<text class="iv-lbl" x="${L-12}" y="${cy+4}" text-anchor="end">${esc(it.name)}</text>`;
+        s+=`<rect x="${L}" y="${cy-trackH/2}" width="${Math.max(1,mx-L)}" height="${trackH}" rx="3" fill="rgba(255,255,255,.075)"/>`;
+        if(it.pts>0) s+=`<rect x="${L}" y="${cy-barH/2}" width="${Math.max(2,vx-L)}" height="${barH}" rx="4" fill="${it.color}"/>`;
+        s+=`<line x1="${mx}" y1="${cy-trackH/2-4}" x2="${mx}" y2="${cy+trackH/2+4}" stroke="#e5e9f0" stroke-width="2.2"/>`;
+        s+=`<text class="iv-ax" x="${mx+10}" y="${cy+4}">${nf(it.pts,2)} / ${nf(it.max,0)}</text>`;
+        s+=`</g>`;
+      });
+      return s+"</svg>";
+    }
+
+    function svgProgress(){
+      const W=760, H=145, L=24, R=24, pw=W-L-R, barY=52, barH=38;
+      const x=v=>L+(Math.max(0,Math.min(100,v))/100)*pw;
+      let s=`<svg class="iv-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Составная шкала прогресса до 100">`;
+      s+=`<rect x="${L}" y="${barY}" width="${pw}" height="${barH}" rx="6" fill="rgba(255,255,255,.08)"/>`;
+      let acc=0;
+      items.forEach((it,idx)=>{
+        const x1=x(acc), x2=x(acc+it.pts), sw=Math.max(0,x2-x1);
+        const tip=`${it.name}\nВклад: ${nf(it.pts,3)} п. (${totalExact>0?nf(it.pts/totalExact*100,1):"0,0"}% от ИИД)\nK = ${nf(it.k,3)} · вес W = ${nf(it.w,2)}`;
+        if(sw>0.4){
+          const rx=idx===0?5:0;
+          s+=`<g class="iv-hover" data-iv-tip="${esc(tip)}">`;
+          s+=`<rect x="${x1}" y="${barY}" width="${Math.max(1,sw-1)}" height="${barH}" rx="${rx}" fill="${it.color}"/>`;
+          if(sw>=16) s+=`<text class="iv-in" x="${x1+sw/2}" y="${barY+barH/2+4}" text-anchor="middle">${it.key}</text>`;
+          s+=`</g>`;
+        }
+        acc+=it.pts;
+      });
+      const tx=x(totalExact);
+      const lblX=Math.max(L+52,Math.min(W-R-175,tx));
+      s+=`<line x1="${tx}" y1="${barY-20}" x2="${tx}" y2="${barY+barH+8}" stroke="#e5e9f0" stroke-width="1.4" stroke-dasharray="3,3"/>`;
+      s+=`<text class="iv-val" x="${lblX}" y="${barY-26}" text-anchor="middle">ИИД ${nf(totalExact,2)} п.</text>`;
+      s+=`<text class="iv-sub" x="${W-R}" y="${barY-26}" text-anchor="end">Остаток диапазона: ${nf(rem100,2)} п.</text>`;
+      for(let t=0;t<=100;t+=10){
+        const gx=x(t);
+        s+=`<line x1="${gx}" y1="${barY+barH+4}" x2="${gx}" y2="${barY+barH+9}" stroke="rgba(255,255,255,.25)"/>`;
+        s+=`<text class="iv-ax" x="${gx}" y="${barY+barH+24}" text-anchor="middle">${t}</text>`;
+      }
+      return s+"</svg>";
+    }
+
+    function svgWaterfall(){
+      const W=760, H=275, L=44, R=20, T=26, B=36, pw=W-L-R, ph=H-T-B;
+      const step=totalExact<=20?5:totalExact<=50?10:20;
+      const maxY=Math.max(step*2,niceCeil(totalExact*1.12,step));
+      const y=v=>T+ph-(v/maxY)*ph;
+      let s=`<svg class="iv-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Каскадная диаграмма накопления индекса">`;
+      for(let g=0;g<=maxY;g+=step){
+        const gy=y(g);
+        s+=`<line x1="${L}" y1="${gy}" x2="${W-R}" y2="${gy}" stroke="rgba(255,255,255,.08)" stroke-dasharray="${g===0?'':'3,4'}"/>`;
+        s+=`<text class="iv-ax" x="${L-8}" y="${gy+4}" text-anchor="end">${g}</text>`;
+      }
+      const cols=items.length+1, slot=pw/cols, bw=Math.min(54,slot*0.52);
+      let acc=0;
+      items.forEach((it,idx)=>{
+        const cx=L+idx*slot+slot/2, x1=cx-bw/2;
+        const yTop=y(acc+it.pts), yBot=y(acc), bh=Math.max(2,yBot-yTop);
+        const tip=`${it.name}\nВклад: +${nf(it.pts,3)} п.\nНакопленный итог: ${nf(acc+it.pts,2)} п.`;
+        s+=`<g class="iv-hover" data-iv-tip="${esc(tip)}">`;
+        s+=`<rect x="${x1}" y="${yTop}" width="${bw}" height="${bh}" rx="4" fill="${it.color}"/>`;
+        s+=`<text class="iv-val" x="${cx}" y="${yTop-7}" text-anchor="middle">+${nf(it.pts,2)}</text>`;
+        s+=`</g>`;
+        const nextCx=L+(idx+1)*slot+slot/2;
+        s+=`<line x1="${x1+bw}" y1="${yTop}" x2="${nextCx-bw/2}" y2="${yTop}" stroke="rgba(255,255,255,.22)" stroke-dasharray="2,3"/>`;
+        s+=`<text class="iv-sub" x="${cx}" y="${H-12}" text-anchor="middle">${esc(it.short)}</text>`;
+        acc+=it.pts;
+      });
+      const tcx=L+items.length*slot+slot/2, tx1=tcx-bw/2, tyTop=y(totalExact), tyBot=y(0);
+      const ttip=`Итоговый ИИД\nТочное значение: ${nf(totalExact,3)} п.\nОкруглённо: ${totalRound} из 100`;
+      s+=`<g class="iv-hover" data-iv-tip="${esc(ttip)}">`;
+      s+=`<rect x="${tx1}" y="${tyTop}" width="${bw}" height="${Math.max(2,tyBot-tyTop)}" rx="4" fill="#c7ccd6"/>`;
+      s+=`<text class="iv-val" x="${tcx}" y="${tyTop-7}" text-anchor="middle">${nf(totalExact,2)}</text>`;
+      s+=`</g>`;
+      s+=`<text class="iv-lbl" x="${tcx}" y="${H-12}" text-anchor="middle">Итого</text>`;
+      return s+"</svg>";
+    }
+
+    function svgRadar(){
+      const W=760, H=305, cx=W/2, cy=160, rad=112;
+      const maxK=Math.min(1,Math.max(0.4,Math.ceil(Math.max(...items.map(i=>i.k))*10)/10));
+      const rings=4;
+      const ang=i=>-Math.PI/2+i*(2*Math.PI/items.length);
+      const pt=(i,val)=>[cx+Math.cos(ang(i))*(val/maxK)*rad, cy+Math.sin(ang(i))*(val/maxK)*rad];
+      let s=`<svg class="iv-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Лепестковая диаграмма коэффициентов K">`;
+      for(let r=1;r<=rings;r++){
+        const rv=maxK*(r/rings);
+        const poly=items.map((_,i)=>pt(i,rv).map(n=>n.toFixed(1)).join(",")).join(" ");
+        s+=`<polygon points="${poly}" fill="none" stroke="rgba(255,255,255,.1)"/>`;
+        const ly=cy-(r/rings)*rad;
+        s+=`<text class="iv-ax" x="${cx+6}" y="${ly+4}" text-anchor="start">${nf(rv,1)}</text>`;
+      }
+      s+=`<text class="iv-ax" x="${cx+6}" y="${cy+4}" text-anchor="start">0,0</text>`;
+      items.forEach((it,i)=>{
+        const [ex,ey]=pt(i,maxK);
+        s+=`<line x1="${cx}" y1="${cy}" x2="${ex.toFixed(1)}" y2="${ey.toFixed(1)}" stroke="rgba(255,255,255,.1)"/>`;
+        const lx=cx+Math.cos(ang(i))*(rad+22), ly=cy+Math.sin(ang(i))*(rad+18);
+        const anc=Math.abs(lx-cx)<14?"middle":lx>cx?"start":"end";
+        s+=`<text class="iv-lbl" x="${lx.toFixed(1)}" y="${(ly+4).toFixed(1)}" text-anchor="${anc}">${esc(it.radar)}</text>`;
+      });
+      const vpts=items.map((it,i)=>pt(i,it.k));
+      s+=`<polygon points="${vpts.map(p=>p.map(n=>n.toFixed(1)).join(",")).join(" ")}" fill="rgba(138,188,245,.24)" stroke="#8abcf5" stroke-width="2.2"/>`;
+      items.forEach((it,i)=>{
+        const [vx,vy]=vpts[i];
+        const tip=`${it.name}\nКоэффициент K = ${nf(it.k,3)}\nВклад: ${nf(it.pts,3)} п. (вес ${nf(it.w,2)})`;
+        s+=`<circle class="iv-hover" cx="${vx.toFixed(1)}" cy="${vy.toFixed(1)}" r="4.5" fill="${it.color}" stroke="#1c1f26" stroke-width="1.5" data-iv-tip="${esc(tip)}"/>`;
+      });
+      return s+"</svg>";
+    }
+
+    function svgMekko(){
+      const W=760, H=275, L=44, R=18, T=16, B=44, pw=W-L-R, ph=H-T-B;
+      const maxK=Math.min(1,Math.max(0.4,Math.ceil(Math.max(...items.map(i=>i.k))*10)/10));
+      const y=v=>T+ph-(v/maxK)*ph;
+      const steps=4;
+      let s=`<svg class="iv-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Диаграмма Мекко">`;
+      for(let i=0;i<=steps;i++){
+        const gv=maxK*(i/steps), gy=y(gv);
+        s+=`<line x1="${L}" y1="${gy}" x2="${W-R}" y2="${gy}" stroke="rgba(255,255,255,.08)" stroke-dasharray="${i===0?'':'3,4'}"/>`;
+        s+=`<text class="iv-ax" x="${L-8}" y="${gy+4}" text-anchor="end">${nf(gv,1)}</text>`;
+      }
+      const sumW=items.reduce((a,b)=>a+b.w,0)||1;
+      let curX=L;
+      items.forEach(it=>{
+        const cw=(it.w/sumW)*pw, gap=2, bx=curX+gap/2, bw=Math.max(8,cw-gap);
+        const yTop=y(it.k), bh=Math.max(2,y(0)-yTop);
+        const tip=`${it.name}\nВес W = ${Math.round(it.w*100)}% · K = ${nf(it.k,3)}\nПлощадь (вклад) = ${nf(it.pts,3)} п.`;
+        s+=`<rect x="${bx}" y="${T}" width="${bw}" height="${ph}" rx="3" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.08)"/>`;
+        s+=`<g class="iv-hover" data-iv-tip="${esc(tip)}">`;
+        if(it.k>0) s+=`<rect x="${bx}" y="${yTop}" width="${bw}" height="${bh}" rx="4" fill="${it.color}"/>`;
+        const lblY=bh>=26?yTop+bh/2+4:Math.max(T+12,yTop-6);
+        const cls=bh>=26?"iv-in":"iv-val";
+        s+=`<text class="${cls}" x="${bx+bw/2}" y="${lblY}" text-anchor="middle">${nf(it.pts,2)}</text>`;
+        s+=`</g>`;
+        s+=`<text class="iv-lbl" x="${bx+bw/2}" y="${H-22}" text-anchor="middle">${it.key}</text>`;
+        s+=`<text class="iv-ax" x="${bx+bw/2}" y="${H-7}" text-anchor="middle">${Math.round(it.w*100)} %</text>`;
+        curX+=cw;
+      });
+      return s+"</svg>";
+    }
+
+    function htmlDonut(){
+      const S=230, cx=S/2, cy=S/2, rOut=92, rIn=62;
+      let svg=`<svg class="iv-svg" style="max-width:250px;margin:0 auto" viewBox="0 0 ${S} ${S}" role="img" aria-label="Кольцевая диаграмма структуры вклада">`;
+      if(totalExact<=0){
+        svg+=`<circle cx="${cx}" cy="${cy}" r="${(rOut+rIn)/2}" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="${rOut-rIn}"/>`;
+      }else{
+        let a0=-Math.PI/2;
+        items.forEach(it=>{
+          const frac=it.pts/totalExact;
+          if(frac<=0) return;
+          const a1=a0+frac*2*Math.PI;
+          const large=frac>0.5?1:0;
+          const x0o=cx+rOut*Math.cos(a0), y0o=cy+rOut*Math.sin(a0);
+          const x1o=cx+rOut*Math.cos(a1), y1o=cy+rOut*Math.sin(a1);
+          const x1i=cx+rIn*Math.cos(a1), y1i=cy+rIn*Math.sin(a1);
+          const x0i=cx+rIn*Math.cos(a0), y0i=cy+rIn*Math.sin(a0);
+          const tip=`${it.name}\nВклад: ${nf(it.pts,3)} п. (${nf(frac*100,1)}%)\nK = ${nf(it.k,3)} · вес W = ${nf(it.w,2)}`;
+          if(frac>=0.9999){
+            svg+=`<circle class="iv-hover" cx="${cx}" cy="${cy}" r="${(rOut+rIn)/2}" fill="none" stroke="${it.color}" stroke-width="${rOut-rIn}" data-iv-tip="${esc(tip)}"/>`;
+          }else{
+            const d=`M${x0o.toFixed(2)},${y0o.toFixed(2)} A${rOut},${rOut} 0 ${large} 1 ${x1o.toFixed(2)},${y1o.toFixed(2)} L${x1i.toFixed(2)},${y1i.toFixed(2)} A${rIn},${rIn} 0 ${large} 0 ${x0i.toFixed(2)},${y0i.toFixed(2)} Z`;
+            svg+=`<path class="iv-hover" d="${d}" fill="${it.color}" stroke="#1c1f26" stroke-width="1.5" data-iv-tip="${esc(tip)}"/>`;
+          }
+          a0=a1;
+        });
+      }
+      svg+=`<text class="iv-sub" x="${cx}" y="${cy-6}" text-anchor="middle">Индекс ИИД</text>`;
+      svg+=`<text class="iv-val" style="font-size:20px" x="${cx}" y="${cy+18}" text-anchor="middle">${nf(totalExact,2)}</text>`;
+      svg+="</svg>";
+      const rLeg=items.map(it=>{
+        const pct=totalExact>0?nf(it.pts/totalExact*100,1):"0,0";
+        return `<div class="iv-donut-row"><span class="iv-dot" style="background:${it.color}"></span><div><div>${esc(it.name)}</div><div><b>${nf(it.pts,3)} п.</b> <span class="muted">(${pct} %)</span></div></div></div>`;
+      }).join("");
+      return `<div class="iv-donut-wrap"><div>${svg}</div><div class="iv-donut-leg">${rLeg}</div></div>`;
+    }
+
+    function render2(){
+      const m=sel.value;
+      descEl.textContent=descFor(m);
+      legEl.style.display=m==="donut"?"none":"flex";
+      legEl.innerHTML=m==="donut"?"":legHtml;
+      if(m==="bullet") canEl.innerHTML=svgBullet();
+      else if(m==="progress") canEl.innerHTML=svgProgress();
+      else if(m==="waterfall") canEl.innerHTML=svgWaterfall();
+      else if(m==="radar") canEl.innerHTML=svgRadar();
+      else if(m==="mekko") canEl.innerHTML=svgMekko();
+      else canEl.innerHTML=htmlDonut();
+    }
+    sel.addEventListener("change",render2);
+    bindTips(host);
+    render2();
+  })();
+
+  /* ========== РАЗДЕЛ 8: Интерактивный стенд суточного ряда (5 режимов) ========== */
+  (function(){
+    const host=$("iid-viz8");
+    const ALL=Array.isArray(I.series)?I.series:[];
+    if(!host||!ALL.length) return;
+    const w=(I.config&&I.config.weights)||{V:0.25,O:0.25,S:0.2,R:0.15,C:0.15};
+    const L=ALL.length;
+    const base30=L>30?ALL.slice(-30):ALL;
+    const halfIdx=Math.floor(base30.length/2);
+    const PERIODS=[];
+    PERIODS.push({id:"all30",label:L<=30?`Все ${L} сут.`:"Последние 30 сут.",slice:()=>base30});
+    if(base30.length>=18) PERIODS.push({id:"last14",label:`Последние 14 сут. (${dm(base30[base30.length-14].date)}–${dm(base30[base30.length-1].date)})`,slice:()=>base30.slice(-14)});
+    if(base30.length>=10) PERIODS.push({id:"last7",label:`Последние 7 сут. (${dm(base30[base30.length-7].date)}–${dm(base30[base30.length-1].date)})`,slice:()=>base30.slice(-7)});
+    if(base30.length>=8){
+      PERIODS.push({id:"half1",label:`Первая половина (${dm(base30[0].date)}–${dm(base30[halfIdx-1].date)})`,slice:()=>base30.slice(0,halfIdx)});
+      PERIODS.push({id:"half2",label:`Вторая половина (${dm(base30[halfIdx].date)}–${dm(base30[base30.length-1].date)})`,slice:()=>base30.slice(halfIdx)});
+    }
+    if(L>30) PERIODS.push({id:"full",label:`Весь доступный ряд (${L} сут.)`,slice:()=>ALL});
+
+    const MODES=[
+      ["combo","Комбинированный график (ИИД и N)"],
+      ["stacked","Разложение вклада 5 факторов"],
+      ["heatmap","Тепловая матрица коэффициентов"],
+      ["sparklines","График спарклайнов (N, M30, B, ИИД)"],
+      ["table","Таблица со спарклайнами и подсветкой"]
+    ];
+
+    host.innerHTML=`<div class="iv-box">
+      <div class="iv-head">
+        <div>
+          <div class="iv-title" id="v8-title">Средний индекс ИИД</div>
+          <div class="iv-big-row"><span class="iv-big" id="v8-avg">—</span></div>
+        </div>
+        <div class="iv-meta" id="v8-meta"></div>
+      </div>
+      <div class="iv-ctrl-sec">
+        <div class="iv-ctrl-grid">
+          <div class="iv-field">
+            <label for="v8-mode">Режим визуализации</label>
+            <select id="v8-mode" class="iv-select">${MODES.map(m=>`<option value="${m[0]}">${m[1]}</option>`).join("")}</select>
+          </div>
+          <div class="iv-field">
+            <label for="v8-period">Период выборки</label>
+            <select id="v8-period" class="iv-select">${PERIODS.map(p=>`<option value="${p.id}">${esc(p.label)}</option>`).join("")}</select>
+          </div>
+        </div>
+        <div class="iv-sliders" id="v8-sliders">
+          <div class="iv-field">
+            <label for="v8-p1">Порог повышенного ИИД</label>
+            <div class="iv-range-row"><input id="v8-p1" class="iv-range" type="range" min="5" max="70" value="18"><span class="iv-range-val" id="v8-p1v">18</span></div>
+          </div>
+          <div class="iv-field">
+            <label for="v8-p2">Порог высокого ИИД</label>
+            <div class="iv-range-row"><input id="v8-p2" class="iv-range" type="range" min="10" max="90" value="35"><span class="iv-range-val" id="v8-p2v">35</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="iv-body">
+        <div class="iv-legend" id="v8-leg"></div>
+        <div id="v8-canvas"></div>
+      </div>
+    </div>`;
+
+    const mSel=$("v8-mode"), pSel=$("v8-period"), sWrap=$("v8-sliders");
+    const r1=$("v8-p1"), r2=$("v8-p2"), r1v=$("v8-p1v"), r2v=$("v8-p2v");
+    const ttlEl=$("v8-title"), avgEl=$("v8-avg"), metaEl=$("v8-meta"), legEl=$("v8-leg"), canEl=$("v8-canvas");
+
+    const iidColor=(v,p1,p2)=>v>=p2?"#e83e9e":v>=p1?"#f05a19":"#8abcf5";
+    const xTicks=n=>{
+      if(n<=7) return Array.from({length:n},(_,i)=>i);
+      const step=Math.max(1,Math.round((n-1)/5));
+      const out=new Set([0,n-1]);
+      for(let i=step;i<n-1;i+=step) if(n-1-i>=Math.ceil(step*0.5)) out.add(i);
+      return [...out].sort((a,b)=>a-b);
+    };
+
+    function svgCombo(rows,p1,p2){
+      const W=780, H=290, L=42, R=44, T=16, B=34, pw=W-L-R, ph=H-T-B;
+      const maxI=niceCeil(Math.max(30,p2+5,...rows.map(r=>r.iid)),15);
+      const maxN=niceCeil(Math.max(20,...rows.map(r=>r.N)),20);
+      const yI=v=>T+ph-(v/maxI)*ph, yN=v=>T+ph-(v/maxN)*ph;
+      const slot=pw/rows.length, bw=Math.max(4,Math.min(26,slot*0.66));
+      let s=`<svg class="iv-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Комбинированный график ИИД и N">`;
+      for(let g=0;g<=maxI;g+=15){
+        const gy=yI(g);
+        s+=`<line x1="${L}" y1="${gy}" x2="${W-R}" y2="${gy}" stroke="rgba(255,255,255,.08)" stroke-dasharray="${g===0?'':'3,4'}"/>`;
+        s+=`<text class="iv-ax" x="${L-8}" y="${gy+4}" text-anchor="end">${g}</text>`;
+      }
+      for(let g=0;g<=maxN;g+=Math.max(20,Math.round(maxN/4/10)*10)){
+        const gy=yN(g);
+        s+=`<text class="iv-ax" x="${W-R+8}" y="${gy+4}" text-anchor="start">${g}</text>`;
+      }
+      s+=`<line x1="${L}" y1="${yI(p1)}" x2="${W-R}" y2="${yI(p1)}" stroke="#f05a19" stroke-opacity=".65" stroke-dasharray="3,4"/>`;
+      s+=`<line x1="${L}" y1="${yI(p2)}" x2="${W-R}" y2="${yI(p2)}" stroke="#e83e9e" stroke-opacity=".65" stroke-dasharray="3,4"/>`;
+      const nPts=[];
+      rows.forEach((r,i)=>{
+        const cx=L+i*slot+slot/2, x1=cx-bw/2, yTop=yI(r.iid), bh=Math.max(2,yI(0)-yTop);
+        const col=iidColor(r.iid,p1,p2);
+        const tip=`${dmy(r.date)}\nИИД: ${r.iid} (точно ${nf(r.raw,2)}, ${r.zone})\nПубликаций N: ${r.N} · M30: ${r.M30} · B: ${nf(r.B,2)}`;
+        s+=`<rect class="iv-hover" x="${x1.toFixed(1)}" y="${yTop.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="3" fill="${col}" data-iv-tip="${esc(tip)}"/>`;
+        nPts.push([cx,yN(r.N)]);
+      });
+      s+=`<path d="${smoothPath(nPts)}" fill="none" stroke="#22c1c3" stroke-width="2.2" pointer-events="none"/>`;
+      xTicks(rows.length).forEach(i=>{
+        const cx=L+i*slot+slot/2;
+        s+=`<text class="iv-ax" x="${cx.toFixed(1)}" y="${H-10}" text-anchor="middle">${dm(rows[i].date)}</text>`;
+      });
+      return s+"</svg>";
+    }
+
+    function svgStacked(rows){
+      const W=780, H=290, L=42, R=18, T=16, B=34, pw=W-L-R, ph=H-T-B;
+      const maxR=niceCeil(Math.max(30,...rows.map(r=>r.raw||r.iid)),15);
+      const y=v=>T+ph-(v/maxR)*ph;
+      const slot=pw/rows.length, bw=Math.max(4,Math.min(26,slot*0.66));
+      let s=`<svg class="iv-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Разложение вклада 5 факторов">`;
+      for(let g=0;g<=maxR;g+=15){
+        const gy=y(g);
+        s+=`<line x1="${L}" y1="${gy}" x2="${W-R}" y2="${gy}" stroke="rgba(255,255,255,.08)" stroke-dasharray="${g===0?'':'3,4'}"/>`;
+        s+=`<text class="iv-ax" x="${L-8}" y="${gy+4}" text-anchor="end">${g}</text>`;
+      }
+      rows.forEach((r,i)=>{
+        const cx=L+i*slot+slot/2, x1=cx-bw/2;
+        let acc=0;
+        const tip=`${dmy(r.date)} · ИИД ${r.iid} (${nf(r.raw,2)})\nV: ${nf(r.points.V,2)} · O: ${nf(r.points.O,2)} · S: ${nf(r.points.S,2)}\nR: ${nf(r.points.R,2)} · C: ${nf(r.points.C,2)}`;
+        s+=`<g class="iv-hover" data-iv-tip="${esc(tip)}">`;
+        F_KEYS.forEach(k=>{
+          const v=Number(r.points[k]||0);
+          if(v<=0) return;
+          const y1=y(acc+v), y2=y(acc), bh=Math.max(1,y2-y1);
+          s+=`<rect x="${x1.toFixed(1)}" y="${y1.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="1.5" fill="${F_META[k].color}"/>`;
+          acc+=v;
+        });
+        s+=`</g>`;
+      });
+      xTicks(rows.length).forEach(i=>{
+        const cx=L+i*slot+slot/2;
+        s+=`<text class="iv-ax" x="${cx.toFixed(1)}" y="${H-10}" text-anchor="middle">${dm(rows[i].date)}</text>`;
+      });
+      return s+"</svg>";
+    }
+
+    function svgHeatmap(rows){
+      const W=780, H=255, L=44, R=16, T=10, B=34, pw=W-L-R, ph=H-T-B;
+      const rowH=ph/F_KEYS.length, colW=pw/rows.length, gap=2.5;
+      const rowMax={};
+      F_KEYS.forEach(k=>{rowMax[k]=Math.max(0.25,...rows.map(r=>Number(r.k[k]||0)));});
+      let s=`<svg class="iv-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Тепловая матрица коэффициентов">`;
+      F_KEYS.forEach((k,ri)=>{
+        const m=F_META[k], ry=T+ri*rowH;
+        s+=`<text class="iv-ax" x="${L-8}" y="${(ry+rowH/2+4).toFixed(1)}" text-anchor="end">K${k}</text>`;
+        rows.forEach((r,ci)=>{
+          const val=Number(r.k[k]||0);
+          const alpha=val<=0?0.05:(0.22+0.78*Math.min(1,val/rowMax[k]));
+          const fill=val<=0?"#262c35":`rgba(${m.rgb},${alpha.toFixed(2)})`;
+          const tip=`${dmy(r.date)} · K${k} (${m.short})\nK${k} = ${nf(val,3)}\nВклад: ${nf(r.points[k],3)} п. (вес ${nf(w[k],2)})`;
+          s+=`<rect class="iv-hover" x="${(L+ci*colW+gap/2).toFixed(1)}" y="${(ry+gap/2).toFixed(1)}" width="${Math.max(3,colW-gap).toFixed(1)}" height="${Math.max(6,rowH-gap).toFixed(1)}" rx="3" fill="${fill}" data-iv-tip="${esc(tip)}"/>`;
+        });
+      });
+      xTicks(rows.length).forEach(i=>{
+        const cx=L+i*colW+colW/2;
+        s+=`<text class="iv-ax" x="${cx.toFixed(1)}" y="${H-10}" text-anchor="middle">${dm(rows[i].date)}</text>`;
+      });
+      return s+"</svg>";
+    }
+
+    function htmlSparklines(rows){
+      const specs=[
+        {title:"Индекс ИИД",color:"#8abcf5",get:r=>r.iid,fmt:v=>String(Math.round(v)),fmtAxis:v=>String(Math.round(v)),zero:true},
+        {title:"Публикации за сутки N",color:"#22c1c3",get:r=>r.N,fmt:v=>fInt(v),fmtAxis:v=>String(Math.round(v)),zero:false},
+        {title:"Скользящее окно M30",color:"#a78bfa",get:r=>r.M30,fmt:v=>fInt(v),fmtAxis:v=>v>=1000?(nf(v/1000,1)+" тыс."):String(Math.round(v)),zero:true},
+        {title:"База объёма B",color:"#f05a19",get:r=>r.B,fmt:v=>nf(v,2),fmtAxis:v=>nf(v,0),zero:true}
+      ];
+      return '<div class="iv-sparks">'+specs.map(sp=>{
+        const vals=rows.map(sp.get);
+        const mn=Math.min(...vals), mx=Math.max(...vals), last=vals[vals.length-1];
+        const yMin=sp.zero?0:Math.max(0,Math.floor(mn*0.85));
+        const yMax=Math.max(yMin+1,mx*1.08);
+        const W=340, H=112, L=44, R=12, T=10, B=24, pw=W-L-R, ph=H-T-B;
+        const x=i=>rows.length<=1?L+pw/2:L+(i/(rows.length-1))*pw;
+        const y=v=>T+ph-((v-yMin)/(yMax-yMin))*ph;
+        const pts=vals.map((v,i)=>[x(i),y(v)]);
+        let svg=`<svg class="iv-svg" viewBox="0 0 ${W} ${H}">`;
+        [yMin,(yMin+yMax)/2,yMax].forEach((gv,gi)=>{
+          const gy=y(gv);
+          svg+=`<line x1="${L}" y1="${gy.toFixed(1)}" x2="${W-R}" y2="${gy.toFixed(1)}" stroke="rgba(255,255,255,.08)" stroke-dasharray="${gi===0?'':'3,3'}"/>`;
+          svg+=`<text class="iv-ax" x="${L-6}" y="${(gy+3.5).toFixed(1)}" text-anchor="end">${sp.fmtAxis(gv)}</text>`;
+        });
+        svg+=`<path d="${smoothPath(pts)}" fill="none" stroke="${sp.color}" stroke-width="2"/>`;
+        rows.forEach((r,i)=>{
+          const tip=`${dmy(r.date)}\n${sp.title}: ${sp.fmt(vals[i])}`;
+          svg+=`<circle class="iv-hover" cx="${pts[i][0].toFixed(1)}" cy="${pts[i][1].toFixed(1)}" r="4.5" fill="transparent" data-iv-tip="${esc(tip)}"/>`;
+        });
+        [0,Math.floor((rows.length-1)/2),rows.length-1].filter((v,i,a)=>a.indexOf(v)===i).forEach(i=>{
+          const anc=i===0?"start":i===rows.length-1?"end":"middle";
+          svg+=`<text class="iv-ax" x="${x(i).toFixed(1)}" y="${H-6}" text-anchor="${anc}">${dm(rows[i].date)}</text>`;
+        });
+        svg+="</svg>";
+        const rangeTxt=sp.title==="База объёма B"?`(${nf(mn,1)}–${nf(mx,1)})`:`(${sp.fmt(mn)}–${sp.fmt(mx)})`;
+        return `<div class="iv-spark-card"><div class="iv-spark-hd"><span class="iv-spark-ttl"><span class="iv-line-ic" style="background:${sp.color}"></span>${sp.title}</span><span class="iv-spark-stat">${sp.fmt(last)}<span>${rangeTxt}</span></span></div>${svg}</div>`;
+      }).join("")+"</div>";
+    }
+
+    function htmlTable(rows,p1,p2){
+      const rowMax={};
+      F_KEYS.forEach(k=>{rowMax[k]=Math.max(0.25,...rows.map(r=>Number(r.k[k]||0)));});
+      const iVals=rows.map(r=>r.iid), iMin=Math.min(...iVals), iMax=Math.max(iMin+1,...iVals);
+      const sw=84, sh=22, sp=3;
+      const sx=i=>rows.length<=1?sw/2:sp+(i/(rows.length-1))*(sw-sp*2);
+      const sy=v=>sh-sp-((v-iMin)/(iMax-iMin))*(sh-sp*2);
+      const sparkPoly=rows.map((r,i)=>`${sx(i).toFixed(1)},${sy(r.iid).toFixed(1)}`).join(" ");
+      const bStyle=v=>v>=p2?"background:rgba(232,62,158,.22);color:#f472b6":v>=p1?"background:rgba(240,90,25,.22);color:#f5925c":"background:rgba(138,188,245,.18);color:#8abcf5";
+
+      let h='<div class="iv-tbl-wrap"><table class="iv-tbl"><thead><tr><th>Дата</th><th>ИИД</th><th>Динамика</th><th>N</th><th>M30</th><th>B</th><th>KV</th><th>KO</th><th>KS</th><th>KR</th><th>KC</th></tr></thead><tbody>';
+      rows.forEach((r,idx)=>{
+        const col=iidColor(r.iid,p1,p2);
+        const mini=`<svg width="${sw}" height="${sh}" viewBox="0 0 ${sw} ${sh}" style="display:inline-block;vertical-align:middle"><polyline points="${sparkPoly}" fill="none" stroke="${col}" stroke-width="1.5" stroke-opacity=".85"/><circle cx="${sx(idx).toFixed(1)}" cy="${sy(r.iid).toFixed(1)}" r="2.7" fill="${col}"/></svg>`;
+        const kCells=F_KEYS.map(k=>{
+          const val=Number(r.k[k]||0);
+          const alpha=val<=0?0:(0.10+0.34*Math.min(1,val/rowMax[k]));
+          const bg=alpha>0?`background:rgba(${F_META[k].rgb},${alpha.toFixed(2)})`:"";
+          return `<td style="${bg}">${nf(val,3)}</td>`;
+        }).join("");
+        h+=`<tr><td><b>${dmy(r.date)}</b></td><td><span class="iv-badge" style="${bStyle(r.iid)}">${r.iid}</span></td><td>${mini}</td><td>${r.N}</td><td>${r.M30}</td><td>${nf(r.B,2)}</td>${kCells}</tr>`;
+      });
+      return h+"</tbody></table></div>";
+    }
+
+    function render8(){
+      let p1=+r1.value, p2=+r2.value;
+      if(p1>=p2){p2=Math.min(90,p1+1); if(p1>=p2) p1=p2-1; r1.value=p1; r2.value=p2;}
+      r1v.textContent=String(p1); r2v.textContent=String(p2);
+
+      const per=PERIODS.find(p=>p.id===pSel.value)||PERIODS[0];
+      const rows=per.slice();
+      const d0=rows[0].date, d1=rows[rows.length-1].date;
+      const rangeTitle=d0.slice(0,4)===d1.slice(0,4)?`${dm(d0)}–${dmy(d1)}`:`${dmy(d0)}–${dmy(d1)}`;
+      const avgI=rows.reduce((a,r)=>a+r.iid,0)/rows.length;
+      const sumN=rows.reduce((a,r)=>a+r.N,0);
+      let mxR=rows[0], mnR=rows[0];
+      rows.forEach(r=>{if(r.iid>mxR.iid)mxR=r; if(r.iid<mnR.iid)mnR=r;});
+      ttlEl.textContent=`Средний индекс ИИД (${rangeTitle})`;
+      avgEl.textContent=nf(avgI,1);
+      metaEl.innerHTML=`<span>Макс.: <b>${mxR.iid}</b> (${dm(mxR.date)})</span><span>Мин.: <b>${mnR.iid}</b> (${dm(mnR.date)})</span><span>Публикаций N: <b>${fInt(sumN)}</b></span>`;
+
+      const mode=mSel.value;
+      sWrap.style.display=(mode==="combo"||mode==="table")?"grid":"none";
+      if(mode==="combo"){
+        const avgN=sumN/rows.length;
+        legEl.style.display="flex";
+        legEl.innerHTML=`<span class="iv-leg-item"><span class="iv-dot" style="background:#8abcf5"></span>ИИД &lt; ${p1}</span><span class="iv-leg-item"><span class="iv-sq" style="background:#f05a19"></span>ИИД ${p1}–${p2-1}</span><span class="iv-leg-item"><span class="iv-dia" style="background:#e83e9e"></span>ИИД ≥ ${p2}</span><span class="iv-leg-item"><span class="iv-line-ic" style="background:#22c1c3"></span>Объём N (ср. ${nf(avgN,1)})</span>`;
+        canEl.innerHTML=svgCombo(rows,p1,p2);
+      }else if(mode==="stacked"){
+        legEl.style.display="flex";
+        legEl.innerHTML=F_KEYS.map(k=>{
+          const av=rows.reduce((a,r)=>a+Number(r.points[k]||0),0)/rows.length;
+          return `<span class="iv-leg-item"><span class="iv-dot" style="background:${F_META[k].color}"></span>${esc(F_META[k].name)} <b>${nf(av,2)}</b></span>`;
+        }).join("");
+        canEl.innerHTML=svgStacked(rows);
+      }else if(mode==="heatmap"){
+        legEl.style.display="flex";
+        legEl.innerHTML=F_KEYS.map(k=>`<span class="iv-leg-item"><span class="iv-sq" style="background:${F_META[k].color}"></span>K${k} (вес ${nf(w[k],2)})</span>`).join("");
+        canEl.innerHTML=svgHeatmap(rows);
+      }else if(mode==="sparklines"){
+        legEl.style.display="none"; legEl.innerHTML="";
+        canEl.innerHTML=htmlSparklines(rows);
+      }else{
+        legEl.style.display="none"; legEl.innerHTML="";
+        canEl.innerHTML=htmlTable(rows,p1,p2);
+      }
+    }
+
+    mSel.addEventListener("change",render8);
+    pSel.addEventListener("change",render8);
+    r1.addEventListener("input",()=>{if(+r1.value>=+r2.value)r2.value=Math.min(90,+r1.value+1); render8();});
+    r2.addEventListener("input",()=>{if(+r2.value<=+r1.value)r1.value=Math.max(5,+r2.value-1); render8();});
+    bindTips(host);
+    render8();
+  })();
+})();
 })();
 </script>
 </body></html>
