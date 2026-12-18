@@ -5,8 +5,18 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 1083,
+"evidence_count": 1085,
 "evidence": [
+{
+"url": "https://t.me/mod_russia/70087",
+"published_at": "2026-12-18T18:02:16Z",
+"quote": "Крякнули вражеские пункты управления дронами 🦆 Расчет дронов «Утка» 25-й общевойсковой армии группировки «Запад» уничтожил пункты управления беспилотниками подразделений ВСУ на Краснолиманском направлении."
+},
+{
+"url": "https://t.me/bayraktar1070/8500",
+"published_at": "2026-12-18T16:51:07Z",
+"quote": "А именно, объемы производства наиболее опасной и технически совершенной из имеющихся у ВСУ ударных средств, малой крылатой ракеты (реактивного БПЛА) Рута."
+},
 {
 "url": "https://tvzvezda.ru/news/20261218183-hYU6O.html",
 "published_at": "2026-12-18T15:25:43Z",
@@ -21,16 +31,6 @@
 "url": "https://bastion-karpenko.ru/%d1%80%d0%b0%d1%81%d1%87%d0%b5%d1%82-%d0%b1%d0%bf%d0%bb%d0%b0-%d1%83%d1%82%d0%ba%d0%b0-%d0%bf%d0%be%d0%b4%d1%80%d0%b0%d0%b7%d0%b4%d0%b5%d0%bb%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b1%d0%bf%d1%81",
 "published_at": "2026-12-18T13:48:17Z",
 "quote": "РАСЧЕТ БПЛА «УТКА» ПОДРАЗДЕЛЕНИЯ БПС ГРУППИРОВКИ ВОЙСК «ЗАПАД» УНИЧТОЖИЛ ПУНКТЫ УПРАВЛЕНИЯ БПЛА С ЖИВОЙ СИЛОЙ ПОДРАЗДЕЛЕНИЙ ВСУ НА КРАСНОЛИМАНСКОМ НАПРАВЛЕНИИ"
-},
-{
-"url": "https://ria.ru/20261218/bespilotniki-2139432896.html",
-"published_at": "2026-12-18T09:51:41Z",
-"quote": "Дроны ВСУ нанесли серию ударов по Каховке, есть пострадавшие"
-},
-{
-"url": "https://bastion-karpenko.ru/%d1%80%d0%b0%d1%81%d1%87%d0%b5%d1%82-%d0%b3%d0%b0%d1%83%d0%b1%d0%b8%d1%86%d1%8b-%d0%bc%d1%81%d1%82%d0%b0-%d0%b1-%d0%b3%d1%80%d1%83%d0%bf%d0%bf%d0%b8%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d0%b2",
-"published_at": "2026-12-18T08:48:56Z",
-"quote": "РАСЧЕТ ГАУБИЦЫ «МСТА-Б» ГРУППИРОВКИ ВОЙСК «ЦЕНТР» УНИЧТОЖИЛ ГРУППУ ПЕХОТЫ ВСУ НА ДНЕПРОПЕТРОВСКОМ НАПРАВЛЕНИИ СВО"
 }
 ],
 "sentiment": {
@@ -1400,6 +1400,46 @@
 }
 },
 {
+"id": "rel_bea22910e53be5ce",
+"from": "ent_88b9583e076cfd82",
+"to": "ent_3fbad649a9f64883",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 16,
+"evidence": [
+{
+"url": "https://cyprus-mail.com/2026/12/18/turkey-wants-to-dispose-of-russian-s-400s",
+"published_at": "2026-12-18T17:48:00Z",
+"quote": "At a G20 summit in Florida this week, US President Donald Trump told Erdogan that the jets were ready and would be quickly delivered given Turkey was now fully qualified and the S-400s were “going to another country”."
+},
+{
+"url": "https://haber7.com/guncel/haber/3686015-s-400-caatsa-ve-f-35-denkleminde-5-kritik-asama",
+"published_at": "2026-12-18T11:11:00Z",
+"quote": "Türkiye ile ABD arasında siyasi mutabakat sağlanması halinde S-400 sistemlerinin geleceğine ilişkin atılacak adımlar, CAATSA yaptırımlarının kaldırılması ve F-35 transferine yönelik kısıtlamaların aşılması bakımından önem taşıyor."
+},
+{
+"url": "https://cumhuriyet.com.tr/turkiye/s-400-ler-gelirken-kutlandi-giderken-kutlaniyor-2565271",
+"published_at": "2026-12-16T01:00:00Z",
+"quote": "Bloomberg, Türkiye’nin elindeki S-400’lerin Endonezya’ya transfer edilmekte olduğunu yazdı."
+},
+{
+"url": "https://aerotime.aero/articles/trump-turkey-f-35-sale-s-400-pledge",
+"published_at": "2026-12-15T22:26:34Z",
+"quote": "The first Trump administration removed Turkey from the F-35 program in 2019 after Ankara took delivery of the S-400s."
+},
+{
+"url": "https://cyprus-mail.com/2026/12/15/trump-tells-erdogan-f-35s-are-set-to-go-to-turkey",
+"published_at": "2026-12-15T15:55:14Z",
+"quote": "Bloomberg reported on Monday that ​Turkey was transferring the S-400 ​system to Indonesia, citing a source with direct knowledge of the matter."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_96cf90f7abd2f7ff",
 "from": "ent_14d1757585b55c53",
 "to": "ent_28fea1c77915c37a",
@@ -1480,46 +1520,6 @@
 }
 },
 {
-"id": "rel_bea22910e53be5ce",
-"from": "ent_88b9583e076cfd82",
-"to": "ent_3fbad649a9f64883",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 15,
-"evidence": [
-{
-"url": "https://haber7.com/guncel/haber/3686015-s-400-caatsa-ve-f-35-denkleminde-5-kritik-asama",
-"published_at": "2026-12-18T11:11:00Z",
-"quote": "Türkiye ile ABD arasında siyasi mutabakat sağlanması halinde S-400 sistemlerinin geleceğine ilişkin atılacak adımlar, CAATSA yaptırımlarının kaldırılması ve F-35 transferine yönelik kısıtlamaların aşılması bakımından önem taşıyor."
-},
-{
-"url": "https://cumhuriyet.com.tr/turkiye/s-400-ler-gelirken-kutlandi-giderken-kutlaniyor-2565271",
-"published_at": "2026-12-16T01:00:00Z",
-"quote": "Bloomberg, Türkiye’nin elindeki S-400’lerin Endonezya’ya transfer edilmekte olduğunu yazdı."
-},
-{
-"url": "https://aerotime.aero/articles/trump-turkey-f-35-sale-s-400-pledge",
-"published_at": "2026-12-15T22:26:34Z",
-"quote": "The first Trump administration removed Turkey from the F-35 program in 2019 after Ankara took delivery of the S-400s."
-},
-{
-"url": "https://cyprus-mail.com/2026/12/15/trump-tells-erdogan-f-35s-are-set-to-go-to-turkey",
-"published_at": "2026-12-15T15:55:14Z",
-"quote": "Bloomberg reported on Monday that ​Turkey was transferring the S-400 ​system to Indonesia, citing a source with direct knowledge of the matter."
-},
-{
-"url": "https://bastion-karpenko.ru/%d1%81%d0%bc%d0%b8-%d1%81%d0%be%d0%be%d0%b1%d1%89%d0%b8%d0%bb%d0%b8-%d0%be-%d1%80%d0%b5%d1%88%d0%b5%d0%bd%d0%b8%d0%b8-%d1%82%d1%83%d1%80%d1%86%d0%b8%d0%b8-%d0%bf%d0%b5%d1%80%d0%b5%d0%bf%d1%80%d0%be",
-"published_at": "2026-12-15T09:10:31Z",
-"quote": "СМИ СООБЩИЛИ О РЕШЕНИИ ТУРЦИИ ПЕРЕПРОДАТЬ КУПЛЕННЫЕ У РОССИИ С-400 ИНДОНЕЗИИ СМИ СООБЩИЛИ О РЕШЕНИИ ТУРЦИИ ПЕРЕПРОДАТЬ КУПЛЕННЫЕ У РОССИИ С-400 ИНДОНЕЗИИ Турция передает Индонезии приобретенные у России зенитные ракетные системы С-400, пише"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_73679d0dfe29d7fd",
 "from": "ent_14d1757585b55c53",
 "to": "ent_b677547c4bb180c5",
@@ -1557,6 +1557,46 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_0adaa5890cc9097b",
+"from": "ent_76aae9f116d88191",
+"to": "ent_86a408b5b14fa5a6",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 14,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068420",
+"published_at": "2026-12-18T16:20:00Z",
+"quote": "Zelenskyy previously addressed the United States, stressing that supplies of interceptor missiles for Patriot systems, which help shoot down Russian ballistic missiles, are critical for Ukraine."
+},
+{
+"url": "https://twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
+"published_at": "2026-12-18T01:06:00Z",
+"quote": "Ukrainian forces have struggled this year to get new deliveries of interceptors for their Patriot systems , severely limiting their ability to respond to continued ballistic barrages from Russia, as well as other aerial threats."
+},
+{
+"url": "https://belvpo.com/polskaya-dilemma",
+"published_at": "2026-12-08T14:44:29Z",
+"quote": "При этом из купленных 208 ракет PAC-3, некоторое количество было передано Украине."
+},
+{
+"url": "https://kyivpost.com/post/92158",
+"published_at": "2026-12-05T12:38:00Z",
+"quote": "Hegseth Holding Up Transfer of 60 Ally-Funded Patriot Missiles to Ukraine"
+},
+{
+"url": "https://overtdefense.com/2026/12/04/european-union-releases-e1-8-billion-in-ukrainian-air-defense-funding",
+"published_at": "2026-12-04T19:00:12Z",
+"quote": "” While no further information was provided on when it might be delivered alongside its interceptor missiles, the SAMP/T NG would provide a complement to the Patriot missiles that currently are the mainstay of Ukrainian efforts to intercept"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -1837,46 +1877,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_0adaa5890cc9097b",
-"from": "ent_76aae9f116d88191",
-"to": "ent_86a408b5b14fa5a6",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 13,
-"evidence": [
-{
-"url": "https://twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
-"published_at": "2026-12-18T01:06:00Z",
-"quote": "Ukrainian forces have struggled this year to get new deliveries of interceptors for their Patriot systems , severely limiting their ability to respond to continued ballistic barrages from Russia, as well as other aerial threats."
-},
-{
-"url": "https://belvpo.com/polskaya-dilemma",
-"published_at": "2026-12-08T14:44:29Z",
-"quote": "При этом из купленных 208 ракет PAC-3, некоторое количество было передано Украине."
-},
-{
-"url": "https://kyivpost.com/post/92158",
-"published_at": "2026-12-05T12:38:00Z",
-"quote": "Hegseth Holding Up Transfer of 60 Ally-Funded Patriot Missiles to Ukraine"
-},
-{
-"url": "https://overtdefense.com/2026/12/04/european-union-releases-e1-8-billion-in-ukrainian-air-defense-funding",
-"published_at": "2026-12-04T19:00:12Z",
-"quote": "” While no further information was provided on when it might be delivered alongside its interceptor missiles, the SAMP/T NG would provide a complement to the Patriot missiles that currently are the mainstay of Ukrainian efforts to intercept"
-},
-{
-"url": "https://focus.ua/voennye-novosti/776726-rakety-dlya-ukrainy-vse-rakety-pac-3-dlya-sistemy-patriot-dostavleny-v-ukrainu",
-"published_at": "2026-12-01T13:19:54Z",
-"quote": "В Украину уже доставлены все ракеты-перехватчики PAC-3 для систем противовоздушной обороны Patriot, поставка которых была предусмотрена в рамках инициативы PURL."
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -2720,6 +2720,46 @@
 }
 },
 {
+"id": "rel_537f1e29c88c9073",
+"from": "ent_c9797c9635450715",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 10,
+"evidence": [
+{
+"url": "https://twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
+"published_at": "2026-12-18T18:59:12Z",
+"quote": "naval shipbuilding capacity through a purpose-built shipyard and a nationwide distributed shipbuilding model, creating American jobs and accelerating ship deliveries to the U."
+},
+{
+"url": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
+"published_at": "2026-12-18T18:46:45Z",
+"quote": "Attack Boat Arkansas Delivers to the U."
+},
+{
+"url": "https://defence-industry.eu/huntington-ingalls-industries-says-its-sea-drone-business-landed-largest-foreign-order-in-25-year-history",
+"published_at": "2026-12-18T01:06:52Z",
+"quote": "Our accomplishments in 2026 demonstrate our ability to translate innovation into operational capability and deliver the integrated maritime solutions the U."
+},
+{
+"url": "https://bastion-karpenko.ru/%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8f-leidos-%d0%bf%d0%be%d1%81%d1%82%d0%b0%d0%b2%d0%b8%d1%82-%d0%b2%d0%bc%d1%81-%d1%81%d1%88%d0%b0-%d0%b1%d0%be%d0%bb%d0%b5%d0%b5-40-%d0%bf%d0%be%d0%b4",
+"published_at": "2026-12-10T17:47:28Z",
+"quote": "КОМПАНИЯ LEIDOS ПОСТАВИТ ВМС США БОЛЕЕ 40 ПОДВОДНЫХ ДРОНОВ SEA DART"
+},
+{
+"url": "https://vpk.name/news/1178523_vms_ssha_i_yaponiya_zakazali_u_lockheed_martin_sonary_na_408_mln_dollarov.html",
+"published_at": "2026-12-09T21:00:01Z",
+"quote": "The Defence Blog: Lockheed Martin получила заказ ВМС США на 40,8 млн долларов Компания Lockheed Martin получила контракт ВМС США на 40,8 млн долларов на выпуск буксируемых гидроакустических антенн TB-37A, часть суммы по программе иностранны"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_3b138247cd961bec",
 "from": "ent_76aae9f116d88191",
 "to": "ent_f4de600127d3237b",
@@ -3397,46 +3437,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_537f1e29c88c9073",
-"from": "ent_c9797c9635450715",
-"to": "ent_b677547c4bb180c5",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 8,
-"evidence": [
-{
-"url": "https://defence-industry.eu/huntington-ingalls-industries-says-its-sea-drone-business-landed-largest-foreign-order-in-25-year-history",
-"published_at": "2026-12-18T01:06:52Z",
-"quote": "Our accomplishments in 2026 demonstrate our ability to translate innovation into operational capability and deliver the integrated maritime solutions the U."
-},
-{
-"url": "https://bastion-karpenko.ru/%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8f-leidos-%d0%bf%d0%be%d1%81%d1%82%d0%b0%d0%b2%d0%b8%d1%82-%d0%b2%d0%bc%d1%81-%d1%81%d1%88%d0%b0-%d0%b1%d0%be%d0%bb%d0%b5%d0%b5-40-%d0%bf%d0%be%d0%b4",
-"published_at": "2026-12-10T17:47:28Z",
-"quote": "КОМПАНИЯ LEIDOS ПОСТАВИТ ВМС США БОЛЕЕ 40 ПОДВОДНЫХ ДРОНОВ SEA DART"
-},
-{
-"url": "https://vpk.name/news/1178523_vms_ssha_i_yaponiya_zakazali_u_lockheed_martin_sonary_na_408_mln_dollarov.html",
-"published_at": "2026-12-09T21:00:01Z",
-"quote": "The Defence Blog: Lockheed Martin получила заказ ВМС США на 40,8 млн долларов Компания Lockheed Martin получила контракт ВМС США на 40,8 млн долларов на выпуск буксируемых гидроакустических антенн TB-37A, часть суммы по программе иностранны"
-},
-{
-"url": "https://defensedaily.com/newport-news-completes-sea-trials-for-virginia-class-submarine-arkansas/nuclear-modernization",
-"published_at": "2026-12-08T16:54:49Z",
-"quote": "Huntington Ingalls Industries‘ [HII] Newport News Shipbuilding has completed initial sea trials for the Virginia-class attack submarine Arkansas (SSN-800), potentially bringing the boat closer to delivery to the U."
-},
-{
-"url": "https://vpk.name/news/1176700_sikorsky_postavit_beregovoi_ohrane_ssha_25_vertoletov_mh-60rcg.html",
-"published_at": "2026-12-03T21:00:01Z",
-"quote": "МО США объявило о подписании командованием систем вооружения ВМС США контракта на разработку, производство и поставку 25 вертолетов MH-60R/CG в специализированной конфигурации для Береговой охраны."
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -11605,6 +11605,41 @@
 }
 },
 {
+"id": "rel_8e10462443973a5d",
+"from": "ent_740f46e4ee27b6b6",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068394",
+"published_at": "2026-12-18T15:30:00Z",
+"quote": "Ukrainian troops have destroyed a Russian Tor-M2DT Arctic surface-to-air missile system on Russian territory using a strike drone."
+},
+{
+"url": "https://militarnyi.com/uk/news/omeha-urazyla-arktychnyy-zrk-tor-m2dt-na-terytoriyi-rosiyi",
+"published_at": "2026-12-18T15:29:56Z",
+"quote": "«Омега» уразила арктичний ЗРК «Тор-М2ДТ» на території Росії УДАРИ ТА ФРОНТ 17:29, 18 грудня 2026 Поділитися Момент ураження ЗРК «Тор-М2ДТ»."
+},
+{
+"url": "https://kyivpost.com/post/93380",
+"published_at": "2026-12-18T14:52:29Z",
+"quote": "Ukraine’s National Guard says its Omega special forces and other defense units destroyed a rare Russian Tor-M2DT air defense system inside Russia."
+},
+{
+"url": "https://focus.ua/voennye-novosti/778804-vsu-porazili-zrk-tor-m2dt-chem-on-unikalen-harakteristiki",
+"published_at": "2026-12-18T13:46:11Z",
+"quote": "Арктический зенитный ракетный комплекс \"Тор-М2ДТ\" уничтожен бойцами Центра специального назначения \"Омега\" Нацгвардии Украины вместе с Силами обороны Украины на территории Российской Федерации, сообщили военные в Facebook и показали кадры у"
+}
+],
+"sentiment": {
+"score_pm1": -0.4,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_9da242d3209845e6",
 "from": "ent_78f1ace85264a541",
 "to": "ent_e55238bf82c70aa9",
@@ -11870,6 +11905,36 @@
 ],
 "sentiment": {
 "score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_58b50f553c3eb66b",
+"from": "ent_78f1ace85264a541",
+"to": "ent_f4de600127d3237b",
+"type": "производство",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
+"published_at": "2026-12-18T16:11:51Z",
+"quote": "27 жовтня 2014 року Saab підписала з Бразилією контракт на розроблення та виробництво 36 винищувачів — 28 одномісних Gripen E та восьми двомісних Gripen F."
+},
+{
+"url": "https://aerotime.aero/articles/brazil-orders-16-more-saab-gripen-e-fighters",
+"published_at": "2026-12-18T14:02:47Z",
+"quote": "Saab and Embraer seek to expand Gripen production in Brazil Brazilian Air Force test pilot Lieutenant Colonel Abdon de Rezende Vasconcelos and Saab chief test pilot Jakob Högberg following the Gripen F’s maiden flight."
+},
+{
+"url": "https://defensenews.com/global/europe/2026/10/08/france-to-start-training-ukrainian-pilots-on-rafale-warplanes-in-november-minister-says",
+"published_at": "2026-10-08T13:21:08Z",
+"quote": "Ukraine in November last year signed a letter of intent to buy up to 100 of Rafale jets manufactured by Dassault Aviation, after a similar letter of intent a month earlier between Ukraine and Sweden for the export of up to 150 Gripen jets ,"
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный"
 }
@@ -14635,6 +14700,36 @@
 }
 },
 {
+"id": "rel_2a880ee5da38f938",
+"from": "ent_78f1ace85264a541",
+"to": "ent_f4de600127d3237b",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
+"published_at": "2026-12-18T16:11:51Z",
+"quote": "«Ця додаткова угода поглиблює стратегічне партнерство Saab із Бразилією та суттєво розширює її парк Gripen, посилюючи авіаційні спроможності країни в довгостроковій перспективі."
+},
+{
+"url": "https://aerotime.aero/articles/brazil-orders-16-more-saab-gripen-e-fighters",
+"published_at": "2026-12-18T14:02:47Z",
+"quote": "Brazil orders 16 more Saab Gripen E fighters, expanding planned fleet to 52"
+},
+{
+"url": "https://aerotime.aero/articles/thailand-gripen-ef-eight-fighters-single-order",
+"published_at": "2026-11-25T15:04:56Z",
+"quote": "The commander of the Royal Thai Air Force (RTAF), Air Chief Marshal Sakesan Kantha, has briefed Prime Minister Anutin Charnvirakul on plans to buy eight more Saab Gripen E/F fighters in a single order instead of splitting the purchase into "
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_1d046f669937e407",
 "from": "ent_54a6fa8993794d9e",
 "to": "ent_7902a5283b8ea891",
@@ -15800,6 +15895,36 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_3f8b3d3cca8aa6b1",
+"from": "ent_1a87a6c7a8d2afee",
+"to": "ent_a22db82c40874406",
+"type": "применение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068394",
+"published_at": "2026-12-18T15:30:00Z",
+"quote": "Background: On the night of 6-7 December, Ukraine's defence forces struck a transporter erector launcher and radar (TELAR) belonging to a Buk-M3 air defence system near Kuroshany in Zaporizhzhia Oblast."
+},
+{
+"url": "https://en.interfax.com.ua/news/general/1248514.html",
+"published_at": "2026-12-07T16:31:58Z",
+"quote": "Defense forces strike latest Russian Buk-M3 system in Zaporizhia region, Russian drone infrastructure in Donetsk region"
+},
+{
+"url": "https://unian.net/war/voyna-v-ukraine-sily-oborony-unichtozhili-buk-m3-i-punkty-upravleniya-dronami-rossiyan-13583469.html",
+"published_at": "2026-12-07T13:13:00Z",
+"quote": "Как сообщил Генеральный штаб ВСУ, в районе Курошан Запорожской области была поражена самоходная огневая установка ЗРК \"Бук-М3\"."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -17155,6 +17280,36 @@
 }
 },
 {
+"id": "rel_a7bbbcc709c7b966",
+"from": "ent_740f46e4ee27b6b6",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068394",
+"published_at": "2026-12-18T15:30:00Z",
+"quote": "Ukrainian troops have destroyed a Russian Tor-M2DT Arctic surface-to-air missile system on Russian territory using a strike drone."
+},
+{
+"url": "https://kyivpost.com/post/93380",
+"published_at": "2026-12-18T14:52:29Z",
+"quote": "Ukraine’s National Guard says its Omega special forces and other defense units destroyed a rare Russian Tor-M2DT air defense system inside Russia."
+},
+{
+"url": "https://focus.ua/voennye-novosti/778804-vsu-porazili-zrk-tor-m2dt-chem-on-unikalen-harakteristiki",
+"published_at": "2026-12-18T13:46:11Z",
+"quote": "Арктический зенитный ракетный комплекс \"Тор-М2ДТ\" уничтожен бойцами Центра специального назначения \"Омега\" Нацгвардии Украины вместе с Силами обороны Украины на территории Российской Федерации, сообщили военные в Facebook и показали кадры у"
+}
+],
+"sentiment": {
+"score_pm1": -0.4,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_90764f505d1b282e",
 "from": "ent_625d6ffaa03583cc",
 "to": "ent_28fea1c77915c37a",
@@ -17575,31 +17730,6 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_58b50f553c3eb66b",
-"from": "ent_78f1ace85264a541",
-"to": "ent_f4de600127d3237b",
-"type": "производство",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/brazil-orders-16-more-saab-gripen-e-fighters",
-"published_at": "2026-12-18T14:02:47Z",
-"quote": "Saab and Embraer seek to expand Gripen production in Brazil Brazilian Air Force test pilot Lieutenant Colonel Abdon de Rezende Vasconcelos and Saab chief test pilot Jakob Högberg following the Gripen F’s maiden flight."
-},
-{
-"url": "https://defensenews.com/global/europe/2026/10/08/france-to-start-training-ukrainian-pilots-on-rafale-warplanes-in-november-minister-says",
-"published_at": "2026-10-08T13:21:08Z",
-"quote": "Ukraine in November last year signed a letter of intent to buy up to 100 of Rafale jets manufactured by Dassault Aviation, after a similar letter of intent a month earlier between Ukraine and Sweden for the export of up to 150 Gripen jets ,"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -22230,6 +22360,31 @@
 }
 },
 {
+"id": "rel_e77fac2ec19671a8",
+"from": "ent_b677547c4bb180c5",
+"to": "ent_86a408b5b14fa5a6",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068420",
+"published_at": "2026-12-18T16:20:00Z",
+"quote": "Zelenskyy previously addressed the United States, stressing that supplies of interceptor missiles for Patriot systems, which help shoot down Russian ballistic missiles, are critical for Ukraine."
+},
+{
+"url": "https://overtdefense.com/2026/11/24/northrop-grumman-secures-1-6-billion-pac-3-mse-rocket-motor-contract",
+"published_at": "2026-11-24T13:00:17Z",
+"quote": "A company executive said the award will put that new capacity to work “to deliver more PAC-3 MSE interceptors to U."
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_2d287625c8c55695",
 "from": "ent_9acd114b618054be",
 "to": "ent_28fea1c77915c37a",
@@ -22702,31 +22857,6 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_2a880ee5da38f938",
-"from": "ent_78f1ace85264a541",
-"to": "ent_f4de600127d3237b",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/brazil-orders-16-more-saab-gripen-e-fighters",
-"published_at": "2026-12-18T14:02:47Z",
-"quote": "Brazil orders 16 more Saab Gripen E fighters, expanding planned fleet to 52"
-},
-{
-"url": "https://aerotime.aero/articles/thailand-gripen-ef-eight-fighters-single-order",
-"published_at": "2026-11-25T15:04:56Z",
-"quote": "The commander of the Royal Thai Air Force (RTAF), Air Chief Marshal Sakesan Kantha, has briefed Prime Minister Anutin Charnvirakul on plans to buy eight more Saab Gripen E/F fighters in a single order instead of splitting the purchase into "
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -25530,31 +25660,6 @@
 }
 },
 {
-"id": "rel_3f8b3d3cca8aa6b1",
-"from": "ent_1a87a6c7a8d2afee",
-"to": "ent_a22db82c40874406",
-"type": "применение",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://en.interfax.com.ua/news/general/1248514.html",
-"published_at": "2026-12-07T16:31:58Z",
-"quote": "Defense forces strike latest Russian Buk-M3 system in Zaporizhia region, Russian drone infrastructure in Donetsk region"
-},
-{
-"url": "https://unian.net/war/voyna-v-ukraine-sily-oborony-unichtozhili-buk-m3-i-punkty-upravleniya-dronami-rossiyan-13583469.html",
-"published_at": "2026-12-07T13:13:00Z",
-"quote": "Как сообщил Генеральный штаб ВСУ, в районе Курошан Запорожской области была поражена самоходная огневая установка ЗРК \"Бук-М3\"."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_62c6eab497bb3254",
 "from": "ent_e075b2ff37cd5b37",
 "to": "ent_f1c6d57cb1dda813",
@@ -26596,6 +26701,31 @@
 "url": "https://armyrecognition.com/news/aerospace-news/2026/france-plans-to-deliver-47-next-gen-rafale-f5-fighter-jets-to-french-air-force-by-2035",
 "published_at": "2026-12-10T09:51:09Z",
 "quote": "France Plans to Deliver 47 Next-Gen Rafale F5 Fighter Jets to French Air Force by 2035"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_2c3a28d61641042c",
+"from": "ent_c9797c9635450715",
+"to": "ent_500b2ec82822e017",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
+"published_at": "2026-12-18T18:46:45Z",
+"quote": "HII photo The future USS Arkansas (SSN-800) delivered to the U."
+},
+{
+"url": "https://defensedaily.com/newport-news-completes-sea-trials-for-virginia-class-submarine-arkansas/nuclear-modernization",
+"published_at": "2026-12-08T16:54:49Z",
+"quote": "Huntington Ingalls Industries‘ [HII] Newport News Shipbuilding has completed initial sea trials for the Virginia-class attack submarine Arkansas (SSN-800), potentially bringing the boat closer to delivery to the U."
 }
 ],
 "sentiment": {
@@ -27780,6 +27910,31 @@
 }
 },
 {
+"id": "rel_9afd18c27c9b94bb",
+"from": "ent_82e7db2d9eb367cd",
+"to": "ent_df912e0929fe5a8d",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
+},
+{
+"url": "https://aerotime.aero/articles/ukraine-nasams-patriot-interceptor-delays",
+"published_at": "2026-12-14T13:46:16Z",
+"quote": "” Developed jointly by Norway’s Kongsberg and US defense contractor Raytheon, part of RTX, the National Advanced Surface-to-Air Missile System (NASAMS) is a short- to medium-range air defense system capable of firing AIM-120 AMRAAM, AMRAAM-"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_bce9f82261958546",
 "from": "ent_c32678e4a0ae4599",
 "to": "ent_df912e0929fe5a8d",
@@ -27852,6 +28007,106 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_c46c150a53aee909",
+"from": "ent_88b9583e076cfd82",
+"to": "ent_3fbad649a9f64883",
+"type": "производство",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://cyprus-mail.com/2026/12/18/turkey-wants-to-dispose-of-russian-s-400s",
+"published_at": "2026-12-18T17:48:00Z",
+"quote": "Turkey’s purchase of the S-400s prompted its removal from the US F-35 manufacturing and purchase programme in 2019 and US sanctions a year later, with Washington saying they posed a security risk to US-made combat aircraft."
+},
+{
+"url": "https://tvzvezda.ru/news/20261215247-7N5YB.html",
+"published_at": "2026-12-14T23:47:31Z",
+"quote": "«Турция не может приобрести истребители-невидимки из-за принятого в 2019 году Конгрессом США закона, запрещающего любые продажи F-35 до тех пор, пока Турция сохраняет за собой комплексы С-400, которые, по мнению Вашингтона, представляют угр"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_c030b5d8e18383fd",
+"from": "ent_88b9583e076cfd82",
+"to": "ent_7c4278bb1c2365e3",
+"type": "производство",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://cyprus-mail.com/2026/12/18/turkey-wants-to-dispose-of-russian-s-400s",
+"published_at": "2026-12-18T17:48:00Z",
+"quote": "Turkey’s purchase of the S-400s prompted its removal from the US F-35 manufacturing and purchase programme in 2019 and US sanctions a year later, with Washington saying they posed a security risk to US-made combat aircraft."
+},
+{
+"url": "https://tvzvezda.ru/news/20261215247-7N5YB.html",
+"published_at": "2026-12-14T23:47:31Z",
+"quote": "«Турция не может приобрести истребители-невидимки из-за принятого в 2019 году Конгрессом США закона, запрещающего любые продажи F-35 до тех пор, пока Турция сохраняет за собой комплексы С-400, которые, по мнению Вашингтона, представляют угр"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_4499dacbe57c45f3",
+"from": "ent_503b5bb2fa38e881",
+"to": "ent_3fbad649a9f64883",
+"type": "производство",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://cyprus-mail.com/2026/12/18/turkey-wants-to-dispose-of-russian-s-400s",
+"published_at": "2026-12-18T17:48:00Z",
+"quote": "Turkey’s purchase of the S-400s prompted its removal from the US F-35 manufacturing and purchase programme in 2019 and US sanctions a year later, with Washington saying they posed a security risk to US-made combat aircraft."
+},
+{
+"url": "https://tvzvezda.ru/news/20261215247-7N5YB.html",
+"published_at": "2026-12-14T23:47:31Z",
+"quote": "«Турция не может приобрести истребители-невидимки из-за принятого в 2019 году Конгрессом США закона, запрещающего любые продажи F-35 до тех пор, пока Турция сохраняет за собой комплексы С-400, которые, по мнению Вашингтона, представляют угр"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_9a81a5f0b1c342ce",
+"from": "ent_503b5bb2fa38e881",
+"to": "ent_7c4278bb1c2365e3",
+"type": "производство",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://cyprus-mail.com/2026/12/18/turkey-wants-to-dispose-of-russian-s-400s",
+"published_at": "2026-12-18T17:48:00Z",
+"quote": "Turkey’s purchase of the S-400s prompted its removal from the US F-35 manufacturing and purchase programme in 2019 and US sanctions a year later, with Washington saying they posed a security risk to US-made combat aircraft."
+},
+{
+"url": "https://tvzvezda.ru/news/20261215247-7N5YB.html",
+"published_at": "2026-12-14T23:47:31Z",
+"quote": "«Турция не может приобрести истребители-невидимки из-за принятого в 2019 году Конгрессом США закона, запрещающего любые продажи F-35 до тех пор, пока Турция сохраняет за собой комплексы С-400, которые, по мнению Вашингтона, представляют угр"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -28525,6 +28780,31 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_9e75874355eaafe7",
+"from": "ent_fe50ce0b66612850",
+"to": "ent_bc3ca95cc265aa04",
+"type": "должность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://c4defence.com/en/submarine-reactor-core-production",
+"published_at": "2026-12-18T16:01:03Z",
+"quote": "Abi Clayton, President of Rolls-Royce Submarines, described the investment as an important milestone in the expansion of Raynesway, stating that the company would gain state-of-the-art facilities to manufacture reactors for British and Aust"
+},
+{
+"url": "https://ukdefencejournal.org.uk/rolls-royce-wins-six-hundred-million-derby-reactor-contract",
+"published_at": "2026-12-14T19:54:43Z",
+"quote": "He said: “This investment is a clear statement of our commitment to Britain’s sovereign defence capability and to the AUKUS partnership.” He added: “By backing these new facilities at Raynesway, we are sustaining the sovereign capability to"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -29855,6 +30135,31 @@
 }
 },
 {
+"id": "rel_f199d88d167ae0ff",
+"from": "ent_cbecc516f76ba895",
+"to": "ent_ff94773595f94176",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark expands SAMP/T NG order"
+},
+{
+"url": "https://aerotime.aero/articles/denmark-samp-t-air-defense-missile-production-france",
+"published_at": "2026-12-18T10:53:18Z",
+"quote": "” Denmark expands its SAMP/T NG order Danish operators inside a SAMPT air defense command vehicle."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_fcb992b5636603bd",
 "from": "ent_bfe1a5bf0e0a39b9",
 "to": "ent_899518f12be7d72a",
@@ -29905,22 +30210,22 @@
 }
 },
 {
-"id": "rel_8e10462443973a5d",
+"id": "rel_c8cd9a0789501fb0",
 "from": "ent_740f46e4ee27b6b6",
-"to": "ent_28fea1c77915c37a",
+"to": "ent_729975961ce4f27a",
 "type": "применение",
 "event_date": null,
 "evidence_count": 2,
 "evidence": [
 {
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068394",
+"published_at": "2026-12-18T15:30:00Z",
+"quote": "Ukrainian troops have destroyed a Russian Tor-M2DT Arctic surface-to-air missile system on Russian territory using a strike drone."
+},
+{
 "url": "https://kyivpost.com/post/93380",
 "published_at": "2026-12-18T14:52:29Z",
 "quote": "Ukraine’s National Guard says its Omega special forces and other defense units destroyed a rare Russian Tor-M2DT air defense system inside Russia."
-},
-{
-"url": "https://focus.ua/voennye-novosti/778804-vsu-porazili-zrk-tor-m2dt-chem-on-unikalen-harakteristiki",
-"published_at": "2026-12-18T13:46:11Z",
-"quote": "Арктический зенитный ракетный комплекс \"Тор-М2ДТ\" уничтожен бойцами Центра специального назначения \"Омега\" Нацгвардии Украины вместе с Силами обороны Украины на территории Российской Федерации, сообщили военные в Facebook и показали кадры у"
 }
 ],
 "sentiment": {
@@ -29930,22 +30235,47 @@
 }
 },
 {
-"id": "rel_a7bbbcc709c7b966",
-"from": "ent_740f46e4ee27b6b6",
+"id": "rel_c1ccf17691210f57",
+"from": "ent_729975961ce4f27a",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068394",
+"published_at": "2026-12-18T15:30:00Z",
+"quote": "Ukrainian troops have destroyed a Russian Tor-M2DT Arctic surface-to-air missile system on Russian territory using a strike drone."
+},
+{
+"url": "https://kyivpost.com/post/93380",
+"published_at": "2026-12-18T14:52:29Z",
+"quote": "Ukraine’s National Guard says its Omega special forces and other defense units destroyed a rare Russian Tor-M2DT air defense system inside Russia."
+}
+],
+"sentiment": {
+"score_pm1": -0.4,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_fab1dbbd5df45f3d",
+"from": "ent_729975961ce4f27a",
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
 "evidence_count": 2,
 "evidence": [
 {
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068394",
+"published_at": "2026-12-18T15:30:00Z",
+"quote": "Ukrainian troops have destroyed a Russian Tor-M2DT Arctic surface-to-air missile system on Russian territory using a strike drone."
+},
+{
 "url": "https://kyivpost.com/post/93380",
 "published_at": "2026-12-18T14:52:29Z",
 "quote": "Ukraine’s National Guard says its Omega special forces and other defense units destroyed a rare Russian Tor-M2DT air defense system inside Russia."
-},
-{
-"url": "https://focus.ua/voennye-novosti/778804-vsu-porazili-zrk-tor-m2dt-chem-on-unikalen-harakteristiki",
-"published_at": "2026-12-18T13:46:11Z",
-"quote": "Арктический зенитный ракетный комплекс \"Тор-М2ДТ\" уничтожен бойцами Центра специального назначения \"Омега\" Нацгвардии Украины вместе с Силами обороны Украины на территории Российской Федерации, сообщили военные в Facebook и показали кадры у"
 }
 ],
 "sentiment": {
@@ -52015,26 +52345,6 @@
 }
 },
 {
-"id": "rel_e77fac2ec19671a8",
-"from": "ent_b677547c4bb180c5",
-"to": "ent_86a408b5b14fa5a6",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://overtdefense.com/2026/11/24/northrop-grumman-secures-1-6-billion-pac-3-mse-rocket-motor-contract",
-"published_at": "2026-11-24T13:00:17Z",
-"quote": "A company executive said the award will put that new capacity to work “to deliver more PAC-3 MSE interceptors to U."
-}
-],
-"sentiment": {
-"score_pm1": 0.5,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_d222dacbfab377e9",
 "from": "ent_d8a707bdf6697026",
 "to": "ent_86a408b5b14fa5a6",
@@ -72355,26 +72665,6 @@
 }
 },
 {
-"id": "rel_2c3a28d61641042c",
-"from": "ent_c9797c9635450715",
-"to": "ent_500b2ec82822e017",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://defensedaily.com/newport-news-completes-sea-trials-for-virginia-class-submarine-arkansas/nuclear-modernization",
-"published_at": "2026-12-08T16:54:49Z",
-"quote": "Huntington Ingalls Industries‘ [HII] Newport News Shipbuilding has completed initial sea trials for the Virginia-class attack submarine Arkansas (SSN-800), potentially bringing the boat closer to delivery to the U."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_fb126d505cf9f18f",
 "from": "ent_70ece37532f070b0",
 "to": "ent_c9797c9635450715",
@@ -79575,26 +79865,6 @@
 }
 },
 {
-"id": "rel_9afd18c27c9b94bb",
-"from": "ent_82e7db2d9eb367cd",
-"to": "ent_df912e0929fe5a8d",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/ukraine-nasams-patriot-interceptor-delays",
-"published_at": "2026-12-14T13:46:16Z",
-"quote": "” Developed jointly by Norway’s Kongsberg and US defense contractor Raytheon, part of RTX, the National Advanced Surface-to-Air Missile System (NASAMS) is a short- to medium-range air defense system capable of firing AIM-120 AMRAAM, AMRAAM-"
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_769f5b780bbf7ec5",
 "from": "ent_82e7db2d9eb367cd",
 "to": "ent_5bce4db4be9c9212",
@@ -80758,86 +81028,6 @@
 "id": "rel_6e25d0475a581142",
 "from": "ent_b677547c4bb180c5",
 "to": "ent_3fbad649a9f64883",
-"type": "производство",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/20261215247-7N5YB.html",
-"published_at": "2026-12-14T23:47:31Z",
-"quote": "«Турция не может приобрести истребители-невидимки из-за принятого в 2019 году Конгрессом США закона, запрещающего любые продажи F-35 до тех пор, пока Турция сохраняет за собой комплексы С-400, которые, по мнению Вашингтона, представляют угр"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_c46c150a53aee909",
-"from": "ent_88b9583e076cfd82",
-"to": "ent_3fbad649a9f64883",
-"type": "производство",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/20261215247-7N5YB.html",
-"published_at": "2026-12-14T23:47:31Z",
-"quote": "«Турция не может приобрести истребители-невидимки из-за принятого в 2019 году Конгрессом США закона, запрещающего любые продажи F-35 до тех пор, пока Турция сохраняет за собой комплексы С-400, которые, по мнению Вашингтона, представляют угр"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_c030b5d8e18383fd",
-"from": "ent_88b9583e076cfd82",
-"to": "ent_7c4278bb1c2365e3",
-"type": "производство",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/20261215247-7N5YB.html",
-"published_at": "2026-12-14T23:47:31Z",
-"quote": "«Турция не может приобрести истребители-невидимки из-за принятого в 2019 году Конгрессом США закона, запрещающего любые продажи F-35 до тех пор, пока Турция сохраняет за собой комплексы С-400, которые, по мнению Вашингтона, представляют угр"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_4499dacbe57c45f3",
-"from": "ent_503b5bb2fa38e881",
-"to": "ent_3fbad649a9f64883",
-"type": "производство",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/20261215247-7N5YB.html",
-"published_at": "2026-12-14T23:47:31Z",
-"quote": "«Турция не может приобрести истребители-невидимки из-за принятого в 2019 году Конгрессом США закона, запрещающего любые продажи F-35 до тех пор, пока Турция сохраняет за собой комплексы С-400, которые, по мнению Вашингтона, представляют угр"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_9a81a5f0b1c342ce",
-"from": "ent_503b5bb2fa38e881",
-"to": "ent_7c4278bb1c2365e3",
 "type": "производство",
 "event_date": null,
 "evidence_count": 1,
@@ -84972,26 +85162,6 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_9e75874355eaafe7",
-"from": "ent_fe50ce0b66612850",
-"to": "ent_bc3ca95cc265aa04",
-"type": "должность",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/rolls-royce-wins-six-hundred-million-derby-reactor-contract",
-"published_at": "2026-12-14T19:54:43Z",
-"quote": "He said: “This investment is a clear statement of our commitment to Britain’s sovereign defence capability and to the AUKUS partnership.” He added: “By backing these new facilities at Raynesway, we are sustaining the sovereign capability to"
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -94075,26 +94245,6 @@
 }
 },
 {
-"id": "rel_f199d88d167ae0ff",
-"from": "ent_cbecc516f76ba895",
-"to": "ent_ff94773595f94176",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/denmark-samp-t-air-defense-missile-production-france",
-"published_at": "2026-12-18T10:53:18Z",
-"quote": "” Denmark expands its SAMP/T NG order Danish operators inside a SAMPT air defense command vehicle."
-}
-],
-"sentiment": {
-"score_pm1": 0.5,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_d06e86fb0d8d9526",
 "from": "ent_2b35898886025e95",
 "to": "ent_ed88ced226e6c399",
@@ -95495,66 +95645,6 @@
 }
 },
 {
-"id": "rel_c8cd9a0789501fb0",
-"from": "ent_740f46e4ee27b6b6",
-"to": "ent_729975961ce4f27a",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://kyivpost.com/post/93380",
-"published_at": "2026-12-18T14:52:29Z",
-"quote": "Ukraine’s National Guard says its Omega special forces and other defense units destroyed a rare Russian Tor-M2DT air defense system inside Russia."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_c1ccf17691210f57",
-"from": "ent_729975961ce4f27a",
-"to": "ent_28fea1c77915c37a",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://kyivpost.com/post/93380",
-"published_at": "2026-12-18T14:52:29Z",
-"quote": "Ukraine’s National Guard says its Omega special forces and other defense units destroyed a rare Russian Tor-M2DT air defense system inside Russia."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_fab1dbbd5df45f3d",
-"from": "ent_729975961ce4f27a",
-"to": "ent_76aae9f116d88191",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://kyivpost.com/post/93380",
-"published_at": "2026-12-18T14:52:29Z",
-"quote": "Ukraine’s National Guard says its Omega special forces and other defense units destroyed a rare Russian Tor-M2DT air defense system inside Russia."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_5b77cd32e186f6f0",
 "from": "ent_dd9c180e6b9f9cd3",
 "to": "ent_cc536968c15118bb",
@@ -95666,6 +95756,366 @@
 "url": "https://dronexl.co/2026/12/18/russia-kvs-ring-wing-fpv-drones-zaporizhzhia",
 "published_at": "2026-12-18T11:17:00Z",
 "quote": "The ring also has a cost: <a href=\"https://euromaidanpress.com/2026/03/29/ring-fpv/\">Euromaidan Press</a> noted the KVS is bulkier and heavier than a plain FPV, with its rotor tips sticking out slightly past the ring.</p> <h2 id=\"ushkuynik-"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_ea52e77dfb90224b",
+"from": "ent_ac7bda7536b13c9b",
+"to": "ent_c9797c9635450715",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
+"published_at": "2026-12-18T18:59:12Z",
+"quote": "German defense contractor Rheinmetall says it is prepared to establish a new shipyard in Florida to build GMF140 frigates if the U."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_dafe716a7574f48b",
+"from": "ent_92878614492531a1",
+"to": "ent_ac7bda7536b13c9b",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
+"published_at": "2026-12-18T18:59:12Z",
+"quote": "Navy,” Matt Warnick, CEO, American Rheinmetall, said in an accompanying statement."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_298d765d9eed0270",
+"from": "ent_c9797c9635450715",
+"to": "ent_b677547c4bb180c5",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
+"published_at": "2026-12-18T18:59:12Z",
+"quote": "” The company subsequently confirmed that the U."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_3cd2e00af2e1d262",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_ff94773595f94176",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark is adding fire units, missiles, and potential domestic production to its SAMP/T NG order, potentially benefitting NATO’s collective defence."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_47976d861264cc8b",
+"from": "ent_ba903dccb0560ddb",
+"to": "ent_d2b94781544e4aeb",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_5eea05b68a972554",
+"from": "ent_ba903dccb0560ddb",
+"to": "ent_82e7db2d9eb367cd",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_5ab7ddb08480d141",
+"from": "ent_ba903dccb0560ddb",
+"to": "ent_2ea283e971c4fe16",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_e3244c58e7e87151",
+"from": "ent_ba903dccb0560ddb",
+"to": "ent_df912e0929fe5a8d",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_f84564ec9c35ff8f",
+"from": "ent_d2b94781544e4aeb",
+"to": "ent_82e7db2d9eb367cd",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_9b148bcafde6c587",
+"from": "ent_d2b94781544e4aeb",
+"to": "ent_2ea283e971c4fe16",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_2c24868868432304",
+"from": "ent_d2b94781544e4aeb",
+"to": "ent_df912e0929fe5a8d",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_3d7bf24ed9847cca",
+"from": "ent_82e7db2d9eb367cd",
+"to": "ent_2ea283e971c4fe16",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_9293e4fd18680c35",
+"from": "ent_7cb4937a82490a5f",
+"to": "ent_ff94773595f94176",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "The post Denmark expands SAMP/T NG order appeared first on Calibre Defence ."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_217b56cc18e5d177",
+"from": "ent_28fea1c77915c37a",
+"to": "ent_14d1757585b55c53",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202612182011-793yn.html",
+"published_at": "2026-12-18T17:11:16Z",
+"quote": "Россия планирует в ближайшей перспективе сформировать собственную спутниковую группировку, которая по своим возможностям будет сопоставима с системой Starlink."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_8a5a0e3d3fcc7d77",
+"from": "ent_78f1ace85264a541",
+"to": "ent_d54ac6fc23eb6450",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/moldova-otrymaye-ppo-vid-saab-hroshi-na-tse-dast-yes",
+"published_at": "2026-12-18T17:41:23Z",
+"quote": "Молдова отримає ППО від Saab, гроші на це дасть ЄС ППО І РАКЕТИ 19:41, 18 грудня 2026 Поділитися Система ППО Nimbrix Компанія Saab ТАРАС САФРОНОВ Редактор Мілітарного Згадки в матеріалі Saab Молдова ЄС Saab поставить Молдові системи ППО мал"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_169b5ca5c77a5365",
+"from": "ent_78f1ace85264a541",
+"to": "ent_f4de600127d3237b",
+"type": "разработка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
+"published_at": "2026-12-18T16:11:51Z",
+"quote": "Окрім цього, під час офіційних заходів Saab продемонструвала Жозе Мусіо перший літак Gripen F — двомісну версію винищувача, яку розробили спеціально з урахуванням вимог бразильських Повітряних сил."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_3b56d3805b1551c5",
+"from": "ent_72167ac7999f6b9e",
+"to": "ent_de91e640af2eb20c",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068376",
+"published_at": "2026-12-18T13:41:00Z",
+"quote": "Details: Russian Defence Minister Andrei Belousov recently said that, in order to stabilise pressure on the federal budget, the Russian Defence Ministry had \"significantly reduced\" the contract prices at which it purchases weapons and milit"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_821c4742a539e4fd",
+"from": "ent_2f79a9ed7af2f5a1",
+"to": "ent_78f1ace85264a541",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
+"published_at": "2026-12-18T16:11:51Z",
+"quote": "Saab і надалі розвиватиме свою присутність у Бразилії, зокрема через співпрацю з місцевими промисловими партнерами», — заявив президент і генеральний директор Saab Мікаель Йоганссон."
 }
 ],
 "sentiment": {
