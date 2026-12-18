@@ -59,7 +59,7 @@ h1{font-size:20px;margin:6px 0} h2{font-size:15px;margin:18px 0 6px}
 .note{border-left:3px solid var(--warn,#c47a0a);padding:6px 10px;background:var(--panel)}
 .io-sp{filter:blur(5px);background:rgba(140,150,160,.35);border-radius:3px;padding:0 .25em;cursor:pointer;user-select:none;-webkit-user-select:none;transition:filter .2s,background .2s}
 .io-sp:hover{background:rgba(140,150,160,.5)} .io-sp:focus-visible{outline:2px solid var(--accent,#3d8bfd);outline-offset:2px}
-.io-sp.on{filter:none;background:transparent;user-select:text;-webkit-user-select:text;cursor:auto}
+.io-sp.on,.io-sp.io-sp-open{filter:none;background:rgba(140,150,160,.18);user-select:text;-webkit-user-select:text;cursor:pointer}
 .cbr-copy{max-width:1180px;margin:24px auto 30px;padding:10px 18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
 a{color:var(--accent,#5aa9ff)}
 .tl3b{display:inline-block;padding:0 6px;border-radius:2px;font-size:11.5px;font-weight:600;margin-right:4px}
@@ -154,11 +154,9 @@ const SCOL={"-2":"var(--s-m2)","-1":"var(--s-m1)","0":"var(--s-0)","1":"var(--s-
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 // t157u/t158u: метка «только для расчёта ИИД-100» — имя источника спойлером (io_name), ссылки нет
 const IO_HIDDEN="‹источник скрыт›";
-const ioSp=n=>`<span class="io-sp" role="button" tabindex="0" aria-pressed="false" aria-label="Источник скрыт — нажмите, чтобы показать" title="Показать источник">${esc(n)}</span>`;
+const ioSp=n=>`<span class="io-sp" role="button" tabindex="0" aria-pressed="false" aria-label="Источник скрыт — нажмите, чтобы показать" title="Нажмите, чтобы показать / скрыть">${esc(n)}</span>`;
 const ioText=(t,n)=>n?esc(t).split(esc(IO_HIDDEN)).join(ioSp(n)):esc(t);
-function ioToggle(e){const t=e.target.closest&&e.target.closest(".io-sp"); if(!t) return; if(e.type==="keydown"&&e.key!=="Enter"&&e.key!==" ") return; e.preventDefault();
-  const on=!t.classList.contains("on"); t.classList.toggle("on",on); t.setAttribute("aria-pressed",on?"true":"false"); t.setAttribute("aria-label",on?"Источник показан":"Источник скрыт — нажмите, чтобы показать");}
-document.addEventListener("click",ioToggle); document.addEventListener("keydown",ioToggle);
+/* t322u: переключение .io-sp обслуживается единым обработчиком в explain.js (window.__CBR_IO_TOGGLE_BOUND) */
 function stName(c){ if(!c||c.length!==2) return ""; if(c[1]==="1") return "новость"; if(c[1]==="2"&&"АБВ".includes(c[0])) return "утверждение"; return "слух"; }
 function oib(c,e,k){ const p=PAL[c]; if(!p) return ""; const at = CX&&(e.id||e.url) ? CX.oiAttrs(c,k,e.id||"",e.url||"") : ` title="ОИ 5×5: ${c}"`; return `<span class="oi" style="background:${p[0]};color:${p[1]}"${at}>${c}</span>`; }
 function dmy(s){ if(!s) return ""; const d=s.slice(0,10).split("-"); return d[2]+"."+d[1]+"."+d[0]+(s.length>11?" "+s.slice(11,16):""); }

@@ -67,7 +67,7 @@ h2{margin-top:28px;border-bottom:1px solid var(--line);padding-bottom:4px}
 .io-sp{filter:blur(5px);background:rgba(140,150,160,.35);border-radius:3px;padding:0 .25em;cursor:pointer;user-select:none;-webkit-user-select:none;transition:filter .2s,background .2s}
 .io-sp:hover{background:rgba(140,150,160,.5)}
 .io-sp:focus-visible{outline:2px solid var(--accent,#3d8bfd);outline-offset:2px}
-.io-sp.on{filter:none;background:transparent;user-select:text;-webkit-user-select:text;cursor:auto}
+.io-sp.on,.io-sp.io-sp-open{filter:none;background:rgba(140,150,160,.18);user-select:text;-webkit-user-select:text;cursor:pointer}
 .io-label{font-style:normal}
 </style>
 <style id="t296u-kgate-css">
@@ -196,13 +196,9 @@ const I=window.IID, $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 // t157u/t158u: метка материала «только для расчёта»: имя источника — спойлер (io_name), ссылки нет
 const IO_HIDDEN="‹источник скрыт›";
-const ioSp=n=>`<span class="io-sp" role="button" tabindex="0" aria-pressed="false" aria-label="Источник скрыт — нажмите, чтобы показать" title="Показать источник">${esc(n)}</span>`;
+const ioSp=n=>`<span class="io-sp" role="button" tabindex="0" aria-pressed="false" aria-label="Источник скрыт — нажмите, чтобы показать" title="Нажмите, чтобы показать / скрыть">${esc(n)}</span>`;
 const ioText=(t,n)=>n?esc(t).split(esc(IO_HIDDEN)).join(ioSp(n)):esc(t);
-function ioToggle(e){const t=e.target.closest&&e.target.closest(".io-sp"); if(!t) return;
-  if(e.type==="keydown"&&e.key!=="Enter"&&e.key!==" ") return; e.preventDefault();
-  const on=!t.classList.contains("on"); t.classList.toggle("on",on); t.setAttribute("aria-pressed",on?"true":"false");
-  t.setAttribute("aria-label",on?"Источник показан":"Источник скрыт — нажмите, чтобы показать");}
-document.addEventListener("click",ioToggle); document.addEventListener("keydown",ioToggle);
+/* t322u: переключение .io-sp обслуживается единым обработчиком в explain.js (window.__CBR_IO_TOGGLE_BOUND) */
 const nf=(v,d)=>v==null?"—":Number(v).toFixed(d).replace(".",",");
 if(!I){$("iid-err").style.display="block";$("iid-err").textContent="Данные ИИД-100 не загружены.";return;}
 const zc=v=>v<=25?"z0":v<=50?"z1":v<=75?"z2":"z3";
