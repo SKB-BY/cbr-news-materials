@@ -316,8 +316,8 @@ var SIDE_MENU=[
   {t:"Поиск",i:"search",u:"search.html"},
   {t:"Обратная связь",i:"chat",u:"https://github.com/SKB-BY/cbr-news-materials/issues/new/choose"}   /* t248u: GitHub Issues, без контактов */
 ];
-var SIDE_ALT={"news-map/":["news-map/text.html","Текстовая версия"],   /* t313u: map/text.html и graph/text.html не публикуются (шифрование) */
-  "iid/timeline/":["iid/timeline/text.html","Текстовая версия"],"news-map/text.html":["news-map/","Интерактивная версия"],"iid/timeline/text.html":["iid/timeline/","Интерактивная версия"]};
+var SIDE_ALT={"news-map/":["news-map/text.html","Текстовая версия"],   /* t313u/t319u: map/text.html, graph/text.html, iid/timeline/text.html не публикуются (шифрование) */
+  "news-map/text.html":["news-map/","Интерактивная версия"]};
 var ICO={home:"M3 11l9-7 9 7v9H15v-6H9v6H3z",doc:"M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7",map:"M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14",
   db:"M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3",
   grid:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",src:"M5 18.5h.01M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16",
@@ -415,4 +415,58 @@ function side(){
 function sideVisits(t){ window.__cbrVisitsText=t; var e=document.getElementById("cbr-side-visits"); if(e&&t) e.textContent=String(t).replace(/^Посещений:\s*/,""); }
 function init(){ chrome(); try{ side(); }catch(err){ if(window.console) console.warn("cbr-side",err); } enhanceReport(); }
 if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",init); else init();
+})();
+
+// ---------- t319u (GREEN, 18.12.2026): размытие экстремистских источников (как «Наша Нива») и защита ссылок на картах ----------
+(function(){
+  if(window.CBR_EXT) return;
+  var HOSTS=["nashaniva.com","nn.by","unian.net","euronews.com","bbc.com","bbc.co.uk","dw.com"];
+  var IDS={"nashaniva.com":1,"unian.net":1,"euronews-drones":1,"bbc-world":1,"dw.com-bpla":1,"tg:operativnozsu":1,"tg:escadrone":1};
+  var TGS={"operativnozsu":1,"escadrone":1};
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function isExt(src,url){
+    var s=String(src||"").trim().toLowerCase();
+    if(s){
+      if(IDS[s]) return true;
+      if(s.indexOf("tg:")===0 && TGS[s.slice(3)]) return true;
+      for(var i=0;i<HOSTS.length;i++){ if(s===HOSTS[i] || s.endsWith("."+HOSTS[i])) return true; }
+    }
+    var u=String(url||"").trim().toLowerCase();
+    if(u){
+      var m=u.match(/^https?:\/\/([^\/?#]+)/);
+      var h=m?m[1].replace(/^www\./,""):"";
+      if(h==="t.me"||h==="telegram.me"){
+        var pm=u.match(/^https?:\/\/[^\/]+\/(?:s\/)?([a-z0-9_]+)/);
+        if(pm && TGS[pm[1]]) return true;
+      }else if(h){
+        for(var j=0;j<HOSTS.length;j++){ if(h===HOSTS[j] || h.endsWith("."+HOSTS[j])) return true; }
+      }
+    }
+    return false;
+  }
+  function blur(label){
+    return '<span class="io-sp" role="button" tabindex="0" aria-pressed="false" aria-label="Источник скрыт — нажмите, чтобы показать" title="Источник скрыт (нажмите, чтобы показать)">'+esc(label||"источник")+'</span>';
+  }
+  function gateUrl(base){ return (base||"../")+"iid/"; }
+  if(typeof document!=="undefined"){
+    if(!document.getElementById("t319u-ext-css")){
+      var st=document.createElement("style"); st.id="t319u-ext-css";
+      st.textContent=".io-sp{filter:blur(5px);background:rgba(140,150,160,.35);border-radius:3px;padding:0 .25em;cursor:pointer;user-select:none;-webkit-user-select:none;transition:filter .2s,background .2s}.io-sp.on{filter:none;background:rgba(140,150,160,.18)}";
+      (document.head||document.documentElement).appendChild(st);
+    }
+    function toggle(e){
+      if(e.defaultPrevented) return;
+      var t=e.target&&e.target.closest&&e.target.closest(".io-sp");
+      if(!t) return;
+      if(e.type==="keydown"&&e.key!=="Enter"&&e.key!==" ") return;
+      e.preventDefault();
+      var on=!t.classList.contains("on");
+      t.classList.toggle("on",on);
+      t.setAttribute("aria-pressed",on?"true":"false");
+      t.setAttribute("aria-label",on?"Источник показан":"Источник скрыт — нажмите, чтобы показать");
+    }
+    document.addEventListener("click",toggle);
+    document.addEventListener("keydown",toggle);
+  }
+  window.CBR_EXT={isExt:isExt,blur:blur,gateUrl:gateUrl};
 })();

@@ -13,7 +13,6 @@
 <link rel="canonical" href="https://skb-by.github.io/cbr-news-materials/iid/timeline/">
 <link rel="alternate" hreflang="ru" href="https://skb-by.github.io/cbr-news-materials/iid/timeline/">
 <link rel="alternate" hreflang="x-default" href="https://skb-by.github.io/cbr-news-materials/iid/timeline/">
-<link rel="alternate" href="text.html" title="текстовая версия таймлайна">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="КОНТУР - I-OSINT BY">
@@ -69,8 +68,22 @@ a{color:var(--accent,#5aa9ff)}
 .axis.evt .pt{transition:left .2s}
 #sph,#cty{max-width:240px}
 </style>
+<style id="t296u-kgate-css">
+  body.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:none !important; }
+  body:not(.cbr-locked) #kgate { display:none; }
+  #kgate { max-width:420px; width:calc(100% - 24px); margin:12vh auto 0; padding:22px 22px 18px; background:var(--panel,#131922); border:1px solid var(--line,#2a3441); border-radius:3px; color:var(--text,#e6edf3); }
+  #kgate h1 { margin-bottom:10px; font-size:20px; }
+  #kgate label { display:block; font-size:12px; color:var(--muted,#8b949e); margin:10px 0 4px; }
+  #kgate input.k { width:100%; padding:9px 10px; background:var(--bg-2,#0d1219); color:var(--text,#e6edf3); border:1px solid var(--line,#2a3441); border-radius:2px;
+    font:15px var(--mono,monospace); letter-spacing:.06em; text-transform:uppercase; -webkit-text-security:disc; box-sizing:border-box; }
+  #kgate input.k.show { -webkit-text-security:none; }
+  #kgate .row { display:flex; align-items:center; gap:8px; margin:8px 0; font-size:12.5px; color:var(--muted,#8b949e); }
+  #kgate button { padding:8px 16px; background:var(--accent,#2563eb); color:#fff; border:0; border-radius:2px; font:600 13px var(--sans,sans-serif); cursor:pointer; letter-spacing:.06em; }
+  #kgate .err { color:#ffb3b5; font-size:12.5px; min-height:18px; margin-top:8px; }
+  #kgout { margin-left:8px; padding:3px 8px; background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:2px; cursor:pointer; font-size:11px; }
+</style>
 </head>
-<body>
+<body class="cbr-locked">
 <header class="cbr-bar">
   <a class="cbr-mark" href="../../"><b class="cbr-logo" tabindex="0">CBR</b><span>КОНТУР - I-OSINT BY</span></a>
   <nav class="cbr-nav">
@@ -90,8 +103,17 @@ a{color:var(--accent,#5aa9ff)}
   </nav>
   <span class="cbr-asof" id="cbr-asof"><i></i></span>
 </header>
-<noscript><p class="cbr-seo-noscript">Для интерактивной страницы нужен JavaScript. Откройте <a href="text.html">текстовая версия таймлайна</a> — тот же состав сведений списком.</p></noscript>
-<p class="cbr-seo-text"><a href="text.html">Текстовая версия таймлайна</a> — та же выгрузка списком, без JavaScript.</p>
+<form id="kgate" autocomplete="off">
+  <h1>Таймлайн сюжетов ИИД-100</h1>
+  <p class="muted">Раздел открывается по персональному ключу доступа. Ключ выдаёт администратор.</p>
+  <label for="kgk">Ключ доступа</label>
+  <input class="k" id="kgk" name="k" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX">
+  <div class="row"><label style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" id="kgsh"> показать</label>
+    <label style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" id="kgrm"> помнить на этом устройстве</label></div>
+  <button type="submit" id="kggo">ОТКРЫТЬ</button>
+  <div class="err" id="kgerr" role="status" aria-live="polite"></div>
+</form>
+
 <main>
 <h1>Таймлайн эволюции сюжетов</h1>
 <p class="muted" id="about"></p>
@@ -117,11 +139,14 @@ a{color:var(--accent,#5aa9ff)}
 <div id="more"></div>
 </main>
 <footer class="cbr-copy">© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. · <a href="https://github.com/SKB-BY/cbr-news-materials/blob/main/LICENSE">Лицензия</a> · Новости — собственность их источников.</footer>
-<script src="timeline_data.js?v=t171"></script>
+<!-- t296u-kgate: данные открываются ключом «Аналитики» -->
+<script>window.CBR_KG_CFG={"base": "../../", "static": ["timeline_data.vault.json"], "dyn": []};</script>
+<script src="../../map/kgate.js?v=t296u"></script>
+
 <script src="../../assets/asof.js?v=t171"></script>
 <script src="../../news-map/explain.js?v=t248u"></script>
 <script src="../../assets/cbr-export.js?v=t171"></script>
-<script>
+<script type="text/cbr-deferred">
 (function(){
 const T=window.CBR_TIMELINE, CX=window.CBRX||null, EX=window.CBR_EXPORT, $=id=>document.getElementById(id);
 const PAL = {"А1":["#0B5D2A","#fff"],"Б1":["#1B7A3D","#fff"],"В1":["#2E9A4F","#fff"],"Г1":["#5BB86A","#000"],"Д1":["#A8D5B0","#000"],"А2":["#0D47A1","#fff"],"Б2":["#1565C0","#fff"],"В2":["#1E88E5","#fff"],"Г2":["#64B5F6","#000"],"Д2":["#BBDEFB","#000"],"А3":["#F9A825","#000"],"Б3":["#FBC02D","#000"],"В3":["#FDD835","#000"],"Г3":["#FFEE58","#000"],"Д3":["#FFF59D","#000"],"А4":["#EF6C00","#fff"],"Б4":["#FB8C00","#000"],"В4":["#FFA726","#000"],"Г4":["#FFCC80","#000"],"Д4":["#BDBDBD","#000"],"А5":["#B71C1C","#fff"],"Б5":["#C62828","#fff"],"В5":["#E53935","#fff"],"Г5":["#EF5350","#000"],"Д5":["#4A0000","#fff"]};

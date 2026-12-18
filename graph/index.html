@@ -80,14 +80,14 @@
 <style id="t296u-kgate-css">
   body.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:none !important; }
   body:not(.cbr-locked) #kgate { display:none; }
-  #kgate { max-width:420px; width:calc(100% - 24px); margin:12vh auto 0; padding:22px 22px 18px; background:var(--panel); border:1px solid var(--line); border-radius:3px; }
-  #kgate h1 { margin-bottom:10px; }
-  #kgate label { display:block; font-size:12px; color:var(--muted); margin:10px 0 4px; }
-  #kgate input.k { width:100%; padding:9px 10px; background:var(--bg-2); color:var(--text); border:1px solid var(--line); border-radius:2px;
-    font:15px var(--mono); letter-spacing:.06em; text-transform:uppercase; -webkit-text-security:disc; box-sizing:border-box; }
+  #kgate { max-width:420px; width:calc(100% - 24px); margin:12vh auto 0; padding:22px 22px 18px; background:var(--panel,#131922); border:1px solid var(--line,#2a3441); border-radius:3px; color:var(--text,#e6edf3); }
+  #kgate h1 { margin-bottom:10px; font-size:20px; }
+  #kgate label { display:block; font-size:12px; color:var(--muted,#8b949e); margin:10px 0 4px; }
+  #kgate input.k { width:100%; padding:9px 10px; background:var(--bg-2,#0d1219); color:var(--text,#e6edf3); border:1px solid var(--line,#2a3441); border-radius:2px;
+    font:15px var(--mono,monospace); letter-spacing:.06em; text-transform:uppercase; -webkit-text-security:disc; box-sizing:border-box; }
   #kgate input.k.show { -webkit-text-security:none; }
-  #kgate .row { display:flex; align-items:center; gap:8px; margin:8px 0; font-size:12.5px; color:var(--muted); }
-  #kgate button { padding:8px 16px; background:var(--accent); color:#fff; border:0; border-radius:2px; font:600 13px var(--sans); cursor:pointer; letter-spacing:.06em; }
+  #kgate .row { display:flex; align-items:center; gap:8px; margin:8px 0; font-size:12.5px; color:var(--muted,#8b949e); }
+  #kgate button { padding:8px 16px; background:var(--accent,#2563eb); color:#fff; border:0; border-radius:2px; font:600 13px var(--sans,sans-serif); cursor:pointer; letter-spacing:.06em; }
   #kgate .err { color:#ffb3b5; font-size:12.5px; min-height:18px; margin-top:8px; }
   #kgout { margin-left:8px; padding:3px 8px; background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:2px; cursor:pointer; font-size:11px; }
 </style>
@@ -319,15 +319,15 @@ function showNode(id){ const n=N[id]; if(!n) return; const k=KIND[n.kind]||KIND.
   card.innerHTML=h; card.style.display="block"; bindCard(card, id);
   if(inReg && n.n) loadReg(()=>{ const rn=REG.nodes[id], box=document.getElementById("mats"); if(!box) return; if(!rn){ box.textContent="нет материалов"; return; }
     const its=rn.it.map(([hh,how,mt])=>[hh,how,REG.items[hh],mt]).filter(x=>x[2]).sort((a,b)=>a[2][0]<b[2][0]?1:-1).slice(0,30);
-    box.innerHTML=`<ul>${its.map(([hh,how,it])=>`<li>${esc(it[0])} · ${esc(it[1])} ${oib(it[5],hh,0,it[2])}${it[6]?" → "+oib(it[6],hh,1,it[2]):""} <span class="m">${esc(st(it[6]||it[5]))}</span><br><a href="${esc(it[2])}" target="_blank" rel="noopener">${esc(it[3])}</a>${it[4]?`<br><span class="m">по-русски: ${esc(it[4])}</span>`:""}<br>${it[8]!=null&&CX?CX.okrBadge(it[8],it[9],{h:hh,lvl:"doc"}):""} ${it[10]!=null&&CX?CX.subjBadge(it[10],{h:hh}):""}</li>`).join("")}</ul>${rn.it.length>30?`<p class="m">показаны 30 последних из ${rn.it.length}; все — на Карте реестра</p>`:""}`; }); }
+    box.innerHTML=`<ul>${its.map(([hh,how,it])=>{const _ext=!!(window.CBR_EXT&&CBR_EXT.isExt(it[1],it[2]));return `<li>${esc(it[0])} · ${_ext?CBR_EXT.blur(it[1]):esc(it[1])} ${oib(it[5],hh,0,it[2])}${it[6]?" → "+oib(it[6],hh,1,it[2]):""} <span class="m">${esc(st(it[6]||it[5]))}</span><br>${_ext?`<a href="${CBR_EXT.gateUrl("../")}" title="Источник ограничен: доступ по ключу (ИИД-100)">${esc(it[3])}</a>`:`<a href="${esc(it[2])}" target="_blank" rel="noopener">${esc(it[3])}</a>`}${it[4]?`<br><span class="m">по-русски: ${esc(it[4])}</span>`:""}<br>${it[8]!=null&&CX?CX.okrBadge(it[8],it[9],{h:hh,lvl:"doc"}):""} ${it[10]!=null&&CX?CX.subjBadge(it[10],{h:hh}):""}</li>`;}).join("")}</ul>${rn.it.length>30?`<p class="m">показаны 30 последних из ${rn.it.length}; все — на Карте реестра</p>`:""}`; }); }
 function showEdge(eid){ const e=E.find(x=>x.id===eid); if(!e) return; const card=document.getElementById("card");
   let h=`<button class="x" aria-label="закрыть">×</button><h3>${esc(e.type)}</h3><span class="tag" style="background:${GROUP[e.g].color}">${esc(e.g)}</span>${okrB(e)}`;
   h+=`<div>${nodeLink(e.s)} → ${nodeLink(e.t)}</div>`;
   if(e.basis) h+=`<div class="m">Основание: ${esc(e.basis)}</div>`;
   if(e.date) h+=`<div class="m">Дата: ${esc(e.date)}</div>`;
   h+=fl(e);
-  h+=`<div><a href="${esc(e.url)}" target="_blank" rel="noopener">источник</a>${e.n>1?` <span class="m">· оснований: ${e.n}</span>`:""}</div>`;
-  if(e.ev&&e.ev.length) h+=`<b>Предложения-основания</b><ul>${e.ev.map(x=>`<li><a href="${esc(x[0])}" target="_blank" rel="noopener">${esc((x[1]||"").slice(0,16))}</a>${x[2]?": «"+esc(x[2])+"»":""}</li>`).join("")}</ul>`;
+  h+=`<div>${window.CBR_EXT&&CBR_EXT.isExt("",e.url)?`<a href="${CBR_EXT.gateUrl("../")}" title="Источник ограничен: доступ по ключу (ИИД-100)">источник (доступ по ключу)</a>`:`<a href="${esc(e.url)}" target="_blank" rel="noopener">источник</a>`}${e.n>1?` <span class="m">· оснований: ${e.n}</span>`:""}</div>`;
+  if(e.ev&&e.ev.length) h+=`<b>Предложения-основания</b><ul>${e.ev.map(x=>`<li>${window.CBR_EXT&&CBR_EXT.isExt("",x[0])?`<a href="${CBR_EXT.gateUrl("../")}" title="Источник ограничен: доступ по ключу (ИИД-100)">${esc((x[1]||"").slice(0,16))}</a>`:`<a href="${esc(x[0])}" target="_blank" rel="noopener">${esc((x[1]||"").slice(0,16))}</a>`}${x[2]?": «"+esc(x[2])+"»":""}</li>`).join("")}</ul>`;
   card.innerHTML=h; card.style.display="block"; bindCard(card, null); }
 function bindCard(card, id){
   card.querySelector(".x").onclick=()=>{ card.style.display="none"; };

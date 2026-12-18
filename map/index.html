@@ -131,14 +131,14 @@
 <style id="t296u-kgate-css">
   body.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:none !important; }
   body:not(.cbr-locked) #kgate { display:none; }
-  #kgate { max-width:420px; width:calc(100% - 24px); margin:12vh auto 0; padding:22px 22px 18px; background:var(--panel); border:1px solid var(--line); border-radius:3px; }
-  #kgate h1 { margin-bottom:10px; }
-  #kgate label { display:block; font-size:12px; color:var(--muted); margin:10px 0 4px; }
-  #kgate input.k { width:100%; padding:9px 10px; background:var(--bg-2); color:var(--text); border:1px solid var(--line); border-radius:2px;
-    font:15px var(--mono); letter-spacing:.06em; text-transform:uppercase; -webkit-text-security:disc; box-sizing:border-box; }
+  #kgate { max-width:420px; width:calc(100% - 24px); margin:12vh auto 0; padding:22px 22px 18px; background:var(--panel,#131922); border:1px solid var(--line,#2a3441); border-radius:3px; color:var(--text,#e6edf3); }
+  #kgate h1 { margin-bottom:10px; font-size:20px; }
+  #kgate label { display:block; font-size:12px; color:var(--muted,#8b949e); margin:10px 0 4px; }
+  #kgate input.k { width:100%; padding:9px 10px; background:var(--bg-2,#0d1219); color:var(--text,#e6edf3); border:1px solid var(--line,#2a3441); border-radius:2px;
+    font:15px var(--mono,monospace); letter-spacing:.06em; text-transform:uppercase; -webkit-text-security:disc; box-sizing:border-box; }
   #kgate input.k.show { -webkit-text-security:none; }
-  #kgate .row { display:flex; align-items:center; gap:8px; margin:8px 0; font-size:12.5px; color:var(--muted); }
-  #kgate button { padding:8px 16px; background:var(--accent); color:#fff; border:0; border-radius:2px; font:600 13px var(--sans); cursor:pointer; letter-spacing:.06em; }
+  #kgate .row { display:flex; align-items:center; gap:8px; margin:8px 0; font-size:12.5px; color:var(--muted,#8b949e); }
+  #kgate button { padding:8px 16px; background:var(--accent,#2563eb); color:#fff; border:0; border-radius:2px; font:600 13px var(--sans,sans-serif); cursor:pointer; letter-spacing:.06em; }
   #kgate .err { color:#ffb3b5; font-size:12.5px; min-height:18px; margin-top:8px; }
   #kgout { margin-left:8px; padding:3px 8px; background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:2px; cursor:pointer; font-size:11px; }
 </style>
@@ -374,11 +374,12 @@ function nodeRels(id){ return C.rels.filter(r=>r.a===id||r.b===id); }
 function nm(id,lab){ if(id){ const r=byId[id]; if(r) return short(r); const c=C.nodes[id]; return c?c.name:id; } return lab?lab[1]:"—"; }
 function itemLi(x){ const [h,how,it]=x, code=it[6]||it[5];
   const sp=it[7].map(s=>(SPHL[s[0]]?s[0]:s[0])+(s[1]?" — "+s[1]:"")).join("; ");
-  return `<li><span class="m">${esc(it[0])} · ${esc(it[1])}</span> ${oib(it[5],h,0,it[2])}${it[6]?" → "+oib(it[6],h,1,it[2]):""} <span class="m">${esc(st(code))}</span><br>`
-    +`<a href="${esc(it[2])}" target="_blank" rel="noopener">${esc(it[3])}</a>${it[4]?`<br><span class="muted">по-русски: ${esc(it[4])}</span>`:""}`
+  const _ext=!!(window.CBR_EXT&&CBR_EXT.isExt(it[1],it[2]));
+  return `<li><span class="m">${esc(it[0])} · ${_ext?CBR_EXT.blur(it[1]):esc(it[1])}</span> ${oib(it[5],h,0,it[2])}${it[6]?" → "+oib(it[6],h,1,it[2]):""} <span class="m">${esc(st(code))}</span><br>`
+    +(_ext?`<a href="${CBR_EXT.gateUrl("../")}" title="Источник ограничен: доступ по ключу (ИИД-100)">${esc(it[3])}</a>`:`<a href="${esc(it[2])}" target="_blank" rel="noopener">${esc(it[3])}</a>`)+`${it[4]?`<br><span class="muted">по-русски: ${esc(it[4])}</span>`:""}`
     +`<br><span class="m">${[sp?"сфера: "+esc(sp):"", okr(it[8],it[9],{h,lvl:"doc"})+subj(it[10],h).replace(/^ · /,""), "связь: "+esc(HOWL[how]||how)+(x[3]?" «"+esc(x[3])+"»":"")].filter(Boolean).join(" · ")}</span></li>`; }
 const HOWL={"источник":"сайт компании","заголовок":"имя в заголовке","текст":"имя в тексте","контур":"упоминание контура"};
-function relLi(r){ const ev=r.ev.map(e=>`<a href="${esc(e[0])}" target="_blank" rel="noopener">${esc(e[1].slice(0,10))}</a>${e[2]?": «"+esc(e[2])+"»":""}`).join("<br>");
+function relLi(r){ const ev=r.ev.map(e=>(window.CBR_EXT&&CBR_EXT.isExt("",e[0])?`<a href="${CBR_EXT.gateUrl("../")}" title="Источник ограничен: доступ по ключу (ИИД-100)">${esc(e[1].slice(0,10))}</a>`:`<a href="${esc(e[0])}" target="_blank" rel="noopener">${esc(e[1].slice(0,10))}</a>`)+`${e[2]?": «"+esc(e[2])+"»":""}`).join("<br>");
   return `<li><b>${esc(r.t)}</b>: ${esc(nm(r.a,r.al))} → ${esc(nm(r.b,r.bl))}${r.d?" ("+esc(r.d)+")":""} <span class="m">· материалов ${r.n} · ${okr(r.s2,r.s1,{lvl:"rel",q:(r.ev[0]||[])[2],n:r.ev.length})}</span><br><span class="m">${ev}</span></li>`; }
 function cardC(id){ const n=C.nodes[id]; if(!n) return `<h2>Сведения</h2><p class="muted">Материалов с кодом ОИ 5×5, связанных с этой организацией (имя, псевдоним, сайт компании), в базе нет. Связей нет — значит, их нет.</p>`;
   const its=nodeItems(id), rs=nodeRels(id), f=FL(), on=factive(f);
@@ -534,7 +535,8 @@ unplaced.forEach(n=>{ const li=document.createElement("li");
     const nodes=S.map(x=>{ const r=x.r||{}; return {id:x.id, kind:r.kind||x.n.kind, country:r.country||x.n.country, name:x.n.name, sponsor:r.sponsor||"", role_focus:r.role_focus||"", url:r.url||"", source_url:r.source_url||"",
       customers:r.customers||"", ubo_name:r.ubo_name||"", tier_level:r.tier_level||"", address:r.address||"", src:x.n.src, materials:x.ni, relations:x.nr, label:x.n.name}; });
     const items=[]; S.forEach(x=>nodeItems(x.id).forEach(([h,how,it,mt])=>{ const code=it[6]||it[5]||"";
-      items.push({node_id:x.id, node:x.n.name, item_id:h, date:it[0], src:it[1], url:it[2], title:it[3], title_ru:it[4]||"", oi0:it[5]||"", oi1:it[6]||"", oi:code, status:st(code),
+      const _ext=!!(window.CBR_EXT&&CBR_EXT.isExt(it[1],it[2]));
+      items.push({node_id:x.id, node:x.n.name, item_id:h, date:it[0], src:_ext?"‹источник скрыт›":it[1], url:_ext?"":it[2], title:it[3], title_ru:it[4]||"", oi0:it[5]||"", oi1:it[6]||"", oi:code, status:st(code),
         okr:it[8]!=null?it[8]:"", okr_score:it[9]!=null?it[9]:"", subj:it[10]!=null?it[10]:"", spheres:(it[7]||[]).map(a=>a[0]+(a[1]?" · "+a[1]:"")).join("; "), how, matched:mt||""}); }));
     const links=[]; D.links.forEach((l,i)=>{ if(ids.has(l.from)&&ids.has(l.to)) links.push({id:"reg:"+i, s:l.from, t:l.to, type:l.type, group:"реестр", basis:l.basis||"", url:l.source||"", date:"", n:1, okr:"", okr_score:""}); });
     C.rels.forEach((r,i)=>{ if(r.a&&r.b&&ids.has(r.a)&&ids.has(r.b)) links.push({id:"ctr:"+i, s:r.a, t:r.b, type:r.t, group:"контур", basis:"цитаты из материалов (контур)", url:(r.ev&&r.ev[0]&&r.ev[0][0])||"", date:r.d||"", n:r.n||0, okr:r.s2!=null?r.s2:"", okr_score:r.s1!=null?r.s1:""}); });
