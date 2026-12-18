@@ -321,7 +321,7 @@
 | cyber.ee (news) | подключён (t163u) | HTML-листинг | 12 / 0 / вне ключей (e-gov, крипто) |
 | frankenburg.tech (news) | подключён (t163u) | HTML-листинг (сервер) + RSS с бокса | 17 / 0 / вне окна или вне ключей |
 
-Компании перечня «Эстония» (THREOD SYSTEMS AS, Milrem Robotics и 6 офисов, DefSecIntel, Meridein Grupp OÜ, Cybernetica AS и офис в Тарту, Frankenburg Technologies OÜ, Lendurai OÜ) — в [companies.csv](companies.csv) и на [карте реестра](map/); узлы без точки и причины — в [map/UNLOCATED.md](map/UNLOCATED.md). Frankenburg SIA (Латвия) и LTD (Великобритания) на официальном сайте не подтверждены — отдельных карточек нет.
+Компании перечня «Эстония» (THREOD SYSTEMS AS, Milrem Robotics и 6 офисов, DefSecIntel, Meridein Grupp OÜ, Cybernetica AS и офис в Тарту, Frankenburg Technologies OÜ, Lendurai OÜ) — в реестре и на [карте реестра](map/); узлы без точки и причины — в списке узлов без точки на [Карте реестра](map/). Frankenburg SIA (Латвия) и LTD (Великобритания) на официальном сайте не подтверждены — отдельных карточек нет.
 
 ## Подключённые 17.11.2026 (t164u, перечень GREEN «Новости по Латвии»)
 
@@ -342,7 +342,7 @@
 
 ### Перечень GREEN «Латвия» — компании (официальные сайты, 17.11.2026)
 
-Новые карточки в [companies.csv](companies.csv) и на [карте реестра](map/): Edge Autonomy (бывш. UAV Factory; сайт перенаправляет на Redwire), Atlas Aerospace (город Рига; с 2026 — в составе XTEND), Origin Robotics, ERASER (SIA; совместные проекты с BELSS), BELSS, Brasa Defence Systems, LV-TEH, Natrix, FIXAR, Temeso, Redwire Defense Tech Riga SIA, SPH Engineering, Octopus ISR Systems (линейка Redwire), FPVfactory.space (Baltic Unmanned Solutions SIA). Aerones — была в реестре, данные обновлены. Точка на карте только по адресу с официального сайта; неподтверждённые адреса и связи из перечня помечены «не подтверждено» и перечислены в [map/UNLOCATED.md](map/UNLOCATED.md).
+Новые карточки в реестре и на [карте реестра](map/): Edge Autonomy (бывш. UAV Factory; сайт перенаправляет на Redwire), Atlas Aerospace (город Рига; с 2026 — в составе XTEND), Origin Robotics, ERASER (SIA; совместные проекты с BELSS), BELSS, Brasa Defence Systems, LV-TEH, Natrix, FIXAR, Temeso, Redwire Defense Tech Riga SIA, SPH Engineering, Octopus ISR Systems (линейка Redwire), FPVfactory.space (Baltic Unmanned Solutions SIA). Aerones — была в реестре, данные обновлены. Точка на карте только по адресу с официального сайта; неподтверждённые адреса и связи из перечня помечены «не подтверждено» и перечислены в списке узлов без точки на [Карте реестра](map/).
 
 ### Перечни GREEN по странам
 
@@ -406,7 +406,7 @@
 
 ### Перечень GREEN «Литва» и «Иран» — компании (17.11.2026)
 
-Новые карточки в [companies.csv](companies.csv) и на [карте реестра](map/). Литва (18; только официальные сайты): адрес подтверждён и стоит точка — Granta Autonomy (Mokslininkų g. 2, Vilnius), Loveta / Dronai.lt (Mindaugo g. 16, Vilnius); профиль подтверждён, адрес — не подтверждено: Monopulse, Airvolve, Baltic Viper, RSI Europe, UDS, Luna Robotics, IT logika (DBOX), HEIGHT Technologies, PDKINEMATICS, Broswarm; сайт не открылся или без текста — не подтверждено: Ostara, DronMoto, Elarionas, TIGBIS, MyResearch, Aerodiagnostika. Иран (12): статус и адреса по санкционным спискам — HESA (OFAC SDN #11195), Qods Aviation Industries (#16418), Baharestan Kish (#39036, UK IRN0224), Shakad Sanat Asmari (ЕС, Регламент 2024/1971; UK IRN0225), Sarmad Electronic Sepahan (#45696, UK IRN0207), Kimia Part Sivan / KIPAS (#33575), Fateh Aseman Sharif (#48682), Bonyan Danesh Shargh (#48730, UK IRN0210), Oje Parvaz Mado Nafar (#33594), Kavan Electronics Behrad (#46913); по официальным сайтам — Avatdrone (Шираз), Tonb Software Development (Тегеран, Shahrak-e Gharb). Точки иранских компаний — по городу из санкционной записи или сайта. Узлы без точки и причины — в [map/UNLOCATED.md](map/UNLOCATED.md).
+Новые карточки в реестре и на [карте реестра](map/). Литва (18; только официальные сайты): адрес подтверждён и стоит точка — Granta Autonomy (Mokslininkų g. 2, Vilnius), Loveta / Dronai.lt (Mindaugo g. 16, Vilnius); профиль подтверждён, адрес — не подтверждено: Monopulse, Airvolve, Baltic Viper, RSI Europe, UDS, Luna Robotics, IT logika (DBOX), HEIGHT Technologies, PDKINEMATICS, Broswarm; сайт не открылся или без текста — не подтверждено: Ostara, DronMoto, Elarionas, TIGBIS, MyResearch, Aerodiagnostika. Иран (12): статус и адреса по санкционным спискам — HESA (OFAC SDN #11195), Qods Aviation Industries (#16418), Baharestan Kish (#39036, UK IRN0224), Shakad Sanat Asmari (ЕС, Регламент 2024/1971; UK IRN0225), Sarmad Electronic Sepahan (#45696, UK IRN0207), Kimia Part Sivan / KIPAS (#33575), Fateh Aseman Sharif (#48682), Bonyan Danesh Shargh (#48730, UK IRN0210), Oje Parvaz Mado Nafar (#33594), Kavan Electronics Behrad (#46913); по официальным сайтам — Avatdrone (Шираз), Tonb Software Development (Тегеран, Shahrak-e Gharb). Точки иранских компаний — по городу из санкционной записи или сайта. Узлы без точки и причины — в списке узлов без точки на [Карте реестра](map/).
 
 ## Подключённые 17.11.2026 (поиск источников проекта «Контур»)
 

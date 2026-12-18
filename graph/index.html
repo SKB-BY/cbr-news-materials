@@ -103,7 +103,6 @@
     <a href="../news-map/">Новостная карта</a>
     <a href="../map/">Карта реестра</a>
     <a class="on" href="../graph/">Граф связей</a>
-    <a href="../companies.csv">Реестр сил и компаний</a>
     <a href="../OI_5x5.html">ОИ 5×5</a>
     <a href="../data/oi5x5/">Данные ОИ 5×5</a>
     <a href="../data/mention_gap.html">Разрыв упоминаний</a>
@@ -124,7 +123,7 @@
   <div class="err" id="kgerr" role="status" aria-live="polite"></div>
 </form>
 
-<noscript><p class="cbr-seo-noscript">Для интерактивной страницы нужен JavaScript. Откройте <a href="text.html">текстовая версия графа</a> — тот же состав сведений списком.</p></noscript>
+<noscript><p class="cbr-seo-noscript">Для интерактивной страницы нужен JavaScript.</p></noscript>
 <div id="wrap">
   <aside id="side">
 
@@ -169,10 +168,10 @@
     <h2>Выгрузка</h2>
     <div id="exp"></div>
     <div class="row">Картинка текущего вида: <button id="g3png">PNG</button><button id="g3svg">SVG</button></div>
-    <p class="muted">Полные файлы (собираются при каждой выгрузке среза): <a href="graph.graphml">весь граф GraphML</a> · <a href="registry.graphml">весь реестр GraphML</a> · <a href="graph.json">весь граф JSON</a>.</p>
+    <p class="muted">Выгрузка текущего среза (с учётом фильтров) — кнопками CSV, JSON и GraphML выше; файлы собираются в браузере.</p>
     <details class="cbr-help-inline" id="cbr-legend"><summary>Справка: окрас, субъективность, ОИ 5×5</summary></details>
     <h2>Правила графа</h2>
-    <p class="muted">Связь есть, только если у неё есть основание с URL источника: аналитические связи реестра (<a href="../map/links.json">links.json</a>), исполнители программ DARPA (evidence_url из <a href="../darpa-programs/data/darpa_program_orgs.csv">darpa_program_orgs.csv</a>), принадлежность программы DARPA (страница darpa.mil), связи контура между узлами с цитатами из материалов. Совместное упоминание в одном материале связью не считается и в граф не входит (правило t167u: если связей нет — то их нет). Публичные лица — только из публичных материалов контура, без контактов. Окрас связи — среднее Sentiment Score по предложениям-основаниям, как на картах.</p>
+    <p class="muted">Связь есть, только если у неё есть основание с URL источника: аналитические связи реестра, исполнители программ DARPA (evidence_url из <a href="../darpa-programs/data/darpa_program_orgs.csv">darpa_program_orgs.csv</a>), принадлежность программы DARPA (страница darpa.mil), связи контура между узлами с цитатами из материалов. Совместное упоминание в одном материале связью не считается и в граф не входит (правило t167u: если связей нет — то их нет). Публичные лица — только из публичных материалов контура, без контактов. Окрас связи — среднее Sentiment Score по предложениям-основаниям, как на картах.</p>
     <footer class="cbr-copy">© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. <a href="https://github.com/SKB-BY/cbr-news-materials/blob/main/LICENSE" target="_blank" rel="noopener">Лицензия</a>. Новости — собственность их источников.<br>Граф: <a href="https://js.cytoscape.org" target="_blank" rel="noopener">Cytoscape.js</a> 3.35.0 (MIT, <a href="vendor/LICENSE-cytoscape.txt">лицензия</a>), локальная копия.</footer>
   </aside>
   <div id="main"><div id="cy"></div><div id="card"></div><div id="status"></div></div>

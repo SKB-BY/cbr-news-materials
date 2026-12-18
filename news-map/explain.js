@@ -309,16 +309,15 @@ var SIDE_MENU=[
     ["Почему: триггеры","forecast/WHY.html"],["Разборы прогноза","forecast/CASES.html"]]},
   {g:"Карты и связи",i:"map",items:[["Новостная карта","news-map/"],["Карта реестра","map/"],["Граф связей","graph/"]]},
   {g:"БПЛА",i:"key",items:[["Аналитика","bpla/analytics/"]]},   /* t251u: закрытый раздел (по ключу доступа) */
-  {g:"Реестр",i:"db",items:[["Реестр сил и компаний","companies.csv"],["Программы DARPA","darpa-programs/"],["Разрыв упоминаний","data/mention_gap.html"]]},
+  {g:"Реестр",i:"db",items:[["Программы DARPA","darpa-programs/"],["Разрыв упоминаний","data/mention_gap.html"]]},
   {g:"ОИ 5×5 и методика",i:"grid",items:[["ОИ 5×5","OI_5x5.html"],["Цветная матрица ОИ 5×5","oi-5x5/"],["Данные ОИ 5×5","data/oi5x5/"],
     ["Методика ИИД-100","iid/IID_METHOD.html"],["Формулы прогноза","forecast/FORMULAS.html"],["Аудит и ограничения","AUDIT.html"]]},
   {g:"Источники",i:"src",items:[["Источники сбора","SOURCES.html"],["Журнал подключений","INGEST_LOG.html"]]},
   {t:"Поиск",i:"search",u:"search.html"},
   {t:"Обратная связь",i:"chat",u:"https://github.com/SKB-BY/cbr-news-materials/issues/new/choose"}   /* t248u: GitHub Issues, без контактов */
 ];
-var SIDE_ALT={"news-map/":["news-map/text.html","Текстовая версия"],"map/":["map/text.html","Текстовая версия"],"graph/":["graph/text.html","Текстовая версия"],
-  "iid/timeline/":["iid/timeline/text.html","Текстовая версия"],"news-map/text.html":["news-map/","Интерактивная версия"],"map/text.html":["map/","Интерактивная версия"],
-  "graph/text.html":["graph/","Интерактивная версия"],"iid/timeline/text.html":["iid/timeline/","Интерактивная версия"]};
+var SIDE_ALT={"news-map/":["news-map/text.html","Текстовая версия"],   /* t313u: map/text.html и graph/text.html не публикуются (шифрование) */
+  "iid/timeline/":["iid/timeline/text.html","Текстовая версия"],"news-map/text.html":["news-map/","Интерактивная версия"],"iid/timeline/text.html":["iid/timeline/","Интерактивная версия"]};
 var ICO={home:"M3 11l9-7 9 7v9H15v-6H9v6H3z",doc:"M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7",map:"M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14",
   db:"M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3",
   grid:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",src:"M5 18.5h.01M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16",
