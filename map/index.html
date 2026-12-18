@@ -66,6 +66,7 @@
   .mk.agency { background:#0b8f7c; border-radius:4px; }
   .mk.company { background:#1a56c4; border-radius:50%; }
   .mk.outside { background:#7a3fd4; border-radius:50%; }
+  .mk.cis { background:#4d7c0f; border-radius:3px; } /* t314u: Компания СНГ */
   .mk.threat { background:#e5484d; border-radius:50%; outline:3px solid #e5484d66; outline-offset:2px; }
   .mk.research { background:#0e7490; border-radius:30%; }
   .mk.external { background:#fff; border:3px dashed #c47a0a; border-radius:50%; }
@@ -233,6 +234,7 @@ const KIND = {
   agency:{label:"Организация (агентство)", color:"#0f9d8a"},
   company:{label:"Компания США / Европы / Украины", color:"#1a56c4"},
   outside:{label:"Компания вне США/Европы", color:"#8a63d2"},
+  cis:{label:"Компания СНГ", color:"#4d7c0f"}, /* t314u */
   research:{label:"НИИ / университет / лаборатория (исполнитель DARPA)", color:"#0e7490"},
   threat:{label:"Объект анализа угроз (Иран)", color:"#e5484d"},
   external:{label:"Внешний узел (нет в реестре)", color:"#d08a1e"},
@@ -255,8 +257,14 @@ const LINK = {
   partner:{label:"Партнёрство / испытания / инвестиции (с источником; не подчинённость)", color:"#9333ea", dash:"10 4 2 4", short:"партнёрство"},
   contract:{label:"Исполнитель программы DARPA (контракт / грант, USAspending)", color:"#0e7490", dash:"1 4", short:"контракт DARPA"}
 };
+/* t314u (GREEN 18.12.2026): компании на территории России / Республики Беларусь (и других стран СНГ) — категория «Компания СНГ»,
+   а не «Компания США / Европы / Украины». Признак: region RU/BY (или коды других стран СНГ) либо страна из списка СНГ. */
+const CIS_REGIONS = new Set(["RU","BY","KZ","AM","KG","UZ","TJ","AZ","MD","TM"]);
+const CIS_COUNTRIES = new Set(["россия","рф","российская федерация","russia","беларусь","республика беларусь","рб","belarus","казахстан","kazakhstan","армения","armenia","киргизия","кыргызстан","kyrgyzstan","узбекистан","uzbekistan","таджикистан","tajikistan","азербайджан","azerbaijan","молдова","moldova","туркменистан","turkmenistan"]);
+function isCIS(n){ if(CIS_REGIONS.has(String(n.region||"").trim().toUpperCase())) return true;
+  return String(n.country||"").split(/[\/,;]/).some(p=>CIS_COUNTRIES.has(p.trim().toLowerCase())); }
 function cat(n){ if(n.src==="контур") return "contour"; if(n.external) return "external"; if(n.threat) return "threat"; if(n.kind==="program") return "program";
-  if(n.kind==="agency") return "agency"; if(n.kind==="research") return "research"; return n.region==="outside" ? "outside" : "company"; }
+  if(n.kind==="agency") return "agency"; if(n.kind==="research") return "research"; if(isCIS(n)) return "cis"; return n.region==="outside" ? "outside" : "company"; }
 function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 function urls(s){ return (s||"").split(/\s+/).filter(Boolean).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//,"").slice(0,60))}</a>`).join("<br>"); }
 function short(n){ return n.name.split(" — ")[0]; }
@@ -267,7 +275,7 @@ const placed = nodes.filter(n=>n.lat!=null && n.lon!=null), unplaced = nodes.fil
 // one point per published location: nodes with identical coordinates share one marker (no jitter)
 const points = {};
 placed.forEach(n=>{ const k=n.lat.toFixed(6)+","+n.lon.toFixed(6); n._k=k; (points[k]=points[k]||{k, lat:n.lat, lon:n.lon, nodes:[]}).nodes.push(n); });
-const ORDER = ["threat","program","agency","research","contour","external","outside","company"];
+const ORDER = ["threat","program","agency","research","contour","external","outside","cis","company"];
 Object.values(points).forEach(p=>p.nodes.sort((a,b)=>ORDER.indexOf(cat(a))-ORDER.indexOf(cat(b))||a.name.localeCompare(b.name)));
 
 // Map: attribution control disabled (no bottom-right widget); credit is plain text in the side panel footer.
@@ -383,7 +391,7 @@ function cardC(id){ const n=C.nodes[id]; if(!n) return `<h2>Сведения</h2
 function cardOnly(id){ const n=C.nodes[id]; return `<div class="pp"><h3>${esc(n.name)}</h3><span class="tag" style="background:#d08a1e">из контура · нет в реестре</span> <span class="nopt">без точки</span><dl><dt>Тип</dt><dd>${esc({company:"компания",agency:"организация",program:"программа",research:"НИИ / университет"}[n.kind]||n.kind)}</dd>${n.country?`<dt>Страна</dt><dd>${esc(n.country)}</dd>`:""}<dt>Локация</dt><dd>нет подтверждённого адреса с официальной или реестровой страницы</dd></dl>${cardC(id)}</div>`; }
 
 const LIVE = C.live || null, NEWP = new Set((LIVE&&LIVE.new_pts)||[]);
-const vis = {contour:true, program:true, agency:true, research:true, company:true, outside:true, threat:true, external:true};
+const vis = {contour:true, program:true, agency:true, research:true, company:true, outside:true, cis:true, threat:true, external:true};
 const markers = {}, lines = [];
 const mLayer = L.layerGroup().addTo(map), lLayer = L.layerGroup().addTo(map);
 let showApprox = true;

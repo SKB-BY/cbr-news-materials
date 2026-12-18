@@ -5,32 +5,32 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 1069,
+"evidence_count": 1073,
 "evidence": [
+{
+"url": "https://tass.ru/armiya-i-opk/28430425",
+"published_at": "2026-12-18T04:32:12Z",
+"quote": "Комвзвода Ворон сообщил об уничтожении станции РЭБ и пункт БПЛА ВСУ"
+},
+{
+"url": "https://tass.ru/armiya-i-opk/28430423",
+"published_at": "2026-12-18T04:31:50Z",
+"quote": "Бойцы \"Севера\" уничтожили свыше 10 пунктов БПЛА ВСУ у Харькова за неделю"
+},
+{
+"url": "https://rg.ru/2026/12/18/reg-ufo/drony-vsu-atakovali-rostovskuiu-oblast-bpla-sbity-nad-3-rajonami-i-taganrogom.html",
+"published_at": "2026-12-18T04:10:22Z",
+"quote": "Дроны ВСУ атаковали Ростовскую область, БПЛА сбиты над 3 районами и Таганрогом"
+},
+{
+"url": "https://tass.ru/armiya-i-opk/28430365",
+"published_at": "2026-12-18T04:02:39Z",
+"quote": "Ростех сообщил, что \"Зубр\" сбил уже сотни беспилотников ВСУ"
+},
 {
 "url": "https://ria.ru/20261218/spetsoperatsiya-2139339935.html",
 "published_at": "2026-12-18T03:35:11Z",
 "quote": "Дроноводы \"Севера\" за неделю уничтожили более 50 боевиков ВСУ"
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28430249",
-"published_at": "2026-12-18T03:03:34Z",
-"quote": "Группировка \"Север\" уничтожила 10 пунктов БПЛА с боевиками ВСУ"
-},
-{
-"url": "https://ria.ru/20261218/spetsoperatsiya-2139337850.html",
-"published_at": "2026-12-18T03:03:29Z",
-"quote": "Комбат \"Севера\" объяснил, почему мало просто сбить дрон \"Баба-яга\" ВСУ"
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28430239",
-"published_at": "2026-12-18T03:02:39Z",
-"quote": "Группировка \"Север\" сбила 120 беспилотников ВСУ"
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28430257",
-"published_at": "2026-12-18T03:01:46Z",
-"quote": "БПЛА \"Севера\" поразили четыре огневые группы ВСУ под Харьковом и Сумами"
 }
 ],
 "sentiment": {
@@ -205,8 +205,13 @@
 "to": "ent_0a0009fc82d3fadc",
 "type": "применение",
 "event_date": null,
-"evidence_count": 90,
+"evidence_count": 91,
 "evidence": [
+{
+"url": "https://tass.ru/armiya-i-opk/28430423",
+"published_at": "2026-12-18T04:31:50Z",
+"quote": "Бойцы \"Севера\" уничтожили свыше 10 пунктов БПЛА ВСУ у Харькова за неделю"
+},
 {
 "url": "https://tass.ru/armiya-i-opk/28430257",
 "published_at": "2026-12-18T03:01:46Z",
@@ -226,11 +231,6 @@
 "url": "https://tass.ru/armiya-i-opk/28425825",
 "published_at": "2026-12-17T05:04:22Z",
 "quote": "\"Север\" поразил более пяти гранатометов и минометов ВСУ в Харьковской области"
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28425747",
-"published_at": "2026-12-17T04:30:36Z",
-"quote": "Боец Клим: расчет \"МСТА-С\" уничтожил более 25 блиндажей с ВСУ на Харьковщине"
 }
 ],
 "sentiment": {
@@ -7200,6 +7200,46 @@
 }
 },
 {
+"id": "rel_f6af66de4c02d6c4",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_7bfad24d9b0db5c3",
+"type": "применение",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://rg.ru/2026/12/18/reg-ufo/drony-vsu-atakovali-rostovskuiu-oblast-bpla-sbity-nad-3-rajonami-i-taganrogom.html",
+"published_at": "2026-12-18T04:10:22Z",
+"quote": "Дроны ВСУ атаковали Ростовскую область, БПЛА сбиты над 3 районами и Таганрогом"
+},
+{
+"url": "https://rg.ru/2026/12/12/reg-ufo/v-taganroge-posle-raketnoj-ataki-vsu-vvedut-regionalnyj-rezhim-chs.html",
+"published_at": "2026-12-12T14:12:04Z",
+"quote": "Ростовские власти приняли решение ввести в Таганроге, который пострадал после террористического ракетного удара ВСУ 9 декабря, региональный режим чрезвычайной ситуации."
+},
+{
+"url": "https://eadaily.com/ru/news/2026/11/17/pererezayut-suhoputnyy-koridor-v-krym-drony-vsu-udarili-po-mostu-na-trasse-r-280",
+"published_at": "2026-11-17T11:46:00Z",
+"quote": "ВСУ предприняли попытку перерезать сухопутный коридор в Крым: сегодня утром, 17 ноября, украинские беспилотники нанесли прицельный удар по мосту через реку Миус на 96—97 километре федеральной трассы Р-280 «Новороссия» в Неклиновском районе "
+},
+{
+"url": "https://defence-ua.com/news/zsu_naroschujut_zastosuvannja_raket_neptun_i_tsogo_razu_vdarili_po_virobnitstvu_droniv-24741.html",
+"published_at": "2026-11-13T16:45:09Z",
+"quote": "ЗСУ нарощують застосування ракет \"Нептун\" і цього разу вдарили по виробництву дронів у Ростові"
+},
+{
+"url": "https://t.me/voron_fpv/5470",
+"published_at": "2026-05-28T08:06:02Z",
+"quote": "Подразделения Военно-воздушных сил ВСУ с использованием ракет воздушного базирования Storm Shadow уничтожили программно-аппаратные комплексы средств автоматизации разведки Военно-воздушных сил РФ в районах Воронежа (Воронежская область, РФ)"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_9b2060d92dc9ada7",
 "from": "ent_ff878af017a8077e",
 "to": "ent_76aae9f116d88191",
@@ -9001,41 +9041,6 @@
 "url": "https://theaviationist.com/2026/11/13/b-21-raider-first-weapon-release",
 "published_at": "2026-11-13T15:21:15Z",
 "quote": "As we have reported here at The Aviationist , an undisclosed number of B-21s are in production, with final assembly taking place at Northrop Grumman’s Palmdale, California, facility, the s"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_f6af66de4c02d6c4",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_7bfad24d9b0db5c3",
-"type": "применение",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://rg.ru/2026/12/12/reg-ufo/v-taganroge-posle-raketnoj-ataki-vsu-vvedut-regionalnyj-rezhim-chs.html",
-"published_at": "2026-12-12T14:12:04Z",
-"quote": "Ростовские власти приняли решение ввести в Таганроге, который пострадал после террористического ракетного удара ВСУ 9 декабря, региональный режим чрезвычайной ситуации."
-},
-{
-"url": "https://eadaily.com/ru/news/2026/11/17/pererezayut-suhoputnyy-koridor-v-krym-drony-vsu-udarili-po-mostu-na-trasse-r-280",
-"published_at": "2026-11-17T11:46:00Z",
-"quote": "ВСУ предприняли попытку перерезать сухопутный коридор в Крым: сегодня утром, 17 ноября, украинские беспилотники нанесли прицельный удар по мосту через реку Миус на 96—97 километре федеральной трассы Р-280 «Новороссия» в Неклиновском районе "
-},
-{
-"url": "https://defence-ua.com/news/zsu_naroschujut_zastosuvannja_raket_neptun_i_tsogo_razu_vdarili_po_virobnitstvu_droniv-24741.html",
-"published_at": "2026-11-13T16:45:09Z",
-"quote": "ЗСУ нарощують застосування ракет \"Нептун\" і цього разу вдарили по виробництву дронів у Ростові"
-},
-{
-"url": "https://t.me/voron_fpv/5470",
-"published_at": "2026-05-28T08:06:02Z",
-"quote": "Подразделения Военно-воздушных сил ВСУ с использованием ракет воздушного базирования Storm Shadow уничтожили программно-аппаратные комплексы средств автоматизации разведки Военно-воздушных сил РФ в районах Воронежа (Воронежская область, РФ)"
 }
 ],
 "sentiment": {
