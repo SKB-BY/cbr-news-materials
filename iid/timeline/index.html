@@ -82,8 +82,16 @@ a{color:var(--accent,#5aa9ff)}
   #kgate .err { color:#ffb3b5; font-size:12.5px; min-height:18px; margin-top:8px; }
   #kgout { margin-left:8px; padding:3px 8px; background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:2px; cursor:pointer; font-size:11px; }
 </style>
+<style id="t327u-tl-css">
+  body.tl-news-open.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:revert !important; }
+  body.tl-news-open #kgate { display:none !important; }
+  body.tl-iid-locked #kgate { display:block !important; }
+  body.tl-iid-locked main > :not(h1):not(.tabs) { display:none !important; }
+</style>
 </head>
 <body class="cbr-locked">
+<script id="t327u-tl-early">(function(){try{var raw=(location.hash||"").replace(/^#/,"")||(location.search||"").replace(/^\?/,"");if(new URLSearchParams(raw).get("tab")==="news")document.body.classList.add("tl-news-open");}catch(e){}})();</script>
+
 <header class="cbr-bar">
   <a class="cbr-mark" href="../../"><b class="cbr-logo" tabindex="0">CBR</b><span>КОНТУР - I-OSINT BY</span></a>
   <nav class="cbr-nav">
@@ -104,7 +112,7 @@ a{color:var(--accent,#5aa9ff)}
   <span class="cbr-asof" id="cbr-asof"><i></i></span>
 </header>
 <form id="kgate" autocomplete="off">
-  <h1>Таймлайн сюжетов ИИД-100</h1>
+  <h1>Сюжеты ИИД-100</h1>
   <p class="muted">Раздел открывается по персональному ключу доступа. Ключ выдаёт администратор.</p>
   <label for="kgk">Ключ доступа</label>
   <input class="k" id="kgk" name="k" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX">
@@ -139,10 +147,95 @@ a{color:var(--accent,#5aa9ff)}
 <div id="more"></div>
 </main>
 <footer class="cbr-copy">© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. · <a href="https://github.com/SKB-BY/cbr-news-materials/blob/main/LICENSE">Лицензия</a> · Новости — собственность их источников.</footer>
-<!-- t296u-kgate: данные открываются ключом «Аналитики» -->
+<script src="news_timeline_data.js?v=t327u"></script>
+<!-- t296u-kgate t327u-news-open: «Сюжеты Новостной карты» открыты; «Сюжеты ИИД-100» — по ключу «Аналитики» -->
 <script>window.CBR_KG_CFG={"base": "../../", "static": ["timeline_data.vault.json"], "dyn": []};</script>
-<script src="../../map/kgate.js?v=t296u"></script>
+<script>
+/* © 2026 GREEN-CBR. Все права защищены. t327u: «Сюжеты Новостной карты» открыты без ключа; «Сюжеты ИИД-100» — по ключу «Аналитики» (как t296u). */
+(function(){
+"use strict";
+var C=window.CBR_KG_CFG||{base:"../../",static:["timeline_data.vault.json"],dyn:[]};
+var ALPH="ABCDEFGHJKMNPQRSTUVWXYZ23456789", SK="cbr-ak", enc=new TextEncoder();
+function norm(s){ s=String(s||"").toUpperCase(); var o=""; for(var i=0;i<s.length;i++){ if(ALPH.indexOf(s[i])>=0) o+=s[i]; } return o; }
+function ub(b){ var s=atob(b), u=new Uint8Array(s.length); for(var i=0;i<s.length;i++) u[i]=s.charCodeAt(i); return u; }
+function $(id){ return document.getElementById(id); }
+var store={ get:function(){ try{ return sessionStorage.getItem(SK)||localStorage.getItem(SK)||""; }catch(e){ return ""; } },
+  set:function(k,rem){ try{ sessionStorage.setItem(SK,k); if(rem) localStorage.setItem(SK,k); }catch(e){} },
+  clr:function(){ try{ sessionStorage.removeItem(SK); localStorage.removeItem(SK); }catch(e){} } };
+window.CBR_KG={ url:function(n){ return n; } };
+async function gunzip(u8){
+  if(typeof DecompressionStream==="undefined") throw new Error("old");
+  var ds=new DecompressionStream("gzip"); var s=new Blob([u8]).stream().pipeThrough(ds);
+  return new Uint8Array(await new Response(s).arrayBuffer());
+}
+async function getJSON(u){ var r=await fetch(u+(u.indexOf("?")<0?"?":"&")+"t="+Date.now(),{cache:"no-store"}); if(!r.ok) throw new Error("net"); return r.json(); }
+async function unwrap(key,v){
+  var id=key.slice(0,5), w=null;
+  for(var i=0;i<(v.w||[]).length;i++) if(v.w[i].i===id) w=v.w[i];
+  if(!w) return null;
+  var base=await crypto.subtle.importKey("raw",enc.encode(key),"PBKDF2",false,["deriveKey"]);
+  var kek=await crypto.subtle.deriveKey({name:"PBKDF2",hash:"SHA-256",salt:ub(w.s),iterations:v.kdf.it},base,{name:"AES-GCM",length:256},false,["decrypt"]);
+  try{ return await crypto.subtle.decrypt({name:"AES-GCM",iv:ub(w.n),additionalData:enc.encode("w1:"+w.i)},kek,ub(w.c)); }catch(e){ throw new Error("key"); }
+}
+async function openAll(key){
+  if(key.length!==25) throw new Error("key");
+  var vs=await Promise.all(C.static.map(getJSON));
+  var raw=await unwrap(key,vs[0]);
+  if(!raw){ var a=await getJSON(C.base+"bpla/analytics/vault.json"); raw=await unwrap(key,a); if(!raw) throw new Error("key"); }
+  var dk=await crypto.subtle.importKey("raw",raw,"AES-GCM",false,["decrypt"]);
+  var z; try{ z=await crypto.subtle.decrypt({name:"AES-GCM",iv:ub(vs[0].d.n),additionalData:enc.encode("d1")},dk,ub(vs[0].d.c)); }catch(e){ throw new Error("key"); }
+  return URL.createObjectURL(new Blob([await gunzip(new Uint8Array(z))],{type:"text/javascript"}));
+}
+function addScript(src){ return new Promise(function(ok,bad){ var s=document.createElement("script"); s.src=src; s.onload=ok; s.onerror=function(){ bad(new Error("net")); }; document.body.appendChild(s); }); }
+function runApp(){ var ds=Array.prototype.slice.call(document.querySelectorAll('script[type="text/cbr-deferred"]'));
+  for(var k=0;k<ds.length;k++){ var s=document.createElement("script"); s.textContent=ds[k].textContent; ds[k].parentNode.replaceChild(s,ds[k]); } }
+function tabIsNews(){ var raw=(location.hash||"").replace(/^#/,"")||(location.search||"").replace(/^\?/,""); try{ return new URLSearchParams(raw).get("tab")==="news"; }catch(e){ return false; } }
+var opened=false, started=false;
+function startLocked(){
+  if(started||opened) return; started=true;
+  var N=window.CBR_TIMELINE_NEWS;
+  window.CBR_TIMELINE={meta:(N&&N.meta)||{counts:{},rules:{}}, iid:[], news:(N&&N.news)||[]};
+  window.CBR_TL327_LOCKED=true;
+  document.body.classList.remove("cbr-locked");
+  if(!N){ var l=$("list"); }
+  runApp();
+}
+async function unlock(url){
+  if(opened) return; opened=true;
+  await addScript(url);
+  window.CBR_TL327_LOCKED=false;
+  document.body.classList.remove("cbr-locked"); document.body.classList.remove("tl-iid-locked");
+  var bar=document.querySelector("header"); if(bar && !$("kgout")){ var b=document.createElement("button"); b.type="button"; b.id="kgout"; b.textContent="Закрыть раздел на этом устройстве";
+    b.addEventListener("click",function(){ store.clr(); location.reload(); }); bar.appendChild(b); }
+  if(!started){ started=true; runApp(); }
+  else {
+    /* страница уже показана без ключа (вкладка Новостной карты): перерисовать с полными данными */
+    try{ sessionStorage.setItem("cbr-tl327-tab", tabIsNews()?"news":"iid"); }catch(e){}
+    location.reload();
+  }
+}
+async function tryKey(k,rem,silent){
+  if(opened) return;
+  var key=norm(k); $("kgerr").textContent=silent?"":"Проверка…"; $("kggo").disabled=true;
+  try{ var url=await openAll(key); store.set(key,rem); $("kgerr").textContent=""; await unlock(url); }
+  catch(e){ if(!silent) $("kgerr").textContent= e.message==="old"? "Браузер устарел: обновите его, чтобы открыть раздел." :
+      e.message==="net"? "Не удалось загрузить раздел. Повторите позже." : "Ключ не подошёл или больше не действует.";
+    if(!started) startLocked(); }
+  finally{ $("kggo").disabled=false; }
+}
+async function init(){
+  $("kgate").addEventListener("submit",function(ev){ ev.preventDefault(); tryKey($("kgk").value,$("kgrm").checked,false); });
+  $("kgsh").addEventListener("change",function(){ $("kgk").classList.toggle("show",this.checked); });
+  if(!(window.crypto&&crypto.subtle)){ $("kgerr").textContent="Нужен современный браузер (WebCrypto)."; startLocked(); return; }
+  var s=store.get();
+  if(s){ await tryKey(s,false,true); if(!opened&&!started) startLocked(); return; }
+  startLocked();
+}
+if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",init); else init();
+})();
+</script>
 
+<!-- t327u: при публикации t296u_seal.py заменяет строку выше на открытые данные «Сюжетов Новостной карты» (news_timeline_data.js) и загрузчик ключа только для вкладки ИИД-100 -->
 <script src="../../assets/asof.js?v=t171"></script>
 <script src="../../news-map/explain.js?v=t248u"></script>
 <script src="../../assets/cbr-export.js?v=t171"></script>
@@ -161,7 +254,7 @@ function stName(c){ if(!c||c.length!==2) return ""; if(c[1]==="1") return "но�
 function oib(c,e,k){ const p=PAL[c]; if(!p) return ""; const at = CX&&(e.id||e.url) ? CX.oiAttrs(c,k,e.id||"",e.url||"") : ` title="ОИ 5×5: ${c}"`; return `<span class="oi" style="background:${p[0]};color:${p[1]}"${at}>${c}</span>`; }
 function dmy(s){ if(!s) return ""; const d=s.slice(0,10).split("-"); return d[2]+"."+d[1]+"."+d[0]+(s.length>11?" "+s.slice(11,16):""); }
 const m=T.meta;
-$("about").innerHTML=`Сюжетов ИИД-100: ${m.counts.iid_stories} (из них «только для расчёта ИИД-100»: ${m.counts.iid_only_stories}); сюжетов Новостной карты: ${m.counts.news_stories} (со сменой кода ОИ 5×5: ${m.counts.news_changed}). Расчёт ИИД-100 — ${esc(dmy(m.iid_computed_at))} Europe/Minsk (${esc(m.iid_method)}); Новостная карта — ${esc(dmy(m.news_as_of))}, коды ОИ 5×5 — ${esc(dmy(m.oi_as_of))} Europe/Minsk. Связь сюжета ИИД-100 с новостями: тот же материал и его кластер дедупликации; подтверждение, перепечатка, ссылка (связи ОИ 5×5); ключи мест и организаций — только совпадение названия по словарю ИИД-100 в заголовке новости или узла реестра (t167u), ±${m.rules.window_days} суток, не более ${m.rules.max_key_links} на сюжет; ключи чисел и дат не используются.`;
+$("about").innerHTML=m.counts.iid_stories==null?`Сюжетов Новостной карты: ${m.counts.news_stories} (со сменой кода ОИ 5×5: ${m.counts.news_changed}). Новостная карта — ${esc(dmy(m.news_as_of))}, коды ОИ 5×5 — ${esc(dmy(m.oi_as_of))} Europe/Minsk. Сюжеты ИИД-100 открываются по ключу доступа на вкладке «Сюжеты ИИД-100».`:`Сюжетов ИИД-100: ${m.counts.iid_stories} (из них «только для расчёта ИИД-100»: ${m.counts.iid_only_stories}); сюжетов Новостной карты: ${m.counts.news_stories} (со сменой кода ОИ 5×5: ${m.counts.news_changed}). Расчёт ИИД-100 — ${esc(dmy(m.iid_computed_at))} Europe/Minsk (${esc(m.iid_method)}); Новостная карта — ${esc(dmy(m.news_as_of))}, коды ОИ 5×5 — ${esc(dmy(m.oi_as_of))} Europe/Minsk. Связь сюжета ИИД-100 с новостями: тот же материал и его кластер дедупликации; подтверждение, перепечатка, ссылка (связи ОИ 5×5); ключи мест и организаций — только совпадение названия по словарю ИИД-100 в заголовке новости или узла реестра (t167u), ±${m.rules.window_days} суток, не более ${m.rules.max_key_links} на сюжет; ключи чисел и дат не используются.`;
 $("hist").textContent=m.history_note;
 if(CX) $("cbr-legend").insertAdjacentHTML("beforeend", CX.legendHtml());
 let tab="iid", shown=0, cur=[];
@@ -188,6 +281,10 @@ function visible(s){ const q=$("q").value.trim().toLowerCase(), per=+$("per").va
   if(q.length>1){ const txt=(s.title+" "+(s.key_names||[]).join(" ")+" "+s.events.map(e=>(e.iid_only?"":e.title+" "+e.src)).join(" ")).toLowerCase(); if(!txt.includes(q)) return false; }
   return true; }
 function render(){ cur=(tab==="iid"?T.iid:T.news).filter(visible); shown=0; $("list").innerHTML=""; $("cnt").textContent=`сюжетов: ${cur.length}`; more(); }
+/* t327u: без ключа доступна только вкладка «Сюжеты Новостной карты»; вкладка ИИД-100 — форма ключа #kgate */
+const TLK=!!window.CBR_TL327_LOCKED;
+function tlLock(){ const lk=TLK&&tab==="iid"; document.body.classList.toggle("tl-iid-locked",lk); document.body.classList.toggle("tl-news-open",tab==="news");
+  if(lk){ cur=[]; shown=0; $("list").innerHTML=""; $("more").innerHTML=""; $("cnt").textContent=""; $("exp").style.display="none"; syncHash(); } else { $("exp").style.display=""; } return lk; }
 function more(){ const part=cur.slice(shown, shown+40); shown+=part.length; $("list").insertAdjacentHTML("beforeend", part.map(storyHtml).join(""));
   $("more").innerHTML = shown<cur.length?`<button>показать ещё</button>`:""; if($("more").firstChild) $("more").firstChild.onclick=more; }
 document.addEventListener("click",e=>{ const p=e.target.closest&&e.target.closest(".pt"); if(!p) return; const li=p.closest(".story").querySelectorAll(".ev li")[+p.dataset.i]; if(li){ li.classList.add("hl"); li.scrollIntoView({block:"nearest",behavior:"smooth"}); setTimeout(()=>li.classList.remove("hl"),1800); } });
@@ -235,6 +332,7 @@ function sortKey(s){ const i=info(s), k=$("srt").value;
   if(k==="start") return isNaN(i.first)?-Infinity:i.first; if(k==="life") return (i.last-i.first)||0; if(k==="nmat") return i.nm; if(k==="nch") return i.nch;
   if(k==="ttr") return i.ttr==null?-Infinity:-i.ttr; if(k==="drift") return i.drift?Math.abs(i.drift[1]-i.drift[0]):-1; return isNaN(i.last)?-Infinity:i.last; }
 render=function(){ document.querySelectorAll(".tl3-iid").forEach(x=>x.style.display=tab==="iid"?"":"none");
+  if(tlLock()) return;
   cur=(tab==="iid"?T.iid:T.news).filter(visible); const k={}; cur.forEach(s=>k[s.id]=sortKey(s)); cur.sort((a,b)=>(k[b.id]-k[a.id])||((info(b).last||0)-(info(a).last||0)));
   shown=0; $("list").innerHTML=""; const c={active:0,fading:0,closed:0}; cur.forEach(s=>c[info(s).st]++);
   $("cnt").textContent=`сюжетов: ${cur.length} (активных ${c.active}, затухают ${c.fading}, закрыто ${c.closed})`; more(); syncHash(); };
@@ -268,6 +366,9 @@ function syncHash(){ if(_hashLock) return; const p=new URLSearchParams(); if(tab
   if(p.get("tab")==="news"){ tab="news"; $("t-news").classList.add("on"); $("t-iid").classList.remove("on"); }
   setSel("cty",p.get("country")); setSel("sph",p.get("sphere")); if(p.get("status")) $("stf").value=p.get("status"); if(p.get("q")) $("q").value=p.get("q"); _hashLock=false; })();
 ["srt","stf","rsp","sph","cty","scl"].forEach(id=>$(id).addEventListener("change",render));
+/* t327u: переход по хэшу без перезагрузки (например, с /iid/timeline/ на /iid/timeline/#tab=news) — переключить вкладку */
+window.addEventListener("hashchange",()=>{ const raw=(location.hash||"").replace(/^#/,""); let t="iid"; try{ t=new URLSearchParams(raw).get("tab")==="news"?"news":"iid"; }catch(e){}
+  if(t!==tab){ tab=t; $("t-news").classList.toggle("on",t==="news"); $("t-iid").classList.toggle("on",t!=="news"); render(); } });
 if(EX) EX.panel($("exp"), "Выгрузка показанных сюжетов:", [["CSV", ()=>EX.csv("kontur_timeline", TF, rows(), meta())], ["JSON", ()=>EX.json("kontur_timeline", {events:rows()}, meta())]],
   "Сюжеты и материалы «только для расчёта ИИД-100» в выгрузку не попадают. В шапке — срез, время выгрузки и © 2026 GREEN-CBR.");
 render();

@@ -5,8 +5,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 1078,
+"evidence_count": 1080,
 "evidence": [
+{
+"url": "https://ria.ru/20261218/bespilotniki-2139432896.html",
+"published_at": "2026-12-18T09:51:41Z",
+"quote": "Дроны ВСУ нанесли серию ударов по Каховке, есть пострадавшие"
+},
 {
 "url": "https://bastion-karpenko.ru/%d1%80%d0%b0%d1%81%d1%87%d0%b5%d1%82-%d0%b3%d0%b0%d1%83%d0%b1%d0%b8%d1%86%d1%8b-%d0%bc%d1%81%d1%82%d0%b0-%d0%b1-%d0%b3%d1%80%d1%83%d0%bf%d0%bf%d0%b8%d1%80%d0%be%d0%b2%d0%ba%d0%b8-%d0%b2",
 "published_at": "2026-12-18T08:48:56Z",
@@ -26,11 +31,6 @@
 "url": "https://lenta.ru/news/2026/12/18/rossiyskiy-zubr-sbil-sotni-dronov-vsu",
 "published_at": "2026-12-18T06:05:13Z",
 "quote": "Российский «Зубр» сбил сотни дронов ВСУ"
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28430553",
-"published_at": "2026-12-18T05:33:25Z",
-"quote": "Артиллеристы \"Севера\" уничтожили более 30 позиций с солдатами ВСУ у Харькова"
 }
 ],
 "sentiment": {
@@ -125,8 +125,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 123,
+"evidence_count": 124,
 "evidence": [
+{
+"url": "https://tvzvezda.ru/news/20261218128-08D92.html",
+"published_at": "2026-12-18T09:09:57Z",
+"quote": "Также отмечено, что Вооруженные силы России нанесли за неделю 14 групповых ударов по объектам на Украине."
+},
 {
 "url": "https://t.me/mod_russia/69969",
 "published_at": "2026-12-17T09:11:46Z",
@@ -146,11 +151,6 @@
 "url": "https://t.me/mod_russia/69931",
 "published_at": "2026-12-16T05:14:24Z",
 "quote": "❗️ Сегодня ночью Вооруженными Силами Российской Федерации нанесен массированный удар высокоточным оружием наземного, воздушного базирования и ударными беспилотными летательными аппаратами большой дальности, в результате которого поражены об"
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28421837",
-"published_at": "2026-12-16T03:39:56Z",
-"quote": "ВС РФ сбили более 110 коптеров ВСУ в Харьковской области с начала декабря"
 }
 ],
 "sentiment": {
@@ -245,8 +245,13 @@
 "to": "ent_28fea1c77915c37a",
 "type": "применение",
 "event_date": null,
-"evidence_count": 86,
+"evidence_count": 87,
 "evidence": [
+{
+"url": "https://tvzvezda.ru/news/202612181136-e7Fr9.html",
+"published_at": "2026-12-18T09:31:17Z",
+"quote": "Министерство обороны России опубликовало видеозапись уничтожения крупногабаритных украинских беспилотников большой дальности."
+},
 {
 "url": "https://rg.ru/2026/12/17/minoborony-na-snabzhenie-priniato-506-novyh-obrazcov-vooruzhenij.html",
 "published_at": "2026-12-17T15:45:02Z",
@@ -266,11 +271,6 @@
 "url": "https://tass.ru/armiya-i-opk/28421697",
 "published_at": "2026-12-16T02:03:32Z",
 "quote": "Российские бойцы поразили две боевые бронированные машины HMMWV и гаубицу М101 противника, сообщили в Минобороны РФ"
-},
-{
-"url": "https://eadaily.com/ru/news/2026/12/13/sily-pvo-sbili-19-dronov-nad-regionami-rossii",
-"published_at": "2026-12-13T01:00:00Z",
-"quote": "Фото: Евгений Биятов / РИА Новости Средства ПВО уничтожили 19 беспилотных летательных аппаратов ВСУ над территорией России за день, сообщило журналистам Минобороны РФ."
 }
 ],
 "sentiment": {
@@ -1200,6 +1200,46 @@
 }
 },
 {
+"id": "rel_2599b96c1524346f",
+"from": "ent_72167ac7999f6b9e",
+"to": "ent_28fea1c77915c37a",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 17,
+"evidence": [
+{
+"url": "https://aviation21.ru/minoborony-rf-poluchilo-vtoruyu-v-2026-godu-partiyu-istrebitelej-su-30sm2",
+"published_at": "2026-12-18T09:28:45Z",
+"quote": "Минобороны РФ получило вторую в 2026 году партию истребителей Су-30СМ2"
+},
+{
+"url": "https://defence-blog.com/russia-gets-more-su-30sm2-fighter-jets-from-siberian-factory",
+"published_at": "2026-12-18T07:52:04Z",
+"quote": "The jets were built by United Aircraft Corporation, part of Rostec, and delivered to the Russian Defense Ministry […"
+},
+{
+"url": "https://vpk.name/news/1180946_minoborony_poluchilo_v_pryamoe_upravlenie_organizacii_byvshego_oboronservisa.html",
+"published_at": "2026-12-17T21:00:01Z",
+"quote": "Белоусов: МО РФ получило в прямое управление организации бывшего \"Оборонсервиса\" Министерство обороны России получило в прямое управление организации бывшего \"Оборонсервиса\", сообщил глава ведомства Андрей Белоусов."
+},
+{
+"url": "https://vpk.name/news/1180107_oak_peredala_minoborony_rossii_partiyu_istrebitelei-bombardirovshikov_su-34.html",
+"published_at": "2026-12-15T21:00:01Z",
+"quote": "ОАК передала Минобороны России партию истребителей-бомбардировщиков Су-34"
+},
+{
+"url": "https://rg.ru/2026/12/15/minoborony-rossii-poluchilo-novuiu-partiiu-istrebitelej-bombardirovshchikov-su-34.html",
+"published_at": "2026-12-15T07:41:45Z",
+"quote": "Минобороны России получило новую партию истребителей-бомбардировщиков Су-34"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_1dbc206839b46242",
 "from": "ent_82d695889d3fa2fa",
 "to": "ent_28fea1c77915c37a",
@@ -1271,46 +1311,6 @@
 "url": "https://t.me/newsby_btrc/211441",
 "published_at": "2026-12-08T20:41:01Z",
 "quote": "Плюс сюда ещё можно добавить, помимо вот этого разговора британцев и французов, информацию в ряде немецких СМИ о том, что Мерц, спецслужбы немецкие и Бундесвер создали некую структуру, которая не будет всё согласовывать с Бундесвером, и осн"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_2599b96c1524346f",
-"from": "ent_72167ac7999f6b9e",
-"to": "ent_28fea1c77915c37a",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 16,
-"evidence": [
-{
-"url": "https://defence-blog.com/russia-gets-more-su-30sm2-fighter-jets-from-siberian-factory",
-"published_at": "2026-12-18T07:52:04Z",
-"quote": "The jets were built by United Aircraft Corporation, part of Rostec, and delivered to the Russian Defense Ministry […"
-},
-{
-"url": "https://vpk.name/news/1180946_minoborony_poluchilo_v_pryamoe_upravlenie_organizacii_byvshego_oboronservisa.html",
-"published_at": "2026-12-17T21:00:01Z",
-"quote": "Белоусов: МО РФ получило в прямое управление организации бывшего \"Оборонсервиса\" Министерство обороны России получило в прямое управление организации бывшего \"Оборонсервиса\", сообщил глава ведомства Андрей Белоусов."
-},
-{
-"url": "https://vpk.name/news/1180107_oak_peredala_minoborony_rossii_partiyu_istrebitelei-bombardirovshikov_su-34.html",
-"published_at": "2026-12-15T21:00:01Z",
-"quote": "ОАК передала Минобороны России партию истребителей-бомбардировщиков Су-34"
-},
-{
-"url": "https://rg.ru/2026/12/15/minoborony-rossii-poluchilo-novuiu-partiiu-istrebitelej-bombardirovshchikov-su-34.html",
-"published_at": "2026-12-15T07:41:45Z",
-"quote": "Минобороны России получило новую партию истребителей-бомбардировщиков Су-34"
-},
-{
-"url": "https://aviation21.ru/novaya-partiya-bombardirovshhikov-su-34-postupila-na-vooruzhenie-vks-rossii",
-"published_at": "2026-12-15T07:34:50Z",
-"quote": "Объединённая авиастроительная корпорация (ОАК) передала Министерству обороны России четвёртую в 2026 году партию фронтовых бомбардировщиков Су-34."
 }
 ],
 "sentiment": {
@@ -2960,6 +2960,46 @@
 }
 },
 {
+"id": "rel_2a0872a8108b68fb",
+"from": "ent_09ef8b4336d31ca0",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 9,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/17/8068285",
+"published_at": "2026-12-17T21:11:00Z",
+"quote": "The General Staff of the Armed Forces of Ukraine previously reported a strike on the Lipetsk-2 air base on 14 November."
+},
+{
+"url": "https://armyinform.com.ua/2026/12/13/drony-rakety-palne-generalnyj-shtab-zsu-povidomyv-pro-rezultaty-dalekobijnyh-udariv-za-tyzhden",
+"published_at": "2026-12-13T16:20:17Z",
+"quote": "Дрони, ракети, пальне: Генеральний штаб ЗСУ повідомив про результати далекобійних ударів за тиждень"
+},
+{
+"url": "https://en.interfax.com.ua/news/general/1248514.html",
+"published_at": "2026-12-07T16:31:58Z",
+"quote": "On the night of Monday, December 7, Ukrainian forces struck a self-propelled launcher belonging to the Russian Buk-M3 anti-aircraft missile system in Zaporizhia region, as well as a command post and a site for the preparation and launch of "
+},
+{
+"url": "https://defence24.com/geopolitics/multiple-strikes-on-russian-territory-a-mig-31-fighter-jet-has-been-destroyed",
+"published_at": "2026-12-01T12:30:00Z",
+"quote": "The General Staff of the Armed Forces of Ukraine said that, overnight from Monday to Tuesday, a facility near St Petersburg that produces fuel for Iskander-M ballistic missiles was struck."
+},
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/01/8065470",
+"published_at": "2026-12-01T08:54:00Z",
+"quote": "Background : On 25 November, the General Staff of the Armed Forces of Ukraine reported that three MiG-31 fighter jets and two Su-34 aircraft had been struck at Russia's Savasleyka airfield in Nizhny Novgorod Oblast."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_11886a2f765e7808",
 "from": "ent_7c4278bb1c2365e3",
 "to": "ent_42945ce6b8f796c3",
@@ -3357,46 +3397,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_2a0872a8108b68fb",
-"from": "ent_09ef8b4336d31ca0",
-"to": "ent_76aae9f116d88191",
-"type": "применение",
-"event_date": null,
-"evidence_count": 8,
-"evidence": [
-{
-"url": "https://armyinform.com.ua/2026/12/13/drony-rakety-palne-generalnyj-shtab-zsu-povidomyv-pro-rezultaty-dalekobijnyh-udariv-za-tyzhden",
-"published_at": "2026-12-13T16:20:17Z",
-"quote": "Дрони, ракети, пальне: Генеральний штаб ЗСУ повідомив про результати далекобійних ударів за тиждень"
-},
-{
-"url": "https://en.interfax.com.ua/news/general/1248514.html",
-"published_at": "2026-12-07T16:31:58Z",
-"quote": "On the night of Monday, December 7, Ukrainian forces struck a self-propelled launcher belonging to the Russian Buk-M3 anti-aircraft missile system in Zaporizhia region, as well as a command post and a site for the preparation and launch of "
-},
-{
-"url": "https://defence24.com/geopolitics/multiple-strikes-on-russian-territory-a-mig-31-fighter-jet-has-been-destroyed",
-"published_at": "2026-12-01T12:30:00Z",
-"quote": "The General Staff of the Armed Forces of Ukraine said that, overnight from Monday to Tuesday, a facility near St Petersburg that produces fuel for Iskander-M ballistic missiles was struck."
-},
-{
-"url": "https://pravda.com.ua/eng/news/2026/12/01/8065470",
-"published_at": "2026-12-01T08:54:00Z",
-"quote": "Background : On 25 November, the General Staff of the Armed Forces of Ukraine reported that three MiG-31 fighter jets and two Su-34 aircraft had been struck at Russia's Savasleyka airfield in Nizhny Novgorod Oblast."
-},
-{
-"url": "https://focus.ua/voennye-novosti/776654-poteri-rf-v-ukraine-skolko-okkupantov-unichtozhili-vsu-za-osen-2026-goda",
-"published_at": "2026-12-01T08:29:38Z",
-"quote": "2026 в 10:29 79 Бойцы ВСУ с дроном | Фото: Генштаб ВСУ Подразделения Группировки сил беспилотных систем ВСУ в течение ноября 2026 года поразили 20 002 российских военнослужащих."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -4595,6 +4595,46 @@
 ],
 "sentiment": {
 "score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_c08c6761dca5b5fa",
+"from": "ent_a02f859093a4e63a",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 7,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068294",
+"published_at": "2026-12-18T03:41:00Z",
+"quote": "The Security Service of Ukraine revealed details of a successful multi-stage special operation to strike the Crimean Bridge , planned jointly with other branches of Ukraine's defence forces."
+},
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/06/8066308",
+"published_at": "2026-12-06T14:28:00Z",
+"quote": "On the night of 3-4 October, the Security Service of Ukraine struck one Su-34 and one Su-25 at Khanskaya air base ."
+},
+{
+"url": "https://ukdefencejournal.org.uk/ukraine-says-sea-drones-sank-russian-corvette-off-libya",
+"published_at": "2026-11-23T17:09:50Z",
+"quote": "Zelensky said seven Ukrainian-made naval drones were used in the operation, carried out by the Security Service of Ukraine and the Defence Forces of Ukraine."
+},
+{
+"url": "https://t.me/operativnoZSU/226791",
+"published_at": "2026-11-23T08:48:43Z",
+"quote": "🔥Поблизу берегів Лівії бійці СБУ та Сил оборони України морськими дронами потопили російський корвет «Меркурій», — Зеленський   Також було знищено бойовий вертоліт Ка-27 та уражено суховантаж MV AN..."
+},
+{
+"url": "https://focus.ua/voennye-novosti/775657-voennyy-korabl-rf-merkuriy-zatonul-posle-ataki-morskih-dronov",
+"published_at": "2026-11-23T07:58:27Z",
+"quote": "2026 в 09:58 139 22 ноября Украина нанесла удар по корвету \"Меркурий\" РФ у берегов Ливии | Фото: Владимир Зеленский Telegram-канал Российские военные цели вблизи Ливии были поражены морскими дронами СБУ.…"
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -6237,46 +6277,6 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_c08c6761dca5b5fa",
-"from": "ent_a02f859093a4e63a",
-"to": "ent_76aae9f116d88191",
-"type": "применение",
-"event_date": null,
-"evidence_count": 6,
-"evidence": [
-{
-"url": "https://pravda.com.ua/eng/news/2026/12/06/8066308",
-"published_at": "2026-12-06T14:28:00Z",
-"quote": "On the night of 3-4 October, the Security Service of Ukraine struck one Su-34 and one Su-25 at Khanskaya air base ."
-},
-{
-"url": "https://ukdefencejournal.org.uk/ukraine-says-sea-drones-sank-russian-corvette-off-libya",
-"published_at": "2026-11-23T17:09:50Z",
-"quote": "Zelensky said seven Ukrainian-made naval drones were used in the operation, carried out by the Security Service of Ukraine and the Defence Forces of Ukraine."
-},
-{
-"url": "https://t.me/operativnoZSU/226791",
-"published_at": "2026-11-23T08:48:43Z",
-"quote": "🔥Поблизу берегів Лівії бійці СБУ та Сил оборони України морськими дронами потопили російський корвет «Меркурій», — Зеленський   Також було знищено бойовий вертоліт Ка-27 та уражено суховантаж MV AN..."
-},
-{
-"url": "https://focus.ua/voennye-novosti/775657-voennyy-korabl-rf-merkuriy-zatonul-posle-ataki-morskih-dronov",
-"published_at": "2026-11-23T07:58:27Z",
-"quote": "2026 в 09:58 139 22 ноября Украина нанесла удар по корвету \"Меркурий\" РФ у берегов Ливии | Фото: Владимир Зеленский Telegram-канал Российские военные цели вблизи Ливии были поражены морскими дронами СБУ.…"
-},
-{
-"url": "https://israeldefense.co.il/en/node/72956",
-"published_at": "2026-11-18T00:00:00Z",
-"quote": "The Ukrainian General Staff and the Security Service of Ukraine (SBU) collaborated closely throughout the prolonged preparations, planning, and intelligence collection, coordinating thoroughly to ensure the success of the complex strike."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -9010,6 +9010,41 @@
 ],
 "sentiment": {
 "score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_c1178687bae4d8d7",
+"from": "ent_fa323d4f8a738909",
+"to": "ent_31fc8fd80270acae",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/bae-wins-us-army-deal-to-upgrade-hercules-recovery-vehicles",
+"published_at": "2026-12-18T11:00:30Z",
+"quote": "8 million contract from the US Army to upgrade fielded M88A2 HERCULES armoured recovery vehicles, the only operational vehicle able to recover the M1 Abrams tank, according to the company ."
+},
+{
+"url": "https://israeldefense.co.il/en/node/73982",
+"published_at": "2026-12-13T00:00:00Z",
+"quote": "35 Billion Contract for Abrams Tank Production General Dynamics will produce M1A2 SEPv3 tanks for the U."
+},
+{
+"url": "https://vpk.name/news/1179001_armiya_ssha_zakazala_tanki_abrams_na_535_mlrd_dollarov.html",
+"published_at": "2026-12-10T21:00:01Z",
+"quote": "Армия США заказала танки Abrams на 5,35 млрд долларов"
+},
+{
+"url": "https://army-technology.com/news/allison-us-army-abrams-tank",
+"published_at": "2026-11-13T12:42:03Z",
+"quote": "Allison wins $67m US Army contract for Abrams tank transmissions"
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
 "score_pm2": 1,
 "label": "умеренно позитивный"
 }
@@ -11855,36 +11890,6 @@
 }
 },
 {
-"id": "rel_c1178687bae4d8d7",
-"from": "ent_fa323d4f8a738909",
-"to": "ent_31fc8fd80270acae",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://israeldefense.co.il/en/node/73982",
-"published_at": "2026-12-13T00:00:00Z",
-"quote": "35 Billion Contract for Abrams Tank Production General Dynamics will produce M1A2 SEPv3 tanks for the U."
-},
-{
-"url": "https://vpk.name/news/1179001_armiya_ssha_zakazala_tanki_abrams_na_535_mlrd_dollarov.html",
-"published_at": "2026-12-10T21:00:01Z",
-"quote": "Армия США заказала танки Abrams на 5,35 млрд долларов"
-},
-{
-"url": "https://army-technology.com/news/allison-us-army-abrams-tank",
-"published_at": "2026-11-13T12:42:03Z",
-"quote": "Allison wins $67m US Army contract for Abrams tank transmissions"
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_1d9d7bf647921150",
 "from": "ent_9e51a7ee6340af7b",
 "to": "ent_875f89720c603994",
@@ -12992,6 +12997,36 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_3e1f386c45870c66",
+"from": "ent_a02f859093a4e63a",
+"to": "ent_e7e61f26b8fd6566",
+"type": "применение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068294",
+"published_at": "2026-12-18T03:41:00Z",
+"quote": "The Security Service of Ukraine revealed details of a successful multi-stage special operation to strike the Crimean Bridge , planned jointly with other branches of Ukraine's defence forces."
+},
+{
+"url": "https://t.me/texBPLA/4203",
+"published_at": "2026-11-23T06:03:53Z",
+"quote": "Одним из основных ее изделий является дальнобойный беспилотник MICH 2000, который, в частности, применяли подразделения Центра специальных операций \"Альфа\" СБУ во время комбинированной атаки на Крымский мост в ночь на 17 ноября."
+},
+{
+"url": "https://unian.net/war/pvo-dlya-ukrainy-kogda-mozhet-zarabotat-evropeyskaya-sistema-freyya-13562784.html",
+"published_at": "2026-11-17T14:24:15Z",
+"quote": "Новые кадры удара по Крымскому мосту: СБУ впервые показала момент разрушения"
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -15125,6 +15160,36 @@
 }
 },
 {
+"id": "rel_0965f8d99b9f63b2",
+"from": "ent_fc1f93d7a213c9ee",
+"to": "ent_f604e339566c57c9",
+"type": "должность",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://edrmagazine.eu/%e2%96%ba-fincantieri-leonardo-orizzonte-sistemi-avali-signs-contract-for-two-ags-vessels-for-the-italian-navy",
+"published_at": "2026-12-18T09:45:10Z",
+"quote": "Building these new vessels in Castellammare di Stabia reaffirms the shipyard’s central role in our industrial growth and our continued shift towards increasingly specialized, high-value-added production.” Lorenzo Mariani, Leonardo’s Chief E"
+},
+{
+"url": "https://overtdefense.com/2026/12/02/leonardo-unveils-new-m-346-pan-aircraft-for-italys-frecce-tricolori-aerobatic-team",
+"published_at": "2026-12-02T15:00:59Z",
+"quote": "At the rollout, Leonardo CEO Lorenzo Mariani called the programme “a major success for Leonardo and for Italy” and noted the M-346’s role in future sales and display teams."
+},
+{
+"url": "https://edrmagazine.eu/leonardo-m-346-pan-for-itafs-frecce-tricolori-aircraft-conversion-and-configuration",
+"published_at": "2026-12-01T11:33:43Z",
+"quote": "Antonio Conserva, Leonardo CEO Lorenzo Mariani and the head of the Air Armaments and Airworthiness directorate at the Italian MoD National Directorate of Armaments, Inspector General Luca De Martinis."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_f6e177450bba67e4",
 "from": "ent_469aac1a6973d563",
 "to": "ent_5bce4db4be9c9212",
@@ -15962,6 +16027,36 @@
 "score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_ec899b3419658588",
+"from": "ent_28fea1c77915c37a",
+"to": "ent_9ba18c687c9f4339",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/ssha-planuiut-zamovyty-sotni-ukrayinskykh-vampire-k2-pislia-peremohy-vyrobnyka-u-drone-dominance",
+"published_at": "2026-12-18T09:12:32Z",
+"quote": "Нову партію винищувачів Су-30СМ2 отримала авіація Росії"
+},
+{
+"url": "https://tvzvezda.ru/news/20261218919-Lvjzz.html",
+"published_at": "2026-12-18T06:39:22Z",
+"quote": "Российские войска получили партию модернизированных истребителей Су-30СМ2"
+},
+{
+"url": "https://unian.net/war/vzryvy-v-kieve-rossiya-nanosit-raketnye-udary-est-popadaniya-i-ranenye-novosti-kieva-13587612.html",
+"published_at": "2026-12-10T19:23:00Z",
+"quote": "Россия якобы передала Ирану первые Су-30: эксперты объяснили, что не так с этим заявлением"
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -18935,6 +19030,31 @@
 }
 },
 {
+"id": "rel_00a12464e129ff93",
+"from": "ent_b677547c4bb180c5",
+"to": "ent_9ab08c2213ed942f",
+"type": "производство",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/20261218128-08D92.html",
+"published_at": "2026-12-18T09:09:57Z",
+"quote": "Помимо этого, средства противовоздушной обороны сбили две управляемые авиабомбы и три реактивных снаряда системы залпового огня HIMARS американского производства."
+},
+{
+"url": "https://t.me/news_UAV/5013",
+"published_at": "2026-04-26T16:21:24Z",
+"quote": "\"Средствами противовоздушной обороны сбиты семь управляемых авиационных бомб, два реактивных снаряда системы залпового огня HIMARS производства США и 530 беспилотных летательных аппаратов самолетного…"
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_a7a71cd2fcf2d543",
 "from": "ent_b7a9e44391955e4e",
 "to": "ent_42945ce6b8f796c3",
@@ -20157,31 +20277,6 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_3e1f386c45870c66",
-"from": "ent_a02f859093a4e63a",
-"to": "ent_e7e61f26b8fd6566",
-"type": "применение",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://t.me/texBPLA/4203",
-"published_at": "2026-11-23T06:03:53Z",
-"quote": "Одним из основных ее изделий является дальнобойный беспилотник MICH 2000, который, в частности, применяли подразделения Центра специальных операций \"Альфа\" СБУ во время комбинированной атаки на Крымский мост в ночь на 17 ноября."
-},
-{
-"url": "https://unian.net/war/pvo-dlya-ukrainy-kogda-mozhet-zarabotat-evropeyskaya-sistema-freyya-13562784.html",
-"published_at": "2026-11-17T14:24:15Z",
-"quote": "Новые кадры удара по Крымскому мосту: СБУ впервые показала момент разрушения"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -21680,6 +21775,31 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_490061b548cbacd3",
+"from": "ent_a6df7175414b7cd4",
+"to": "ent_ff94773595f94176",
+"type": "производство",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://aerotime.aero/articles/denmark-samp-t-air-defense-missile-production-france",
+"published_at": "2026-12-18T10:53:18Z",
+"quote": "Denmark explores production of French air defense missiles France and Italy successfully tested their respective SAMP/T NG configurations in December 2025."
+},
+{
+"url": "https://vpk.name/news/1174169_franciya_i_ukraina_perehodyat_k_sovmestnomu_proizvodstvu_zrk_sampt_ng.html",
+"published_at": "2026-11-23T21:00:01Z",
+"quote": "Франция и Украина переходят к совместному производству ЗРК SAMP/T NG"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -23682,31 +23802,6 @@
 "score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_0965f8d99b9f63b2",
-"from": "ent_fc1f93d7a213c9ee",
-"to": "ent_f604e339566c57c9",
-"type": "должность",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://overtdefense.com/2026/12/02/leonardo-unveils-new-m-346-pan-aircraft-for-italys-frecce-tricolori-aerobatic-team",
-"published_at": "2026-12-02T15:00:59Z",
-"quote": "At the rollout, Leonardo CEO Lorenzo Mariani called the programme “a major success for Leonardo and for Italy” and noted the M-346’s role in future sales and display teams."
-},
-{
-"url": "https://edrmagazine.eu/leonardo-m-346-pan-for-itafs-frecce-tricolori-aircraft-conversion-and-configuration",
-"published_at": "2026-12-01T11:33:43Z",
-"quote": "Antonio Conserva, Leonardo CEO Lorenzo Mariani and the head of the Air Armaments and Airworthiness directorate at the Italian MoD National Directorate of Armaments, Inspector General Luca De Martinis."
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -26210,6 +26305,31 @@
 }
 },
 {
+"id": "rel_d4656033978fb9d3",
+"from": "ent_a6df7175414b7cd4",
+"to": "ent_b04e6f182fdcf58b",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://tass.ru/politika/28431603",
+"published_at": "2026-12-18T10:31:09Z",
+"quote": "Захарова: Франция поставит Украине до 100 истребителей Rafale"
+},
+{
+"url": "https://armyrecognition.com/news/aerospace-news/2026/france-plans-to-deliver-47-next-gen-rafale-f5-fighter-jets-to-french-air-force-by-2035",
+"published_at": "2026-12-10T09:51:09Z",
+"quote": "France Plans to Deliver 47 Next-Gen Rafale F5 Fighter Jets to French Air Force by 2035"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_e192fa338b2b5697",
 "from": "ent_a71fba1d95c90f4b",
 "to": "ent_503b5bb2fa38e881",
@@ -26582,31 +26702,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_ec899b3419658588",
-"from": "ent_28fea1c77915c37a",
-"to": "ent_9ba18c687c9f4339",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/20261218919-Lvjzz.html",
-"published_at": "2026-12-18T06:39:22Z",
-"quote": "Российские войска получили партию модернизированных истребителей Су-30СМ2"
-},
-{
-"url": "https://unian.net/war/vzryvy-v-kieve-rossiya-nanosit-raketnye-udary-est-popadaniya-i-ranenye-novosti-kieva-13587612.html",
-"published_at": "2026-12-10T19:23:00Z",
-"quote": "Россия якобы передала Ирану первые Су-30: эксперты объяснили, что не так с этим заявлением"
-}
-],
-"sentiment": {
-"score_pm1": 0.2,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -27460,6 +27555,31 @@
 }
 },
 {
+"id": "rel_8aea412ce26d39f4",
+"from": "ent_c00d60278e21bf7e",
+"to": "ent_382bc265ebab3a18",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/babcock-picks-devonport-to-build-patria-6x6-armoured-vehicle",
+"published_at": "2026-12-18T10:41:52Z",
+"quote": "We’ve built Jackal vehicles that supported British soldiers on operations in Afghanistan, and as Patria’s UK build and support partner, we’re ready to deliver the CAVS programme from Devonport, creating and sustaining skilled jobs, and supp"
+},
+{
+"url": "https://shephardmedia.com/news/landwarfareintl/patria-scales-up-6x6-production-cavs-demand-updated-2026",
+"published_at": "2026-12-15T08:15:59Z",
+"quote": "Industrial partnerships and commercial supply chains could help Patria meet growing demand, with potential procurement opportunities emerging in the UK and Italy as new orders from Germany and Norway strengthen the company's market position"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_d5acc258cf969ad1",
 "from": "ent_fa323d4f8a738909",
 "to": "ent_7c4278bb1c2365e3",
@@ -27807,6 +27927,31 @@
 "score_pm1": 0.4,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_8d0d196b596ed9c6",
+"from": "ent_08cb1f757334112c",
+"to": "ent_4ead17445ff36d63",
+"type": "должность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://aerotime.aero/articles/denmark-samp-t-air-defense-missile-production-france",
+"published_at": "2026-12-18T10:53:18Z",
+"quote": "“Air defense of Denmark is absolutely crucial to our overall security, because it is essential to be able to defend against ballistic missiles,” Danish Defense Minister Jeppe Bruus said."
+},
+{
+"url": "https://aerotime.aero/articles/denmark-orders-kongsberg-joint-strike-missile-f35",
+"published_at": "2026-12-16T16:22:26Z",
+"quote": "Danish Defense Minister Jeppe Bruus said at the time that the acquisitions marked a significant step toward strengthening Denmark’s ability to defend itself and retaliate against an attack, while also bolstering NATO."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -29332,6 +29477,56 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_d6bddb09e2d50f64",
+"from": "ent_72167ac7999f6b9e",
+"to": "ent_9ba18c687c9f4339",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://aviation21.ru/minoborony-rf-poluchilo-vtoruyu-v-2026-godu-partiyu-istrebitelej-su-30sm2",
+"published_at": "2026-12-18T09:28:45Z",
+"quote": "Минобороны РФ получило вторую в 2026 году партию истребителей Су-30СМ2"
+},
+{
+"url": "https://tvzvezda.ru/news/20261218919-Lvjzz.html",
+"published_at": "2026-12-18T06:39:22Z",
+"quote": "Объединенная авиастроительная корпорация (ОАК), входящая в состав Ростеха, передала Минобороны России партию многофункциональных истребителей Су-30СМ2."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_8e327f561204000f",
+"from": "ent_df912e0929fe5a8d",
+"to": "ent_e5f190ccc39e3fdd",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://topwar.ru/295447-gerani-porazili-rls-anmpq-64-i-zrk-nasams-v-dnepropetrovskoj-oblasti.html",
+"published_at": "2026-12-18T09:59:09Z",
+"quote": "Пока Киев ждёт ракеты для NASAMS, «Герани» уничтожили ЗРК под Днепропетровском"
+},
+{
+"url": "https://t.me/milinfolive/184969",
+"published_at": "2026-12-18T09:00:44Z",
+"quote": "Заявляется как удары \"Гераней-4\" по РЛС AN/MPQ-64M в районе Синельниково и ПУ ЗРК NASAMS в районе Георгиевки Днепропетровской области."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -37766,26 +37961,6 @@
 "url": "https://t.me/news_UAV/5013",
 "published_at": "2026-04-26T16:21:24Z",
 "quote": "ПВО за сутки сбила 530 украинских беспилотников Силы ПВО РФ за сутки уничтожили 530 беспилотников, семь авиационных бомб и два реактивных снаряда HIMARS, сообщили в Минобороны России в воскресенье."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_00a12464e129ff93",
-"from": "ent_b677547c4bb180c5",
-"to": "ent_9ab08c2213ed942f",
-"type": "производство",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://t.me/news_UAV/5013",
-"published_at": "2026-04-26T16:21:24Z",
-"quote": "\"Средствами противовоздушной обороны сбиты семь управляемых авиационных бомб, два реактивных снаряда системы залпового огня HIMARS производства США и 530 беспилотных летательных аппаратов самолетного…"
 }
 ],
 "sentiment": {
@@ -50717,26 +50892,6 @@
 {
 "id": "rel_dc74dfe1a9539688",
 "from": "ent_76aae9f116d88191",
-"to": "ent_ff94773595f94176",
-"type": "производство",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://vpk.name/news/1174169_franciya_i_ukraina_perehodyat_k_sovmestnomu_proizvodstvu_zrk_sampt_ng.html",
-"published_at": "2026-11-23T21:00:01Z",
-"quote": "Франция и Украина переходят к совместному производству ЗРК SAMP/T NG"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_490061b548cbacd3",
-"from": "ent_a6df7175414b7cd4",
 "to": "ent_ff94773595f94176",
 "type": "производство",
 "event_date": null,
@@ -71855,26 +72010,6 @@
 }
 },
 {
-"id": "rel_d4656033978fb9d3",
-"from": "ent_a6df7175414b7cd4",
-"to": "ent_b04e6f182fdcf58b",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://armyrecognition.com/news/aerospace-news/2026/france-plans-to-deliver-47-next-gen-rafale-f5-fighter-jets-to-french-air-force-by-2035",
-"published_at": "2026-12-10T09:51:09Z",
-"quote": "France Plans to Deliver 47 Next-Gen Rafale F5 Fighter Jets to French Air Force by 2035"
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_0f485f79853b744e",
 "from": "ent_a6df7175414b7cd4",
 "to": "ent_b5035500006602b4",
@@ -80695,26 +80830,6 @@
 }
 },
 {
-"id": "rel_8aea412ce26d39f4",
-"from": "ent_c00d60278e21bf7e",
-"to": "ent_382bc265ebab3a18",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://shephardmedia.com/news/landwarfareintl/patria-scales-up-6x6-production-cavs-demand-updated-2026",
-"published_at": "2026-12-15T08:15:59Z",
-"quote": "Industrial partnerships and commercial supply chains could help Patria meet growing demand, with potential procurement opportunities emerging in the UK and Italy as new orders from Germany and Norway strengthen the company's market position"
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_3b5633be7bbe511a",
 "from": "ent_79e4691e6a32c3e2",
 "to": "ent_76aae9f116d88191",
@@ -83558,26 +83673,6 @@
 "id": "rel_7208401bd4a71adb",
 "from": "ent_08cb1f757334112c",
 "to": "ent_cd3c86a3a1af0b40",
-"type": "должность",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/denmark-orders-kongsberg-joint-strike-missile-f35",
-"published_at": "2026-12-16T16:22:26Z",
-"quote": "Danish Defense Minister Jeppe Bruus said at the time that the acquisitions marked a significant step toward strengthening Denmark’s ability to defend itself and retaliate against an attack, while also bolstering NATO."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_8d0d196b596ed9c6",
-"from": "ent_08cb1f757334112c",
-"to": "ent_4ead17445ff36d63",
 "type": "должность",
 "event_date": null,
 "evidence_count": 1,
@@ -93275,46 +93370,6 @@
 }
 },
 {
-"id": "rel_d6bddb09e2d50f64",
-"from": "ent_72167ac7999f6b9e",
-"to": "ent_9ba18c687c9f4339",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/20261218919-Lvjzz.html",
-"published_at": "2026-12-18T06:39:22Z",
-"quote": "Объединенная авиастроительная корпорация (ОАК), входящая в состав Ростеха, передала Минобороны России партию многофункциональных истребителей Су-30СМ2."
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_8e327f561204000f",
-"from": "ent_df912e0929fe5a8d",
-"to": "ent_e5f190ccc39e3fdd",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://t.me/milinfolive/184969",
-"published_at": "2026-12-18T09:00:44Z",
-"quote": "Заявляется как удары \"Гераней-4\" по РЛС AN/MPQ-64M в районе Синельниково и ПУ ЗРК NASAMS в районе Георгиевки Днепропетровской области."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_560ae0ea22182f96",
 "from": "ent_df912e0929fe5a8d",
 "to": "ent_62cd94118849fd5f",
@@ -93452,6 +93507,586 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_5755140a44460d7f",
+"from": "ent_1591ba366fc1731f",
+"to": "ent_fa323d4f8a738909",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/us-army-awards-epirus-contract-expansion-deal-for-mobile-leonidas-systems",
+"published_at": "2026-12-18T10:21:12Z",
+"quote": "US Army awards Epirus contract expansion deal for mobile Leonidas systems"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_e414a2d7f34582da",
+"from": "ent_1591ba366fc1731f",
+"to": "ent_fa323d4f8a738909",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/us-army-awards-epirus-contract-expansion-deal-for-mobile-leonidas-systems",
+"published_at": "2026-12-18T10:21:12Z",
+"quote": "Epirus has received a USD 18 million award from the US Army’s Portfolio Acquisition Executive (PAE) Fires, to develop and deliver mobile configurations of its high‑power microwave (HPM) Leonidas platform."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_cff28f026e5c5220",
+"from": "ent_1af8e80224936974",
+"to": "ent_4b839db82e3bfba3",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://defence-industry.eu/eu-and-ukraine-sign-defence-industrial-partnership-to-scale-up-production-of-battle-proven-counter-drone-systems",
+"published_at": "2026-12-18T09:38:47Z",
+"quote": "Commission President Ursula von der Leyen and Ukrainian President Volodymyr Zelenskyy signed a Memorandum of Understanding (MoU) on the EU-Ukraine Strategic Defence Industrial Partnership."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_cab64562dead6545",
+"from": "ent_7a11e17d83764374",
+"to": "ent_32aeaad6425cc78c",
+"type": "принадлежность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://edrmagazine.eu/%e2%96%ba-latvia-joins-framework-agreement-on-ammunition-supplies-between-the-slovak-ministry-of-defence-and-zvs-holding-and-places-an-order-worth-nearly-eur-160-million",
+"published_at": "2026-12-18T09:50:02Z",
+"quote": "ZVS holding is a joint venture between the Slovak state and MSM Group, part of the CSG Group."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_3422268a8a67a0dd",
+"from": "ent_9d1a2b3a6775b02c",
+"to": "ent_f776ccfe428b092e",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://edrmagazine.eu/%e2%96%ba-latvia-joins-framework-agreement-on-ammunition-supplies-between-the-slovak-ministry-of-defence-and-zvs-holding-and-places-an-order-worth-nearly-eur-160-million",
+"published_at": "2026-12-18T09:50:02Z",
+"quote": "Our priority is to provide customers with the assurance of fast and reliable deliveries and to be their long-term partner in meeting their ammunition requirements,” said Jan Marinov, CEO of the CSG Defence Systems division."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_ab50d15732df7959",
+"from": "ent_df912e0929fe5a8d",
+"to": "ent_c32678e4a0ae4599",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://topwar.ru/295447-gerani-porazili-rls-anmpq-64-i-zrk-nasams-v-dnepropetrovskoj-oblasti.html",
+"published_at": "2026-12-18T09:59:09Z",
+"quote": "Пока Киев ждёт ракеты для NASAMS, «Герани» уничтожили ЗРК под Днепропетровском"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_893a57ab0733df96",
+"from": "ent_f604e339566c57c9",
+"to": "ent_802b42adffe3ba57",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://edrmagazine.eu/%e2%96%ba-fincantieri-leonardo-orizzonte-sistemi-avali-signs-contract-for-two-ags-vessels-for-the-italian-navy",
+"published_at": "2026-12-18T09:45:10Z",
+"quote": "Leonardo, as Design Authority and Combat System Integrator, will contribute to the program with its next-generation SADOC 5 Combat Management System (CMS), building on the solutions adopted for the most recent vessels delivered to the Itali"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_9aca9082cfb89f38",
+"from": "ent_9753454ddf4aa11d",
+"to": "ent_a6df7175414b7cd4",
+"type": "поставка",
+"event_date": "2026-12-17",
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://edrmagazine.eu/naval-group-delivers-to-the-hellenic-navy-its-third-defence-and-intervention-frigate-fdi",
+"published_at": "2026-12-18T09:32:49Z",
+"quote": "On 17 December 2026, in Lorient, Naval Group delivered the third FDI frigate for the Hellenic Navy, HS Formion, in the presence of Nikolaos Dendias, Minister of National Defence of the Hellenic Republic, General Dimitrios Choupis, Chief of "
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_e4342a91010a5558",
+"from": "ent_76aae9f116d88191",
+"to": "ent_b04e6f182fdcf58b",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tass.ru/politika/28431603",
+"published_at": "2026-12-18T10:31:09Z",
+"quote": "Захарова: Франция поставит Украине до 100 истребителей Rafale"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_31aae27ce64d9d2a",
+"from": "ent_3239528693df60d9",
+"to": "ent_0915260181217159",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://defence-blog.com/albania-signs-deal-to-buy-its-first-himars-rocket-launchers",
+"published_at": "2026-12-18T10:05:01Z",
+"quote": "Ambassador Eric Wendt joined Albanian Defense Minister Ermal Nufi for the signing of what the embassy called a Foreign Military […"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_37bf8c0c20bb264d",
+"from": "ent_910fb9db25020011",
+"to": "ent_e075b2ff37cd5b37",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/bae-wins-us-army-deal-to-upgrade-hercules-recovery-vehicles",
+"published_at": "2026-12-18T11:00:30Z",
+"quote": "Dean Medland, vice president, Sustainment and International at BAE Systems, said: “This award underscores the Army’s continued confidence in the M88A2’s performance and its critical role in supporting mission success."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_5206ca6358f19a7a",
+"from": "ent_e075b2ff37cd5b37",
+"to": "ent_fa323d4f8a738909",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/bae-wins-us-army-deal-to-upgrade-hercules-recovery-vehicles",
+"published_at": "2026-12-18T11:00:30Z",
+"quote": "In 2019 the US Army awarded BAE Systems $318 million to develop the M88A3 configuration, designed for single-vehicle recovery of the heaviest versions of the Abrams, which had grown in weight."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_e3aef9f486e449b5",
+"from": "ent_e075b2ff37cd5b37",
+"to": "ent_31fc8fd80270acae",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/bae-wins-us-army-deal-to-upgrade-hercules-recovery-vehicles",
+"published_at": "2026-12-18T11:00:30Z",
+"quote": "In 2019 the US Army awarded BAE Systems $318 million to develop the M88A3 configuration, designed for single-vehicle recovery of the heaviest versions of the Abrams, which had grown in weight."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_6591535de2320756",
+"from": "ent_c00d60278e21bf7e",
+"to": "ent_d21dc50b8cd139f1",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/babcock-picks-devonport-to-build-patria-6x6-armoured-vehicle",
+"published_at": "2026-12-18T10:41:52Z",
+"quote": "” Jackal 3 production at Devonport finished this year, and Babcock said the workforce had moved onto other defence programmes at Devonport and nearby Langage to keep vehicle build and support skills in place ahead of the Patria work."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_72c18809e2d39149",
+"from": "ent_382bc265ebab3a18",
+"to": "ent_807fa56d7bafa65a",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/babcock-picks-devonport-to-build-patria-6x6-armoured-vehicle",
+"published_at": "2026-12-18T10:41:52Z",
+"quote": "The company said no UK sovereign company had built more fighting vehicles for the British Army over the past 20 years, and that as the Army’s strategic support partner it delivers more than a million maintenance hours a year across around 3"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_223a9aea40301db7",
+"from": "ent_c00d60278e21bf7e",
+"to": "ent_cd3c86a3a1af0b40",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/babcock-picks-devonport-to-build-patria-6x6-armoured-vehicle",
+"published_at": "2026-12-18T10:41:52Z",
+"quote": "” The Patria 6×6 is a wheeled armoured vehicle designed for troop transport and combat support, and is in service or on order with a growing number of NATO and allied nations, including Ukraine."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_ef43b71caedfbfba",
+"from": "ent_cbecc516f76ba895",
+"to": "ent_ff94773595f94176",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://aerotime.aero/articles/denmark-samp-t-air-defense-missile-production-france",
+"published_at": "2026-12-18T10:53:18Z",
+"quote": "Denmark to buy more SAMP/T systems, eyes domestic missile production"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_b2ee31a6c153ef4b",
+"from": "ent_4ead17445ff36d63",
+"to": "ent_cbecc516f76ba895",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://aerotime.aero/articles/denmark-samp-t-air-defense-missile-production-france",
+"published_at": "2026-12-18T10:53:18Z",
+"quote": "The initiative aims to secure missile supplies for Denmark and Europe while strengthening the Danish defense industry."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_f199d88d167ae0ff",
+"from": "ent_cbecc516f76ba895",
+"to": "ent_ff94773595f94176",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://aerotime.aero/articles/denmark-samp-t-air-defense-missile-production-france",
+"published_at": "2026-12-18T10:53:18Z",
+"quote": "” Denmark expands its SAMP/T NG order Danish operators inside a SAMPT air defense command vehicle."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_d06e86fb0d8d9526",
+"from": "ent_2b35898886025e95",
+"to": "ent_ed88ced226e6c399",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/uav_tech/37676",
+"published_at": "2026-12-18T09:32:41Z",
+"quote": "Командующий Сухопутными войсками ВСУ бригадный генерал Святослав Заиц и его немецкий коллега генерал-лейтенант Кристиан Фройдинг подписали соответствующую декларацию."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_20db1346c0c0c750",
+"from": "ent_76aae9f116d88191",
+"to": "ent_d3f1acd224c26477",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/ssha-planuiut-zamovyty-sotni-ukrayinskykh-vampire-k2-pislia-peremohy-vyrobnyka-u-drone-dominance",
+"published_at": "2026-12-18T09:12:32Z",
+"quote": "США планують замовити сотні українських Vampire K2 після перемоги виробника у Drone Dominance"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_4c65974000fd663e",
+"from": "ent_b677547c4bb180c5",
+"to": "ent_d3f1acd224c26477",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/ssha-planuiut-zamovyty-sotni-ukrayinskykh-vampire-k2-pislia-peremohy-vyrobnyka-u-drone-dominance",
+"published_at": "2026-12-18T09:12:32Z",
+"quote": "США планують замовити сотні українських Vampire K2 після перемоги виробника у Drone Dominance"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_09f209f8b46e3b9d",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_54e71cc8d81a30f9",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/17/8068285",
+"published_at": "2026-12-17T21:11:00Z",
+"quote": "The General Staff of the Armed Forces of Ukraine previously reported a strike on the Lipetsk-2 air base on 14 November."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_023e8ecd476bab0b",
+"from": "ent_09ef8b4336d31ca0",
+"to": "ent_54e71cc8d81a30f9",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/17/8068285",
+"published_at": "2026-12-17T21:11:00Z",
+"quote": "The General Staff of the Armed Forces of Ukraine previously reported a strike on the Lipetsk-2 air base on 14 November."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_c231566f43207f0b",
+"from": "ent_54e71cc8d81a30f9",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/17/8068285",
+"published_at": "2026-12-17T21:11:00Z",
+"quote": "The General Staff of the Armed Forces of Ukraine previously reported a strike on the Lipetsk-2 air base on 14 November."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_c4ee00750d4630d9",
+"from": "ent_a8351586ae980721",
+"to": "ent_af2e410e662feeb8",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/babcock-picks-devonport-to-build-patria-6x6-armoured-vehicle",
+"published_at": "2026-12-18T10:41:52Z",
+"quote": "Louise Atkinson, Chief Executive of Babcock’s Land and Mission Systems business, said: “The CAVS programme represents an important opportunity to deliver a proven, highly capable armoured vehicle for the British Army while strengthening the"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_ed0b10b4f75088b8",
+"from": "ent_1f728be37ddb06b1",
+"to": "ent_51b9c654fe9d3170",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://edrmagazine.eu/%e2%96%ba-fincantieri-leonardo-orizzonte-sistemi-avali-signs-contract-for-two-ags-vessels-for-the-italian-navy",
+"published_at": "2026-12-18T09:45:10Z",
+"quote": "Through OSN, leading industrial players such as Leonardo and Fincantieri play an essential rôle in supporting the country’s technological autonomy and competitiveness, with a forward-looking strategic vision.” Giovanni Sorrentino, Chief Exe"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_b2c27cb5fb197125",
+"from": "ent_a8cd0ae2bc9c0e27",
+"to": "ent_9753454ddf4aa11d",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://edrmagazine.eu/naval-group-delivers-to-the-hellenic-navy-its-third-defence-and-intervention-frigate-fdi",
+"published_at": "2026-12-18T09:32:49Z",
+"quote": "On 17 December 2026, in Lorient, Naval Group delivered the third FDI frigate for the Hellenic Navy, HS Formion, in the presence of Nikolaos Dendias, Minister of National Defence of the Hellenic Republic, General Dimitrios Choupis, Chief of "
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_6286852705cc0ed4",
+"from": "ent_6adfe4e1b4519fd1",
+"to": "ent_9753454ddf4aa11d",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://edrmagazine.eu/naval-group-delivers-to-the-hellenic-navy-its-third-defence-and-intervention-frigate-fdi",
+"published_at": "2026-12-18T09:32:49Z",
+"quote": "On 17 December 2026, in Lorient, Naval Group delivered the third FDI frigate for the Hellenic Navy, HS Formion, in the presence of Nikolaos Dendias, Minister of National Defence of the Hellenic Republic, General Dimitrios Choupis, Chief of "
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 }
 ]

@@ -15,7 +15,7 @@
 Вход: каталоги-источники по порядку (первый, где файл есть): ROOT1 [ROOT2 ...]; выход: OUT (iid/timeline).
 Только стандартная библиотека.
 """
-import csv, json, re, sys
+import csv, json, os, re, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -227,6 +227,48 @@ def build(roots):
     return {"meta": meta, "iid": stories, "news": nstories}
 
 
+# t327u (GREEN 18.12.2026): «Сюжеты Новостной карты» (iid/timeline/#tab=news) открыты без ключа.
+# Открытый файл iid/timeline/news_timeline_data.js — ТОЛЬКО сюжеты Новостной карты и метаданные Новостной карты.
+# Сюжеты ИИД-100 (ключ "iid"), их счётчики и время расчёта ИИД-100 сюда не попадают; полный timeline_data.js
+# по-прежнему шифруется t296u_seal.py. Перед записью — самопроверка: при любом признаке данных ИИД-100 файл не пишется.
+NEWS_PUBLIC = "news_timeline_data.js"
+_NEWS_FORBID = ("iid_only", "io_name", "‹источник скрыт›", '"iid:', "только для расчёта", "iid_computed_at",
+                "iid_stories", "iid_only_stories")
+
+
+def news_public_payload(d):
+    m = d.get("meta") or {}
+    c = m.get("counts") or {}
+    news = [s for s in d.get("news") or [] if s.get("kind") == "news" and not s.get("iid_only")]
+    meta = {"version": m.get("version"), "built_at": m.get("built_at"), "copyright": m.get("copyright"), "scope": "news",
+            "news_as_of": m.get("news_as_of"), "oi_as_of": m.get("oi_as_of"), "history_note": m.get("history_note"),
+            "counts": {"news_stories": len(news), "news_changed": sum(1 for s in news if s.get("changed"))}}
+    return {"meta": meta, "news": news}
+
+
+def write_news_public(out, d):
+    p = Path(out) / NEWS_PUBLIC
+    try:
+        nd = news_public_payload(d)
+        body = json.dumps(nd, ensure_ascii=False, separators=(",", ":"))
+        bad = [f for f in _NEWS_FORBID if f in body]
+        if bad or len(nd["news"]) != len(d.get("news") or []):
+            raise RuntimeError("признаки данных ИИД-100 в открытой части: %s" % (bad or "число сюжетов"))
+        tmp = p.with_name(p.name + ".tmp")
+        tmp.write_text("/* %s. Таймлайн сюжетов Новостной карты — открытая часть (%s, t327u). */\nwindow.CBR_TIMELINE_NEWS=%s;\n" % (
+            COPY, VERSION, body), encoding="utf-8")
+        os.replace(tmp, p)
+        print("t327u news_timeline_data.js: сюжетов Новостной карты %d" % len(nd["news"]), file=sys.stderr)
+    except Exception as e:
+        # закрыто: открытого файла с сомнительным содержимым быть не должно
+        for q in (p, p.with_name(p.name + ".tmp")):
+            try:
+                q.unlink()
+            except Exception:
+                pass
+        print("t327u news_timeline_data.js НЕ записан: " + str(e)[:200], file=sys.stderr)
+
+
 def main():
     *roots, out = sys.argv[1:]
     out = Path(out)
@@ -235,6 +277,7 @@ def main():
     (out / "timeline_data.js").write_text("/* %s. Таймлайн сюжетов (%s). */\nwindow.CBR_TIMELINE=%s;\n" % (
         COPY, VERSION, json.dumps(d, ensure_ascii=False, separators=(",", ":"))), encoding="utf-8")
     print(json.dumps(d["meta"]["counts"], ensure_ascii=False))
+    write_news_public(out, d)   # t327u
     # t197u: «Что нового с прошлого среза» в Актуальном отчёте: срез (staging) против опубликованного (repo).
     # Таймлайн — последний шаг сборки; ошибка блока на таймлайн не влияет (в отчёте остаётся «сравнение не выполнено»).
     try:
