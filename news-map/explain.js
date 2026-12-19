@@ -475,3 +475,227 @@ if(document.readyState==="loading") document.addEventListener("DOMContentLoaded"
   }
   window.CBR_EXT={isExt:isExt,blur:blur,gateUrl:gateUrl};
 })();
+
+/* t332u (GREEN 19.12.2026, правило о понятных терминах): узкие термины на страницах КОНТУР - I-OSINT BY
+   получают пояснение простым языком — пунктирное подчёркивание, всплывающее пояснение по наведению, фокусу и
+   нажатию (в том числе на телефоне) — и сворачиваемый «Словарь терминов простым языком» внизу страницы.
+   Разметка исходного HTML не меняется: термины отмечаются в браузере, поэтому проверки среза не затрагиваются.
+   Определения взяты из кода и методики проекта (FORMULAS.md, IID_METHOD.md, страница ОИ 5×5). */
+(function(){
+"use strict";
+try{
+function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+var W="A-Za-zА-Яа-яЁёІіЎў0-9_";
+// [ключ, название в словаре, регулярное выражение (без границ), пояснение, группа]
+var T=[
+["brier","Brier (оценка Брайера)","Brier(?!\\s+Skill)","Оценка ошибки вероятностного прогноза: средний квадрат разницы между названной вероятностью и фактом (1 — событие было, 0 — не было). Чем меньше, тем точнее прогноз.","Прогноз"],
+["bssbest","BSS_best","BSS_best","Выигрыш модели по ошибке Brier относительно сильнейшей из трёх простых баз: климатологии, константы и инерции. Больше нуля — модель точнее лучшей простой базы.","Прогноз"],
+["bss","BSS (выигрыш над базой)","BSS","Brier Skill Score — выигрыш модели по ошибке Brier относительно простой базы (обычно климатологии — частоты прошлого года). Больше нуля — модель точнее базы; в сводках указан в процентных пунктах.","Прогноз"],
+["dbrier","ΔBrier","Δ\\s?Brier","Разница ошибок: Brier простой базы минус Brier модели. Плюс означает, что модель ошибается меньше базы.","Прогноз"],
+["auc","AUC (различимость сигналов)","AUC","Показывает, насколько хорошо модель отличает случаи, когда всплеск был, от случаев, когда его не было. 0,5 — как случайное угадывание, 1 — идеальное разделение.","Прогноз"],
+["wf","walk-forward (проверка на истории)","walk-forward","Проверка на истории «шаг за шагом»: каждый месяц модель обучается заново только на данных, известных к началу этого месяца, и прогнозирует этот месяц. Так проверяется, как модель работала бы в прошлом, не зная будущего.","Прогноз"],
+["clim","климатология","[Кк]лиматологи(?:я|и|ю|ей)|климат\\.","Простой прогноз для сравнения: частота события для этой темы за прошлые 365 суток («как бывало обычно за прошлый год»).","Прогноз"],
+["const","константа (простая база)","константа","Простая база для сравнения: прогноз всегда одной и той же вероятностью, равной общей частоте события.","Прогноз"],
+["pers","инерция (простая база)","инерция","Простая база для сравнения: частота события при том же недавнем состоянии — было ли событие за последние 7 суток.","Прогноз"],
+["p50","p≥50 % (доля сбывшихся сигналов)","[pр]\\s?≥\\s?50\\s?%","Доля сбывшихся среди прогнозов с вероятностью 50 % и выше. Знаменатель — число именно таких прогнозов, а не всех проверок.","Прогноз"],
+["ci","ДИ (доверительный интервал)","ДИ","Доверительный интервал — диапазон, в котором с заданной уверенностью (здесь 95 %) находится истинное значение с учётом случайного разброса данных.","Прогноз"],
+["wilson","интервал Уилсона","Уилсона","Способ рассчитать доверительный интервал для доли (процента); надёжен и при небольшом числе наблюдений.","Прогноз"],
+["boot","блочный бутстрэп","бутстрэп[а-я]*","Способ оценить разброс результата: много раз пересчитывают его на выборках из кусков (блоков) истории по 15 суток подряд и смотрят, в каких пределах меняется ответ.","Прогноз"],
+["recall","полнота","[Пп]олнота","Доля всех случившихся всплесков, которые прогноз заранее отметил вероятностью 50 % и выше.","Прогноз"],
+["calib","калибровка","[Кк]алибровк[а-я]*","Проверка, совпадает ли обещанная вероятность с фактической частотой: если прогнозы «30 %» сбывались примерно в 30 % случаев, модель откалибрована.","Прогноз"],
+["bin","бин (интервал вероятностей)","[Бб]ин(?:ы|ов|е|а|ам|ами)?(?![а-яё])","Бин — интервал вероятностей (например, от 0,5 до 0,6). По каждому бину сравнивают обещанную вероятность и фактическую частоту; при n < 50 бин скрыт, потому что данных мало.","Прогноз"],
+["platt","калибровка Платта","Платт[а-я]*","Поправка, которая подгоняет вероятности модели так, чтобы они лучше совпадали с фактической частотой событий.","Прогноз"],
+["w1","W1 (окно 1–3 суток)","W1","Окно прогноза: от 1 до 3 суток после дня расчёта.","Прогноз"],
+["w2","W2 (окно 4–7 суток)","W2","Окно прогноза: от 4 до 7 суток после дня расчёта.","Прогноз"],
+["w3","W3 (окно 8–15 суток)","W3","Окно прогноза: от 8 до 15 суток после дня расчёта. Для GDELT и рынков это окно не публикуется.","Прогноз"],
+["dm2","Д-N (через N суток)","Д-\\d+","Через сколько суток от дня расчёта наступает указанная дата: «Д-2» — через 2 суток, «сегодня» — в день расчёта, «завтра» — на следующий день.","Прогноз"],
+["lift","lift (во сколько раз выше обычного)","[Ll]ift","Во сколько раз вероятность прогноза выше обычной частоты события для этой темы. ×1,5 — в полтора раза выше обычного; меньше 1 — ниже обычного.","Прогноз"],
+["robust","робастный (устойчивый)","[Рр]обастн[а-я]*","Устойчивый к малым числам: при расчёте знаменатель немного сглаживается, чтобы редкие случаи не давали чрезмерно большого роста.","Прогноз"],
+["ewma","EWMA (скользящее среднее с упором на свежее)","EWMA(?:-\\d+)?","Экспоненциально взвешенное скользящее среднее: недавние сутки учитываются сильнее давних. EWMA-60 — такое сглаживание с характерным сроком около 60 суток, показывает недавний уровень.","Прогноз"],
+["pct","перцентиль","перцентил[а-я]*","90-й перцентиль — уровень, выше которого были только 10 % прошлых значений. Если показатель выше него, это необычно высокий уровень.","Прогноз"],
+["q90","Q90 (90-й перцентиль)","Q90","90-й перцентиль: уровень, выше которого были только 10 % прошлых значений.","Прогноз"],
+["impulse","импульс доли","импульс","Изменение доли негативных материалов за последние 7 суток по сравнению с 90 сутками: минус — доля снизилась, плюс — выросла.","Прогноз"],
+["logit","логит","логит[а-я]*","Математическое преобразование вероятности, удобное для расчёта модели; читателю важен итог — сама вероятность.","Прогноз"],
+["proxy","прокси (косвенный показатель)","прокси","Косвенный показатель, который заменяет нужную величину: «прокси ИИД-100» — доля негативных материалов среди всех материалов за 7 суток.","Прогноз"],
+["gdelt","GDELT","GDELT","Открытая мировая база событий, автоматически извлечённых из новостей. Здесь используются конфликтные события.","Источники данных"],
+["cameo","CAMEO (кодировка событий)","CAMEO","Международная кодировка типов событий; коды 14–20 обозначают конфликтные действия (протесты, угрозы, применение силы и т. п.).","Источники данных"],
+["goldstein","шкала Голдстейна","Goldstein","Шкала Голдстейна — оценка события от −10 (самые конфликтные) до +10 (самые сотрудничающие).","Источники данных"],
+["hapi","HDX HAPI","HDX HAPI|(?<![A-Za-z])HAPI(?![A-Za-z])","Гуманитарная платформа данных Управления ООН по координации гуманитарных вопросов. Здесь собирается только как фон и в модель не входит.","Источники данных"],
+["acled","ACLED","ACLED","Открытая база данных о вооружённых конфликтах и протестах. Прямой доступ не используется; фон берётся через HDX HAPI.","Источники данных"],
+["fred","FRED","FRED","Открытая база экономических данных Федерального резервного банка Сент-Луиса (США): нефть Brent, S&P 500, VIX.","Источники данных"],
+["ecb","ECB (ЕЦБ)","ECB","Европейский центральный банк; из его открытого портала данных берётся курс EUR/USD.","Источники данных"],
+["nbrb","НБРБ","НБРБ","Национальный банк Республики Беларусь; источник официальных курсов USD, EUR и RUB к белорусскому рублю.","Источники данных"],
+["cbrf","ЦБ РФ","ЦБ РФ","Банк России; источник официального курса USD/RUB.","Источники данных"],
+["vix","VIX (индекс волатильности)","VIX(?:CLS)?","Индекс ожидаемых колебаний американского фондового рынка; его часто называют «индексом страха».","Источники данных"],
+["sp","S&P 500","S&P 500","Фондовый индекс 500 крупнейших компаний США.","Источники данных"],
+["brent","Brent","Brent","Марка нефти, служащая мировым ориентиром цены.","Источники данных"],
+["asof","as_of (данные на дату)","as_of","Дата, на которую есть последние данные этого ряда или этой таблицы.","Источники данных"],
+["sla","SLA (норматив свежести)","SLA","Здесь — ориентир свежести данных: до 3 суток — актуально, 4–10 суток — умеренный лаг, больше 10 суток — повышенный лаг.","Источники данных"],
+["lag","лаг (отставание данных)","лаг(?:а|у|ом|е)?(?![а-яё])","На сколько суток последние данные ряда отстают от даты расчёта.","Источники данных"],
+["api","API","API","Программный интерфейс: способ, которым программа автоматически получает данные с сайта источника.","Источники данных"],
+["iid","ИИД (Индекс информационного давления)","ИИД(?:-100)?","Индекс информационного давления на Республику Беларусь: насколько неблагоприятная повестка складывается в собранных открытых источниках. Шкала 0–100, где 100 — максимальное давление.","Индекс ИИД-100"],
+["m30","M30","M30","Число материалов о Беларуси за 30 суток перед расчётными; из него считается обычный суточный объём B = M30 / 30.","Индекс ИИД-100"],
+["kv","kV (объём)","kV","Составляющая «Объём»: насколько число материалов о Беларуси за сутки выше обычного суточного объёма.","Индекс ИИД-100"],
+["ko","kO (окрас)","kO","Составляющая «Окрас»: средняя степень негативности материалов о Беларуси за сутки.","Индекс ИИД-100"],
+["ks","kS (субъективность)","kS","Составляющая «Субъективность»: средняя субъективность (оценочность) негативных материалов о Беларуси.","Индекс ИИД-100"],
+["kr","kR (вес по ОИ)","kR","Составляющая «Вес по ОИ»: средний вес негативных материалов с учётом надёжности источника, достоверности сведений, охвата и категории источника.","Индекс ИИД-100"],
+["kc","kC (согласованность)","kC","Составляющая «Согласованность»: доля негативных материалов, сюжет которых за 24 часа освещали не менее 3 разных издательских семей.","Индекс ИИД-100"],
+["shingle","шинглы","шингл[а-я]*","Короткие цепочки из нескольких соседних слов текста; по совпадению таких цепочек материалы объединяются в сюжеты.","Индекс ИИД-100"],
+["tfidf","TF-IDF","TF-IDF","Способ сравнить тексты по словам: редкие слова получают больший вес, чем частые.","Индекс ИИД-100"],
+["hash","хэш (цифровой отпечаток)","[Хх]эш[а-я]*","Короткий цифровой отпечаток данных: если данные изменились, отпечаток тоже меняется. По нему проверяют, что расчёт сделан на тех же данных.","Индекс ИИД-100"],
+["corr","корреляция","[Кк]орреляци[а-я]*","Совпадение по времени или совместное изменение двух величин. Корреляция не доказывает, что одно вызвало другое.","Индекс ИИД-100"],
+["oi","ОИ 5×5","ОИ(?=\\s?5×5)","Буквенно-цифровой код оценки: буква А–Д — надёжность источника, цифра 1–5 — достоверность сведений. Это две независимые шкалы.","Оценка материалов"],
+["okr","окрас","[Оо]крас[а-я]*","Оценка тона материала от −2 (резко негативный) до +2 (резко позитивный); 0 — нейтральный. Ставится по словарю признаков в тексте.","Оценка материалов"],
+["subj","субъективность","[Сс]убъективност[а-я]*","Оценка оценочности и манипулятивности текста по шкале от 0 до 1: чем выше, тем больше оценочных слов и эмоциональных признаков.","Оценка материалов"],
+["osint","OSINT","(?<!I-)OSINT","Open Source Intelligence — поиск и анализ сведений из открытых источников: новостей, официальных сайтов, публикаций.","Общие термины"],
+["dedup","дедубликация","дедубликац[а-я]*","Удаление повторов: одна и та же новость, опубликованная несколько раз, учитывается один раз.","Общие термины"],
+["alias","алиас (другое имя)","алиас[а-я]*","Другое имя, сокращение или написание той же организации, лица или места.","Общие термины"],
+["crawl","Crawl-delay","Crawl-delay","Пауза между запросами к сайту, которую сайт просит соблюдать в файле robots.txt.","Общие термины"],
+["darpa","DARPA","DARPA","Агентство перспективных оборонных исследований Министерства обороны США.","Общие термины"],
+["force","силовая раскладка","силов(?:ая|ой)(?= \\(|<|$| )","Расположение узлов графа, при котором связанные узлы притягиваются, а остальные отталкиваются, пока картина не уравновесится.","Граф связей"],
+["d3","d3-force-3d","d3-force-3d","Программа расчёта силовой раскладки графа, в том числе в объёме (3D).","Граф связей"],
+["btw","betweenness (посредничество)","betweenness","Посредничество: через сколько кратчайших путей между другими узлами проходит этот узел. Чем больше, тем чаще узел «связывает» разные части графа.","Граф связей"],
+["pr","PageRank (влияние узла)","PageRank","Оценка влияния узла: узел важнее, если на него ссылаются важные или многочисленные соседи.","Граф связей"],
+["louvain","Louvain (поиск кластеров)","Louvain","Метод, который делит граф на кластеры (сообщества) — группы узлов, связанных между собой плотнее, чем с остальными.","Граф связей"],
+["cluster","кластер (группа узлов)","[Кк]ластер(?:ы|ов|а|е|ам)?(?![а-яё])","Группа узлов графа, связанных между собой плотнее, чем с остальными.","Граф связей"],
+["graphml","GraphML","GraphML","Формат файла для графов, который открывают программы анализа сетей.","Граф связей"],
+["csv","CSV","CSV","Таблица в текстовом файле, открывается в Excel и подобных программах.","Форматы файлов"],
+["json","JSON","JSON","Текстовый формат структурированных данных для программ.","Форматы файлов"]
+];
+// Исключения: окрас/субъективность не трогаем там, где уже есть справка со значками.
+var parts=[], map={};
+T.forEach(function(t,i){ parts.push("("+t[2].replace(/\((?!\?)/g,"(?:")+")"); map[i]=t; }); /* внутренние группы шаблонов — незахватывающие */
+var RX;
+try{ RX=new RegExp("(^|[^"+W+"])(?:"+parts.join("|")+")(?!["+W+"])","g"); }
+catch(e){ RX=new RegExp("(^|[^"+W+"])(?:"+parts.join("|")+")(?!["+W+"])","g"); }
+// без lookbehind (старые браузеры): убрать (?<=/ ) из шаблонов
+if(!RX){}
+var found={};
+var SKIP="script,style,noscript,textarea,svg,code,pre,option,select,.term-tip,.t332-gloss,.cbr-tip,.fh-tip,.ha-tip,.hc-tip,.cbr-bar,.cbr-side,#kgate,.io-sp,[contenteditable]";
+function skipText(n){
+  var p=n.parentElement; if(!p) return true;
+  if(p.closest(SKIP)) return true;
+  if(p.closest(".cbr-help-inline") && !p.closest(".t332-gloss")) return false;
+  return false;
+}
+function processNode(n){
+  var s=n.nodeValue; if(!s || s.length<2) return;
+  if(skipText(n)) return;
+  RX.lastIndex=0; var m, last=0, frag=null, guard=0;
+  while((m=RX.exec(s)) && guard++<500){
+    var gi=-1; for(var i=2;i<m.length;i++){ if(m[i]!==undefined){ gi=i-2; break; } }
+    if(gi<0) continue;
+    var t=map[gi], start=m.index+m[1].length, end=RX.lastIndex;
+    if(t[0]==="const"||t[0]==="pers"){ var before=s.slice(Math.max(0,start-2),start), after=s.slice(end,end+2);
+      if(before!=="/ " || (t[0]==="const" && after!==" /") || (t[0]==="pers" && !/^(\)|;|$|\s)/.test(after) && after!=="")){ continue; } }
+    if(t[0]==="force"){ var nx=s.charAt(end); if(nx && nx!==" " && nx!=="(") { continue; } }
+    if(end<=start){ RX.lastIndex=start+1; continue; }
+    var txt=s.slice(start,end);
+    // константа/инерция: шаблоны с lookbehind могли не сработать — проверяем соседей
+    if(!frag) frag=document.createDocumentFragment();
+    if(start>last) frag.appendChild(document.createTextNode(s.slice(last,start)));
+    var sp=document.createElement("span");
+    sp.className="term-tip"; sp.setAttribute("tabindex","0"); sp.setAttribute("data-t332",t[0]);
+    sp.setAttribute("aria-label",txt+": "+t[3]);
+    sp.textContent=txt;
+    frag.appendChild(sp); found[t[0]]=(found[t[0]]||0)+1;
+    last=end;
+  }
+  if(frag){ if(last<s.length) frag.appendChild(document.createTextNode(s.slice(last))); n.parentNode.replaceChild(frag,n); }
+}
+function walk(root){
+  if(!root) return;
+  if(root.nodeType===3){ processNode(root); return; }
+  if(root.nodeType!==1 && root.nodeType!==11 && root.nodeType!==9) return;
+  var tw=document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), arr=[], x;
+  while((x=tw.nextNode())) arr.push(x);
+  arr.forEach(function(n){ processNode(n); });
+}
+// ---------- всплывающее пояснение ----------
+var tip=null, cur=null, pinned=false;
+function tipEl(){ if(!tip){ tip=document.createElement("div"); tip.className="t332-tip"; tip.setAttribute("role","tooltip"); document.body.appendChild(tip); } return tip; }
+function show(el, pin){
+  var t=null; T.forEach(function(q){ if(q[0]===el.getAttribute("data-t332")) t=q; });
+  if(!t) return;
+  var e=tipEl(); e.innerHTML="<b>"+esc(t[1])+"</b><div>"+esc(t[3])+"</div>"; e.style.display="block";
+  cur=el; pinned=!!pin;
+  var r=el.getBoundingClientRect(), vw=document.documentElement.clientWidth, vh=window.innerHeight;
+  var w=e.offsetWidth, h=e.offsetHeight;
+  var left=Math.min(Math.max(6, r.left + r.width/2 - w/2), vw - w - 6);
+  var top=r.bottom+6; if(top+h>vh-6) top=Math.max(6, r.top-h-6);
+  e.style.left=(left+window.pageXOffset)+"px"; e.style.top=(top+window.pageYOffset)+"px";
+}
+function hide(){ if(tip) tip.style.display="none"; cur=null; pinned=false; }
+function term(e){ return e.target && e.target.closest ? e.target.closest(".term-tip") : null; }
+var hoverable=window.matchMedia ? window.matchMedia("(hover: hover)").matches : true;
+document.addEventListener("mouseover",function(e){ if(!hoverable) return; var t=term(e); if(t && t!==cur) show(t,false); });
+document.addEventListener("mouseout",function(e){ if(!hoverable||pinned) return; var t=term(e); if(t && t===cur && !(e.relatedTarget && t.contains(e.relatedTarget))) hide(); });
+document.addEventListener("focusin",function(e){ var t=term(e); if(t) show(t,false); });
+document.addEventListener("focusout",function(e){ var t=term(e); if(t && t===cur && !pinned) hide(); });
+document.addEventListener("click",function(e){
+  var t=term(e);
+  if(t){ e.preventDefault(); e.stopPropagation(); if(cur===t && pinned) hide(); else show(t,true); return; }
+  if(pinned && !(tip && tip.contains(e.target))) hide();
+},true);
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"){ hide(); return; }
+  var t=term(e); if(t && (e.key==="Enter"||e.key===" ")){ e.preventDefault(); if(cur===t && pinned) hide(); else show(t,true); }
+});
+window.addEventListener("scroll",function(){ if(cur && !pinned) hide(); },true);
+window.addEventListener("resize",function(){ hide(); });
+// ---------- словарь ----------
+function glossary(){
+  var old=document.getElementById("t332-gloss");
+  var keys=T.filter(function(t){ return found[t[0]]; });
+  if(!keys.length){ if(old) old.parentNode.removeChild(old); return; }
+  var groups=[], byG={};
+  keys.forEach(function(t){ if(!byG[t[4]]){ byG[t[4]]=[]; groups.push(t[4]); } byG[t[4]].push(t); });
+  var h='<summary>Словарь терминов простым языком <span class="t332-n">('+keys.length+')</span></summary><div class="t332-gloss-body"><p class="t332-hint">Термины, отмеченные на странице пунктиром, поясняются при наведении или нажатии. Ниже — все такие термины этой страницы.</p>';
+  groups.forEach(function(g){
+    h+='<h3>'+esc(g)+'</h3><dl>';
+    byG[g].forEach(function(t){ h+='<dt>'+esc(t[1])+'</dt><dd>'+esc(t[3])+'</dd>'; });
+    h+='</dl>';
+  });
+  h+='<p class="t332-cp">Определения — по методике и коду проекта «КОНТУР - I-OSINT BY». © 2026 GREEN-CBR.</p></div>';
+  if(old){ old.innerHTML=h; return; }
+  var d=document.createElement("details"); d.id="t332-gloss"; d.className="t332-gloss"; d.innerHTML=h;
+  var host=document.querySelector("main") || document.querySelector(".cbr-doc") || document.body;
+  var copy=host.querySelector("footer, .cbr-copy");
+  if(copy && copy.parentNode===host) host.insertBefore(d, copy); else host.appendChild(d);
+}
+function css(){
+  if(document.getElementById("t332-css")) return;
+  var st=document.createElement("style"); st.id="t332-css";
+  st.textContent=".term-tip{border-bottom:1px dotted currentColor;cursor:help;text-decoration:none}"+
+   ".term-tip:focus-visible{outline:2px solid var(--accent,#3d8bfd);outline-offset:1px;border-radius:2px}"+
+   ".t332-tip{position:absolute;z-index:9000;max-width:min(340px,calc(100vw - 16px));background:#0e1218;color:#e6edf5;border:1px solid #3d4858;border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.4;box-shadow:0 6px 20px rgba(0,0,0,.45);font-family:inherit;text-align:left;white-space:normal}"+
+   ".t332-tip b{display:block;margin-bottom:3px;color:#fff}"+
+   ".t332-gloss{margin:22px 0 14px;padding:10px 14px;border:1px solid rgba(140,150,160,.35);border-radius:10px;font-size:14px;line-height:1.45}"+
+   ".t332-gloss>summary{cursor:pointer;font-weight:600}"+
+   ".t332-gloss h3{font-size:14px;margin:12px 0 4px;opacity:.85}"+
+   ".t332-gloss dl{margin:0;display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:4px 14px}"+
+   ".t332-gloss dt{font-weight:600}"+
+   ".t332-gloss dd{margin:0}"+
+   ".t332-hint,.t332-cp{font-size:12.5px;opacity:.8;margin:6px 0}"+
+   "@media (max-width:640px){.t332-gloss dl{grid-template-columns:1fr;gap:1px 0}.t332-gloss dd{margin:0 0 6px}}";
+  (document.head||document.documentElement).appendChild(st);
+}
+var pending=[], timer=null;
+function flush(){ timer=null; var p=pending; pending=[]; p.forEach(function(n){ if(n.isConnected!==false) walk(n); }); glossary(); }
+function start(){
+  css();
+  walk(document.body);
+  glossary();
+  if(window.MutationObserver){
+    new MutationObserver(function(ms){
+      ms.forEach(function(m){
+        if(m.type==="childList"){ for(var i=0;i<m.addedNodes.length;i++){ var n=m.addedNodes[i]; if(n.nodeType===1 && (n.classList.contains("t332-tip")||n.classList.contains("t332-gloss")||n.id==="t332-css")) continue; if(n.nodeType===1 && n.closest && n.closest(".t332-gloss,.t332-tip")) continue; pending.push(n); } }
+        else if(m.type==="characterData"){ pending.push(m.target); }
+      });
+      if(pending.length && !timer) timer=setTimeout(flush,250);
+    }).observe(document.body,{childList:true,subtree:true,characterData:true});
+  }
+}
+if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",start); else start();
+}catch(err){ if(window.console) console.warn("t332u terms", err); }
+})();
