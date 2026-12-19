@@ -245,8 +245,13 @@
 "to": "ent_28fea1c77915c37a",
 "type": "применение",
 "event_date": null,
-"evidence_count": 89,
+"evidence_count": 90,
 "evidence": [
+{
+"url": "https://lenta.ru/news/2026/12/19/minoborony-rossii-raskrylo-kolichestvo-unichtozhennyh-za-den-bpla",
+"published_at": "2026-12-19T17:37:00Z",
+"quote": "Минобороны России раскрыло количество уничтоженных за день БПЛА"
+},
 {
 "url": "https://bastion-karpenko.ru/%d0%b3%d1%80%d1%83%d0%bf%d0%bf%d1%8b-%d0%bf%d0%b2%d0%be-%d1%80%d1%83%d0%b1%d0%b8%d0%ba%d0%be%d0%bd%d0%b0-%d0%bb%d0%b0%d0%b7%d0%b5%d1%80%d0%bd%d0%be%d0%b9-%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2",
 "published_at": "2026-12-19T14:08:49Z",
@@ -266,11 +271,6 @@
 "url": "https://rg.ru/2026/12/17/minoborony-na-snabzhenie-priniato-506-novyh-obrazcov-vooruzhenij.html",
 "published_at": "2026-12-17T15:45:02Z",
 "quote": "На снабжение принято 506 новых образцов вооружений и средств поражения\", - уточнил глава Минобороны России."
-},
-{
-"url": "https://tvzvezda.ru/news/202612161032-r7a5Z.html",
-"published_at": "2026-12-16T07:54:46Z",
-"quote": "Минобороны России сообщило об уничтожении украинских пунктов управления беспилотными летательными аппаратами в зоне проведения специальной военной операции."
 }
 ],
 "sentiment": {
@@ -645,8 +645,13 @@
 "to": "ent_b677547c4bb180c5",
 "type": "поставка",
 "event_date": null,
-"evidence_count": 27,
+"evidence_count": 28,
 "evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28435607",
+"published_at": "2026-12-19T17:24:40Z",
+"quote": "Пентагон намерен поставлять американское оружие Европе для передачи Украине"
+},
 {
 "url": "https://uasvision.com/2026/12/18/pentagon-picks-four-companies-to-build-reusable-bomber-drones",
 "published_at": "2026-12-18T06:45:51Z",
@@ -666,11 +671,6 @@
 "url": "https://aerotime.aero/articles/trump-turkey-f-35-sale-s-400-pledge",
 "published_at": "2026-12-15T22:26:34Z",
 "quote": "” US law still bars the Pentagon from transferring F-35s to Turkey."
-},
-{
-"url": "https://israeldefense.co.il/en/node/74079",
-"published_at": "2026-12-14T00:00:00Z",
-"quote": "sharing Helsing USA Wins Pentagon Contract for Strike Drones The US Department of Defense has signed an initial agreement for the supply of HX-2 loitering munitions and ground control stations."
 }
 ],
 "sentiment": {
@@ -2040,6 +2040,46 @@
 }
 },
 {
+"id": "rel_ae365a077c3b45e7",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_76aae9f116d88191",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 13,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28435607",
+"published_at": "2026-12-19T17:24:40Z",
+"quote": "Пентагон намерен поставлять американское оружие Европе для передачи Украине"
+},
+{
+"url": "https://uasvision.com/2026/12/18/pentagon-picks-four-companies-to-build-reusable-bomber-drones",
+"published_at": "2026-12-18T06:45:51Z",
+"quote": "The Pentagon has picked four companies, two of them joint ventures with Ukrainian partners, as winners of a competition to supply the U."
+},
+{
+"url": "https://defence-blog.com/pentagon-picks-four-companies-to-build-reusable-bomber-drones",
+"published_at": "2026-12-16T14:35:20Z",
+"quote": "The Pentagon has picked four companies, two of them joint ventures with Ukrainian partners, as winners of a competition to supply the U."
+},
+{
+"url": "https://t.me/newsby_btrc/211220",
+"published_at": "2026-12-05T18:22:01Z",
+"quote": "Глава Пентагона Пит Хегсет задерживает поставку Украине около 60 ракет-перехватчиков для ЗРК Patriot — NBC News"
+},
+{
+"url": "https://overtdefense.com/2026/12/04/european-union-releases-e1-8-billion-in-ukrainian-air-defense-funding",
+"published_at": "2026-12-04T19:00:12Z",
+"quote": "Ukrainian President Volodmyr Zelensky is continuing to urge Western allies to step up deliveries of Patriot interceptors, saying in a December 3 video address that the Pentagon had yet to approve new deliveries despite the U."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_4e599c1a189813fc",
 "from": "ent_cd3c86a3a1af0b40",
 "to": "ent_76aae9f116d88191",
@@ -2277,46 +2317,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_ae365a077c3b45e7",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_76aae9f116d88191",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 12,
-"evidence": [
-{
-"url": "https://uasvision.com/2026/12/18/pentagon-picks-four-companies-to-build-reusable-bomber-drones",
-"published_at": "2026-12-18T06:45:51Z",
-"quote": "The Pentagon has picked four companies, two of them joint ventures with Ukrainian partners, as winners of a competition to supply the U."
-},
-{
-"url": "https://defence-blog.com/pentagon-picks-four-companies-to-build-reusable-bomber-drones",
-"published_at": "2026-12-16T14:35:20Z",
-"quote": "The Pentagon has picked four companies, two of them joint ventures with Ukrainian partners, as winners of a competition to supply the U."
-},
-{
-"url": "https://t.me/newsby_btrc/211220",
-"published_at": "2026-12-05T18:22:01Z",
-"quote": "Глава Пентагона Пит Хегсет задерживает поставку Украине около 60 ракет-перехватчиков для ЗРК Patriot — NBC News"
-},
-{
-"url": "https://overtdefense.com/2026/12/04/european-union-releases-e1-8-billion-in-ukrainian-air-defense-funding",
-"published_at": "2026-12-04T19:00:12Z",
-"quote": "Ukrainian President Volodmyr Zelensky is continuing to urge Western allies to step up deliveries of Patriot interceptors, saying in a December 3 video address that the Pentagon had yet to approve new deliveries despite the U."
-},
-{
-"url": "https://pravda.com.ua/eng/news/2026/12/01/8065507",
-"published_at": "2026-12-01T12:41:00Z",
-"quote": "It was recently reported that Pentagon chief Pete Hegseth was delaying approval for the delivery of around 60 Patriot missiles to Ukraine ."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -8080,6 +8080,46 @@
 }
 },
 {
+"id": "rel_d903d1f85c130b64",
+"from": "ent_ff878af017a8077e",
+"to": "ent_4018d1bb0230fed7",
+"type": "применение",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://topwar.ru/295532-rumynskie-f-16-sbili-bpla-nad-chernym-morem-hozjaev-apparata-poka-ne-nashli.html",
+"published_at": "2026-12-19T17:04:54Z",
+"quote": "Румынские F-16 сбили БПЛА над Чёрным морем – «хозяев» аппарата пока не нашли"
+},
+{
+"url": "https://focus.ua/voennye-novosti/776567-ataki-rf-v-chyornom-more-rumyniya-edva-ne-nachala-vojnu-iz-za-neptun-deep",
+"published_at": "2026-11-30T13:36:34Z",
+"quote": "2026 в 15:36 77 Румынская платформа \"Neptun Deep\" едва не пострадала от удара со стороны РФ | Фото: omvpetrom Румынский истребитель F-16 уничтожил морской дрон РФ, который представлял угрозу для газодобывающей платформы Neptun Deep в Чёрном"
+},
+{
+"url": "https://aerotime.aero/articles/poland-air-attack-alerts-russian-drone-strike-border",
+"published_at": "2026-11-30T07:56:41Z",
+"quote": "RELATED Russia issued flight ban ahead of Romanian F-16 strike on Black Sea drone Rzeszów Airport temporarily suspends flights The Polish Air Navigation Services Agency (PANSA) announced that flight operations at Rzeszów-Jasionka Airport ha"
+},
+{
+"url": "https://aerotime.aero/articles/raf-moves-aircraft-undercover-overnight-over-possible-drone-threats-reports",
+"published_at": "2026-11-25T15:00:45Z",
+"quote": "RELATED Russia issued flight ban ahead of Romanian F-16 strike on Black Sea drone The post RAF moves aircraft undercover overnight over possible drone threats: reports appeared first on AeroTime ."
+},
+{
+"url": "https://aerotime.aero/articles/romanian-f16-sea-drone-russian-flight-ban-black-sea",
+"published_at": "2026-11-25T10:07:40Z",
+"quote": "Russia issued flight ban ahead of Romanian F-16 strike on Black Sea drone"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_441d29979a236cf7",
 "from": "ent_c32678e4a0ae4599",
 "to": "ent_f1c6d57cb1dda813",
@@ -10647,41 +10687,6 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_d903d1f85c130b64",
-"from": "ent_ff878af017a8077e",
-"to": "ent_4018d1bb0230fed7",
-"type": "применение",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://focus.ua/voennye-novosti/776567-ataki-rf-v-chyornom-more-rumyniya-edva-ne-nachala-vojnu-iz-za-neptun-deep",
-"published_at": "2026-11-30T13:36:34Z",
-"quote": "2026 в 15:36 77 Румынская платформа \"Neptun Deep\" едва не пострадала от удара со стороны РФ | Фото: omvpetrom Румынский истребитель F-16 уничтожил морской дрон РФ, который представлял угрозу для газодобывающей платформы Neptun Deep в Чёрном"
-},
-{
-"url": "https://aerotime.aero/articles/poland-air-attack-alerts-russian-drone-strike-border",
-"published_at": "2026-11-30T07:56:41Z",
-"quote": "RELATED Russia issued flight ban ahead of Romanian F-16 strike on Black Sea drone Rzeszów Airport temporarily suspends flights The Polish Air Navigation Services Agency (PANSA) announced that flight operations at Rzeszów-Jasionka Airport ha"
-},
-{
-"url": "https://aerotime.aero/articles/raf-moves-aircraft-undercover-overnight-over-possible-drone-threats-reports",
-"published_at": "2026-11-25T15:00:45Z",
-"quote": "RELATED Russia issued flight ban ahead of Romanian F-16 strike on Black Sea drone The post RAF moves aircraft undercover overnight over possible drone threats: reports appeared first on AeroTime ."
-},
-{
-"url": "https://aerotime.aero/articles/romanian-f16-sea-drone-russian-flight-ban-black-sea",
-"published_at": "2026-11-25T10:07:40Z",
-"quote": "Russia issued flight ban ahead of Romanian F-16 strike on Black Sea drone"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -28745,6 +28750,31 @@
 }
 },
 {
+"id": "rel_7d948dd408b9a1ac",
+"from": "ent_461f895cd3ecdc32",
+"to": "ent_d902053287bd6e57",
+"type": "производство",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://stirileprotv.ro/stiri/international/statul-german-preia-50-din-actiunile-companiei-care-produce-tancurile-leopard-2.html",
+"published_at": "2026-12-19T16:31:23Z",
+"quote": "Statul german preia 50% din acțiunile companiei care produce tancurile Leopard 2"
+},
+{
+"url": "https://defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank",
+"published_at": "2026-12-16T18:09:47Z",
+"quote": "While the French-German project for the Main Ground Combat System, meant to replace France’s aging Leclerc tanks, remains alive on paper, plans for a shared tank have taken a back seat as Germany restarted Leopard 2 production and is studyi"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_8d0d196b596ed9c6",
 "from": "ent_08cb1f757334112c",
 "to": "ent_4ead17445ff36d63",
@@ -28811,6 +28841,31 @@
 "url": "https://theaviationist.com/2026/12/14/integrated-f-35-and-ibcs-capability-demonstrated",
 "published_at": "2026-12-14T21:20:23Z",
 "quote": "defense industrial base to do business differently and equip our warfighters with the very best capabilities,” said Kenn Todorov, Vice President and General Manager of Command and Control and Weapons Integration at Northrop Grumman."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_5792d7fb825466d2",
+"from": "ent_e1a31d37818107dd",
+"to": "ent_3f362bb2ff05f6a8",
+"type": "должность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
+"published_at": "2026-12-19T18:04:16Z",
+"quote": "“The nation has assessed, reassessed, and, without fail, confirmed that Sentinel is essential to preserving presidential decision space and maintaining strategic deterrence,” U.S. Navy Adm. Richard Correll, head of U.S. Strategic Command (S"
+},
+{
+"url": "https://defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851",
+"published_at": "2026-12-17T02:47:23Z",
+"quote": "White said the Minutemen will need to be sustained longer than planned but are “good through the 2040s.”</p> <p>The Sentinel plan calls for laying thousands of miles of cable and building 659 missiles, hundreds of new silos, two dozen launc"
 }
 ],
 "sentiment": {
@@ -30467,6 +30522,31 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_ef43b71caedfbfba",
+"from": "ent_cbecc516f76ba895",
+"to": "ent_ff94773595f94176",
+"type": "производство",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://topwar.ru/295529-danija-zapuskaet-proizvodstvo-zur-aster-30-dlja-sistem-pvo-sampt.html",
+"published_at": "2026-12-19T16:42:49Z",
+"quote": "Дания запускает производство ЗУР Aster 30 для систем ПВО SAMP/T"
+},
+{
+"url": "https://aerotime.aero/articles/denmark-samp-t-air-defense-missile-production-france",
+"published_at": "2026-12-18T10:53:18Z",
+"quote": "Denmark to buy more SAMP/T systems, eyes domestic missile production"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -84190,26 +84270,6 @@
 }
 },
 {
-"id": "rel_7d948dd408b9a1ac",
-"from": "ent_461f895cd3ecdc32",
-"to": "ent_d902053287bd6e57",
-"type": "производство",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank",
-"published_at": "2026-12-16T18:09:47Z",
-"quote": "While the French-German project for the Main Ground Combat System, meant to replace France’s aging Leclerc tanks, remains alive on paper, plans for a shared tank have taken a back seat as Germany restarted Leopard 2 production and is studyi"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_a9e05a933a09f588",
 "from": "ent_a6df7175414b7cd4",
 "to": "ent_d902053287bd6e57",
@@ -84987,26 +85047,6 @@
 "score_pm1": -0.5,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_5792d7fb825466d2",
-"from": "ent_e1a31d37818107dd",
-"to": "ent_3f362bb2ff05f6a8",
-"type": "должность",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851",
-"published_at": "2026-12-17T02:47:23Z",
-"quote": "White said the Minutemen will need to be sustained longer than planned but are “good through the 2040s.”</p> <p>The Sentinel plan calls for laying thousands of miles of cable and building 659 missiles, hundreds of new silos, two dozen launc"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -94410,26 +94450,6 @@
 }
 },
 {
-"id": "rel_ef43b71caedfbfba",
-"from": "ent_cbecc516f76ba895",
-"to": "ent_ff94773595f94176",
-"type": "производство",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/denmark-samp-t-air-defense-missile-production-france",
-"published_at": "2026-12-18T10:53:18Z",
-"quote": "Denmark to buy more SAMP/T systems, eyes domestic missile production"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_b2ee31a6c153ef4b",
 "from": "ent_4ead17445ff36d63",
 "to": "ent_cbecc516f76ba895",
@@ -96941,6 +96961,46 @@
 "url": "https://pravda.com.ua/eng/news/2026/12/19/8068498",
 "published_at": "2026-12-19T10:32:00Z",
 "quote": "Quote from SkyFall founder Ihor Rybakov : \"The aircraft withstood the frost and did its job."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_50cc3c7955a9f0b6",
+"from": "ent_cbecc516f76ba895",
+"to": "ent_d52fc6875f65eb53",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://topwar.ru/295529-danija-zapuskaet-proizvodstvo-zur-aster-30-dlja-sistem-pvo-sampt.html",
+"published_at": "2026-12-19T16:42:49Z",
+"quote": "Дания запускает производство ЗУР Aster 30 для систем ПВО SAMP/T"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_9524a4206abd5925",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_28fea1c77915c37a",
+"type": "опровержение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://cyprus-mail.com/2026/12/19/romanian-president-blames-russia-for-drone-strikes-on-ships-in-black-sea",
+"published_at": "2026-12-19T16:51:29Z",
+"quote": "Russia has repeatedly denied targeting NATO states."
 }
 ],
 "sentiment": {
