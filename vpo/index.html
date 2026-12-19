@@ -257,8 +257,8 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
       <li><b>ВПО (военно-политическая обстановка)</b> — совокупность военных, дипломатических, союзнических и кризисных факторов в мире и отдельных регионах.</li>
       <li><b>ВЭС (военно-экономическая составляющая)</b> — экономический фундамент обороны и конфликтов: военные бюджеты, мощности ВПК (военно-промышленного комплекса), санкции, цены на нефть и колебания валют.</li>
       <li><b>Индекс глобальной напряжённости (0–100)</b> — прозрачный расчётный показатель интенсивности мировых военно-политических событий; полностью отделён от ИИД-100 (Индекса информационного давления на Беларусь).</li>
-      <li><b>Brier (ошибка Брайера)</b> — средняя квадратичная ошибка вероятностного прогноза от 0 до 1; чем меньше число, тем точнее модель.</li>
-      <li><b>BSS (выигрыш над базовым прогнозом)</b> — показывает в процентах, насколько модель точнее простого прогноза «как было в среднем в прошлом году».</li>
+      <li><b>Brier (оценка Брайера)</b> — Среднее значение квадрата разности между предсказанной вероятностью события (от 0 до 1) и фактическим исходом (1 — событие произошло, 0 — не произошло). Диапазон от 0 (безошибочный прогноз) до 1 (максимальная ошибка); при постоянном прогнозе 0,5 значение равно 0,25. Чем меньше значение, тем выше точность прогноза.</li>
+      <li><b>BSS (индекс качества Брайера)</b> — относительное уменьшение оценки Брайера модели по сравнению с базовым (климатологическим) прогнозом; положительное значение означает, что модель точнее базового прогноза, 0 — на уровне базового, отрицательное — хуже.</li>
       <li><b>Индекс страха VIX</b> — показатель ожидаемой нервозности на мировом финансовом рынке; резкий рост VIX часто совпадает с военными и политическими кризисами.</li>
       <li><b>GDELT</b> — открытая глобальная база мировых новостей и событий, обновляемая каждые 15 минут.</li>
       <li><b>Шифрование t296u</b> — защита закрытых данных раздела персональным ключом прямо в браузере; открытые файлы с данными на сервере не публикуются.</li>
@@ -325,7 +325,7 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
     {lbl:"Глобальная напряжённость ВПО", val:nf(K.global_tension,0)+' / 100 <span class="badge '+zCls+'">'+esc(K.tension_zone)+'</span>', det:"Средний индекс за 7 сут по 6 подтемам"},
     {lbl:"Материалы ВПО (30 сут / база)", val:nf(K.news_milpol_30d,0)+" + "+nf(K.vpo_fresh_total,0), det:"Всего в Контуре: "+nf(K.news_milpol_total,0)+" · новых лент: "+nf(K.vpo_sources_ok,0)},
     {lbl:"Индекс давления ВЭС", val:nf(K.ves_pressure,0)+" / 100", det:"Санкций ЕС: "+nf(K.eu_sanctions_count,0)+" · стран ВБ: "+nf(K.wb_countries_count,0)},
-    {lbl:"Живая точность прогноза (Brier)", val:K.live_brier!=null?nf(K.live_brier,4):"—", det:"Проверено окон: "+nf(K.live_n,0)+" · выигрыш BSS: +"+nf(K.live_bss_pct,1)+"%"}
+    {lbl:"Оценка ошибки прогноза (Brier)", val:K.live_brier!=null?nf(K.live_brier,4):"—", det:"Проверено окон: "+nf(K.live_n,0)+" · индекс качества Брайера (BSS): +"+nf(K.live_bss_pct,1)+"%"}
   ].map(function(c){
     return '<div class="vpo-kpi"><div class="vpo-kpi-lbl">'+c.lbl+'</div><div class="vpo-kpi-val">'+c.val+'</div><div class="vpo-kpi-det">'+c.det+'</div></div>';
   }).join("");
@@ -613,7 +613,7 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
   mountVisualizer("vis-forecast", {
     moduleId: "vpo_forecast_ves",
     title: "Модуль 3. Прогноз развития ВПО (1–15 и 30–90 сут) и индикаторы ВЭС",
-    kpiText: "Brier (live): " + (LV.brier!=null?nf(LV.brier,4):"—") + " · n=" + nf(LV.n_all,0),
+    kpiText: "Оценка ошибки прогноза (Brier): " + (LV.brier!=null?nf(LV.brier,4):"—") + " · n=" + nf(LV.n_all,0),
     kpiCls: "b-ok",
     methodHtml: "Краткосрочный прогноз (1–3, 4–7, 8–15 сут) напрямую опирается на проверенный на истории движок /forecast/ (новости Контура, события GDELT и 8 рыночных рядов ВЭС). Среднесрочные сценарии 30–90 сут содержат проверяемые триггеры обострения и условия разрядки.",
     modes: [
@@ -630,11 +630,11 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
             return '<tr><td>'+x[0]+'</td><td class="num">'+nf(m.n,0)+'</td><td class="num"><b>'+nf(m.brier,4)+'</b></td><td class="num"><span class="badge b-ok">+'+nf(m.bss_pct,1)+'%</span></td></tr>';
           }).join("");
           return '<div class="vpo-kpi-grid" style="margin-top:0">' +
-            '<div class="vpo-kpi"><div class="vpo-kpi-lbl">Живая ошибка Brier</div><div class="vpo-kpi-val">'+nf(LV.brier,4)+'</div><div class="vpo-kpi-det">Чем ниже, тем точнее (база: '+nf(LV.brier_clim,4)+')</div></div>' +
-            '<div class="vpo-kpi"><div class="vpo-kpi-lbl">Выигрыш над базой (BSS)</div><div class="vpo-kpi-val">+'+nf(LV.bss_pct,1)+'%</div><div class="vpo-kpi-det">Подтверждённый навык модели</div></div>' +
+            '<div class="vpo-kpi"><div class="vpo-kpi-lbl">Оценка ошибки прогноза (Brier)</div><div class="vpo-kpi-val">'+nf(LV.brier,4)+'</div><div class="vpo-kpi-det">Чем ниже, тем точнее (база: '+nf(LV.brier_clim,4)+')</div></div>' +
+            '<div class="vpo-kpi"><div class="vpo-kpi-lbl">Индекс качества Брайера (BSS)</div><div class="vpo-kpi-val">+'+nf(LV.bss_pct,1)+'%</div><div class="vpo-kpi-det">Подтверждённый навык модели</div></div>' +
             '<div class="vpo-kpi"><div class="vpo-kpi-lbl">Проверено окон</div><div class="vpo-kpi-val">'+nf(LV.n_all,0)+'</div><div class="vpo-kpi-det">Расчёт от '+esc(LV.computed_at||"—")+'</div></div>' +
             '</div>' +
-            '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Домен прогнозирования</th><th class="num">Проверено окон</th><th class="num">Ошибка Brier</th><th class="num">Выигрыш BSS</th></tr></thead><tbody>'+famRows+'</tbody></table></div>';
+            '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Домен прогнозирования</th><th class="num">Проверено окон</th><th class="num">Оценка Брайера (Brier)</th><th class="num">Индекс качества Брайера (BSS)</th></tr></thead><tbody>'+famRows+'</tbody></table></div>';
         }
       },
       {
