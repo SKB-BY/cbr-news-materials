@@ -45,6 +45,13 @@ def js_obj(p):
     return json.loads(t)
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    from countries_ref import normalize_country as _norm_country
+except Exception:
+    def _norm_country(s): return (s or '').strip()
+
+
 def norm(s):
     s = unicodedata.normalize("NFKC", s or "").lower().replace("ё", "е")
     s = re.sub(r"[«»\"'“”„()\[\],.]", " ", s)
@@ -182,15 +189,19 @@ def build(roots):
     nodes, edges = {}, []
 
     def add_node(nid, **kw):
+        if "country" in kw:
+            kw["country"] = _norm_country(kw["country"])
         if nid not in nodes:
             nodes[nid] = dict(id=nid, **kw)
+        elif not nodes[nid].get("country") and kw.get("country"):
+            nodes[nid]["country"] = kw["country"]
         return nodes[nid]
 
     # 1) узлы реестра и node_links (map/contour.js — тот же набор, что на «Карте реестра»)
     regd = {n["id"]: n for n in md["nodes"]}
     for nid, v in rc["nodes"].items():
         r = regd.get(nid, {})
-        add_node(nid, label=v.get("name") or nid, kind=v.get("kind") or "", country=v.get("country") or "",
+        add_node(nid, label=v.get("name") or nid, kind=v.get("kind") or "", country=v.get("country") or r.get("country") or "",
                  src=v.get("src") or "", n=len(v.get("it") or []), url=r.get("url") or "",
                  role=r.get("role_focus") or "", reg=bool(r))
     for x in md.get("external") or []:

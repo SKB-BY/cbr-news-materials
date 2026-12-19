@@ -1,0 +1,6733 @@
+{
+  "schema_version": "1.1",
+  "total_countries": 195,
+  "categories": [
+    {
+      "id": "region",
+      "title": "География и регион",
+      "order": 1,
+      "display_type": "text_tags"
+    },
+    {
+      "id": "defense",
+      "title": "Оборона и безопасность",
+      "order": 2,
+      "display_type": "badges"
+    },
+    {
+      "id": "economy",
+      "title": "Экономика и торговля",
+      "order": 3,
+      "display_type": "badges"
+    },
+    {
+      "id": "politics",
+      "title": "Политика и дипломатия",
+      "order": 4,
+      "display_type": "badges"
+    },
+    {
+      "id": "zones",
+      "title": "Специальные зоны",
+      "order": 5,
+      "display_type": "pills"
+    }
+  ],
+  "organizations_dictionary": {
+    "NATO": {
+      "short_name": "НАТО",
+      "full_name": "Организация Североатлантического договора",
+      "category_id": "defense",
+      "priority": 1
+    },
+    "CSTO": {
+      "short_name": "ОДКБ",
+      "full_name": "Организация Договора о коллективной безопасности",
+      "category_id": "defense",
+      "priority": 1
+    },
+    "AUKUS": {
+      "short_name": "AUKUS",
+      "full_name": "Трёхсторонний пакт безопасности (Австралия, Великобритания, США)",
+      "category_id": "defense",
+      "priority": 1
+    },
+    "ANZUS": {
+      "short_name": "АНЗЮС",
+      "full_name": "Тихоокеанский пакт безопасности",
+      "category_id": "defense",
+      "priority": 2
+    },
+    "EU": {
+      "short_name": "ЕС",
+      "full_name": "Европейский союз",
+      "category_id": "economy",
+      "priority": 1
+    },
+    "EAEU": {
+      "short_name": "ЕАЭС",
+      "full_name": "Евразийский экономический союз",
+      "category_id": "economy",
+      "priority": 1
+    },
+    "BRICS": {
+      "short_name": "БРИКС",
+      "full_name": "Межгосударственное объединение БРИКС",
+      "category_id": "economy",
+      "priority": 1
+    },
+    "ASEAN": {
+      "short_name": "АСЕАН",
+      "full_name": "Ассоциация государств Юго-Восточной Азии",
+      "category_id": "economy",
+      "priority": 1
+    },
+    "MERCOSUR": {
+      "short_name": "МЕРКОСУР",
+      "full_name": "Общий рынок стран Южной Америки",
+      "category_id": "economy",
+      "priority": 1
+    },
+    "USMCA": {
+      "short_name": "USMCA",
+      "full_name": "Соглашение США — Мексика — Канада",
+      "category_id": "economy",
+      "priority": 1
+    },
+    "EFTA": {
+      "short_name": "ЕАСТ",
+      "full_name": "Европейская ассоциация свободной торговли",
+      "category_id": "economy",
+      "priority": 2
+    },
+    "OPEC": {
+      "short_name": "ОПЕК",
+      "full_name": "Организация стран — экспортёров нефти",
+      "category_id": "economy",
+      "priority": 2
+    },
+    "OPEC_PLUS": {
+      "short_name": "ОПЕК+",
+      "full_name": "Организация стран — экспортёров нефти (расширенный формат)",
+      "category_id": "economy",
+      "priority": 2
+    },
+    "OECD": {
+      "short_name": "ОЭСР",
+      "full_name": "Организация экономического сотрудничества и развития",
+      "category_id": "economy",
+      "priority": 2
+    },
+    "GCC": {
+      "short_name": "ССАГПЗ",
+      "full_name": "Совет сотрудничества арабских государств Персидского залива",
+      "category_id": "economy",
+      "priority": 1
+    },
+    "G7": {
+      "short_name": "G7",
+      "full_name": "Большая семёрка",
+      "category_id": "politics",
+      "priority": 1
+    },
+    "G20": {
+      "short_name": "G20",
+      "full_name": "Большая двадцатка",
+      "category_id": "economy",
+      "priority": 1
+    },
+    "SCO": {
+      "short_name": "ШОС",
+      "full_name": "Шанхайская организация сотрудничества",
+      "category_id": "politics",
+      "priority": 1
+    },
+    "CIS": {
+      "short_name": "СНГ",
+      "full_name": "Содружество Независимых Государств",
+      "category_id": "politics",
+      "priority": 2
+    },
+    "AU": {
+      "short_name": "АС",
+      "full_name": "Африканский союз",
+      "category_id": "politics",
+      "priority": 2
+    },
+    "OAS": {
+      "short_name": "ОАГ",
+      "full_name": "Организация американских государств",
+      "category_id": "politics",
+      "priority": 2
+    },
+    "LAS": {
+      "short_name": "ЛАГ",
+      "full_name": "Лига арабских государств",
+      "category_id": "politics",
+      "priority": 2
+    },
+    "OIC": {
+      "short_name": "ОИС",
+      "full_name": "Организация исламского сотрудничества",
+      "category_id": "politics",
+      "priority": 2
+    },
+    "COE": {
+      "short_name": "Совет Европы",
+      "full_name": "Совет Европы",
+      "category_id": "politics",
+      "priority": 2
+    },
+    "COMMONWEALTH": {
+      "short_name": "Содружество наций",
+      "full_name": "Содружество наций",
+      "category_id": "politics",
+      "priority": 3
+    },
+    "OTS": {
+      "short_name": "ОТГ",
+      "full_name": "Организация тюркских государств",
+      "category_id": "politics",
+      "priority": 2
+    },
+    "PIF": {
+      "short_name": "ФТО",
+      "full_name": "Форум тихоокеанских островов",
+      "category_id": "politics",
+      "priority": 2
+    },
+    "CARICOM": {
+      "short_name": "КАРИКОМ",
+      "full_name": "Карибское сообщество",
+      "category_id": "economy",
+      "priority": 2
+    },
+    "UN": {
+      "short_name": "ООН",
+      "full_name": "Организация Объединённых Наций",
+      "category_id": "politics",
+      "priority": 3
+    },
+    "SCHENGEN": {
+      "short_name": "Шенгенская зона",
+      "full_name": "Шенгенское соглашение",
+      "category_id": "zones",
+      "priority": 1
+    },
+    "EUROZONE": {
+      "short_name": "Еврозона",
+      "full_name": "Валютный союз Европейского союза",
+      "category_id": "zones",
+      "priority": 1
+    },
+    "UNION_STATE": {
+      "short_name": "Союзное государство",
+      "full_name": "Союзное государство России и Беларуси",
+      "category_id": "zones",
+      "priority": 1
+    }
+  },
+  "countries": [
+    {
+      "iso_code": "AF",
+      "name": "Афганистан",
+      "regions": {
+        "macroregion": "Южная Азия",
+        "un_subregion": "Южная Азия",
+        "secondary_region": "Центральная Азия (погранично)"
+      },
+      "memberships": [
+        {
+          "org_id": "SCO",
+          "status": "observer",
+          "status_label": "наблюдатель",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "AL",
+      "name": "Албания",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Балканы"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "candidate",
+          "status_label": "кандидат",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "DZ",
+      "name": "Алжир",
+      "regions": {
+        "macroregion": "Северная Африка",
+        "un_subregion": "Северная Африка",
+        "secondary_region": "Магриб"
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "AD",
+      "name": "Андорра",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Западная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "AO",
+      "name": "Ангола",
+      "regions": {
+        "macroregion": "Центральная Африка",
+        "un_subregion": "Центральная Африка",
+        "secondary_region": "Южная Африка"
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "AG",
+      "name": "Антигуа и Барбуда",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": "Северная Америка"
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "AR",
+      "name": "Аргентина",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "MERCOSUR",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "AM",
+      "name": "Армения",
+      "regions": {
+        "macroregion": "Закавказье",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Ближний Восток (расширенно)"
+      },
+      "memberships": [
+        {
+          "org_id": "CSTO",
+          "status": "suspended",
+          "status_label": "участие заморожено",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EAEU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "CIS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "AU",
+      "name": "Австралия",
+      "regions": {
+        "macroregion": "Австралия и Океания",
+        "un_subregion": "Австралия и Новая Зеландия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AUKUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "ANZUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "AT",
+      "name": "Австрия",
+      "regions": {
+        "macroregion": "Западная Европа",
+        "un_subregion": "Западная Европа",
+        "secondary_region": "Центральная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "AZ",
+      "name": "Азербайджан",
+      "regions": {
+        "macroregion": "Закавказье",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Восточная Европа (частично)"
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC_PLUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "CIS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OTS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BS",
+      "name": "Багамские Острова",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": "Северная Америка"
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BH",
+      "name": "Бахрейн",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Аравийский полуостров"
+      },
+      "memberships": [
+        {
+          "org_id": "GCC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC_PLUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BD",
+      "name": "Бангладеш",
+      "regions": {
+        "macroregion": "Южная Азия",
+        "un_subregion": "Южная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BB",
+      "name": "Барбадос",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": "Северная Америка"
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BY",
+      "name": "Беларусь",
+      "regions": {
+        "macroregion": "Восточная Европа",
+        "un_subregion": "Восточная Европа",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "CSTO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EAEU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "CIS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UNION_STATE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BE",
+      "name": "Бельгия",
+      "regions": {
+        "macroregion": "Западная Европа",
+        "un_subregion": "Западная Европа",
+        "secondary_region": "Бенилюкс"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BZ",
+      "name": "Белиз",
+      "regions": {
+        "macroregion": "Центральная Америка",
+        "un_subregion": "Центральная Америка",
+        "secondary_region": "Карибский бассейн"
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BJ",
+      "name": "Бенин",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BT",
+      "name": "Бутан",
+      "regions": {
+        "macroregion": "Южная Азия",
+        "un_subregion": "Южная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        }
+      ]
+    },
+    {
+      "iso_code": "BO",
+      "name": "Боливия",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "MERCOSUR",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BA",
+      "name": "Босния и Герцеговина",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Балканы"
+      },
+      "memberships": [
+        {
+          "org_id": "EU",
+          "status": "candidate",
+          "status_label": "кандидат",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BW",
+      "name": "Ботсвана",
+      "regions": {
+        "macroregion": "Южная Африка",
+        "un_subregion": "Южная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BR",
+      "name": "Бразилия",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "BRICS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "MERCOSUR",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BN",
+      "name": "Бруней",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "ASEAN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC_PLUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BG",
+      "name": "Болгария",
+      "regions": {
+        "macroregion": "Восточная Европа",
+        "un_subregion": "Восточная Европа",
+        "secondary_region": "Балканы"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BF",
+      "name": "Буркина-Фасо",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": "Сахель"
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "BI",
+      "name": "Бурунди",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CV",
+      "name": "Кабо-Верде",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "KH",
+      "name": "Камбоджа",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": "Индокитай"
+      },
+      "memberships": [
+        {
+          "org_id": "ASEAN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CM",
+      "name": "Камерун",
+      "regions": {
+        "macroregion": "Центральная Африка",
+        "un_subregion": "Центральная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CA",
+      "name": "Канада",
+      "regions": {
+        "macroregion": "Северная Америка",
+        "un_subregion": "Северная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "USMCA",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G7",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CF",
+      "name": "Центральноафриканская Республика",
+      "regions": {
+        "macroregion": "Центральная Африка",
+        "un_subregion": "Центральная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TD",
+      "name": "Чад",
+      "regions": {
+        "macroregion": "Центральная Африка",
+        "un_subregion": "Центральная Африка",
+        "secondary_region": "Сахель"
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CL",
+      "name": "Чили",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CN",
+      "name": "Китай",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Восточная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "BRICS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CO",
+      "name": "Колумбия",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "KM",
+      "name": "Коморы",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CG",
+      "name": "Республика Конго",
+      "regions": {
+        "macroregion": "Центральная Африка",
+        "un_subregion": "Центральная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CD",
+      "name": "ДР Конго",
+      "regions": {
+        "macroregion": "Центральная Африка",
+        "un_subregion": "Центральная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CR",
+      "name": "Коста-Рика",
+      "regions": {
+        "macroregion": "Центральная Америка",
+        "un_subregion": "Центральная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CI",
+      "name": "Кот-д’Ивуар",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "HR",
+      "name": "Хорватия",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Балканы"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CU",
+      "name": "Куба",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": "Латинская Америка"
+      },
+      "memberships": [
+        {
+          "org_id": "OAS",
+          "status": "withdrawn",
+          "status_label": "вышла / приостановлено",
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CY",
+      "name": "Кипр",
+      "regions": {
+        "macroregion": "Ближний Восток / Южная Европа",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Средиземноморье"
+      },
+      "memberships": [
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CZ",
+      "name": "Чехия",
+      "regions": {
+        "macroregion": "Восточная Европа",
+        "un_subregion": "Восточная Европа",
+        "secondary_region": "Центральная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "DK",
+      "name": "Дания",
+      "regions": {
+        "macroregion": "Северная Европа",
+        "un_subregion": "Северная Европа",
+        "secondary_region": "Скандинавия"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "DJ",
+      "name": "Джибути",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": "Африканский Рог"
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "DM",
+      "name": "Доминика",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "DO",
+      "name": "Доминиканская Республика",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": "Латинская Америка"
+      },
+      "memberships": [
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "EC",
+      "name": "Эквадор",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "EG",
+      "name": "Египет",
+      "regions": {
+        "macroregion": "Ближний Восток / Северная Африка",
+        "un_subregion": "Северная Африка",
+        "secondary_region": "Западная Азия (Синай)"
+      },
+      "memberships": [
+        {
+          "org_id": "BRICS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SV",
+      "name": "Сальвадор",
+      "regions": {
+        "macroregion": "Центральная Америка",
+        "un_subregion": "Центральная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GQ",
+      "name": "Экваториальная Гвинея",
+      "regions": {
+        "macroregion": "Центральная Африка",
+        "un_subregion": "Центральная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "ER",
+      "name": "Эритрея",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": "Африканский Рог"
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "EE",
+      "name": "Эстония",
+      "regions": {
+        "macroregion": "Северная Европа",
+        "un_subregion": "Северная Европа",
+        "secondary_region": "Страны Балтии"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SZ",
+      "name": "Эсватини",
+      "regions": {
+        "macroregion": "Южная Африка",
+        "un_subregion": "Южная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "ET",
+      "name": "Эфиопия",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": "Африканский Рог"
+      },
+      "memberships": [
+        {
+          "org_id": "BRICS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "FJ",
+      "name": "Фиджи",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Меланезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "FI",
+      "name": "Финляндия",
+      "regions": {
+        "macroregion": "Северная Европа",
+        "un_subregion": "Северная Европа",
+        "secondary_region": "Фенноскандия"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "FR",
+      "name": "Франция",
+      "regions": {
+        "macroregion": "Западная Европа",
+        "un_subregion": "Западная Европа",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G7",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GA",
+      "name": "Габон",
+      "regions": {
+        "macroregion": "Центральная Африка",
+        "un_subregion": "Центральная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GM",
+      "name": "Гамбия",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GE",
+      "name": "Грузия",
+      "regions": {
+        "macroregion": "Закавказье",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Восточная Европа (частично)"
+      },
+      "memberships": [
+        {
+          "org_id": "EU",
+          "status": "candidate",
+          "status_label": "кандидат",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "DE",
+      "name": "Германия",
+      "regions": {
+        "macroregion": "Западная Европа",
+        "un_subregion": "Западная Европа",
+        "secondary_region": "Центральная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G7",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GH",
+      "name": "Гана",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GR",
+      "name": "Греция",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Балканы"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GD",
+      "name": "Гренада",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GT",
+      "name": "Гватемала",
+      "regions": {
+        "macroregion": "Центральная Америка",
+        "un_subregion": "Центральная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GN",
+      "name": "Гвинея",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GW",
+      "name": "Гвинея-Бисау",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GY",
+      "name": "Гайана",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": "Карибский бассейн"
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "HT",
+      "name": "Гаити",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": "Латинская Америка"
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "HN",
+      "name": "Гондурас",
+      "regions": {
+        "macroregion": "Центральная Америка",
+        "un_subregion": "Центральная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "HU",
+      "name": "Венгрия",
+      "regions": {
+        "macroregion": "Восточная Европа",
+        "un_subregion": "Восточная Европа",
+        "secondary_region": "Центральная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OTS",
+          "status": "observer",
+          "status_label": "наблюдатель",
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "IS",
+      "name": "Исландия",
+      "regions": {
+        "macroregion": "Северная Европа",
+        "un_subregion": "Северная Европа",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EFTA",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "IN",
+      "name": "Индия",
+      "regions": {
+        "macroregion": "Южная Азия",
+        "un_subregion": "Южная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "BRICS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "ID",
+      "name": "Индонезия",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "BRICS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "ASEAN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "IR",
+      "name": "Иран",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Южная Азия",
+        "secondary_region": "Передняя Азия"
+      },
+      "memberships": [
+        {
+          "org_id": "BRICS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "IQ",
+      "name": "Ирак",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Месопотамия"
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "IE",
+      "name": "Ирландия",
+      "regions": {
+        "macroregion": "Северная Европа",
+        "un_subregion": "Северная Европа",
+        "secondary_region": "Западная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "IL",
+      "name": "Израиль",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Левант"
+      },
+      "memberships": [
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "IT",
+      "name": "Италия",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G7",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "JM",
+      "name": "Ямайка",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "JP",
+      "name": "Япония",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Восточная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "G7",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "JO",
+      "name": "Иордания",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Левант"
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "KZ",
+      "name": "Казахстан",
+      "regions": {
+        "macroregion": "Центральная Азия",
+        "un_subregion": "Центральная Азия",
+        "secondary_region": "Восточная Европа (частично)"
+      },
+      "memberships": [
+        {
+          "org_id": "CSTO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EAEU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC_PLUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "CIS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OTS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "KE",
+      "name": "Кения",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "KI",
+      "name": "Кирибати",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Микронезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "KP",
+      "name": "КНДР",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Восточная Азия",
+        "secondary_region": "Корейский полуостров"
+      },
+      "memberships": [
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        }
+      ]
+    },
+    {
+      "iso_code": "KR",
+      "name": "Республика Корея",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Восточная Азия",
+        "secondary_region": "Корейский полуостров"
+      },
+      "memberships": [
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "KW",
+      "name": "Кувейт",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Аравийский полуостров"
+      },
+      "memberships": [
+        {
+          "org_id": "GCC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "KG",
+      "name": "Кыргызстан",
+      "regions": {
+        "macroregion": "Центральная Азия",
+        "un_subregion": "Центральная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "CSTO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EAEU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "CIS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OTS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LA",
+      "name": "Лаос",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": "Индокитай"
+      },
+      "memberships": [
+        {
+          "org_id": "ASEAN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LV",
+      "name": "Латвия",
+      "regions": {
+        "macroregion": "Северная Европа",
+        "un_subregion": "Северная Европа",
+        "secondary_region": "Страны Балтии"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LB",
+      "name": "Ливан",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Левант"
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LS",
+      "name": "Лесото",
+      "regions": {
+        "macroregion": "Южная Африка",
+        "un_subregion": "Южная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LR",
+      "name": "Либерия",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LY",
+      "name": "Ливия",
+      "regions": {
+        "macroregion": "Северная Африка",
+        "un_subregion": "Северная Африка",
+        "secondary_region": "Магриб"
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LI",
+      "name": "Лихтенштейн",
+      "regions": {
+        "macroregion": "Западная Европа",
+        "un_subregion": "Западная Европа",
+        "secondary_region": "Центральная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "EFTA",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LT",
+      "name": "Литва",
+      "regions": {
+        "macroregion": "Северная Европа",
+        "un_subregion": "Северная Европа",
+        "secondary_region": "Страны Балтии"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LU",
+      "name": "Люксембург",
+      "regions": {
+        "macroregion": "Западная Европа",
+        "un_subregion": "Западная Европа",
+        "secondary_region": "Бенилюкс"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MG",
+      "name": "Мадагаскар",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MW",
+      "name": "Малави",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MY",
+      "name": "Малайзия",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "ASEAN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC_PLUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MV",
+      "name": "Мальдивы",
+      "regions": {
+        "macroregion": "Южная Азия",
+        "un_subregion": "Южная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "ML",
+      "name": "Мали",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": "Сахель"
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MT",
+      "name": "Мальта",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Средиземноморье"
+      },
+      "memberships": [
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MH",
+      "name": "Маршалловы Острова",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Микронезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MR",
+      "name": "Мавритания",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": "Магриб"
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MU",
+      "name": "Маврикий",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MX",
+      "name": "Мексика",
+      "regions": {
+        "macroregion": "Северная Америка",
+        "un_subregion": "Центральная Америка",
+        "secondary_region": "Латинская Америка"
+      },
+      "memberships": [
+        {
+          "org_id": "USMCA",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC_PLUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "FM",
+      "name": "Микронезия",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Микронезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MD",
+      "name": "Молдова",
+      "regions": {
+        "macroregion": "Восточная Европа",
+        "un_subregion": "Восточная Европа",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "EU",
+          "status": "candidate",
+          "status_label": "кандидат",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "CIS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MC",
+      "name": "Монако",
+      "regions": {
+        "macroregion": "Западная Европа",
+        "un_subregion": "Западная Европа",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MN",
+      "name": "Монголия",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Восточная Азия",
+        "secondary_region": "Центральная Азия"
+      },
+      "memberships": [
+        {
+          "org_id": "SCO",
+          "status": "observer",
+          "status_label": "наблюдатель",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "ME",
+      "name": "Черногория",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Балканы"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "candidate",
+          "status_label": "кандидат",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MA",
+      "name": "Марокко",
+      "regions": {
+        "macroregion": "Северная Африка",
+        "un_subregion": "Северная Африка",
+        "secondary_region": "Магриб"
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MZ",
+      "name": "Мозамбик",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": "Южная Африка"
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MM",
+      "name": "Мьянма",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": "Индокитай"
+      },
+      "memberships": [
+        {
+          "org_id": "ASEAN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "NA",
+      "name": "Намибия",
+      "regions": {
+        "macroregion": "Южная Африка",
+        "un_subregion": "Южная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "NR",
+      "name": "Науру",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Микронезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "NP",
+      "name": "Непал",
+      "regions": {
+        "macroregion": "Южная Азия",
+        "un_subregion": "Южная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        }
+      ]
+    },
+    {
+      "iso_code": "NL",
+      "name": "Нидерланды",
+      "regions": {
+        "macroregion": "Западная Европа",
+        "un_subregion": "Западная Европа",
+        "secondary_region": "Бенилюкс"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "NZ",
+      "name": "Новая Зеландия",
+      "regions": {
+        "macroregion": "Австралия и Океания",
+        "un_subregion": "Австралия и Новая Зеландия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "ANZUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "NI",
+      "name": "Никарагуа",
+      "regions": {
+        "macroregion": "Центральная Америка",
+        "un_subregion": "Центральная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OAS",
+          "status": "withdrawn",
+          "status_label": "вышла / приостановлено",
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "NE",
+      "name": "Нигер",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": "Сахель"
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "NG",
+      "name": "Нигерия",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "MK",
+      "name": "Северная Македония",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Балканы"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "candidate",
+          "status_label": "кандидат",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "NO",
+      "name": "Норвегия",
+      "regions": {
+        "macroregion": "Северная Европа",
+        "un_subregion": "Северная Европа",
+        "secondary_region": "Скандинавия"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EFTA",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "OM",
+      "name": "Оман",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Аравийский полуостров"
+      },
+      "memberships": [
+        {
+          "org_id": "GCC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC_PLUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "PK",
+      "name": "Пакистан",
+      "regions": {
+        "macroregion": "Южная Азия",
+        "un_subregion": "Южная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "SCO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "PW",
+      "name": "Палау",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Микронезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "PS",
+      "name": "Палестина",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Левант"
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "observer",
+          "status_label": "наблюдатель",
+          "show_in_summary": true
+        }
+      ]
+    },
+    {
+      "iso_code": "PA",
+      "name": "Панама",
+      "regions": {
+        "macroregion": "Центральная Америка",
+        "un_subregion": "Центральная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "PG",
+      "name": "Папуа — Новая Гвинея",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Меланезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "PY",
+      "name": "Парагвай",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "MERCOSUR",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "PE",
+      "name": "Перу",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "PH",
+      "name": "Филиппины",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "ASEAN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "PL",
+      "name": "Польша",
+      "regions": {
+        "macroregion": "Восточная Европа",
+        "un_subregion": "Восточная Европа",
+        "secondary_region": "Центральная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "PT",
+      "name": "Португалия",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Иберия"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "QA",
+      "name": "Катар",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Аравийский полуостров"
+      },
+      "memberships": [
+        {
+          "org_id": "GCC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "RO",
+      "name": "Румыния",
+      "regions": {
+        "macroregion": "Восточная Европа",
+        "un_subregion": "Восточная Европа",
+        "secondary_region": "Балканы"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "RU",
+      "name": "Россия",
+      "regions": {
+        "macroregion": "Восточная Европа / Северная Азия",
+        "un_subregion": "Восточная Европа",
+        "secondary_region": "Евразия"
+      },
+      "memberships": [
+        {
+          "org_id": "CSTO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EAEU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "BRICS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC_PLUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "CIS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UNION_STATE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "RW",
+      "name": "Руанда",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "KN",
+      "name": "Сент-Китс и Невис",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LC",
+      "name": "Сент-Люсия",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "VC",
+      "name": "Сент-Винсент и Гренадины",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "WS",
+      "name": "Самоа",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Полинезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SM",
+      "name": "Сан-Марино",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "ST",
+      "name": "Сан-Томе и Принсипи",
+      "regions": {
+        "macroregion": "Центральная Африка",
+        "un_subregion": "Центральная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SA",
+      "name": "Саудовская Аравия",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Аравийский полуостров"
+      },
+      "memberships": [
+        {
+          "org_id": "GCC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SN",
+      "name": "Сенегал",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "RS",
+      "name": "Сербия",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Балканы"
+      },
+      "memberships": [
+        {
+          "org_id": "EU",
+          "status": "candidate",
+          "status_label": "кандидат",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SC",
+      "name": "Сейшельские Острова",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SL",
+      "name": "Сьерра-Леоне",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SG",
+      "name": "Сингапур",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "ASEAN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SK",
+      "name": "Словакия",
+      "regions": {
+        "macroregion": "Восточная Европа",
+        "un_subregion": "Восточная Европа",
+        "secondary_region": "Центральная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SI",
+      "name": "Словения",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Центральная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SB",
+      "name": "Соломоновы Острова",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Меланезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SO",
+      "name": "Сомали",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": "Африканский Рог"
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "ZA",
+      "name": "ЮАР",
+      "regions": {
+        "macroregion": "Южная Африка",
+        "un_subregion": "Южная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "BRICS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SS",
+      "name": "Южный Судан",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC_PLUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "ES",
+      "name": "Испания",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": "Иберия"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EUROZONE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "LK",
+      "name": "Шри-Ланка",
+      "regions": {
+        "macroregion": "Южная Азия",
+        "un_subregion": "Южная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        }
+      ]
+    },
+    {
+      "iso_code": "SD",
+      "name": "Судан",
+      "regions": {
+        "macroregion": "Северная Африка",
+        "un_subregion": "Северная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC_PLUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SR",
+      "name": "Суринам",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": "Карибский бассейн"
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SE",
+      "name": "Швеция",
+      "regions": {
+        "macroregion": "Северная Европа",
+        "un_subregion": "Северная Европа",
+        "secondary_region": "Скандинавия"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "CH",
+      "name": "Швейцария",
+      "regions": {
+        "macroregion": "Западная Европа",
+        "un_subregion": "Западная Европа",
+        "secondary_region": "Центральная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "EFTA",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCHENGEN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "SY",
+      "name": "Сирия",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Левант"
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TJ",
+      "name": "Таджикистан",
+      "regions": {
+        "macroregion": "Центральная Азия",
+        "un_subregion": "Центральная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "CSTO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "SCO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "CIS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TZ",
+      "name": "Танзания",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TH",
+      "name": "Таиланд",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": "Индокитай"
+      },
+      "memberships": [
+        {
+          "org_id": "ASEAN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TL",
+      "name": "Восточный Тимор",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "ASEAN",
+          "status": "observer",
+          "status_label": "наблюдатель",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TG",
+      "name": "Того",
+      "regions": {
+        "macroregion": "Западная Африка",
+        "un_subregion": "Западная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TO",
+      "name": "Тонга",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Полинезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TT",
+      "name": "Тринидад и Тобаго",
+      "regions": {
+        "macroregion": "Карибский бассейн",
+        "un_subregion": "Карибский бассейн",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "CARICOM",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TN",
+      "name": "Тунис",
+      "regions": {
+        "macroregion": "Северная Африка",
+        "un_subregion": "Северная Африка",
+        "secondary_region": "Магриб"
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TR",
+      "name": "Турция",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Юго-Восточная Европа (частично)"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "EU",
+          "status": "candidate",
+          "status_label": "кандидат",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OTS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TM",
+      "name": "Туркменистан",
+      "regions": {
+        "macroregion": "Центральная Азия",
+        "un_subregion": "Центральная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OTS",
+          "status": "observer",
+          "status_label": "наблюдатель",
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "TV",
+      "name": "Тувалу",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Полинезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "UG",
+      "name": "Уганда",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "UA",
+      "name": "Украина",
+      "regions": {
+        "macroregion": "Восточная Европа",
+        "un_subregion": "Восточная Европа",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "EU",
+          "status": "candidate",
+          "status_label": "кандидат",
+          "show_in_summary": true
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "AE",
+      "name": "ОАЭ",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Аравийский полуостров"
+      },
+      "memberships": [
+        {
+          "org_id": "BRICS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "GCC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "GB",
+      "name": "Великобритания",
+      "regions": {
+        "macroregion": "Северная Европа",
+        "un_subregion": "Северная Европа",
+        "secondary_region": "Западная Европа"
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AUKUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G7",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "COE",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "US",
+      "name": "США",
+      "regions": {
+        "macroregion": "Северная Америка",
+        "un_subregion": "Северная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "NATO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "AUKUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "ANZUS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "USMCA",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G7",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "G20",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OECD",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "UY",
+      "name": "Уругвай",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "MERCOSUR",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "UZ",
+      "name": "Узбекистан",
+      "regions": {
+        "macroregion": "Центральная Азия",
+        "un_subregion": "Центральная Азия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "SCO",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "CIS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OTS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "VU",
+      "name": "Вануату",
+      "regions": {
+        "macroregion": "Океания",
+        "un_subregion": "Меланезия",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "PIF",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "VA",
+      "name": "Ватикан",
+      "regions": {
+        "macroregion": "Южная Европа",
+        "un_subregion": "Южная Европа",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "UN",
+          "status": "observer",
+          "status_label": "наблюдатель",
+          "show_in_summary": true
+        }
+      ]
+    },
+    {
+      "iso_code": "VE",
+      "name": "Венесуэла",
+      "regions": {
+        "macroregion": "Южная Америка",
+        "un_subregion": "Южная Америка",
+        "secondary_region": null
+      },
+      "memberships": [
+        {
+          "org_id": "OPEC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OAS",
+          "status": "withdrawn",
+          "status_label": "вышла / приостановлено",
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "VN",
+      "name": "Вьетнам",
+      "regions": {
+        "macroregion": "Дальний Восток",
+        "un_subregion": "Юго-Восточная Азия",
+        "secondary_region": "Индокитай"
+      },
+      "memberships": [
+        {
+          "org_id": "ASEAN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "YE",
+      "name": "Йемен",
+      "regions": {
+        "macroregion": "Ближний Восток",
+        "un_subregion": "Западная Азия",
+        "secondary_region": "Аравийский полуостров"
+      },
+      "memberships": [
+        {
+          "org_id": "LAS",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "OIC",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "ZM",
+      "name": "Замбия",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": "Южная Африка"
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    },
+    {
+      "iso_code": "ZW",
+      "name": "Зимбабве",
+      "regions": {
+        "macroregion": "Восточная Африка",
+        "un_subregion": "Восточная Африка",
+        "secondary_region": "Южная Африка"
+      },
+      "memberships": [
+        {
+          "org_id": "AU",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": true
+        },
+        {
+          "org_id": "UN",
+          "status": "member",
+          "status_label": null,
+          "show_in_summary": false
+        }
+      ]
+    }
+  ]
+}

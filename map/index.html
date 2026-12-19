@@ -127,6 +127,16 @@
   .mk.program.approx .approx-mark { transform:translate(-50%,-58%) rotate(-45deg); }
   .approx-note { margin:8px 0 0; padding:6px 8px; border-left:3px solid #c47a0a; background:#c47a0a14; font-size:12.5px; }
   .leaflet-tooltip.hov { background:var(--panel); color:var(--text); border:1px solid var(--line-2); max-width:380px; white-space:normal; font-size:12px; }
+
+  /* t329u: справочник 195 стран — фильтры и бейджи блоков */
+  .cref-row { display:flex; gap:4px; margin:6px 0; flex-wrap:wrap; }
+  .cref-row select { flex:1 1 130px; min-width:0; font-size:12px; padding:4px 6px; border:1px solid var(--line-2,#2b3748); border-radius:4px; background:var(--bg-2,#182232); color:var(--text,#e2e8f0); }
+  .cref-pills { display:flex; flex-wrap:wrap; gap:3px; margin:4px 0; }
+  .cref-pill { display:inline-block; font-size:10px; line-height:1.3; padding:1px 5px; border-radius:3px; border:1px solid #3a4a63; background:#1c2738; color:#dbe6f5; }
+  .cref-pill.cat-defense { border-color:#c85a5a; background:#3a1d24; color:#ffd4d4; }
+  .cref-pill.cat-economy { border-color:#4b86b4; background:#1a2e42; color:#cfe8ff; }
+  .cref-pill.cat-politics { border-color:#7d66b8; background:#27203d; color:#e4dcff; }
+  .cref-pill.cat-zones { border-color:#499b72; background:#193529; color:#cef5e1; }
 </style>
 <style id="t296u-kgate-css">
   body.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:none !important; }
@@ -183,6 +193,7 @@
       <div id="t293u-live" class="t293u-live"></div>
       <p class="muted">Точки — по официальному адресу штаб-квартиры или (минимум) городу / району / штату из реестра и таблицы координат («точно»). Если официального адреса нет, допустима приблизительная точка по косвенным признакам (маркер ≈, пунктир). У таких точек в подсказке и карточке: «Местоположение не официальное, установлено по признакам». Нет признака — в списке ниже, на карту не ставятся. Столица без признака не ставится. Юридический адрес подписывается как юридический, не как завод. Несколько узлов с одной локацией — одна точка.</p>
       <input type="search" id="q" placeholder="Поиск по названию…">
+      <div class="cref-row"><select id="fcountry" aria-label="Фильтр по стране"><option value="">Страна: все</option></select><select id="fblock" aria-label="Фильтр по региону или блоку"><option value="">Регион / блок: все</option></select></div>
       <h2>Легенда и фильтр</h2>
       <div id="filters"></div>
       <div id="linklegend"></div>
@@ -324,7 +335,7 @@ function card(n){
     : row("Локация",`не размещён на карте: ${esc(n.unlocated_reason)}`);
   if(n.external) h+=`<p>${esc(n.country)}. ${esc(n.note)}</p><dl>${where}</dl>`;
   else {
-    h+="<dl>"+where+row("Страна",esc(n.country))+row("Регион",esc(n.region))+row(n.kind==="company"?"Профиль":"Роль",esc(n.role_focus))
+    h+="<dl>"+where+row("Страна",esc(n.country))+crefHtml(n.country)+row("Регион",esc(n.region))+row(n.kind==="company"?"Профиль":"Роль",esc(n.role_focus))
       +row("Подчинённость",n.kind!=="company"?esc(n.sponsor):"")+row("Сайт",urls(n.url))+row("Источник",urls(n.source_url))
       +row("Заказчики",esc(n.customers))+row("Источник заказчиков",urls(n.customers_source))
       +row("Владелец / UBO",esc(n.ubo_name))+row("Источник UBO",urls(n.ubo_source))
@@ -389,14 +400,104 @@ function cardC(id){ const n=C.nodes[id]; if(!n) return `<h2>Сведения</h2
   h+= its.length?`<ul class="sv">${li.slice(0,K).join("")}</ul>`+(li.length>K?`<details><summary class="m" style="cursor:pointer">ещё ${li.length-K}</summary><ul class="sv">${li.slice(K).join("")}</ul></details>`:""):`<p class="muted">Нет материалов${on?" по выбранным фильтрам":""}.</p>`;
   h+=`<h2>Связи из материалов (${rs.length})</h2>`+(rs.length?`<ul class="sv">${rs.map(relLi).join("")}</ul>`:`<p class="muted">Именованных связей нет.</p>`);
   return h; }
-function cardOnly(id){ const n=C.nodes[id]; return `<div class="pp"><h3>${esc(n.name)}</h3><span class="tag" style="background:#d08a1e">из контура · нет в реестре</span> <span class="nopt">без точки</span><dl><dt>Тип</dt><dd>${esc({company:"компания",agency:"организация",program:"программа",research:"НИИ / университет"}[n.kind]||n.kind)}</dd>${n.country?`<dt>Страна</dt><dd>${esc(n.country)}</dd>`:""}<dt>Локация</dt><dd>нет подтверждённого адреса с официальной или реестровой страницы</dd></dl>${cardC(id)}</div>`; }
+function cardOnly(id){ const n=C.nodes[id]; return `<div class="pp"><h3>${esc(n.name)}</h3><span class="tag" style="background:#d08a1e">из контура · нет в реестре</span> <span class="nopt">без точки</span><dl><dt>Тип</dt><dd>${esc({company:"компания",agency:"организация",program:"программа",research:"НИИ / университет"}[n.kind]||n.kind)}</dd>${n.country?`<dt>Страна</dt><dd>${esc(n.country)}</dd>${crefHtml(n.country)}`:""}<dt>Локация</dt><dd>нет подтверждённого адреса с официальной или реестровой страницы</dd></dl>${cardC(id)}</div>`; }
+
+
+// ---- t329u: справочник 195 стран (регионы и блоки)
+let CREF = null;
+const CREF_BY_NAME = {};
+const CREF_ALIASES = {"южная корея":"республика корея","кндр":"кндр","оаэ":"оаэ","юар":"юар","киргизия":"кыргызстан","туркмения":"туркменистан","белоруссия":"беларусь","молдавия":"молдова"};
+function crefParts(c){ return String(c||"").split(/[\/,;]/).map(s=>s.replace(/\([^)]*\)/g,"").trim()).filter(Boolean); }
+function crefLookup(name){
+  const k = String(name||"").trim().toLowerCase().replace(/ё/g,"е");
+  return CREF_BY_NAME[CREF_ALIASES[k]||k] || null;
+}
+function crefEntries(country){ return crefParts(country).map(crefLookup).filter(Boolean); }
+function crefHtml(country){
+  if(!CREF) return "";
+  const es = crefEntries(country);
+  if(!es.length) return "";
+  const orgs = CREF.organizations_dictionary || {};
+  const macros = [...new Set(es.map(e=>e.regions&&e.regions.macroregion).filter(Boolean))];
+  const seen = new Set(), pills = [];
+  es.forEach(e=>(e.memberships||[]).forEach(m=>{
+    if(!m.show_in_summary) return;
+    const key = m.org_id + "|" + (m.status_label||"");
+    if(seen.has(key)) return; seen.add(key);
+    const od = orgs[m.org_id] || {};
+    const lbl = (od.short_name||m.org_id) + (m.status_label ? " ("+m.status_label+")" : "");
+    pills.push('<span class="cref-pill cat-'+esc(od.category_id||"")+'" title="'+esc(od.full_name||lbl)+'">'+esc(lbl)+'</span>');
+  }));
+  let out = "";
+  if(macros.length) out += "<dt>Макрорегион</dt><dd>"+esc(macros.join(", "))+"</dd>";
+  if(pills.length) out += '<dt>Блоки и зоны</dt><dd><div class="cref-pills">'+pills.join("")+"</div></dd>";
+  return out;
+}
+function matchGeo(n){
+  const fc = (document.getElementById("fcountry")||{}).value || "";
+  const fb = (document.getElementById("fblock")||{}).value || "";
+  if(!fc && !fb) return true;
+  const parts = crefParts(n && n.country);
+  if(fc){
+    if(fc === "__none__"){ if(parts.length) return false; }
+    else if(!parts.some(p=>p.toLowerCase()===fc.toLowerCase() || (crefLookup(p)&&crefLookup(p).name.toLowerCase()===fc.toLowerCase()))) return false;
+  }
+  if(fb){
+    const es = crefEntries(n && n.country);
+    if(fb.startsWith("org:")){
+      const oid = fb.slice(4);
+      if(!es.some(e=>(e.memberships||[]).some(m=>m.org_id===oid))) return false;
+    } else if(fb.startsWith("reg:")){
+      const reg = fb.slice(4);
+      if(!es.some(e=>e.regions && (e.regions.macroregion===reg || e.regions.un_subregion===reg))) return false;
+    }
+  }
+  return true;
+}
+function populateGeoFilters(){
+  const fcEl = document.getElementById("fcountry"), fbEl = document.getElementById("fblock");
+  if(!fcEl || !fbEl) return;
+  const cc = {};
+  const allN = [...nodes, ...Object.values(C.nodes||{}).filter(x=>!x.dup)];
+  allN.forEach(n=>{ crefParts(n.country).forEach(p=>{ const e=crefLookup(p); const nm=e?e.name:p; cc[nm]=(cc[nm]||0)+1; }); });
+  fcEl.innerHTML = '<option value="">Страна: все ('+Object.keys(cc).length+')</option>' +
+    Object.entries(cc).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"ru")).map(([k,v])=>'<option value="'+esc(k)+'">'+esc(k)+' ('+v+')</option>').join("") +
+    '<option value="__none__">Без страны</option>';
+  if(CREF){
+    const orgs = CREF.organizations_dictionary || {};
+    const orgCnt = {}, regCnt = {};
+    allN.forEach(n=>{
+      const es = crefEntries(n.country);
+      const so = new Set(), sr = new Set();
+      es.forEach(e=>{
+        if(e.regions && e.regions.macroregion) sr.add(e.regions.macroregion);
+        (e.memberships||[]).forEach(m=>{ if(m.show_in_summary && m.org_id!=="UN") so.add(m.org_id); });
+      });
+      so.forEach(o=>orgCnt[o]=(orgCnt[o]||0)+1);
+      sr.forEach(r=>regCnt[r]=(regCnt[r]||0)+1);
+    });
+    const oOpts = Object.entries(orgCnt).sort((a,b)=>b[1]-a[1]).map(([o,v])=>'<option value="org:'+esc(o)+'">'+esc((orgs[o]&&orgs[o].short_name)||o)+' ('+v+')</option>').join("");
+    const rOpts = Object.entries(regCnt).sort((a,b)=>b[1]-a[1]).map(([r,v])=>'<option value="reg:'+esc(r)+'">'+esc(r)+' ('+v+')</option>').join("");
+    fbEl.innerHTML = '<option value="">Регион / блок: все</option><optgroup label="Блоки и организации">'+oOpts+'</optgroup><optgroup label="Макрорегионы">'+rOpts+'</optgroup>';
+  }
+}
+fetch("vendor/countries_ref.json").then(r=>r.ok?r.json():null).then(d=>{
+  if(!d) return;
+  CREF = d;
+  (d.countries||[]).forEach(c=>{
+    const nm = (c.name||"").trim().toLowerCase();
+    CREF_BY_NAME[nm] = c;
+    CREF_BY_NAME[nm.replace(/ё/g,"е")] = c;
+  });
+  populateGeoFilters();
+}).catch(()=>{ populateGeoFilters(); });
 
 const LIVE = C.live || null, NEWP = new Set((LIVE&&LIVE.new_pts)||[]);
 const vis = {contour:true, program:true, agency:true, research:true, company:true, outside:true, cis:true, threat:true, external:true};
 const markers = {}, lines = [];
 const mLayer = L.layerGroup().addTo(map), lLayer = L.layerGroup().addTo(map);
 let showApprox = true;
-function visibleAt(p){ return p.nodes.filter(n=>vis[cat(n)] && (showApprox || !isApprox(n))); }
+function visibleAt(p){ return p.nodes.filter(n=>vis[cat(n)] && (showApprox || !isApprox(n)) && matchGeo(n)); }
 function makeMarker(p){
   const vn=visibleAt(p); if(!vn.length) return null; const n=vn[0], c=cat(n), risk=vn.some(x=>x.red_flags);
   const approxAll=vn.every(isApprox), approxAny=vn.some(isApprox); const isNew=vn.some(x=>NEWP.has(x.id));
@@ -429,7 +530,7 @@ function refresh(){
   Object.values(points).forEach(p=>{ const m=makeMarker(p); markers[p.k]=m; if(!m) return; mLayer.addLayer(m);
     const perm = all || (q.length>1 && visibleAt(p).some(n=>n.name.toLowerCase().includes(q)));
     m.bindTooltip(perm?label(p):hov(p),{direction:"right",offset:[8,0],className:perm?"lbl":"hov",permanent:perm}); });
-  lines.forEach(([l,pl])=>{ if(vis[cat(byId[l.from])] && vis[cat(byId[l.to])]) lLayer.addLayer(pl); });
+  lines.forEach(([l,pl])=>{ if(vis[cat(byId[l.from])] && vis[cat(byId[l.to])] && matchGeo(byId[l.from]) && matchGeo(byId[l.to])) lLayer.addLayer(pl); });
 }
 map.on("zoomend viewreset", layout);
 layout(); refresh();
@@ -481,7 +582,7 @@ function drawOrgs(){ const ol=document.getElementById("orgs"); ol.innerHTML=""; 
   const q=document.getElementById("q").value.trim().toLowerCase();
   const rows=Object.entries(C.nodes).map(([id,n])=>{ const r=byId[id]; const loc=!!(r&&r.lat!=null);
       return {id,n,loc,ni:nodeItems(id).length,nr:nodeRels(id).length}; })
-    .filter(x=>!x.n.dup && (x.ni||(!sp&&!factive(FL())&&x.nr)) && (!src || (src==="nopt"?!x.loc:x.n.src===src)) && (!q||x.n.name.toLowerCase().includes(q)))
+    .filter(x=>!x.n.dup && (x.ni||(!sp&&!factive(FL())&&x.nr)) && (!src || (src==="nopt"?!x.loc:x.n.src===src)) && (!q||x.n.name.toLowerCase().includes(q)) && matchGeo(x.n))
     .sort((a,b)=>(b.ni+b.nr)-(a.ni+a.nr)||a.n.name.localeCompare(b.n.name));
   document.getElementById("orgs-h").textContent=`Узлов со сведениями или связями: ${rows.length}`+(sp?` (сфера: ${sp})`:"");
   rows.forEach(x=>{ const li=document.createElement("li"); const k=x.n.src==="реестр"&&byId[x.id]?cat(byId[x.id]):"external";
@@ -495,7 +596,8 @@ fs.addEventListener("change",()=>{ drawOrgs(); refresh(); }); document.getElemen
   const ids=["fper","fd1","fd2","fsq","frel","fimp","fokr","ftyp","fhow"];
   const upd=()=>{ const f=FL(); document.getElementById("fstate").textContent=factive(f)?"фильтры включены":""; drawOrgs(); refresh(); if(map._popup&&map._popup.isOpen&&map._popup.isOpen()) map._popup.update(); };
   ids.forEach(i=>{ const e=document.getElementById(i); e.addEventListener(e.tagName==="INPUT"&&e.type==="search"?"input":"change",upd); });
-  document.getElementById("freset").addEventListener("click",()=>{ ids.forEach(i=>{ document.getElementById(i).value=""; }); fs.value=""; upd(); }); }
+  ["fcountry","fblock"].forEach(i=>{ const e=document.getElementById(i); if(e) e.addEventListener("change",()=>{ drawOrgs(); refresh(); }); });
+  document.getElementById("freset").addEventListener("click",()=>{ ids.forEach(i=>{ document.getElementById(i).value=""; }); fs.value=""; ["fcountry","fblock"].forEach(i=>{ const e=document.getElementById(i); if(e) e.value=""; }); upd(); }); }
 document.getElementById("q").addEventListener("input",drawOrgs);
 drawOrgs();
 /* t293u (GREEN 16.12.2026): всего и новых с прошлого среза — организации, точки, связи; сверка на сходство. © 2026 GREEN-CBR. */
