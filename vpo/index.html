@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>КОНТУР - I-OSINT BY — Военно-политическая обстановка (мир)</title>
+<meta name="description" content="Закрытый раздел сферы «Военно-политическая обстановка» в мире: Анализ ВПО, Прогноз развития ВПО и Военно-экономический контур (ВЭС).">
+<meta name="robots" content="noindex,nofollow">
+<meta name="author" content="GREEN-CBR">
+<meta name="copyright" content="© 2026 GREEN-CBR. Все права защищены.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/cbr-ops.css?v=t248u">
+<style>
+.vpo-wrap{max-width:1240px;margin:0 auto;padding:18px 18px 42px}
+.vpo-hero{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-left:3px solid var(--accent,#2563eb);border-radius:4px;padding:16px 18px;margin-bottom:16px}
+.vpo-hero h1{margin:0 0 6px;font-size:22px;line-height:1.25}
+.vpo-sub{color:var(--muted,#8b949e);font-size:13.5px;margin:0;line-height:1.5}
+.vpo-kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:14px 0 18px}
+.vpo-kpi{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:4px;padding:12px 14px;min-width:0}
+.vpo-kpi-lbl{font:600 11px var(--mono,monospace);letter-spacing:.06em;text-transform:uppercase;color:var(--muted,#8b949e)}
+.vpo-kpi-val{font:600 26px/1.2 var(--mono,monospace);margin:4px 0 2px;color:var(--text,#e6edf3)}
+.vpo-kpi-det{font-size:12px;color:var(--muted,#8b949e)}
+.badge{display:inline-block;padding:2px 7px;border-radius:3px;font:600 11px var(--mono,monospace);letter-spacing:.03em;vertical-align:middle}
+.b-ok{background:#14532d;color:#bbf7d0}.b-mid{background:#713f12;color:#fef08a}.b-hi{background:#7c2d12;color:#fed7aa}.b-cr{background:#7f1d1d;color:#fecaca}.b-neu{background:#1e293b;color:#cbd5e1}
+
+/* Главные вкладки подразделов сферы ВПО */
+.vpo-tabs{display:flex;gap:6px;border-bottom:1px solid var(--line,#2a3441);margin:0 0 18px;overflow-x:auto;scrollbar-width:thin}
+.vpo-tab{background:transparent;border:1px solid transparent;border-bottom:2px solid transparent;color:var(--muted,#8b949e);padding:10px 16px;font:600 13.5px var(--sans,sans-serif);cursor:pointer;white-space:nowrap;border-radius:4px 4px 0 0;transition:color .15s,background .15s}
+.vpo-tab:hover{color:var(--text,#e6edf3);background:rgba(255,255,255,.03)}
+.vpo-tab.on{color:var(--text,#e6edf3);border-bottom-color:var(--accent,#3b82f6);background:var(--panel,#131922)}
+.vpo-pane{display:none}.vpo-pane.on{display:block}
+
+/* Универсальный 5-режимный интерактивный визуализатор (ТЗ GREEN) */
+.iv-card{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:6px;margin-bottom:18px;overflow:hidden}
+.iv-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:var(--panel-2,#0f151d);border-bottom:1px solid var(--line,#2a3441)}
+.iv-title-box{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.iv-title{font:600 15px var(--sans,sans-serif);color:var(--text,#e6edf3);margin:0}
+.iv-seg{display:flex;gap:4px;overflow-x:auto;max-width:100%;scrollbar-width:thin;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+.iv-btn{background:var(--bg-2,#0d1219);border:1px solid var(--line,#2a3441);color:var(--muted,#8b949e);padding:6px 10px;border-radius:4px;font:500 12px var(--sans,sans-serif);cursor:pointer;white-space:nowrap;flex:0 0 auto;transition:all .15s}
+.iv-btn:hover{color:var(--text,#e6edf3);border-color:#4b5563}
+.iv-btn.on{background:var(--accent,#2563eb);border-color:var(--accent,#2563eb);color:#fff}
+.iv-body{padding:16px;min-height:310px;position:relative}
+.iv-foot{border-top:1px solid var(--line,#2a3441);padding:8px 16px;background:var(--bg-2,#0d1219);font-size:12.5px;color:var(--muted,#8b949e)}
+.iv-foot summary{cursor:pointer;font-weight:500;color:var(--muted,#8b949e);outline:none}
+.iv-foot p{margin:8px 0 4px;line-height:1.5}
+
+/* Таблицы и графики */
+table.vt{width:100%;border-collapse:collapse;font-size:13px}
+table.vt th,table.vt td{border:1px solid var(--line,#2a3441);padding:7px 9px;text-align:left;vertical-align:middle}
+table.vt th{background:var(--panel-2,#0f151d);color:var(--muted,#9ca3af);font:600 11.5px var(--mono,monospace);text-transform:uppercase;letter-spacing:.04em}
+.num{text-align:right;font-family:var(--mono,monospace);white-space:nowrap}
+.tbl-scroll{overflow-x:auto}
+.bullet-track{position:relative;height:14px;background:#1f2937;border-radius:2px;overflow:hidden;min-width:110px}
+.bullet-max{position:absolute;top:0;bottom:0;left:0;background:rgba(148,163,184,.25)}
+.bullet-fill{position:absolute;top:2px;bottom:2px;left:0;border-radius:2px}
+.stack-bar{display:flex;height:34px;border-radius:4px;overflow:hidden;background:#1f2937;margin:14px 0}
+.stack-seg{height:100%;display:flex;align-items:center;justify-content:center;font:600 11px var(--mono,monospace);color:#fff;overflow:hidden;white-space:nowrap}
+.leg-row{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0;font-size:12px;color:var(--muted,#9ca3af)}
+.leg-item{display:inline-flex;align-items:center;gap:6px}
+.leg-dot{width:10px;height:10px;border-radius:2px;display:inline-block}
+.svg-wrap{width:100%;overflow-x:auto}
+svg.vchart{display:block;width:100%;height:auto;max-width:100%}
+
+/* Карточки сюжетов (4 слоя) */
+.flt-bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 14px;align-items:center}
+.flt-bar select,.flt-bar input{background:var(--bg-2,#0d1219);border:1px solid var(--line,#2a3441);color:var(--text,#e6edf3);padding:7px 10px;border-radius:4px;font:13px var(--sans,sans-serif)}
+.flt-bar input{flex:1 1 200px;min-width:180px}
+.story-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:12px}
+.st-card{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:5px;padding:13px 14px;display:flex;flex-direction:column;gap:8px}
+.st-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:11.5px var(--mono,monospace);color:var(--muted,#8b949e)}
+.st-title{margin:0;font:600 14.5px/1.35 var(--sans,sans-serif);color:var(--text,#e6edf3)}
+.st-layers{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line,#2a3441);padding-bottom:6px}
+.st-lbtn{background:transparent;border:1px solid var(--line,#2a3441);color:var(--muted,#8b949e);padding:4px 8px;border-radius:3px;font:500 11.5px var(--sans,sans-serif);cursor:pointer;white-space:nowrap}
+.st-lbtn.on{background:#1e3a8a;border-color:#3b82f6;color:#fff}
+.st-lbody{font-size:13px;line-height:1.5;color:#d1d5db;min-height:68px}
+.st-lbody a{color:#60a5fa;text-decoration:none}.st-lbody a:hover{text-decoration:underline}
+
+/* Рынки ВЭС */
+.mkt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.mkt-card{background:var(--bg-2,#0d1219);border:1px solid var(--line,#2a3441);border-radius:4px;padding:11px 13px}
+.mkt-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.mkt-name{font:600 13px var(--sans,sans-serif);color:var(--text,#e6edf3)}
+.mkt-val{font:600 20px var(--mono,monospace);margin:4px 0}
+.mkt-chg{font:12px var(--mono,monospace);color:var(--muted,#9ca3af)}
+.up{color:#4ade80}.dn{color:#f87171}
+
+/* Тултип */
+#vpo-tip{position:fixed;z-index:9999;pointer-events:none;background:#0b111a;border:1px solid #3b82f6;color:#f1f5f9;padding:8px 10px;border-radius:4px;font:12px/1.45 var(--sans,sans-serif);max-width:290px;box-shadow:0 8px 24px rgba(0,0,0,.55);display:none}
+.vpo-glossary{margin-top:22px;background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:6px;padding:12px 16px}
+.vpo-glossary summary{cursor:pointer;font:600 14px var(--sans,sans-serif);color:var(--text,#e6edf3)}
+.vpo-glossary ul{margin:10px 0 4px;padding-left:18px;font-size:13px;line-height:1.55;color:#cbd5e1}
+.vpo-footer{margin-top:24px;padding-top:12px;border-top:1px solid var(--line,#2a3441);font-size:12px;color:var(--muted,#8b949e);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (max-width:768px){
+  .vpo-wrap{padding:12px 10px 30px}
+  .iv-head{flex-direction:column;align-items:stretch}
+  .iv-seg{flex-wrap:nowrap}
+  .story-list{grid-template-columns:1fr}
+}
+</style>
+<style id="t296u-kgate-css">
+  body.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:none !important; }
+  body:not(.cbr-locked) #kgate { display:none; }
+  #kgate { max-width:420px; width:calc(100% - 24px); margin:12vh auto 0; padding:22px 22px 18px; background:var(--panel,#131922); border:1px solid var(--line,#2a3441); border-radius:3px; color:var(--text,#e6edf3); }
+  #kgate h1 { margin-bottom:10px; font-size:20px; }
+  #kgate label { display:block; font-size:12px; color:var(--muted,#8b949e); margin:10px 0 4px; }
+  #kgate input.k { width:100%; padding:9px 10px; background:var(--bg-2,#0d1219); color:var(--text,#e6edf3); border:1px solid var(--line,#2a3441); border-radius:2px;
+    font:15px var(--mono,monospace); letter-spacing:.06em; text-transform:uppercase; -webkit-text-security:disc; box-sizing:border-box; }
+  #kgate input.k.show { -webkit-text-security:none; }
+  #kgate .row { display:flex; align-items:center; gap:8px; margin:8px 0; font-size:12.5px; color:var(--muted,#8b949e); }
+  #kgate button { padding:8px 16px; background:var(--accent,#2563eb); color:#fff; border:0; border-radius:2px; font:600 13px var(--sans,sans-serif); cursor:pointer; letter-spacing:.06em; }
+  #kgate .err { color:#ffb3b5; font-size:12.5px; min-height:18px; margin-top:8px; }
+  #kgout { margin-left:8px; padding:3px 8px; background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:2px; cursor:pointer; font-size:11px; }
+</style>
+</head>
+<body class="cbr-locked">
+<header class="cbr-bar">
+  <a class="cbr-mark" href="../"><b class="cbr-logo" tabindex="0">CBR</b><span>КОНТУР - I-OSINT BY</span></a>
+  <nav class="cbr-nav">
+    <a href="../%D0%90%D0%9A%D0%A2%D0%A3%D0%90%D0%9B%D0%AC%D0%9D%D0%AB%D0%99_%D0%9E%D0%A2%D0%A7%D0%81%D0%A2.html">Актуальный отчёт</a>
+    <a class="on" href="../vpo/">ВПО (мир)</a>
+    <a href="../iid/">ИИД-100</a>
+    <a href="../forecast/">Прогноз 15 суток</a>
+    <a href="../news-map/">Новостная карта</a>
+    <a href="../map/">Карта реестра</a>
+    <a href="../graph/">Граф связей</a>
+    <a href="../OI_5x5.html">ОИ 5×5</a>
+    <a href="../SOURCES.html">Источники сбора</a>
+    <a href="../#search">Поиск</a>
+  </nav>
+  <span class="cbr-asof" id="cbr-asof"><i></i></span>
+</header>
+<form id="kgate" autocomplete="off">
+  <h1>Военно-политическая обстановка (мир)</h1>
+  <p class="muted">Раздел открывается по персональному ключу доступа. Ключ выдаёт администратор.</p>
+  <label for="kgk">Ключ доступа</label>
+  <input class="k" id="kgk" name="k" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX">
+  <div class="row"><label style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" id="kgsh"> показать</label>
+    <label style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" id="kgrm"> помнить на этом устройстве</label></div>
+  <button type="submit" id="kggo">ОТКРЫТЬ</button>
+  <div class="err" id="kgerr" role="status" aria-live="polite"></div>
+</form>
+
+
+<main class="vpo-wrap" id="vpo-app">
+  <section class="vpo-hero">
+    <h1>Сфера «Военно-политическая обстановка» в мире (ВПО)</h1>
+    <p class="vpo-sub">
+      Закрытый аналитический контур проекта «КОНТУР — I-OSINT BY»: объединяет <b>Анализ ВПО</b> (военно-политической обстановки),
+      <b>Прогноз развития ВПО</b> и <b>Военно-экономический контур (ВЭС)</b>. Полностью изолирован от Индекса информационного давления на Беларусь (ИИД-100) и дайджеста БПЛА.
+      <span id="vpo-gen-at"></span>
+    </p>
+  </section>
+
+  <section class="vpo-kpi-grid" id="vpo-kpis"></section>
+
+  <div class="vpo-tabs" role="tablist">
+    <button class="vpo-tab on" data-pane="pane-analysis" role="tab">1. Анализ ВПО</button>
+    <button class="vpo-tab" data-pane="pane-forecast" role="tab">2. Прогноз развития ВПО</button>
+    <button class="vpo-tab" data-pane="pane-ves" role="tab">3. Военно-экономический контур (ВЭС)</button>
+  </div>
+
+  <!-- ПОДРАЗДЕЛ 1: АНАЛИЗ ВПО -->
+  <div class="vpo-pane on" id="pane-analysis">
+    <div id="vis-structure"></div>
+    <div id="vis-daily30"></div>
+
+    <section class="iv-card">
+      <div class="iv-head">
+        <div class="iv-title-box">
+          <h2 class="iv-title">Структурированные сюжеты ВПО (4 слоя: Оценки / Доказательства / Результаты / Прогнозы)</h2>
+          <span class="badge b-neu" id="st-count-badge">0 сюжетов</span>
+        </div>
+      </div>
+      <div class="iv-body" style="min-height:200px">
+        <div class="flt-bar">
+          <select id="flt-reg"><option value="">Все 7 макрорегионов</option></select>
+          <select id="flt-sub"><option value="">Все 6 подтем ВПО</option></select>
+          <select id="flt-ev">
+            <option value="">Любой уровень доказательств</option>
+            <option value="high">Подтверждено / официальные</option>
+            <option value="mid">Мониторинг / требует сверки</option>
+            <option value="low">Единичные сообщения</option>
+          </select>
+          <input type="text" id="flt-q" placeholder="Поиск по заголовку, стране, источнику...">
+        </div>
+        <div class="story-list" id="story-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ПОДРАЗДЕЛ 2: ПРОГНОЗ РАЗВИТИЯ ВПО -->
+  <div class="vpo-pane" id="pane-forecast">
+    <div id="vis-forecast"></div>
+  </div>
+
+  <!-- ПОДРАЗДЕЛ 3: ВОЕННО-ЭКОНОМИЧЕСКИЙ КОНТУР (ВЭС) -->
+  <div class="vpo-pane" id="pane-ves">
+    <section class="iv-card">
+      <div class="iv-head">
+        <div class="iv-title-box">
+          <h2 class="iv-title">Рыночные индикаторы ВЭС (живые ряды из /forecast/)</h2>
+          <span class="badge b-ok" id="ves-mkt-badge">8 рядов</span>
+        </div>
+      </div>
+      <div class="iv-body" style="min-height:220px">
+        <div class="mkt-grid" id="ves-markets-grid"></div>
+      </div>
+      <details class="iv-foot">
+        <summary>Методика и источники рыночных индикаторов</summary>
+        <p>Котировки нефти Brent, индекса S&amp;P 500 и индекса страха VIX поступают из открытых рядов ФРС США (FRED), EUR/USD — из Европейского центрального банка (ECB), USD/RUB — ЦБ РФ, курсы USD/BYN, EUR/BYN и RUB/BYN — из официального интерфейса НБРБ.</p>
+      </details>
+    </section>
+
+    <section class="iv-card">
+      <div class="iv-head">
+        <div class="iv-title-box">
+          <h2 class="iv-title">Военные расходы ключевых стран (% от ВВП, Всемирный банк)</h2>
+          <span class="badge b-neu" id="ves-wb-badge">MS.MIL.XPND.GD.ZS</span>
+        </div>
+      </div>
+      <div class="iv-body" id="ves-wb-body" style="min-height:240px"></div>
+    </section>
+
+    <section class="iv-card">
+      <div class="iv-head">
+        <div class="iv-title-box">
+          <h2 class="iv-title">Действующие санкционные режимы ЕС (EU Sanctions Map API)</h2>
+          <span class="badge b-hi" id="ves-eu-badge">0 режимов</span>
+        </div>
+      </div>
+      <div class="iv-body tbl-scroll" id="ves-eu-body" style="min-height:200px"></div>
+    </section>
+  </div>
+
+  <details class="vpo-glossary">
+    <summary>Словарь терминов простым языком (правило понятности КОНТУР)</summary>
+    <ul>
+      <li><b>ВПО (военно-политическая обстановка)</b> — совокупность военных, дипломатических, союзнических и кризисных факторов в мире и отдельных регионах.</li>
+      <li><b>ВЭС (военно-экономическая составляющая)</b> — экономический фундамент обороны и конфликтов: военные бюджеты, мощности ВПК (военно-промышленного комплекса), санкции, цены на нефть и колебания валют.</li>
+      <li><b>Индекс глобальной напряжённости (0–100)</b> — прозрачный расчётный показатель интенсивности мировых военно-политических событий; полностью отделён от ИИД-100 (Индекса информационного давления на Беларусь).</li>
+      <li><b>Brier (ошибка Брайера)</b> — средняя квадратичная ошибка вероятностного прогноза от 0 до 1; чем меньше число, тем точнее модель.</li>
+      <li><b>BSS (выигрыш над базовым прогнозом)</b> — показывает в процентах, насколько модель точнее простого прогноза «как было в среднем в прошлом году».</li>
+      <li><b>Индекс страха VIX</b> — показатель ожидаемой нервозности на мировом финансовом рынке; резкий рост VIX часто совпадает с военными и политическими кризисами.</li>
+      <li><b>GDELT</b> — открытая глобальная база мировых новостей и событий, обновляемая каждые 15 минут.</li>
+      <li><b>Шифрование t296u</b> — защита закрытых данных раздела персональным ключом прямо в браузере; открытые файлы с данными на сервере не публикуются.</li>
+    </ul>
+  </details>
+
+  <footer class="vpo-footer">
+    <span>© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR.</span>
+    <span>Проект «КОНТУР — I-OSINT BY» · Сфера «Военно-политическая обстановка»</span>
+  </footer>
+</main>
+
+<div id="vpo-tip"></div>
+
+<!-- t296u-kgate: данные открываются ключом «Аналитики» -->
+<script>window.CBR_KG_CFG={"base": "../", "static": ["vpo_data.vault.json"], "dyn": []};</script>
+<script src="../map/kgate.js?v=t296u"></script>
+
+<script src="../assets/asof.js?v=t143"></script>
+<script src="../news-map/explain.js?v=t248u"></script>
+<script type="text/cbr-deferred">
+(function(){
+  "use strict";
+  var D = window.VPO_DATA;
+  if(!D) return;
+
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+  function nf(v,d){ return v==null||isNaN(v)?"—":Number(v).toLocaleString("ru-RU",{maximumFractionDigits:d==null?1:d}); }
+
+  // Tooltip engine
+  var tip = document.getElementById("vpo-tip");
+  document.addEventListener("mousemove", function(e){
+    var el = e.target && e.target.closest ? e.target.closest("[data-tip]") : null;
+    if(!el){ tip.style.display="none"; return; }
+    tip.innerHTML = el.getAttribute("data-tip");
+    tip.style.display = "block";
+    var x = Math.min(window.innerWidth - tip.offsetWidth - 12, e.clientX + 14);
+    var y = Math.min(window.innerHeight - tip.offsetHeight - 12, e.clientY + 14);
+    tip.style.left = Math.max(8, x) + "px";
+    tip.style.top = Math.max(8, y) + "px";
+  });
+
+  // Main subsection tabs
+  document.querySelectorAll(".vpo-tab").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var id = btn.getAttribute("data-pane");
+      document.querySelectorAll(".vpo-tab").forEach(function(b){ b.classList.toggle("on", b===btn); });
+      document.querySelectorAll(".vpo-pane").forEach(function(p){ p.classList.toggle("on", p.id===id); });
+      try{ localStorage.setItem("vpo_active_pane", id); }catch(e){}
+    });
+  });
+  try{
+    var savedPane = localStorage.getItem("vpo_active_pane");
+    if(savedPane && document.getElementById(savedPane)){
+      document.querySelector('.vpo-tab[data-pane="'+savedPane+'"]').click();
+    }
+  }catch(e){}
+
+  // Header timestamp & top KPIs
+  document.getElementById("vpo-gen-at").textContent = " · Срез: " + esc(D.generated_at);
+  var K = D.kpi || {};
+  var zCls = K.global_tension < 30 ? "b-ok" : (K.global_tension < 55 ? "b-mid" : (K.global_tension < 75 ? "b-hi" : "b-cr"));
+  document.getElementById("vpo-kpis").innerHTML = [
+    {lbl:"Глобальная напряжённость ВПО", val:nf(K.global_tension,0)+' / 100 <span class="badge '+zCls+'">'+esc(K.tension_zone)+'</span>', det:"Средний индекс за 7 сут по 6 подтемам"},
+    {lbl:"Материалы ВПО (30 сут / база)", val:nf(K.news_milpol_30d,0)+" + "+nf(K.vpo_fresh_total,0), det:"Всего в Контуре: "+nf(K.news_milpol_total,0)+" · новых лент: "+nf(K.vpo_sources_ok,0)},
+    {lbl:"Индекс давления ВЭС", val:nf(K.ves_pressure,0)+" / 100", det:"Санкций ЕС: "+nf(K.eu_sanctions_count,0)+" · стран ВБ: "+nf(K.wb_countries_count,0)},
+    {lbl:"Живая точность прогноза (Brier)", val:K.live_brier!=null?nf(K.live_brier,4):"—", det:"Проверено окон: "+nf(K.live_n,0)+" · выигрыш BSS: +"+nf(K.live_bss_pct,1)+"%"}
+  ].map(function(c){
+    return '<div class="vpo-kpi"><div class="vpo-kpi-lbl">'+c.lbl+'</div><div class="vpo-kpi-val">'+c.val+'</div><div class="vpo-kpi-det">'+c.det+'</div></div>';
+  }).join("");
+
+  // Universal 5-mode visualizer builder
+  function mountVisualizer(hostId, cfg){
+    var host = document.getElementById(hostId);
+    if(!host) return;
+    var sk = "view_mode_" + cfg.moduleId;
+    var mode = cfg.modes[0].id;
+    try{
+      var sv = localStorage.getItem(sk);
+      if(sv && cfg.modes.some(function(m){ return m.id===sv; })) mode = sv;
+    }catch(e){}
+
+    host.innerHTML =
+      '<section class="iv-card">' +
+      '  <div class="iv-head">' +
+      '    <div class="iv-title-box"><h2 class="iv-title">'+esc(cfg.title)+'</h2><span class="badge '+esc(cfg.kpiCls||"b-neu")+'">'+esc(cfg.kpiText)+'</span></div>' +
+      '    <div class="iv-seg" role="tablist">' +
+      cfg.modes.map(function(m){ return '<button class="iv-btn'+(m.id===mode?' on':'')+'" data-m="'+m.id+'">'+esc(m.label)+'</button>'; }).join("") +
+      '    </div>' +
+      '  </div>' +
+      '  <div class="iv-body" id="'+hostId+'-body"></div>' +
+      '  <details class="iv-foot"><summary>Методика и источники</summary><p>'+cfg.methodHtml+'</p></details>' +
+      '</section>';
+
+    var body = document.getElementById(hostId + "-body");
+    function render(){
+      host.querySelectorAll(".iv-btn").forEach(function(b){ b.classList.toggle("on", b.getAttribute("data-m")===mode); });
+      var m = cfg.modes.find(function(x){ return x.id===mode; }) || cfg.modes[0];
+      body.innerHTML = m.render();
+    }
+    host.querySelectorAll(".iv-btn").forEach(function(b){
+      b.addEventListener("click", function(){
+        mode = b.getAttribute("data-m");
+        try{ localStorage.setItem(sk, mode); }catch(e){}
+        render();
+      });
+    });
+    render();
+  }
+
+  // =========================================================================
+  // ВИЗУАЛИЗАТОР 1: Структура напряжённости (6 подтем × 7 макрорегионов)
+  // =========================================================================
+  var SUBS = D.subthemes || [];
+  var REGS = D.regions || [];
+
+  mountVisualizer("vis-structure", {
+    moduleId: "vpo_structure",
+    title: "Модуль 1. Составляющие глобальной напряжённости ВПО",
+    kpiText: "Индекс: " + nf(K.global_tension,0) + " · 6 подтем × 7 регионов",
+    kpiCls: zCls,
+    methodHtml: "Индекс глобальной напряжённости ВПО (0–100) складывается из 6 подтем с прозрачными весами W: конфликты (0,28), военные союзы и учения (0,20), ядерная стабильность (0,16), санкции и ВПК/ВЭС (0,16), дипломатия (0,10), гибридные и киберугрозы (0,10). Вклад = 100 · W · K, где K ∈ [0;1] — нормированная интенсивность за последние 7 суток.",
+    modes: [
+      {
+        id: "bullets", label: "1. Таблица + Буллеты",
+        render: function(){
+          return '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Подтема ВПО</th><th class="num">Вес W</th><th class="num">Коэф. K</th><th class="num">Вклад / Макс</th><th>Шкала вклада (Bullet)</th><th class="num">За 30 сут</th><th class="num">Всего</th></tr></thead><tbody>' +
+            SUBS.map(function(s){
+              var pctMax = Math.min(100, s.max_contrib * 3.2);
+              var pctVal = Math.min(100, s.contrib * 3.2);
+              var tp = esc(s.label + ": вклад " + nf(s.contrib,2) + " из " + nf(s.max_contrib,1) + " (K=" + nf(s.k,2) + ", за 30 сут: " + nf(s.n_30d,0) + ")");
+              return '<tr data-tip="'+tp+'"><td><span class="leg-dot" style="background:'+s.color+';margin-right:7px"></span>'+esc(s.label)+'</td>' +
+                '<td class="num">'+nf(s.weight,2)+'</td><td class="num">'+nf(s.k,2)+'</td>' +
+                '<td class="num"><b>'+nf(s.contrib,1)+'</b> / '+nf(s.max_contrib,0)+'</td>' +
+                '<td><div class="bullet-track"><div class="bullet-max" style="width:'+pctMax+'%"></div><div class="bullet-fill" style="width:'+pctVal+'%;background:'+s.color+'"></div></div></td>' +
+                '<td class="num">'+nf(s.n_30d,0)+'</td><td class="num">'+nf(s.n_all,0)+'</td></tr>';
+            }).join("") + '</tbody></table></div>';
+        }
+      },
+      {
+        id: "stacked", label: "2. Составная шкала 100%",
+        render: function(){
+          var tot = SUBS.reduce(function(a,s){ return a + s.contrib; }, 0) || 1;
+          var bar = SUBS.map(function(s){
+            var w = Math.max(0, s.contrib);
+            var tp = esc(s.label + ": " + nf(s.contrib,1) + " балла (" + nf(s.contrib/tot*100,1) + "% вклада)");
+            return '<div class="stack-seg" style="width:'+w+'%;background:'+s.color+'" data-tip="'+tp+'">'+(w>=5?nf(s.contrib,0):'')+'</div>';
+          }).join("");
+          var leg = SUBS.map(function(s){ return '<span class="leg-item"><span class="leg-dot" style="background:'+s.color+'"></span>'+esc(s.label)+': <b>'+nf(s.contrib,1)+'</b></span>'; }).join("");
+          return '<p style="margin:0 0 8px;color:var(--muted);font-size:13px">Единая шкала от 0 до 100 баллов (зоны: 0–29 спокойно, 30–54 умеренно, 55–74 повышено, 75–100 кризис).</p>' +
+            '<div class="stack-bar">' + bar + '</div>' +
+            '<div style="display:flex;justify-content:space-between;font:11px var(--mono);color:var(--muted);margin-bottom:14px"><span>0 (спокойно)</span><span>30 (умеренно)</span><span>55 (повышено)</span><span>75 (кризис)</span><span>100</span></div>' +
+            '<div class="leg-row">' + leg + '</div>';
+        }
+      },
+      {
+        id: "waterfall", label: "3. Каскад вклада",
+        render: function(){
+          var W=780, H=240, padL=44, padB=42, chartH=H-padB-20, maxY=100;
+          var bw = 82, gap = 22, run = 0;
+          var bars = SUBS.map(function(s, i){
+            var x = padL + i*(bw+gap);
+            var y0 = 14 + chartH*(1 - (run+s.contrib)/maxY);
+            var bh = Math.max(2, chartH*(s.contrib/maxY));
+            var tp = esc(s.label + ": +" + nf(s.contrib,1) + " → " + nf(run+s.contrib,1));
+            run += s.contrib;
+            return '<g data-tip="'+tp+'"><rect x="'+x+'" y="'+y0+'" width="'+bw+'" height="'+bh+'" fill="'+s.color+'" rx="2"/>' +
+              '<text x="'+(x+bw/2)+'" y="'+(y0-5)+'" fill="#e5e7eb" font-size="11" text-anchor="middle" font-family="monospace">+'+nf(s.contrib,1)+'</text>' +
+              '<text x="'+(x+bw/2)+'" y="'+(H-18)+'" fill="#9ca3af" font-size="10.5" text-anchor="middle">'+esc(s.label.split(" ")[0])+'</text></g>';
+          }).join("");
+          var ix = padL + SUBS.length*(bw+gap);
+          var iy = 14 + chartH*(1 - Math.min(100, run)/maxY);
+          var ih = Math.max(2, chartH*(Math.min(100, run)/maxY));
+          bars += '<g data-tip="Итоговый индекс ВПО: '+nf(run,1)+'"><rect x="'+ix+'" y="'+iy+'" width="'+bw+'" height="'+ih+'" fill="#e2e8f0" rx="2"/>' +
+            '<text x="'+(ix+bw/2)+'" y="'+(iy-5)+'" fill="#fff" font-size="12" font-weight="600" text-anchor="middle" font-family="monospace">'+nf(run,0)+'</text>' +
+            '<text x="'+(ix+bw/2)+'" y="'+(H-18)+'" fill="#fff" font-size="11" font-weight="600" text-anchor="middle">ИТОГО</text></g>';
+          return '<div class="svg-wrap"><svg class="vchart" viewBox="0 0 '+W+' '+H+'">' +
+            '<line x1="'+padL+'" y1="'+(14+chartH)+'" x2="'+(W-10)+'" y2="'+(14+chartH)+'" stroke="#334155"/>' + bars + '</svg></div>';
+        }
+      },
+      {
+        id: "radar", label: "4. Профиль (Радар K)",
+        render: function(){
+          var cx=240, cy=145, R=105, n=SUBS.length||6;
+          var rings = [0.25,0.5,0.75,1].map(function(f){
+            var pts = SUBS.map(function(_,i){
+              var a = -Math.PI/2 + i*2*Math.PI/n;
+              return (cx+R*f*Math.cos(a)).toFixed(1)+","+(cy+R*f*Math.sin(a)).toFixed(1);
+            }).join(" ");
+            return '<polygon points="'+pts+'" fill="none" stroke="#334155" stroke-dasharray="2,2"/>';
+          }).join("");
+          var poly = SUBS.map(function(s,i){
+            var a = -Math.PI/2 + i*2*Math.PI/n;
+            var r = R * Math.max(0.06, s.k);
+            return (cx+r*Math.cos(a)).toFixed(1)+","+(cy+r*Math.sin(a)).toFixed(1);
+          }).join(" ");
+          var axes = SUBS.map(function(s,i){
+            var a = -Math.PI/2 + i*2*Math.PI/n;
+            var x2 = cx+R*Math.cos(a), y2 = cy+R*Math.sin(a);
+            var lx = cx+(R+24)*Math.cos(a), ly = cy+(R+18)*Math.sin(a);
+            var dx = cx+R*Math.max(0.06,s.k)*Math.cos(a), dy = cy+R*Math.max(0.06,s.k)*Math.sin(a);
+            return '<line x1="'+cx+'" y1="'+cy+'" x2="'+x2+'" y2="'+y2+'" stroke="#334155"/>' +
+              '<circle cx="'+dx+'" cy="'+dy+'" r="4.5" fill="'+s.color+'" data-tip="'+esc(s.label+': K='+nf(s.k,2))+'"/>' +
+              '<text x="'+lx+'" y="'+ly+'" fill="#cbd5e1" font-size="11" text-anchor="middle">'+esc(s.label.split(" ")[0])+' ('+nf(s.k,2)+')</text>';
+          }).join("");
+          return '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px"><svg width="480" height="290" viewBox="0 0 480 290" style="max-width:100%">' +
+            rings + '<polygon points="'+poly+'" fill="rgba(59,130,246,.28)" stroke="#3b82f6" stroke-width="2"/>' + axes + '</svg>' +
+            '<div style="flex:1 1 240px;font-size:13px;color:var(--muted);line-height:1.6">Лепестковая диаграмма показывает не взвешенные коэффициенты интенсивности <b>K ∈ [0; 1]</b> по каждой подтеме, чтобы сразу видеть перекос повестки мира независимо от весов.</div></div>';
+        }
+      },
+      {
+        id: "matrix", label: "5. Матрица 7×6 (Регион × Подтема)",
+        render: function(){
+          var mx = 1;
+          REGS.forEach(function(r){ SUBS.forEach(function(s){ var v = (r.by_subtheme||{})[s.key]||0; if(v>mx) mx=v; }); });
+          return '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Макрорегион (справочник 195 стран)</th><th class="num">Напряж.</th><th class="num">За 30 сут</th>' +
+            SUBS.map(function(s){ return '<th class="num">'+esc(s.label.split(" ")[0])+'</th>'; }).join("") +
+            '</tr></thead><tbody>' +
+            REGS.map(function(r){
+              var cells = SUBS.map(function(s){
+                var v = (r.by_subtheme||{})[s.key]||0;
+                var al = v>0 ? (0.12 + 0.65*Math.sqrt(v/mx)).toFixed(2) : "0";
+                var tp = esc(r.label + " · " + s.label + ": " + nf(v,0) + " материалов за 30 сут");
+                return '<td class="num" data-tip="'+tp+'" style="background:rgba(59,130,246,'+al+')">'+nf(v,0)+'</td>';
+              }).join("");
+              return '<tr><td><b>'+esc(r.label)+'</b></td><td class="num"><span class="badge '+(r.tension>=65?'b-hi':(r.tension>=40?'b-mid':'b-ok'))+'">'+nf(r.tension,0)+'</span></td><td class="num">'+nf(r.n_30d,0)+'</td>'+cells+'</tr>';
+            }).join("") + '</tbody></table></div>';
+        }
+      }
+    ]
+  });
+
+  // =========================================================================
+  // ВИЗУАЛИЗАТОР 2: Суточный ряд ВПО (30 дней)
+  // =========================================================================
+  var D30 = D.daily_30d || [];
+
+  mountVisualizer("vis-daily30", {
+    moduleId: "vpo_daily30",
+    title: "Модуль 2. Суточный ряд ВПО за последние 30 дней",
+    kpiText: "30 суток · макс: " + nf(Math.max.apply(null, D30.map(function(d){return d.index;}).concat([0])),0),
+    kpiCls: "b-neu",
+    methodHtml: "Ежедневный срез потока военно-политических публикаций (база Контура + мировые открытые ленты ВПО) и расчётного Индекса глобальной напряжённости (0–100) за последние 30 календарных суток.",
+    modes: [
+      {
+        id: "trend", label: "1. Тренд + Поток",
+        render: function(){
+          var W=860, H=230, padL=36, padR=36, padB=28, ch=H-padB-16;
+          var maxN = Math.max.apply(null, D30.map(function(d){return d.n;}).concat([10]));
+          var bw = (W-padL-padR)/Math.max(1,D30.length);
+          var bars = D30.map(function(d,i){
+            var x = padL + i*bw + 2;
+            var bh = Math.max(2, ch*(d.index/100));
+            var y = 12 + ch - bh;
+            var col = d.index>=75?"#ef4444":(d.index>=55?"#f97316":(d.index>=30?"#eab308":"#22c55e"));
+            var tp = esc(d.day + ": индекс ВПО " + d.index + ", поток N=" + d.n);
+            return '<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+Math.max(4,bw-4).toFixed(1)+'" height="'+bh.toFixed(1)+'" fill="'+col+'" opacity="0.85" data-tip="'+tp+'"/>' +
+              (i%5===0?'<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-8)+'" fill="#9ca3af" font-size="10" text-anchor="middle">'+d.day.slice(5)+'</text>':'');
+          }).join("");
+          var line = D30.map(function(d,i){
+            var x = padL + i*bw + bw/2;
+            var y = 12 + ch*(1 - d.n/maxN);
+            return (i===0?"M":"L")+x.toFixed(1)+","+y.toFixed(1);
+          }).join(" ");
+          return '<div class="svg-wrap"><svg class="vchart" viewBox="0 0 '+W+' '+H+'">' + bars +
+            '<path d="'+line+'" fill="none" stroke="#60a5fa" stroke-width="2.2"/>' +
+            '</svg></div><div class="leg-row"><span class="leg-item"><span class="leg-dot" style="background:#eab308"></span>Столбцы: индекс напряжённости (0–100)</span><span class="leg-item"><span class="leg-dot" style="background:#60a5fa"></span>Линия: суточный поток публикаций N (макс '+nf(maxN,0)+')</span></div>';
+        }
+      },
+      {
+        id: "stacked30", label: "2. Разложение по подтемам",
+        render: function(){
+          var W=860, H=230, padL=36, padB=28, ch=H-padB-16;
+          var bw = (W-padL-16)/Math.max(1,D30.length);
+          var gs = D30.map(function(d,i){
+            var x = padL + i*bw + 2, acc = 0;
+            var segs = SUBS.map(function(s){
+              var v = ((d.points||{})[s.key]||{}).contrib || 0;
+              var bh = ch*(v/100);
+              var y = 12 + ch*(1 - (acc+v)/100);
+              acc += v;
+              return '<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+Math.max(4,bw-4).toFixed(1)+'" height="'+Math.max(0,bh).toFixed(1)+'" fill="'+s.color+'" data-tip="'+esc(d.day+' · '+s.label+': '+nf(v,1))+'"/>';
+            }).join("");
+            return segs + (i%5===0?'<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-8)+'" fill="#9ca3af" font-size="10" text-anchor="middle">'+d.day.slice(5)+'</text>':'');
+          }).join("");
+          var leg = SUBS.map(function(s){ return '<span class="leg-item"><span class="leg-dot" style="background:'+s.color+'"></span>'+esc(s.label)+'</span>'; }).join("");
+          return '<div class="svg-wrap"><svg class="vchart" viewBox="0 0 '+W+' '+H+'">' + gs + '</svg></div><div class="leg-row">'+leg+'</div>';
+        }
+      },
+      {
+        id: "heat30", label: "3. Тепловая матрица 6×30",
+        render: function(){
+          return '<div class="tbl-scroll"><table class="vt" style="font-size:11px"><thead><tr><th>Подтема</th>' +
+            D30.map(function(d,i){ return '<th style="padding:3px;text-align:center">'+(i%3===0?d.day.slice(8):'')+'</th>'; }).join("") +
+            '</tr></thead><tbody>' +
+            SUBS.map(function(s){
+              return '<tr><td style="white-space:nowrap">'+esc(s.label.split(" ")[0])+'</td>' +
+                D30.map(function(d){
+                  var k = ((d.points||{})[s.key]||{}).k || 0;
+                  var n = ((d.points||{})[s.key]||{}).n || 0;
+                  var al = (0.08 + 0.85*k).toFixed(2);
+                  return '<td style="padding:4px 2px;background:rgba(239,68,68,'+al+');text-align:center" data-tip="'+esc(d.day+' · '+s.label+': K='+nf(k,2)+', N='+n)+'">'+(n>0?n:'')+'</td>';
+                }).join("") + '</tr>';
+            }).join("") + '</tbody></table></div>';
+        }
+      },
+      {
+        id: "multiples", label: "4. Синхронные мини-графики",
+        render: function(){
+          var series = [
+            {lbl:"Индекс ВПО (0–100)", col:"#f59e0b", vals:D30.map(function(d){return d.index;}), mx:100},
+            {lbl:"Общий поток N", col:"#60a5fa", vals:D30.map(function(d){return d.n;}), mx:Math.max.apply(null,D30.map(function(d){return d.n;}).concat([10]))},
+            {lbl:"Конфликты и эскалации", col:"#ef4444", vals:D30.map(function(d){return ((d.points||{}).conflicts||{}).n||0;}), mx:Math.max.apply(null,D30.map(function(d){return ((d.points||{}).conflicts||{}).n||0;}).concat([5]))},
+            {lbl:"Санкции, ВПК и ВЭС", col:"#a855f7", vals:D30.map(function(d){return ((d.points||{}).sanctions_ves||{}).n||0;}), mx:Math.max.apply(null,D30.map(function(d){return ((d.points||{}).sanctions_ves||{}).n||0;}).concat([5]))}
+          ];
+          return series.map(function(sr){
+            var W=800, H=54;
+            var pts = sr.vals.map(function(v,i){
+              var x = 8 + i*(W-16)/Math.max(1,sr.vals.length-1);
+              var y = 6 + (H-14)*(1 - v/sr.mx);
+              return x.toFixed(1)+","+y.toFixed(1);
+            }).join(" ");
+            return '<div style="margin-bottom:8px"><div style="font:600 12px var(--mono);color:'+sr.col+';margin-bottom:2px">'+sr.lbl+' (макс '+nf(sr.mx,0)+')</div>' +
+              '<svg class="vchart" viewBox="0 0 '+W+' '+H+'" style="background:#0d1219;border:1px solid #1f2937;border-radius:3px"><polyline points="'+pts+'" fill="none" stroke="'+sr.col+'" stroke-width="2"/></svg></div>';
+          }).join("");
+        }
+      },
+      {
+        id: "table30", label: "5. Таблица (30 сут)",
+        render: function(){
+          return '<div class="tbl-scroll" style="max-height:340px;overflow-y:auto"><table class="vt"><thead><tr><th>Дата</th><th class="num">Индекс ВПО</th><th class="num">Поток N</th><th class="num">Конфликты</th><th class="num">Союзы</th><th class="num">Ядерная</th><th class="num">ВЭС</th></tr></thead><tbody>' +
+            D30.slice().reverse().map(function(d){
+              var p = d.points||{};
+              return '<tr><td class="num">'+d.day+'</td><td class="num"><b>'+d.index+'</b></td><td class="num">'+d.n+'</td>' +
+                '<td class="num">'+((p.conflicts||{}).n||0)+'</td><td class="num">'+((p.alliances||{}).n||0)+'</td>' +
+                '<td class="num">'+((p.nuclear||{}).n||0)+'</td><td class="num">'+((p.sanctions_ves||{}).n||0)+'</td></tr>';
+            }).join("") + '</tbody></table></div>';
+        }
+      }
+    ]
+  });
+
+  // =========================================================================
+  // ВИЗУАЛИЗАТОР 3: Прогноз развития ВПО и рынки ВЭС
+  // =========================================================================
+  var FC = D.forecast || {};
+  var LV = FC.live || {};
+  var R15 = FC.risks_15d || [];
+  var SC = FC.scenarios_30_90 || [];
+  var MKTS = (D.ves && D.ves.markets) || [];
+
+  mountVisualizer("vis-forecast", {
+    moduleId: "vpo_forecast_ves",
+    title: "Модуль 3. Прогноз развития ВПО (1–15 и 30–90 сут) и индикаторы ВЭС",
+    kpiText: "Brier (live): " + (LV.brier!=null?nf(LV.brier,4):"—") + " · n=" + nf(LV.n_all,0),
+    kpiCls: "b-ok",
+    methodHtml: "Краткосрочный прогноз (1–3, 4–7, 8–15 сут) напрямую опирается на проверенный на истории движок /forecast/ (новости Контура, события GDELT и 8 рыночных рядов ВЭС). Среднесрочные сценарии 30–90 сут содержат проверяемые триггеры обострения и условия разрядки.",
+    modes: [
+      {
+        id: "passport", label: "1. Паспорт точности",
+        render: function(){
+          var bf = LV.by_family || {};
+          var famRows = [
+            ["Повестка «Контура» (новости)", bf.news],
+            ["Мировые конфликты (GDELT)", bf.gdelt],
+            ["Резкие движения рынков (ВЭС)", bf.market]
+          ].map(function(x){
+            var m = x[1]||{};
+            return '<tr><td>'+x[0]+'</td><td class="num">'+nf(m.n,0)+'</td><td class="num"><b>'+nf(m.brier,4)+'</b></td><td class="num"><span class="badge b-ok">+'+nf(m.bss_pct,1)+'%</span></td></tr>';
+          }).join("");
+          return '<div class="vpo-kpi-grid" style="margin-top:0">' +
+            '<div class="vpo-kpi"><div class="vpo-kpi-lbl">Живая ошибка Brier</div><div class="vpo-kpi-val">'+nf(LV.brier,4)+'</div><div class="vpo-kpi-det">Чем ниже, тем точнее (база: '+nf(LV.brier_clim,4)+')</div></div>' +
+            '<div class="vpo-kpi"><div class="vpo-kpi-lbl">Выигрыш над базой (BSS)</div><div class="vpo-kpi-val">+'+nf(LV.bss_pct,1)+'%</div><div class="vpo-kpi-det">Подтверждённый навык модели</div></div>' +
+            '<div class="vpo-kpi"><div class="vpo-kpi-lbl">Проверено окон</div><div class="vpo-kpi-val">'+nf(LV.n_all,0)+'</div><div class="vpo-kpi-det">Расчёт от '+esc(LV.computed_at||"—")+'</div></div>' +
+            '</div>' +
+            '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Домен прогнозирования</th><th class="num">Проверено окон</th><th class="num">Ошибка Brier</th><th class="num">Выигрыш BSS</th></tr></thead><tbody>'+famRows+'</tbody></table></div>';
+        }
+      },
+      {
+        id: "risks15", label: "2. Риски 1–15 суток",
+        render: function(){
+          if(!R15.length) return '<p style="color:var(--muted)">Нет активных строк риска в текущем срезе /forecast/.</p>';
+          return '<div class="tbl-scroll" style="max-height:360px;overflow-y:auto"><table class="vt"><thead><tr><th>Окно</th><th>Домен</th><th>Событие / риск</th><th class="num">Вероятность</th><th class="num">База</th><th class="num">Усиление</th><th>Период</th></tr></thead><tbody>' +
+            R15.slice(0,20).map(function(r){
+              var pCls = r.probability>=50?"b-cr":(r.probability>=30?"b-hi":(r.probability>=15?"b-mid":"b-ok"));
+              return '<tr data-tip="'+esc(r.explain)+'"><td><span class="badge b-neu">'+esc(r.window)+'</span></td><td>'+esc(r.family)+'</td><td>'+esc(r.event)+'</td>' +
+                '<td class="num"><span class="badge '+pCls+'">'+nf(r.probability,0)+'%</span></td>' +
+                '<td class="num">'+nf(r.baseline,0)+'%</td><td class="num">×'+nf(r.lift,1)+'</td><td class="num">'+esc(r.date_from)+'…'+esc(r.date_to)+'</td></tr>';
+            }).join("") + '</tbody></table></div>';
+        }
+      },
+      {
+        id: "markets", label: "3. Рынки ВЭС (8 рядов)",
+        render: function(){
+          if(!MKTS.length) return '<p style="color:var(--muted)">Рыночные ряды подтянутся при сборке на сервере super-nsrv.</p>';
+          return '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Индикатор ВЭС</th><th>Группа</th><th class="num">Значение</th><th class="num">7 сут</th><th class="num">30 сут</th><th class="num">Отсечка</th></tr></thead><tbody>' +
+            MKTS.map(function(m){
+              return '<tr><td><b>'+esc(m.name)+'</b></td><td>'+esc(m.group)+'</td><td class="num">'+nf(m.value,m.value<10?4:2)+' '+esc(m.unit)+'</td>' +
+                '<td class="num '+(m.chg7_pct>=0?'up':'dn')+'">'+(m.chg7_pct>=0?'+':'')+nf(m.chg7_pct,2)+'%</td>' +
+                '<td class="num '+(m.chg30_pct>=0?'up':'dn')+'">'+(m.chg30_pct>=0?'+':'')+nf(m.chg30_pct,2)+'%</td>' +
+                '<td class="num">'+esc(m.as_of)+'</td></tr>';
+            }).join("") + '</tbody></table></div>';
+        }
+      },
+      {
+        id: "bubbles", label: "4. Пузырьки (Риск × Усиление)",
+        render: function(){
+          var W=780, H=250, padL=48, padB=32;
+          var pts = R15.slice(0,22);
+          if(!pts.length) return '<p style="color:var(--muted)">Нет данных для диаграммы пузырьков.</p>';
+          var maxP = Math.max(60, Math.max.apply(null, pts.map(function(r){return r.probability||0;})));
+          var maxL = Math.max(3, Math.max.apply(null, pts.map(function(r){return r.lift||1;})));
+          var colMap = {news:"#3b82f6", gdelt:"#ef4444", market:"#f59e0b"};
+          var dots = pts.map(function(r){
+            var x = padL + ((r.probability||0)/maxP)*(W-padL-24);
+            var y = 16 + (1 - Math.min(maxL, r.lift||1)/maxL)*(H-padB-24);
+            var rad = 6 + Math.min(10, (r.probability||0)/8);
+            var col = colMap[r.family] || "#94a3b8";
+            var tp = esc(r.event + " ("+r.window+"): вероятность " + r.probability + "%, усиление ×" + r.lift);
+            return '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+rad.toFixed(1)+'" fill="'+col+'" opacity="0.78" stroke="#fff" stroke-width="1" data-tip="'+tp+'"/>';
+          }).join("");
+          return '<div class="svg-wrap"><svg class="vchart" viewBox="0 0 '+W+' '+H+'">' +
+            '<line x1="'+padL+'" y1="'+(H-padB)+'" x2="'+(W-12)+'" y2="'+(H-padB)+'" stroke="#475569"/>' +
+            '<line x1="'+padL+'" y1="12" x2="'+padL+'" y2="'+(H-padB)+'" stroke="#475569"/>' +
+            '<text x="'+(W/2)+'" y="'+(H-6)+'" fill="#9ca3af" font-size="11" text-anchor="middle">Вероятность события (%)</text>' +
+            '<text x="14" y="'+(H/2)+'" fill="#9ca3af" font-size="11" transform="rotate(-90 14 '+(H/2)+')" text-anchor="middle">Усиление (×)</text>' +
+            dots + '</svg></div><div class="leg-row"><span class="leg-item"><span class="leg-dot" style="background:#3b82f6"></span>Контур (новости)</span><span class="leg-item"><span class="leg-dot" style="background:#ef4444"></span>GDELT (конфликты)</span><span class="leg-item"><span class="leg-dot" style="background:#f59e0b"></span>Рынки (ВЭС)</span></div>';
+        }
+      },
+      {
+        id: "scenarios", label: "5. Сценарии 30–90 суток",
+        render: function(){
+          return '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Макрорегион</th><th class="num">Напряж.</th><th>Базовый сценарий (30–90 сут)</th><th>Триггер обострения</th><th>Условие разрядки</th></tr></thead><tbody>' +
+            SC.map(function(s){
+              return '<tr><td><b>'+esc(s.region)+'</b></td><td class="num"><span class="badge '+(s.tension>=60?'b-hi':(s.tension>=35?'b-mid':'b-ok'))+'">'+nf(s.tension,0)+'</span></td>' +
+                '<td>'+esc(s.base)+'</td><td>'+esc(s.escalation_trigger)+'</td><td>'+esc(s.deescalation_trigger)+'</td></tr>';
+            }).join("") + '</tbody></table></div>';
+        }
+      }
+    ]
+  });
+
+  // =========================================================================
+  // ЛЕНТА СЮЖЕТОВ (4-слойные карточки)
+  // =========================================================================
+  var STORIES = D.stories || [];
+  var fReg = document.getElementById("flt-reg");
+  var fSub = document.getElementById("flt-sub");
+  var fEv = document.getElementById("flt-ev");
+  var fQ = document.getElementById("flt-q");
+
+  REGS.forEach(function(r){ var o=document.createElement("option"); o.value=r.key; o.textContent=r.label+" ("+r.n_30d+")"; fReg.appendChild(o); });
+  SUBS.forEach(function(s){ var o=document.createElement("option"); o.value=s.key; o.textContent=s.label+" ("+s.n_30d+")"; fSub.appendChild(o); });
+
+  function renderStoryLayer(st, layer){
+    if(layer==="scores"){
+      var sc = st.scores||{};
+      var lCls = sc.tension_1_5>=4?"b-cr":(sc.tension_1_5===3?"b-hi":"b-mid");
+      return '<div>Уровень напряжённости: <span class="badge '+lCls+'">'+sc.tension_1_5+' / 5</span> · Масштаб: <b>'+esc(sc.scale)+'</b> · След ВЭС: <b>'+esc(sc.ves_impact)+'</b></div>' +
+        '<div style="margin-top:6px;color:var(--muted)">Регион: '+esc(st.region_label)+' · Подтема: '+esc(st.subtheme_label)+'</div>';
+    }
+    if(layer==="evidence"){
+      var ev = st.evidence||{};
+      var eCls = ev.level==="high"?"b-ok":(ev.level==="mid"?"b-mid":"b-hi");
+      return '<div>Статус: <span class="badge '+eCls+'">'+esc(ev.status_label)+'</span> · Подтверждений: <b>'+nf(ev.confirmations,0)+'</b></div>' +
+        '<div style="margin-top:6px">Источник: <b>'+esc(ev.source)+'</b> ('+esc(st.origin)+')' +
+        (ev.url?' · <a href="'+esc(ev.url)+'" target="_blank" rel="noopener">Открыть первоисточник →</a>':'')+'</div>';
+    }
+    if(layer==="results"){
+      var rs = st.results||{};
+      return '<div>'+esc(rs.summary)+'</div>' +
+        '<div style="margin-top:6px;font-size:12px;color:#93c5fd">'+esc(rs.market_context)+'</div>' +
+        '<div style="margin-top:4px;font-size:12px;color:var(--muted)">'+esc(rs.belarus_impact)+'</div>';
+    }
+    var fc = st.forecasts||{};
+    return '<div><b>1–15 суток:</b> '+esc(fc.short_1_15d)+'</div>' +
+      '<div style="margin-top:6px"><b>30–90 суток:</b> '+esc(fc.mid_30_90d)+'</div>';
+  }
+
+  function renderStories(){
+    var reg=fReg.value, sub=fSub.value, ev=fEv.value, q=(fQ.value||"").trim().toLowerCase();
+    var list = STORIES.filter(function(s){
+      if(reg && s.region!==reg) return false;
+      if(sub && s.subtheme!==sub) return false;
+      if(ev && (s.evidence||{}).level!==ev) return false;
+      if(q && (s.title+" "+s.region_label+" "+(s.evidence||{}).source).toLowerCase().indexOf(q)<0) return false;
+      return true;
+    });
+    document.getElementById("st-count-badge").textContent = list.length + " из " + STORIES.length;
+    var host = document.getElementById("story-list");
+    if(!list.length){
+      host.innerHTML = '<p style="color:var(--muted)">По выбранным фильтрам сюжетов не найдено.</p>';
+      return;
+    }
+    host.innerHTML = list.map(function(st){
+      return '<article class="st-card" data-sid="'+st.id+'">' +
+        '<div class="st-meta"><span>'+esc(st.day)+'</span><span>·</span><span>'+esc(st.region_label)+'</span><span>·</span><span class="badge b-neu">'+esc(st.subtheme_label.split(" ")[0])+'</span></div>' +
+        '<h3 class="st-title">'+esc(st.title)+'</h3>' +
+        '<div class="st-layers">' +
+          '<button class="st-lbtn on" data-l="scores">1. Оценки</button>' +
+          '<button class="st-lbtn" data-l="evidence">2. Доказательства</button>' +
+          '<button class="st-lbtn" data-l="results">3. Результаты</button>' +
+          '<button class="st-lbtn" data-l="forecasts">4. Прогнозы</button>' +
+        '</div>' +
+        '<div class="st-lbody">'+renderStoryLayer(st,"scores")+'</div>' +
+      '</article>';
+    }).join("");
+
+    host.querySelectorAll(".st-card").forEach(function(card){
+      var sid = Number(card.getAttribute("data-sid"));
+      var st = STORIES.find(function(x){ return x.id===sid; });
+      var body = card.querySelector(".st-lbody");
+      card.querySelectorAll(".st-lbtn").forEach(function(b){
+        b.addEventListener("click", function(){
+          card.querySelectorAll(".st-lbtn").forEach(function(x){ x.classList.toggle("on", x===b); });
+          body.innerHTML = renderStoryLayer(st, b.getAttribute("data-l"));
+        });
+      });
+    });
+  }
+  [fReg, fSub, fEv].forEach(function(el){ el.addEventListener("change", renderStories); });
+  fQ.addEventListener("input", renderStories);
+  renderStories();
+
+  // =========================================================================
+  // ПОДРАЗДЕЛ 3: ВОЕННО-ЭКОНОМИЧЕСКИЙ КОНТУР (ВЭС)
+  // =========================================================================
+  var VES = D.ves || {};
+  document.getElementById("ves-mkt-badge").textContent = MKTS.length + " рядов";
+  document.getElementById("ves-markets-grid").innerHTML = MKTS.length ? MKTS.map(function(m){
+    var sp = m.spark || [];
+    var vals = sp.map(function(p){ return p.v; });
+    var mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals);
+    var span = (mx - mn) || 1;
+    var pts = sp.map(function(p, i){
+      var x = 2 + i*196/Math.max(1,sp.length-1);
+      var y = 34 - ((p.v - mn)/span)*30;
+      return x.toFixed(1)+","+y.toFixed(1);
+    }).join(" ");
+    var col = m.chg7_pct >= 0 ? "#4ade80" : "#f87171";
+    return '<div class="mkt-card"><div class="mkt-head"><span class="mkt-name">'+esc(m.name)+'</span><span style="font:11px var(--mono);color:var(--muted)">'+esc(m.as_of)+'</span></div>' +
+      '<div class="mkt-val">'+nf(m.value, m.value<10?4:2)+' <span style="font-size:12px;color:var(--muted)">'+esc(m.unit)+'</span></div>' +
+      '<div class="mkt-chg">7 сут: <b class="'+(m.chg7_pct>=0?'up':'dn')+'">'+(m.chg7_pct>=0?'+':'')+nf(m.chg7_pct,2)+'%</b> · 30 сут: <b class="'+(m.chg30_pct>=0?'up':'dn')+'">'+(m.chg30_pct>=0?'+':'')+nf(m.chg30_pct,2)+'%</b></div>' +
+      '<svg viewBox="0 0 200 38" style="width:100%;height:38px;margin-top:6px"><polyline points="'+pts+'" fill="none" stroke="'+col+'" stroke-width="1.8"/></svg></div>';
+  }).join("") : '<p style="color:var(--muted)">Рыночные ряды будут загружены при сборке на сервере super-nsrv.</p>';
+
+  var WB = VES.wb_mil_gdp || [];
+  document.getElementById("ves-wb-badge").textContent = WB.length + " стран · Всемирный банк";
+  var maxWb = Math.max.apply(null, WB.map(function(x){return x.pct_gdp;}).concat([5]));
+  document.getElementById("ves-wb-body").innerHTML = WB.length ? '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Страна</th><th class="num">Год</th><th class="num">% от ВВП</th><th>Относительная шкала</th></tr></thead><tbody>' +
+    WB.map(function(x){
+      var w = Math.min(100, (x.pct_gdp/maxWb)*100).toFixed(1);
+      var col = x.pct_gdp>=4?"#ef4444":(x.pct_gdp>=2.5?"#f59e0b":"#3b82f6");
+      return '<tr><td><b>'+esc(x.country)+'</b> ('+esc(x.iso3)+')</td><td class="num">'+esc(x.year)+'</td><td class="num"><b>'+nf(x.pct_gdp,2)+'%</b></td>' +
+        '<td><div class="bullet-track"><div class="bullet-fill" style="width:'+w+'%;background:'+col+'"></div></div></td></tr>';
+    }).join("") + '</tbody></table></div>' : '<p style="color:var(--muted)">Нет данных Всемирного банка.</p>';
+
+  var EUS = VES.eu_sanctions_sample || [];
+  document.getElementById("ves-eu-badge").textContent = nf(VES.eu_sanctions_total,0) + " режимов";
+  document.getElementById("ves-eu-body").innerHTML = EUS.length ? '<table class="vt"><thead><tr><th>ID</th><th>Санкционный режим ЕС</th><th>Пояснение</th></tr></thead><tbody>' +
+    EUS.map(function(x){
+      return '<tr><td class="num">'+esc(x.code)+'</td><td><b>'+esc(x.name)+'</b></td><td style="font-size:12px;color:var(--muted)">'+esc(x.notes)+'</td></tr>';
+    }).join("") + '</tbody></table>' : '<p style="color:var(--muted)">Нет данных Карты санкций ЕС.</p>';
+})();
+</script>
+</body></html>
