@@ -76,6 +76,22 @@
   .g3cl { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:4px; vertical-align:middle; }
   /* t234u: граф накапливается между выгрузками (first/last/act) */
   /* t303u-merge */ #mmbox .mmrow{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin:2px 0} #mmbox .mmx{padding:0 6px} #mmbox .mmwarn{color:#f0b429} #mmtog.on{outline:1px solid #ffd400} #card .mmline{color:#ffd400} #card .mmline code{font-size:11px}
+  /* t328u: d3-force-3d */
+  #cy3d { position:absolute; inset:0; width:100%; height:100%; display:none; background:var(--bg); cursor:grab; touch-action:none; }
+  #cy3d.dragging { cursor:grabbing; }
+  #dimbar { position:absolute; left:10px; top:10px; z-index:4; display:flex; align-items:center; gap:6px; flex-wrap:wrap; pointer-events:none; max-width:calc(100% - 20px); }
+  .dimseg { display:inline-flex; background:var(--panel,#111824); border:1px solid var(--line-2,#2b3748); border-radius:4px; overflow:hidden; pointer-events:auto; box-shadow:0 2px 10px #0005; }
+  .dimseg button { border:0; border-radius:0; background:transparent; color:var(--muted,#8b98a8); padding:5px 10px; font-size:12px; font-weight:600; cursor:pointer; }
+  .dimseg button:hover { color:var(--text,#e2e8f0); background:var(--bg-2,#182232); }
+  .dimseg button.on { background:var(--accent,#5aa9ff); color:#08111d; }
+  #g3d-ctl { display:none; align-items:center; gap:4px; flex-wrap:wrap; pointer-events:auto; }
+  #g3d-ctl.on { display:inline-flex; }
+  #g3d-ctl button { background:var(--panel,#111824); color:var(--text,#e2e8f0); border:1px solid var(--line-2,#2b3748); border-radius:4px; padding:4px 8px; font-size:11.5px; cursor:pointer; box-shadow:0 2px 8px #0004; }
+  #g3d-ctl button:hover { border-color:var(--accent,#5aa9ff); }
+  #g3d-ctl button.on { border-color:#ffd400; color:#ffd400; }
+  #g3d-tip { position:absolute; z-index:6; pointer-events:none; display:none; max-width:300px; background:var(--panel); color:var(--text); border:1px solid var(--line-2); border-radius:4px; padding:6px 8px; font-size:12px; line-height:1.35; box-shadow:0 4px 14px #0007; }
+  #g3d-tip .tt { font-weight:600; margin-bottom:2px; }
+  #g3d-tip .tm { color:var(--muted,#8b98a8); font-size:11px; }
 </style>
 <style id="t296u-kgate-css">
   body.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:none !important; }
@@ -163,8 +179,8 @@
     <div id="g3hid" class="m">нет</div>
     <h2>Вид</h2>
     <div class="row">Окружение узла: <select id="hop" style="width:auto"><option value="0">весь граф</option><option value="p">только найденный путь</option><option value="1">1 шаг</option><option value="2">2 шага</option><option value="3">3 шага</option></select></div>
-    <div class="row">Раскладка: <select id="lay" style="width:auto"><option value="cose">силовая</option><option value="concentric">по числу связей</option><option value="breadthfirst">дерево</option><option value="grid">сетка</option></select><button id="relay">перестроить</button></div>
-    <p class="muted">Узлы можно перетаскивать мышью; колесо — масштаб; нажатие на узел или связь — карточка с основанием.</p>
+    <div class="row">Раскладка: <select id="lay" style="width:auto"><option value="cose">силовая</option><option value="d3force">силовая (d3-force-3d 2D)</option><option value="concentric">по числу связей</option><option value="breadthfirst">дерево</option><option value="grid">сетка</option></select><button id="relay">перестроить</button></div>
+    <p class="muted">В 2D: узлы можно перетаскивать мышью, колесо — масштаб. В 3D (d3-force-3d): перетаскивание — вращение, Shift+перетаскивание или ПКМ — сдвиг, колесо — масштаб, двойной клик по узлу — его окружение. Нажатие на узел или связь — карточка с основанием.</p>
     <h2>Выгрузка</h2>
     <div id="exp"></div>
     <div class="row">Картинка текущего вида: <button id="g3png">PNG</button><button id="g3svg">SVG</button></div>
@@ -172,11 +188,12 @@
     <details class="cbr-help-inline" id="cbr-legend"><summary>Справка: окрас, субъективность, ОИ 5×5</summary></details>
     <h2>Правила графа</h2>
     <p class="muted">Связь есть, только если у неё есть основание с URL источника: аналитические связи реестра, исполнители программ DARPA (evidence_url из <a href="../darpa-programs/data/darpa_program_orgs.csv">darpa_program_orgs.csv</a>), принадлежность программы DARPA (страница darpa.mil), связи контура между узлами с цитатами из материалов. Совместное упоминание в одном материале связью не считается и в граф не входит (правило t167u: если связей нет — то их нет). Публичные лица — только из публичных материалов контура, без контактов. Окрас связи — среднее Sentiment Score по предложениям-основаниям, как на картах.</p>
-    <footer class="cbr-copy">© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. <a href="https://github.com/SKB-BY/cbr-news-materials/blob/main/LICENSE" target="_blank" rel="noopener">Лицензия</a>. Новости — собственность их источников.<br>Граф: <a href="https://js.cytoscape.org" target="_blank" rel="noopener">Cytoscape.js</a> 3.35.0 (MIT, <a href="vendor/LICENSE-cytoscape.txt">лицензия</a>), локальная копия.</footer>
+    <footer class="cbr-copy">© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. <a href="https://github.com/SKB-BY/cbr-news-materials/blob/main/LICENSE" target="_blank" rel="noopener">Лицензия</a>. Новости — собственность их источников.<br>Граф: <a href="https://js.cytoscape.org" target="_blank" rel="noopener">Cytoscape.js</a> 3.35.0 (MIT, <a href="vendor/LICENSE-cytoscape.txt">лицензия</a>) и <a href="https://github.com/vasturiano/d3-force-3d" target="_blank" rel="noopener">d3-force-3d</a> 3.0.8 (MIT, <a href="vendor/LICENSE-d3-force-3d.txt">лицензия</a>), локальные копии.</footer>
   </aside>
-  <div id="main"><div id="cy"></div><div id="card"></div><div id="status"></div></div>
+  <div id="main"><div id="cy"></div><canvas id="cy3d"></canvas><div id="dimbar"><div class="dimseg" role="tablist" aria-label="Режим графа"><button type="button" id="btn2d" class="on" role="tab" aria-selected="true">2D</button><button type="button" id="btn3d" role="tab" aria-selected="false" title="Интерактивная 3D-физика на d3-force-3d">3D · d3-force-3d</button></div><div id="g3d-ctl"><button type="button" id="g3d-fit" title="Сбросить камеру и вписать граф">Сброс</button><button type="button" id="g3d-rot" title="Автоматическое вращение камеры">Вращение</button><button type="button" id="g3d-phy" title="Пауза / продолжить физику d3-force-3d">Пауза</button><button type="button" id="g3d-lbl" title="Подписи узлов: авто / все / выкл">Подписи: авто</button></div></div><div id="g3d-tip"></div><div id="card"></div><div id="status"></div></div>
 </div>
 <script src="vendor/cytoscape.min.js?v=t171"></script>
+<script src="vendor/d3-force-3d.min.js?v=t328u"></script>
 <!-- t296u-kgate: данные открываются ключом «Аналитики» -->
 <script>window.CBR_KG_CFG={"base": "../", "static": ["graph_data.vault.json"], "dyn": [["../map/contour.js", "../map/contour.vault.json"]]};</script>
 <script src="../map/kgate.js?v=t296u"></script>
@@ -284,9 +301,27 @@ function fastLayout(){ const ns=cy.nodes(), n=ns.length; if(!n) return; const id
       const dx=D[2*i], dy=D[2*i+1], d=Math.sqrt(dx*dx+dy*dy)||1, m=Math.min(d,T); P[2*i]+=dx/d*m; P[2*i+1]+=dy/d*m; }
     T*=0.985; }
   cy.batch(()=>ns.forEach((x,i)=>x.position({x:P[2*i], y:P[2*i+1]}))); }
-function layout(){ const name=document.getElementById("lay").value; const n=cy.nodes().length; const stEl=document.getElementById("status");
+function d3Layout2D(){ if(!window.d3Force3d) return fastLayout();
+  const ns=cy.nodes(), n=ns.length; if(!n) return;
+  const W=Math.sqrt(n)*70;
+  const simNodes=ns.map(x=>{ const a=hash01(x.id())*6.2832, r=W*0.45*Math.sqrt(hash01(x.id()+"r")); return {id:x.id(), x:Math.cos(a)*r, y:Math.sin(a)*r}; });
+  const simLinks=cy.edges().map(e=>({source:e.source().id(), target:e.target().id()}));
+  const sim=d3Force3d.forceSimulation(simNodes, 2)
+    .force("link", d3Force3d.forceLink(simLinks).id(d=>d.id).distance(48).strength(0.55))
+    .force("charge", d3Force3d.forceManyBody().strength(n>800?-95:-160).theta(0.92).distanceMax(450))
+    .force("center", d3Force3d.forceCenter(0, 0))
+    .force("x", d3Force3d.forceX(0).strength(0.05))
+    .force("y", d3Force3d.forceY(0).strength(0.05))
+    .stop();
+  const ticks=n>1000?55:n>300?90:150;
+  for(let i=0;i<ticks;i++) sim.tick();
+  const byId=new Map(simNodes.map(d=>[d.id,d]));
+  cy.batch(()=>ns.forEach(x=>{ const p=byId.get(x.id()); if(p&&Number.isFinite(p.x)&&Number.isFinite(p.y)) x.position({x:p.x, y:p.y}); })); }
+function layout(){ if(window.__CBR_DIM==="3d"){ if(window.__CBR_G3D) window.__CBR_G3D.sync(true); return; }
+  const name=document.getElementById("lay").value; const n=cy.nodes().length; const stEl=document.getElementById("status");
   stEl.textContent += " · раскладка…";
-  setTimeout(()=>{ if(name==="cose" && n>300) fastLayout();
+  setTimeout(()=>{ if(name==="d3force") d3Layout2D();
+    else if(name==="cose" && n>300) fastLayout();
     else { const opt = name==="cose" ? {name:"cose", animate:false, randomize:true, numIter:1000, nodeRepulsion:()=>6000, idealEdgeLength:()=>70, gravity:0.6}
       : name==="concentric" ? {name:"concentric", concentric:x=>N[x.id()].deg, levelWidth:()=>3, minNodeSpacing:6, animate:false}
       : name==="breadthfirst" ? {name:"breadthfirst", directed:false, roots: focus&&cy.getElementById(focus).length?"#"+CSS.escape(focus):undefined, spacingFactor:0.9, animate:false}
@@ -337,7 +372,7 @@ function bindCard(card, id){
     if(act==="focus"){ focus=id; if(document.getElementById("hop").value==="0") document.getElementById("hop").value="1"; draw(); }
     if(act==="from") document.getElementById("pa").value=N[id].label;
     if(act==="to") document.getElementById("pb").value=N[id].label; }); }
-function select(id){ showNode(id); const el=cy.getElementById(id); if(el.length){ cy.elements().unselect(); el.select(); cy.animate({center:{eles:el}, zoom:Math.max(cy.zoom(),1.1)},{duration:250}); }
+function select(id){ showNode(id); const el=cy.getElementById(id); if(el.length){ cy.elements().unselect(); el.select(); if(window.__CBR_DIM==="3d" && window.__CBR_G3D){ window.__CBR_G3D.focusNode(id); } else { cy.animate({center:{eles:el}, zoom:Math.max(cy.zoom(),1.1)},{duration:250}); } }
   else { focus=id; if(document.getElementById("hop").value==="0") document.getElementById("hop").value="1"; draw(); } }
 cy.on("tap","node",ev=>showNode(ev.target.id()));
 cy.on("tap","edge",ev=>showEdge(ev.target.id().slice(2)));
@@ -467,10 +502,587 @@ $g("g3svg").onclick=()=>{ const ns=cy.nodes(), bb=cy.elements().boundingBox({inc
     o+=`<text x="${(p.x-ox).toFixed(1)}" y="${(p.y-oy+r+(+n.data("fs")||9)).toFixed(1)}" font-size="${(+n.data("fs")||9).toFixed(1)}" fill="#c9d3df" text-anchor="middle" stroke="#0b0f14" stroke-width="2" paint-order="stroke">${ex(n.data("lb"))}</text>\n`; });
   o+=`</g>\n<text x="10" y="${(H+28).toFixed(0)}" font-size="12" fill="#8b98a8">${ex("КОНТУР - I-OSINT BY · Граф связей · © 2026 GREEN-CBR. Все права защищены. "+as.trim())}</text>\n</svg>\n`;
   g3dl(new Blob([o],{type:"image/svg+xml"}), g3name("svg")); };
+
+// ===== t328u: 3D-режим графа на базе vasturiano/d3-force-3d (numDimensions=3, Canvas 2D перспективная проекция) =====
+const G3D = (function(){
+  const cv = $g("cy3d"), tip = $g("g3d-tip"), ctl = $g("g3d-ctl");
+  const btn2d = $g("btn2d"), btn3d = $g("btn3d");
+  const btnFit = $g("g3d-fit"), btnRot = $g("g3d-rot"), btnPhy = $g("g3d-phy"), btnLbl = $g("g3d-lbl");
+  const ctx = cv.getContext("2d");
+  const LBL_MODES = ["auto", "all", "off"], LBL_TEXT = {auto:"Подписи: авто", all:"Подписи: все", off:"Подписи: выкл"};
+  let dim = "2d", sim = null, nodes = [], links = [], nodeMap = new Map(), proj = [], edgesProj = [];
+  let rafId = 0, dirty2d = false, synced3d = false, paused = false, autoRot = false, lblIdx = 0;
+  let hoverNode = null, hoverEdge = null, selectedId = null, lastW = 0, lastH = 0, dpr = 1;
+  const cam = { yaw: 0.45, pitch: 0.28, dist: 900, panX: 0, panY: 0, fov: 680 };
+
+  function resize(){
+    const r = cv.parentElement.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    lastW = Math.max(1, Math.floor(r.width));
+    lastH = Math.max(1, Math.floor(r.height));
+    if(cv.width !== Math.floor(lastW * dpr) || cv.height !== Math.floor(lastH * dpr)){
+      cv.width = Math.floor(lastW * dpr);
+      cv.height = Math.floor(lastH * dpr);
+    }
+  }
+
+  function updateStatus(){
+    const stEl = $g("status");
+    const phy = paused ? " · пауза" : (sim && sim.alpha() > 0.018 ? " · физика…" : "");
+    stEl.textContent = "3D (d3-force-3d) · На экране: узлов " + nodes.length + ", связей " + links.length + phy;
+  }
+
+  function fit(){
+    if(!nodes.length){ cam.dist = 700; cam.panX = 0; cam.panY = 0; return; }
+    let maxR = 40;
+    for(let i = 0; i < nodes.length; i++){
+      const n = nodes[i];
+      const r = Math.hypot(n.x || 0, n.y || 0, n.z || 0);
+      if(r > maxR) maxR = r;
+    }
+    const minSide = Math.min(lastW || 800, lastH || 600);
+    cam.dist = Math.max(220, Math.min(3400, maxR * 2.55 * (680 / Math.max(360, minSide))));
+    cam.panX = 0; cam.panY = 0;
+  }
+
+  function stopLoop(){ if(rafId){ cancelAnimationFrame(rafId); rafId = 0; } }
+
+  function schedule(){
+    if(dim !== "3d" || rafId) return;
+    rafId = requestAnimationFrame(frame);
+  }
+
+  function frame(){
+    rafId = 0;
+    if(dim !== "3d") return;
+    let active = false;
+    if(sim && !paused && sim.alpha() > 0.015){
+      sim.tick();
+      active = true;
+    }
+    if(autoRot){
+      cam.yaw += 0.0045;
+      active = true;
+    }
+    render();
+    if(active) schedule();
+    else updateStatus();
+  }
+
+  function sync(relayout){
+    if(dim !== "3d"){ synced3d = false; return; }
+    if(!window.d3Force3d){ $g("status").textContent = "d3-force-3d не загружен"; return; }
+    resize();
+    const prevPos = new Map();
+    for(let i = 0; i < nodes.length; i++){
+      const p = nodes[i];
+      if(Number.isFinite(p.x)) prevPos.set(p.id, [p.x, p.y, p.z]);
+    }
+    const cyNodes = cy.nodes(), cyEdges = cy.edges();
+    const nn = cyNodes.length;
+    const R0 = Math.cbrt(Math.max(1, nn)) * 42;
+    const nextNodes = [];
+    const nextMap = new Map();
+    cyNodes.forEach(cn => {
+      const id = cn.id(), raw = N[id] || {};
+      const old = prevPos.get(id);
+      let x, y, z;
+      if(old){ x = old[0]; y = old[1]; z = old[2]; }
+      else {
+        const u = hash01(id + "u") * 2 - 1;
+        const th = hash01(id + "t") * 6.283185;
+        const rr = R0 * Math.cbrt(hash01(id + "r") * 0.85 + 0.15);
+        const s = Math.sqrt(Math.max(0, 1 - u * u));
+        x = rr * s * Math.cos(th); y = rr * s * Math.sin(th); z = rr * u;
+      }
+      const obj = {
+        id, x, y, z, vx: 0, vy: 0, vz: 0,
+        lb: cn.data("lb") || raw.label || id,
+        fullLabel: raw.label || id,
+        kind: raw.kind || "company",
+        deg: raw.deg || cn.degree(false) || 0,
+        c: cn.data("c") || "#5aa9ff",
+        sz: +cn.data("sz") || 14,
+        fs: +cn.data("fs") || 10,
+        newn: cn.hasClass("newn"),
+        arch: cn.hasClass("arch"),
+        path: cn.hasClass("path"),
+        focus: cn.hasClass("focus")
+      };
+      nextNodes.push(obj);
+      nextMap.set(id, obj);
+    });
+    const nextLinks = [];
+    cyEdges.forEach(ce => {
+      const sid = ce.source().id(), tid = ce.target().id();
+      if(!nextMap.has(sid) || !nextMap.has(tid)) return;
+      nextLinks.push({
+        id: ce.id().slice(2),
+        source: sid, target: tid,
+        c: ce.data("c") || "#64748b",
+        arch: ce.hasClass("arch"),
+        path: ce.hasClass("path")
+      });
+    });
+
+    const sameTopo = !relayout && nodes.length === nextNodes.length && links.length === nextLinks.length && nextNodes.every(n => prevPos.has(n.id));
+    nodes = nextNodes;
+    nodeMap = nextMap;
+    links = nextLinks;
+
+    if(sameTopo){
+      // Relink existing source/target objects without restarting physics
+      for(let i = 0; i < links.length; i++){
+        links[i].source = nodeMap.get(links[i].source);
+        links[i].target = nodeMap.get(links[i].target);
+      }
+      synced3d = true;
+      render();
+      updateStatus();
+      return;
+    }
+
+    if(sim) sim.stop();
+    const charge = nn > 1200 ? -75 : nn > 400 ? -115 : -170;
+    const dist = nn > 1200 ? 38 : nn > 400 ? 48 : 62;
+    const pull = nn > 800 ? 0.042 : 0.055;
+    sim = d3Force3d.forceSimulation(nodes, 3)
+      .alphaDecay(nn > 1000 ? 0.032 : 0.022)
+      .force("link", d3Force3d.forceLink(links).id(d => d.id).distance(dist).strength(0.55))
+      .force("charge", d3Force3d.forceManyBody().strength(charge).theta(0.92).distanceMax(460))
+      .force("center", d3Force3d.forceCenter(0, 0, 0))
+      .force("x", d3Force3d.forceX(0).strength(pull))
+      .force("y", d3Force3d.forceY(0).strength(pull))
+      .force("z", d3Force3d.forceZ(0).strength(pull))
+      .stop();
+
+    const warmup = nn > 1200 ? 18 : nn > 350 ? 40 : 85;
+    for(let i = 0; i < warmup; i++) sim.tick();
+    fit();
+    synced3d = true;
+    render();
+    updateStatus();
+    if(!paused) schedule();
+  }
+
+  function projectAll(){
+    const cyaw = Math.cos(cam.yaw), syaw = Math.sin(cam.yaw);
+    const cp = Math.cos(cam.pitch), sp = Math.sin(cam.pitch);
+    const cx = lastW * 0.5 + cam.panX, cy0 = lastH * 0.5 + cam.panY;
+    const fov = cam.fov, dist = cam.dist;
+    proj = new Array(nodes.length);
+    for(let i = 0; i < nodes.length; i++){
+      const n = nodes[i];
+      const x1 = n.x * cyaw - n.z * syaw;
+      const z1 = n.x * syaw + n.z * cyaw;
+      const y2 = n.y * cp - z1 * sp;
+      const z2 = n.y * sp + z1 * cp;
+      const pz = z2 + dist;
+      const vis = pz > 20;
+      const sc = vis ? fov / pz : 0;
+      const p = { n, sx: cx + x1 * sc, sy: cy0 + y2 * sc, pz, sc, r: Math.min(26, Math.max(2.0, (n.sz * 0.34) * sc)), vis };
+      n._p = p;
+      proj[i] = p;
+    }
+  }
+
+  function renderTo(g, W, H, scaleRatio, withWatermark){
+    let bg = getComputedStyle($g("cy")).backgroundColor || "";
+    if(!bg || bg === "transparent" || bg === "rgba(0, 0, 0, 0)") bg = "#0b0f14";
+    g.save();
+    g.setTransform(scaleRatio, 0, 0, scaleRatio, 0, 0);
+    g.clearRect(0, 0, W, H);
+    g.fillStyle = bg;
+    g.fillRect(0, 0, W, H);
+
+    projectAll();
+    const activeId = hoverNode ? hoverNode.id : selectedId;
+    let hlSet = null;
+    if(activeId){
+      hlSet = new Set([activeId]);
+      for(let i = 0; i < links.length; i++){
+        const l = links[i], a = l.source.id, b = l.target.id;
+        if(a === activeId) hlSet.add(b);
+        else if(b === activeId) hlSet.add(a);
+      }
+    }
+
+    // Draw edges
+    edgesProj = [];
+    const drawArrows = links.length <= 500;
+    for(let i = 0; i < links.length; i++){
+      const l = links[i], a = l.source._p, b = l.target._p;
+      if(!a || !b || !a.vis || !b.vis) continue;
+      if((a.sx < -80 && b.sx < -80) || (a.sx > W + 80 && b.sx > W + 80) || (a.sy < -80 && b.sy < -80) || (a.sy > H + 80 && b.sy > H + 80)) continue;
+      const isHl = !hlSet || (l.source.id === activeId || l.target.id === activeId);
+      const isHover = hoverEdge && hoverEdge.id === l.id;
+      const depth = Math.max(0.18, Math.min(1, cam.fov / Math.max(120, (a.pz + b.pz) * 0.5)));
+      const alpha = l.path || isHover ? 0.98 : (hlSet ? (isHl ? 0.85 : 0.08) : Math.min(0.75, (l.arch ? 0.3 : 0.58) * depth));
+      g.beginPath();
+      g.strokeStyle = l.path || isHover ? "#ffd400" : l.c;
+      g.globalAlpha = alpha;
+      g.lineWidth = l.path || isHover ? 2.8 : (isHl && hlSet ? 1.8 : Math.max(0.6, 1.15 * depth));
+      if(l.arch) g.setLineDash([4, 4]);
+      else g.setLineDash([]);
+      g.moveTo(a.sx, a.sy);
+      g.lineTo(b.sx, b.sy);
+      g.stroke();
+      if(drawArrows && alpha > 0.25){
+        const dx = b.sx - a.sx, dy = b.sy - a.sy, len = Math.hypot(dx, dy);
+        if(len > b.r + 8){
+          const ux = dx / len, uy = dy / len;
+          const tx = b.sx - ux * (b.r + 2), ty = b.sy - uy * (b.r + 2);
+          const ah = Math.min(6.5, Math.max(3.5, 4.5 * b.sc));
+          g.beginPath();
+          g.fillStyle = l.path || isHover ? "#ffd400" : l.c;
+          g.moveTo(tx, ty);
+          g.lineTo(tx - ux * ah - uy * ah * 0.45, ty - uy * ah + ux * ah * 0.45);
+          g.lineTo(tx - ux * ah + uy * ah * 0.45, ty - uy * ah - ux * ah * 0.45);
+          g.closePath();
+          g.fill();
+        }
+      }
+      edgesProj.push({ l, ax: a.sx, ay: a.sy, bx: b.sx, by: b.sy });
+    }
+    g.setLineDash([]);
+
+    // Sort nodes back-to-front (painter's algorithm)
+    proj.sort((a, b) => b.pz - a.pz);
+    const lblMode = LBL_MODES[lblIdx];
+    const lblDrawn = [];
+    const maxLabels = lblMode === "all" ? 260 : (nodes.length > 600 ? 48 : 90);
+    g.textAlign = "center";
+    g.textBaseline = "top";
+
+    for(let i = 0; i < proj.length; i++){
+      const p = proj[i];
+      if(!p.vis) continue;
+      if(p.sx < -40 || p.sx > W + 40 || p.sy < -40 || p.sy > H + 40) continue;
+      const n = p.n;
+      const isSel = n.id === selectedId || (hoverNode && hoverNode.id === n.id);
+      const isHl = !hlSet || hlSet.has(n.id);
+      const depth = Math.max(0.24, Math.min(1, cam.fov / Math.max(120, p.pz)));
+      const alpha = n.path || n.focus || isSel ? 1 : (hlSet ? (isHl ? 0.95 : 0.16) : Math.min(0.96, (n.arch ? 0.55 : 0.92) * (0.45 + 0.55 * depth)));
+      const r = isSel ? Math.max(p.r * 1.25, 5.5) : p.r;
+
+      g.globalAlpha = alpha;
+      g.beginPath();
+      g.arc(p.sx, p.sy, r, 0, 6.283185);
+      g.fillStyle = n.c;
+      g.fill();
+
+      // Subtle 3D specular highlight on larger nodes
+      if(r >= 4.5 && alpha > 0.35){
+        g.beginPath();
+        g.arc(p.sx - r * 0.28, p.sy - r * 0.28, r * 0.32, 0, 6.283185);
+        g.fillStyle = "rgba(255,255,255,0.28)";
+        g.fill();
+      }
+
+      if(isSel || n.path || n.newn || n.focus || n.arch){
+        g.beginPath();
+        g.arc(p.sx, p.sy, r + 1.1, 0, 6.283185);
+        g.strokeStyle = isSel || n.path || n.newn ? "#ffd400" : (n.focus ? "#ffffff" : "#8b98a8");
+        g.lineWidth = isSel || n.path || n.newn || n.focus ? 2.2 : 1.2;
+        if(n.arch && !isSel && !n.path) g.setLineDash([3, 3]);
+        else g.setLineDash([]);
+        g.stroke();
+        g.setLineDash([]);
+      }
+
+      const mustLabel = isSel || n.path || n.focus;
+      const wantLabel = mustLabel || (lblMode === "all" && p.sc > 0.45) || (lblMode === "auto" && (isHl && hlSet ? p.sc > 0.4 : (n.sz >= 19 || (p.sc > 0.85 && n.deg >= 3))));
+      if(wantLabel && (mustLabel || lblDrawn.length < maxLabels)){
+        lblDrawn.push({ p, n, r, mustLabel, alpha });
+      }
+    }
+
+    // Draw labels on top of nodes (with bounding-box de-overlapping in auto mode)
+    lblDrawn.sort((a, b) => (b.mustLabel - a.mustLabel) || (b.n.deg - a.n.deg) || (a.p.pz - b.p.pz));
+    const placed = [];
+    for(let i = 0; i < lblDrawn.length; i++){
+      const { p, n, r, mustLabel, alpha } = lblDrawn[i];
+      const fs = Math.max(9.5, Math.min(14, (mustLabel ? 12 : 10) * Math.sqrt(Math.max(0.55, p.sc))));
+      g.font = (mustLabel ? "600 " : "") + fs.toFixed(1) + "px IBM Plex Sans, system-ui, sans-serif";
+      const tw = g.measureText(n.lb).width + 8, th = fs + 4;
+      const lx = p.sx - tw * 0.5, ly = p.sy + r + 2;
+      if(!mustLabel && lblMode === "auto"){
+        let clash = false;
+        for(let j = 0; j < placed.length; j++){
+          const b = placed[j];
+          if(lx < b[2] && lx + tw > b[0] && ly < b[3] && ly + th > b[1]){ clash = true; break; }
+        }
+        if(clash) continue;
+      }
+      placed.push([lx, ly, lx + tw, ly + th]);
+      g.globalAlpha = mustLabel ? 1 : Math.min(0.92, alpha);
+      g.lineWidth = 3;
+      g.strokeStyle = bg;
+      g.strokeText(n.lb, p.sx, p.sy + r + 3);
+      g.fillStyle = mustLabel ? "#ffffff" : "#c9d3df";
+      g.fillText(n.lb, p.sx, p.sy + r + 3);
+    }
+
+    if(withWatermark){
+      const as = ($g("cbr-asof") || {}).textContent || "";
+      g.globalAlpha = 0.85;
+      g.font = "12px IBM Plex Sans, system-ui, sans-serif";
+      g.textAlign = "left";
+      g.textBaseline = "bottom";
+      g.fillStyle = "#8b98a8";
+      g.fillText("КОНТУР - I-OSINT BY · Граф связей (3D · d3-force-3d) · © 2026 GREEN-CBR · " + as.trim(), 12, H - 10);
+    }
+    g.restore();
+  }
+
+  function render(){
+    if(dim !== "3d") return;
+    resize();
+    renderTo(ctx, lastW, lastH, dpr, false);
+  }
+
+  function hitTest(mx, my){
+    // Nodes front-to-back (proj is sorted back-to-front)
+    for(let i = proj.length - 1; i >= 0; i--){
+      const p = proj[i];
+      if(!p.vis) continue;
+      const dx = mx - p.sx, dy = my - p.sy;
+      const hitR = Math.max(7, p.r + 3.5);
+      if(dx * dx + dy * dy <= hitR * hitR) return { type: "node", item: p.n };
+    }
+    // Edges (within 6px of projected segment)
+    let best = null, bestD2 = 36;
+    for(let i = edgesProj.length - 1; i >= 0; i--){
+      const ep = edgesProj[i];
+      const vx = ep.bx - ep.ax, vy = ep.by - ep.ay, l2 = vx * vx + vy * vy;
+      if(l2 < 1) continue;
+      let t = ((mx - ep.ax) * vx + (my - ep.ay) * vy) / l2;
+      t = Math.max(0, Math.min(1, t));
+      const dx = mx - (ep.ax + t * vx), dy = my - (ep.ay + t * vy), d2 = dx * dx + dy * dy;
+      if(d2 < bestD2){ bestD2 = d2; best = ep.l; }
+    }
+    if(best) return { type: "edge", item: best };
+    return null;
+  }
+
+  function showTip(hit, mx, my){
+    if(!hit){ tip.style.display = "none"; return; }
+    if(hit.type === "node"){
+      const n = hit.item, k = KIND[n.kind] || KIND.company;
+      tip.innerHTML = '<div class="tt">' + esc(n.fullLabel) + '</div><div class="tm">' + esc(k.label) + ' · связей: ' + n.deg + '</div>';
+    } else {
+      const e = E.find(x => x.id === hit.item.id);
+      if(!e){ tip.style.display = "none"; return; }
+      tip.innerHTML = '<div class="tt">' + esc(e.type) + '</div><div class="tm">' + esc((N[e.s]||{}).label||e.s) + ' → ' + esc((N[e.t]||{}).label||e.t) + ' (' + esc(e.g) + ')</div>';
+    }
+    tip.style.display = "block";
+    const tx = Math.min(lastW - 220, Math.max(8, mx + 14));
+    const ty = Math.min(lastH - 60, Math.max(8, my + 14));
+    tip.style.left = tx + "px";
+    tip.style.top = ty + "px";
+  }
+
+  // Pointer + wheel interactions
+  let dragMode = null, downX = 0, downY = 0, lastX = 0, lastY = 0, moved = false;
+  let pointers = new Map(), pinchDist = 0;
+
+  cv.addEventListener("contextmenu", ev => ev.preventDefault());
+  cv.addEventListener("pointerdown", ev => {
+    if(dim !== "3d") return;
+    cv.setPointerCapture(ev.pointerId);
+    pointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+    if(pointers.size === 2){
+      const pts = [...pointers.values()];
+      pinchDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      dragMode = "pinch";
+      return;
+    }
+    dragMode = (ev.button === 2 || ev.shiftKey) ? "pan" : "rot";
+    downX = lastX = ev.clientX; downY = lastY = ev.clientY;
+    moved = false;
+    cv.classList.add("dragging");
+  });
+
+  cv.addEventListener("pointermove", ev => {
+    if(dim !== "3d") return;
+    if(pointers.has(ev.pointerId)) pointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+    if(dragMode === "pinch" && pointers.size === 2){
+      const pts = [...pointers.values()];
+      const nd = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      if(pinchDist > 5 && nd > 5){
+        cam.dist = Math.max(120, Math.min(4000, cam.dist * (pinchDist / nd)));
+        pinchDist = nd;
+        render();
+      }
+      return;
+    }
+    if(dragMode){
+      const dx = ev.clientX - lastX, dy = ev.clientY - lastY;
+      lastX = ev.clientX; lastY = ev.clientY;
+      if(Math.hypot(ev.clientX - downX, ev.clientY - downY) > 4) moved = true;
+      if(dragMode === "rot"){
+        cam.yaw += dx * 0.0065;
+        cam.pitch = Math.max(-1.48, Math.min(1.48, cam.pitch + dy * 0.0065));
+      } else if(dragMode === "pan"){
+        cam.panX += dx; cam.panY += dy;
+      }
+      tip.style.display = "none";
+      render();
+      return;
+    }
+    const r = cv.getBoundingClientRect();
+    const mx = ev.clientX - r.left, my = ev.clientY - r.top;
+    const hit = hitTest(mx, my);
+    const nextN = hit && hit.type === "node" ? hit.item : null;
+    const nextE = hit && hit.type === "edge" ? hit.item : null;
+    if(nextN !== hoverNode || nextE !== hoverEdge){
+      hoverNode = nextN; hoverEdge = nextE;
+      cv.style.cursor = hit ? "pointer" : "grab";
+      render();
+    }
+    showTip(hit, mx, my);
+  });
+
+  function endPtr(ev){
+    pointers.delete(ev.pointerId);
+    if(pointers.size < 2 && dragMode === "pinch") dragMode = null;
+    if(!dragMode) return;
+    const wasClick = !moved && ev.type === "pointerup";
+    dragMode = null;
+    cv.classList.remove("dragging");
+    if(wasClick && dim === "3d"){
+      const r = cv.getBoundingClientRect();
+      const hit = hitTest(ev.clientX - r.left, ev.clientY - r.top);
+      if(hit && hit.type === "node"){
+        selectedId = hit.item.id;
+        showNode(selectedId);
+        // Trigger Cytoscape node tap for t303u-merge compatibility
+        const cel = cy.getElementById(selectedId);
+        if(cel && cel.length) cel.emit("tap");
+        render();
+      } else if(hit && hit.type === "edge"){
+        showEdge(hit.item.id);
+      } else {
+        selectedId = null;
+        render();
+      }
+    }
+  }
+  cv.addEventListener("pointerup", endPtr);
+  cv.addEventListener("pointercancel", endPtr);
+  cv.addEventListener("pointerleave", () => { if(!dragMode){ hoverNode = null; hoverEdge = null; tip.style.display = "none"; if(dim === "3d") render(); } });
+  cv.addEventListener("dblclick", ev => {
+    if(dim !== "3d") return;
+    const r = cv.getBoundingClientRect();
+    const hit = hitTest(ev.clientX - r.left, ev.clientY - r.top);
+    if(hit && hit.type === "node"){
+      focus = hit.item.id;
+      if($g("hop").value === "0") $g("hop").value = "1";
+      draw();
+    }
+  });
+  cv.addEventListener("wheel", ev => {
+    if(dim !== "3d") return;
+    ev.preventDefault();
+    const k = ev.deltaY > 0 ? 1.12 : 0.89;
+    cam.dist = Math.max(120, Math.min(4000, cam.dist * k));
+    render();
+  }, { passive: false });
+
+  window.addEventListener("resize", () => { if(dim === "3d"){ resize(); render(); } });
+
+  function focusNode(id){
+    selectedId = id;
+    const n = nodeMap.get(id);
+    if(!n) return;
+    projectAll();
+    if(n._p){
+      cam.panX -= (n._p.sx - lastW * 0.5);
+      cam.panY -= (n._p.sy - lastH * 0.5);
+      if(cam.dist > 650) cam.dist = 650;
+    }
+    render();
+  }
+
+  function exportPng(){
+    resize();
+    const out = document.createElement("canvas");
+    out.width = lastW * 2; out.height = lastH * 2;
+    const g = out.getContext("2d");
+    renderTo(g, lastW, lastH, 2, true);
+    out.toBlob(blob => { if(blob) g3dl(blob, g3name("png")); }, "image/png");
+  }
+
+  function setDim(next){
+    if(next !== "2d" && next !== "3d") next = "2d";
+    if(next === "3d" && !window.d3Force3d) next = "2d";
+    dim = next;
+    window.__CBR_DIM = dim;
+    try{ localStorage.setItem("cbr-graph-dim", dim); }catch(e){}
+    btn2d.classList.toggle("on", dim === "2d");
+    btn2d.setAttribute("aria-selected", String(dim === "2d"));
+    btn3d.classList.toggle("on", dim === "3d");
+    btn3d.setAttribute("aria-selected", String(dim === "3d"));
+    ctl.classList.toggle("on", dim === "3d");
+    if(dim === "3d"){
+      $g("cy").style.display = "none";
+      cv.style.display = "block";
+      if(!synced3d) sync(true);
+      else { resize(); render(); updateStatus(); if(autoRot || (sim && !paused && sim.alpha() > 0.015)) schedule(); }
+    } else {
+      stopLoop();
+      tip.style.display = "none";
+      cv.style.display = "none";
+      $g("cy").style.display = "block";
+      cy.resize();
+      $g("status").textContent = "На экране: узлов " + cy.nodes().length + ", связей " + cy.edges().length;
+      if(dirty2d){ dirty2d = false; layout(); }
+      else { cy.fit(undefined, 30); }
+    }
+  }
+
+  btn2d.onclick = () => setDim("2d");
+  btn3d.onclick = () => setDim("3d");
+  btnFit.onclick = () => { fit(); render(); };
+  btnRot.onclick = () => { autoRot = !autoRot; btnRot.classList.toggle("on", autoRot); if(autoRot) schedule(); };
+  btnPhy.onclick = () => {
+    paused = !paused;
+    btnPhy.textContent = paused ? "Физика ▶" : "Пауза";
+    btnPhy.classList.toggle("on", paused);
+    if(!paused && sim){ if(sim.alpha() < 0.08) sim.alpha(0.35); schedule(); }
+    updateStatus();
+  };
+  btnLbl.onclick = () => { lblIdx = (lblIdx + 1) % LBL_MODES.length; btnLbl.textContent = LBL_TEXT[LBL_MODES[lblIdx]]; render(); };
+
+  // Wrap draw() so 3D syncs cleanly after g3after()
+  const _drawPre3d = draw;
+  draw = function(relayout){
+    if(dim === "3d"){
+      dirty2d = true;
+      _drawPre3d(false);
+      sync(relayout !== false);
+    } else {
+      synced3d = false;
+      _drawPre3d(relayout);
+    }
+  };
+
+  // Override PNG button to export 3D canvas when in 3D mode
+  const _png2d = $g("g3png").onclick;
+  $g("g3png").onclick = () => { if(dim === "3d") exportPng(); else if(_png2d) _png2d(); };
+
+  return { sync, render, fit, focusNode, setDim, get dim(){ return dim; }, get stats(){ return { nodes: nodes.length, links: links.length, alpha: sim ? sim.alpha() : 0 }; } };
+})();
+window.__CBR_G3D = G3D;
+window.__CBR_DIM = "2d";
+
 { const mm=/^#node=(.+)$/.exec(location.hash||""); if(mm){ focus=decodeURIComponent(mm[1]); document.getElementById("hop").value="1"; } }
-draw();
+{ let initDim = "2d";
+  try{ const qp = new URLSearchParams(location.search).get("mode"); initDim = (qp === "3d" || qp === "2d") ? qp : (localStorage.getItem("cbr-graph-dim") || "2d"); }catch(e){}
+  if(initDim === "3d" && window.d3Force3d){ draw(false); G3D.setDim("3d"); }
+  else { draw(); } }
 if(focus) setTimeout(()=>showNode(focus),300);
-window.CBR_GRAPH_VIEW={cy, bfs, visibleSet, select, findId}; /* t303u-merge: + select/findId для режима «Слияние узлов» */
+window.CBR_GRAPH_VIEW={cy, bfs, visibleSet, select, findId, g3d: G3D}; /* t303u-merge + t328u */
 })();
 </script>
 <script type="text/cbr-deferred">
