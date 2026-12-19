@@ -98,6 +98,23 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
   .iv-seg{flex-wrap:nowrap}
   .story-list{grid-template-columns:1fr}
 }
+
+/* t338u: мобильная вёрстка без обрезки */
+.vpo-wrap,.vpo-wrap *{box-sizing:border-box}
+.vpo-wrap,.iv-card,.iv-head,.iv-body,.iv-seg,.vpo-tabs,.story-list,.st-card,.st-meta,.st-layers,.st-lbody,.vpo-kpi,.mkt-card,.tbl-scroll,.svg-wrap,.flt-bar{min-width:0;max-width:100%}
+.st-title,.st-lbody,.st-lbody div,.iv-title,.vpo-kpi-det,.vpo-sub,.st-meta span{overflow-wrap:anywhere;word-break:break-word}
+.story-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr))}
+.st-meta .badge,.st-lbody .badge{max-width:100%;white-space:normal}
+.st-layers{flex-wrap:wrap;overflow-x:visible}
+.tbl-scroll,.svg-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:640px){
+  .story-list{grid-template-columns:minmax(0,1fr)}
+  .st-layers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .st-lbtn{white-space:normal;padding:6px 4px;text-align:center}
+  .flt-bar select,.flt-bar input{flex:1 1 100%;min-width:0;width:100%}
+  .vpo-kpi-grid{grid-template-columns:minmax(0,1fr)}
+  .vpo-hero h1{font-size:19px}
+}
 </style>
 <style id="t296u-kgate-css">
   body.cbr-locked > *:not(header):not(#kgate):not(script):not(style):not(noscript) { display:none !important; }
