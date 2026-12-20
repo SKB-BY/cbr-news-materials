@@ -99,8 +99,50 @@
   [data-hl] { cursor:pointer; } [data-hl]:hover { background:rgba(255,209,102,.07); } .hlsel { background:rgba(255,209,102,.16) !important; outline:1px solid #6b5a2e; }
   table.nt td.pos { color:#8ad48f; font-weight:600; } table.nt td.z { color:var(--muted); } .newbox .m { font:11px var(--mono); color:var(--muted); margin-top:4px; }
   .dirb { border-left:2px solid var(--line); padding-left:8px; margin:10px 0; } .dirb h3 { margin-top:6px; }
-  .mlg { background:var(--panel); border:1px solid var(--line); padding:5px 8px; font-size:11px; color:var(--text); line-height:1.55; max-width:240px; }
-  .mlg summary { cursor:pointer; color:var(--accent); } .mlg i { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:5px; vertical-align:middle; }
+  .mlg { background:rgba(17,21,28,.95); border:1px solid var(--line-2); padding:6px 9px; font-size:11px; color:var(--text); line-height:1.6; max-width:270px; border-radius:3px; box-shadow:0 4px 16px rgba(0,0,0,.55); }
+  .mlg summary { cursor:pointer; color:var(--accent); font-weight:600; }
+  .mlg .lg-row { display:flex; align-items:center; gap:6px; margin:2px 0; }
+  .mlg .lg-ic { display:inline-flex; align-items:center; justify-content:center; width:16px; height:14px; flex:0 0 16px; }
+  .mlg .lg-pill { display:inline-flex; align-items:center; gap:3px; padding:0 5px; height:16px; border-radius:3px; background:rgba(13,17,23,.95); border:1px solid var(--line-2); font:700 9.5px var(--mono); color:#eef3f8; }
+  /* t351u: информативные структурированные маркеры карты вместо перекрывающихся кругов */
+  .bpla-ic { background:transparent !important; border:0 !important; }
+  .bpla-pill { display:inline-flex; align-items:center; gap:3px; padding:1px 5px 1px 4px; height:19px; border-radius:3px;
+    background:rgba(12,16,22,.92); border:1.5px solid var(--mc,#38bdf8); color:#eef3f8; font:700 10.5px var(--mono);
+    line-height:1; white-space:nowrap; box-shadow:0 1px 5px rgba(0,0,0,.65); transform:translate(-50%,-50%); transition:transform .12s, z-index .12s; }
+  .bpla-pill:hover { transform:translate(-50%,-50%) scale(1.12); background:#0f151f; }
+  .bpla-pill svg { width:10px; height:10px; flex:0 0 10px; }
+  .bpla-obj { display:inline-flex; align-items:center; gap:4px; padding:2px 6px 2px 5px; height:21px; border-radius:3px;
+    background:rgba(11,15,21,.95); border:1px solid var(--mc,#f97316); border-left:3.5px solid var(--mc,#f97316);
+    color:#f3f7fb; font:600 10.5px var(--sans); line-height:1; white-space:nowrap; box-shadow:0 2px 7px rgba(0,0,0,.72);
+    transform:translate(-50%,-50%); transition:transform .12s; }
+  .bpla-obj:hover { transform:translate(-50%,-50%) scale(1.08); background:#141b27; }
+  .bpla-obj svg { width:11px; height:11px; flex:0 0 11px; }
+  .bpla-obj .nm { max-width:136px; overflow:hidden; text-overflow:ellipsis; }
+  .bpla-obj .cnt { padding:1px 4px; border-radius:2px; background:var(--mc,#f97316); color:#0b0e14; font:700 10px var(--mono); }
+  .bpla-obj.compact { padding:1px 4px; height:18px; border-left-width:2.5px; }
+  .bpla-obj.compact .nm { display:none; }
+  .bpla-stat { display:inline-flex; align-items:center; gap:5px; padding:2px 6px; height:21px; border-radius:3px;
+    background:rgba(14,18,26,.94); border:1px solid rgba(255,255,255,.35); border-left:3.5px solid var(--mc,#fff);
+    color:#f3f7fb; font:600 10.5px var(--sans); white-space:nowrap; box-shadow:0 2px 8px rgba(0,0,0,.7); transform:translate(-50%,-50%); }
+  .bpla-stat b { font:700 10.5px var(--mono); color:var(--mc,#fff); }
+  .bpla-ep { width:11px; height:11px; transform:translate(-50%,-50%) rotate(45deg); border:1.5px solid var(--mc,#f2555a);
+    background:var(--mbg,rgba(242,85,90,.6)); box-shadow:0 1px 4px rgba(0,0,0,.6); }
+  .bpla-ep.dq { border-style:dashed; background:rgba(17,21,28,.55); }
+  .bpla-sq { display:inline-flex; align-items:center; gap:4px; padding:2px 5px; height:19px; border-radius:2px;
+    background:rgba(14,18,26,.94); border:1.5px solid var(--mc,#f97316); color:#f3f7fb; font:600 10px var(--sans);
+    white-space:nowrap; box-shadow:0 2px 6px rgba(0,0,0,.65); transform:translate(-50%,-50%); }
+  .bpla-new { display:inline-flex; align-items:center; padding:1px 4px; border-radius:2px; background:#ffd166; color:#0b0e14;
+    font:800 8.5px var(--mono); letter-spacing:.05em; border:1px solid #fff; box-shadow:0 0 8px rgba(255,209,102,.8);
+    transform:translate(-50%,-150%); white-space:nowrap; }
+  .bpla-city { width:6px; height:6px; background:#c7d0da; border:1px solid #0b0d10; transform:translate(-50%,-50%); }
+  .bpla-hl { width:26px; height:26px; border:2px solid #ffd166; background:rgba(255,209,102,.18); box-shadow:0 0 12px rgba(255,209,102,.85);
+    transform:translate(-50%,-50%); position:relative; border-radius:3px; }
+  .bpla-hl:after { content:""; position:absolute; inset:6px; border:2px solid #fff; border-radius:1px; }
+  .bpla-arr { width:7px; height:7px; transform:translate(-50%,-50%) rotate(45deg); border:1px solid #0b0e14; }
+  @media (max-width:760px) {
+    .bpla-obj .nm { max-width:95px; }
+    .mlg { max-width:225px; font-size:10.5px; }
+  }
 </style>
 </head>
 <body class="locked">
@@ -191,7 +233,7 @@ function drawSlbar(){
     SL.forEach(function(x,i){ h+='<option value="'+i+'"'+(i===ci?' selected':'')+'>'+sliceLabel(x,i)+'</option>'; });
     h+='</select><button type="button" id="sln" title="Следующий (новее)">▶</button><button type="button" id="sll">актуальный</button></div>';
   }
-  h+='<h2>Карта</h2><div class="row"><button type="button" data-fly="55.2,29.5,6">Беларусь</button><button type="button" data-fly="55.75,37.6,7">Москва</button><button type="button" data-fly="59.9,30.3,8">Санкт-Петербург</button><button type="button" data-fly="53.5,25,5">Европа</button></div>';
+  h+='<h2>Карта</h2><div class="row"><button type="button" data-fly="55.2,29.5,6">Беларусь</button><button type="button" data-fly="55.75,37.6,7">Москва</button><button type="button" data-fly="59.9,30.3,8">Санкт-Петербург</button><button type="button" data-fly="45.3,36.5,7">Крым / Юг</button><button type="button" data-fly="53.5,25,5">Европа</button></div>';
   h+='<h2>Период (дата события; иначе дата публикации)</h2><div class="row"><input type="date" id="d1"> — <input type="date" id="d2"></div><div class="row" id="presets"></div><div class="row nm-slider" id="nmslider"></div>';
   h+='<h2>Фильтры событий</h2><div class="row"><select id="fet" title="Тип события">'+EV_T.map(function(x){return '<option value="'+x[0]+'"'+(EF.t===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join("")+'</select>'+
      '<select id="fer" title="Регион">'+EV_R.map(function(x){return '<option value="'+x[0]+'"'+(EF.r===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join("")+'</select></div>'+
@@ -246,8 +288,9 @@ function doHL(el){ if(!map) return; if(HLel===el){ clearHL(); return; } clearHL(
   var c=el.getAttribute("data-hlc")||"#ffd166", t=el.getAttribute("data-hlt")||"";
   HL=L.layerGroup();
   if(el.getAttribute("data-hll") && pts.length>1){ L.polyline(pts,{color:"#ffffff",weight:9,opacity:.3}).addTo(HL); L.polyline(pts,{color:c,weight:4,opacity:1}).addTo(HL); }
-  pts.forEach(function(p,i){ var m=L.circleMarker(p,{radius:i===0?11:7,color:"#ffffff",weight:3,fillColor:c,fillOpacity:.85});
-    if(i===0 && t) m.bindTooltip(t,{permanent:true,direction:"right",className:"lbl"}); m.addTo(HL); });
+  pts.forEach(function(p,i){ var ic=L.divIcon({className:"bpla-ic",html:'<div class="bpla-hl" style="border-color:'+c+'"></div>',iconSize:[0,0]});
+    var m=L.marker(p,{icon:ic,zIndexOffset:950});
+    if(i===0 && t) m.bindTooltip(t,{permanent:true,direction:"right",offset:[14,0],className:"lbl"}); m.addTo(HL); });
   HL.addTo(map); HLel=el; el.classList.add("hlsel");
   if(pts.length>1) map.fitBounds(L.latLngBounds(pts).pad(0.25),{maxZoom:8}); else map.setView(pts[0],Math.max(map.getZoom(),6));
   if(window.innerWidth<=760){ try{ $("map").scrollIntoView({behavior:"smooth"}); }catch(e){} } }
@@ -255,19 +298,64 @@ $("body").addEventListener("click",function(ev){ if(ev.target.closest("a,select,
 function showSlice(i){
   ci=i; var s=SL[i]; clearHL(); $("body").innerHTML=s.html; lfInit(); drawSlbar(); applyP(); try{ $("side").querySelector(".scroll").scrollTop=0; }catch(e){}
 }
+function escH(s){ return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function evSvg(t,col){
+  if(t==="atk") return '<svg viewBox="0 0 12 12"><polygon points="6,0.8 11.2,6 6,11.2 0.8,6" fill="'+col+'" stroke="#0b0e14" stroke-width="0.9"/></svg>';
+  if(t==="inc") return '<svg viewBox="0 0 12 12"><polygon points="6,1 11.2,10.5 0.8,10.5" fill="'+col+'" stroke="#0b0e14" stroke-width="0.9"/></svg>';
+  return '<svg viewBox="0 0 12 12"><path d="M6 1L10.5 2.8V6.2C10.5 8.8 8.5 10.5 6 11.3C3.5 10.5 1.5 8.8 1.5 6.2V2.8Z" fill="'+col+'" stroke="#0b0e14" stroke-width="0.9"/></svg>';
+}
 function drawLayers(){
-  if(!map) return; var M=SL[ci].map;
+  if(!map) return; var M=SL[ci].map; var zm=map.getZoom();
   if(lc){ map.removeControl(lc); lc=null; }
   Object.keys(G).forEach(function(n){ map.removeLayer(G[n]); }); G={};
   function grp(n){ return G[n]||(G[n]=L.layerGroup()); }
   (M.lines||[]).forEach(function(l){ if(!inP(l.d) || !inFx(l)) return;
     var pl=L.polyline(l.pts,{color:l.color,weight:l.w||3,opacity:l.op==null?.8:l.op,dashArray:l.dash||null}); if(l.pop) pl.bindPopup(l.pop); pl.addTo(grp(l.g));
-    if(l.arrow){ var e=l.pts[l.pts.length-1]; L.circleMarker(e,{radius:4,color:l.color,fillColor:l.color,fillOpacity:.9,weight:1}).bindPopup(l.pop||"").addTo(grp(l.g)); }
+    if(l.arrow){ var e=l.pts[l.pts.length-1];
+      L.marker(e,{icon:L.divIcon({className:"bpla-ic",html:'<div class="bpla-arr" style="background:'+l.color+'"></div>',iconSize:[0,0]}),zIndexOffset:100}).bindPopup(l.pop||"").addTo(grp(l.g)); }
   });
   (M.pts||[]).forEach(function(p){ if(!inP(p.d) || !inFx(p)) return;
-    var nn=null; if(p.byd){ nn=0; Object.keys(p.byd).forEach(function(k){ if(inP(k)) nn+=p.byd[k]; }); if(!nn) return; p=Object.assign({},p,{r:6+Math.min(18,nn),lbl:(p.lbl||"").replace("{n}",nn),pop:(p.pop||"").replace("{n}",nn)}); }
-    var m=L.circleMarker(p.ll,{radius:p.r||6,color:p.ring?"#ffffff":(p.sq?"#1a1f2b":p.color),fillColor:p.color,fillOpacity:p.ring?0:(p.perm?.9:(p.fo!=null?p.fo:.35)),opacity:p.fo!=null?Math.min(1,p.fo+.15):1,weight:p.ring?2.5:(p.sq?2:1.5),dashArray:p.ring?"3 4":(p.dq?"2 3":null)});
-    if(p.pop) m.bindPopup(p.pop); if(p.lbl) m.bindTooltip(p.lbl,{permanent:!!p.perm,direction:"right",className:"lbl"}); m.addTo(grp(p.g));
+    var nn=null;
+    if(p.byd){
+      var srcMap=(p.byd_t && EF.t && p.byd_t[EF.t])?p.byd_t[EF.t]:p.byd;
+      nn=0; Object.keys(srcMap).forEach(function(k){ if(inP(k)) nn+=srcMap[k]; });
+      if(!nn) return;
+      p=Object.assign({},p,{lbl:(p.lbl||"").replace("{n}",nn),pop:(p.pop||"").replace("{n}",nn)});
+    }
+    var col=p.color||"#38bdf8", m=null, tip=p.lbl||"", permTip=!!p.perm;
+    if(p.ring){
+      m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:'<div class="bpla-new">НОВОЕ</div>',iconSize:[0,0]}),zIndexOffset:800});
+    } else if(p.obj){
+      var dt=(EF.t && p.byd_t && p.byd_t[EF.t])?EF.t:(p.dom_t||"atk");
+      var oc=dt==="atk"?"#f97316":(dt==="inc"?"#a78bfa":"#38bdf8");
+      var showNm=(zm>=6 || p.prio || nn>=8);
+      var h='<div class="bpla-obj'+(showNm?'':' compact')+'" style="--mc:'+oc+'">'+evSvg(dt,oc)+'<span class="nm">'+escH(p.name)+'</span><span class="cnt">'+nn+'</span></div>';
+      m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:600+(p.prio?120:0)+Math.min(80,nn)});
+      tip=p.name+" · "+nn+" ноч."+(p.kind?" ("+p.kind+")":""); permTip=false;
+    } else if(p.et && nn!==null){
+      var h='<div class="bpla-pill" style="--mc:'+col+'">'+evSvg(p.et,col)+'<span>'+nn+'</span></div>';
+      m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:300+Math.min(100,nn)});
+      tip=(p.name?p.name+" · ":"")+({pvo:"ПВО/перехват",atk:"атака",inc:"залёт"}[p.et]||p.et)+": "+nn+" ноч."; permTip=false;
+    } else if(p.sq){
+      var h='<div class="bpla-sq" style="--mc:'+col+'">'+evSvg("inc",col)+'<span>'+escH(p.lbl||"инцидент")+'</span></div>';
+      m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:450});
+      tip=""; permTip=false;
+    } else if(p.perm){
+      m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:'<div class="bpla-city"></div>',iconSize:[0,0]}),zIndexOffset:50});
+    } else if(p.fo!=null){
+      var h='<div class="bpla-ep'+(p.dq?' dq':'')+'" style="--mc:'+col+';--mbg:'+col+';opacity:'+Math.max(.35,Math.min(1,p.fo+.2))+'"></div>';
+      m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:220});
+    } else if(p.lbl && (nn!==null || (p.r||0)>=7)){
+      var parts=p.lbl.split(":"); var nm_=parts[0], cnt_=parts.length>1?parts.slice(1).join(":").trim():(nn!=null?String(nn):"");
+      var h='<div class="bpla-stat" style="--mc:'+col+'"><span>'+escH(nm_)+'</span>'+(cnt_?'<b>'+escH(cnt_)+'</b>':'')+'</div>';
+      m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:400});
+      tip=""; permTip=false;
+    } else {
+      m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:'<div class="bpla-ep" style="--mc:'+col+';--mbg:'+col+'"></div>',iconSize:[0,0]}),zIndexOffset:200});
+    }
+    if(p.pop) m.bindPopup(p.pop);
+    if(tip) m.bindTooltip(tip,{permanent:permTip,direction:"right",offset:[8,0],className:"lbl"});
+    m.addTo(grp(p.g));
   });
   if(!onSet){ onSet={}; (M.on||[]).forEach(function(n){ onSet[n]=1; }); }
   var ov={}; Object.keys(G).forEach(function(n){ ov[n]=G[n]; if(onSet[n]) G[n].addTo(map); });
@@ -280,19 +368,25 @@ function render(P){
   if(map){ map.remove(); map=null; } G={}; lc=null; onSet=null;
   map=L.map("map",{attributionControl:false,zoomControl:false,minZoom:4,maxZoom:12});
   L.control.zoom({position:"topleft"}).addTo(map); L.control.scale({position:"bottomleft",imperial:false}).addTo(map);
-  var lg=L.control({position:"bottomright"}); lg.onAdd=function(){ var d=L.DomUtil.create("div","mlg");   /* t279u: легенда достоверности */
-    d.innerHTML='<details'+(window.innerWidth>760?' open':'')+'><summary>Легенда</summary><b>Достоверность эпизодов РБ</b><br>'+
-      '<i style="background:#f2555a;opacity:.9"></i>вероятно (балл ≥0,7)<br><i style="background:#f2555a;opacity:.55"></i>возможно (0,45–0,7)<br>'+
-      '<i style="background:rgba(242,85,90,.25);border:1px dashed #f2555a"></i>не подтверждено (&lt;0,45)<br>'+
-      '<span style="color:var(--muted)">Линии: сплошная — балл ≥0,45, пунктир — ниже; яркость — балл; цвет — коридор.</span><br>'+
-      '<b>События</b><br><i style="background:#38bdf8"></i>сбит / перехвачен<br><i style="background:#f97316"></i>атака и последствия<br><i style="background:#a78bfa"></i>залёт / нарушение<br>'+
-      '<i style="background:#ffd166;border:2px solid #fff"></i>выбрано в списке слева</details>';
+  var lg=L.control({position:"bottomright"}); lg.onAdd=function(){ var d=L.DomUtil.create("div","mlg");   /* t351u: легенда структурированных индикаторов */
+    d.innerHTML='<details'+(window.innerWidth>760?' open':'')+'><summary>Легенда (значки и число ночей)</summary>'+
+      '<b>Конкретные объекты и события</b>'+
+      '<div class="lg-row"><span class="lg-pill" style="border-left:3px solid #f97316">Объект <b>N</b></span>конкретное место / объект (N ночей)</div>'+
+      '<div class="lg-row"><span class="lg-ic">'+evSvg("pvo","#38bdf8")+'</span>сбит / перехвачен (ПВО, ВВС, РЭБ)</div>'+
+      '<div class="lg-row"><span class="lg-ic">'+evSvg("atk","#f97316")+'</span>атака и последствия</div>'+
+      '<div class="lg-row"><span class="lg-ic">'+evSvg("inc","#a78bfa")+'</span>залёт / нарушение границы</div>'+
+      '<b>Эпизоды РБ (ромб = достоверность)</b>'+
+      '<div class="lg-row"><span class="lg-ic"><span style="display:inline-block;width:8px;height:8px;background:#f2555a;transform:rotate(45deg)"></span></span>вероятно (балл ≥0,7) · сплошная линия</div>'+
+      '<div class="lg-row"><span class="lg-ic"><span style="display:inline-block;width:8px;height:8px;background:rgba(242,85,90,.55);border:1px solid #f2555a;transform:rotate(45deg)"></span></span>возможно (0,45–0,7)</div>'+
+      '<div class="lg-row"><span class="lg-ic"><span style="display:inline-block;width:8px;height:8px;border:1px dashed #f2555a;transform:rotate(45deg)"></span></span>не подтверждено (&lt;0,45) · пунктир</div>'+
+      '<div class="lg-row"><span class="lg-pill" style="background:#ffd166;color:#0b0e14;border-color:#fff">НОВОЕ</span>новое в срезе · рамка — выбрано слева</div></details>';
     L.DomEvent.disableClickPropagation(d); return d; }; lg.addTo(map);
   var osm="https://tile.openstreetmap.org/{z}/{x}/{y}.png", to={maxZoom:19,crossOrigin:true};
   BASE={"Стандартная (OpenStreetMap)":L.tileLayer(osm,to),"Светлая (OpenStreetMap, приглушённая)":L.tileLayer(osm,Object.assign({className:"tiles-muted"},to)),
     "Тёмная (OpenStreetMap, инверсия)":L.tileLayer(osm,Object.assign({className:"tiles-dark"},to))};
   BASE["Тёмная (OpenStreetMap, инверсия)"].addTo(map);
   map.on("overlayadd",function(e){ onSet[e.name]=1; }); map.on("overlayremove",function(e){ onSet[e.name]=0; });
+  var _lz=-1; map.on("zoomend",function(){ var z=map.getZoom()>=6?1:0; if(z!==_lz){ _lz=z; drawLayers(); } });
   var M0=SL[0].map; map.setView(M0.center,M0.zoom);
   showSlice(0);
   setTimeout(function(){ map.invalidateSize(); },150);
