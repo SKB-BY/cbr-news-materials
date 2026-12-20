@@ -47,9 +47,20 @@
 .iv-foot p{margin:8px 0 4px;line-height:1.5}
 
 /* Таблицы и графики */
-table.vt{width:100%;border-collapse:collapse;font-size:13px}
-table.vt th,table.vt td{border:1px solid var(--line,#2a3441);padding:7px 9px;text-align:left;vertical-align:middle}
-table.vt th{background:var(--panel-2,#0f151d);color:var(--muted,#9ca3af);font:600 11.5px var(--mono,monospace);text-transform:uppercase;letter-spacing:.04em}
+table.vt{width:100%;border-collapse:collapse;font-size:13px;color:#e6edf3;background:#131922}
+table.vt th,table.vt td{border:1px solid #2a3441;padding:7px 9px;text-align:left;vertical-align:middle;color:#e6edf3}
+table.vt td b{color:#f8fafc}
+table.vt tbody tr:nth-child(even){background:rgba(255,255,255,.025)}
+table.vt tbody tr:hover{background:rgba(59,130,246,.08)}
+table.vt th{background:#0f151d;color:#a8b5c6;font:600 11.5px var(--mono,monospace);text-transform:uppercase;letter-spacing:.04em}
+.vt-note{font-size:12px;color:#b8c4d4;line-height:1.45}
+.yr-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.yr-lbl{font:600 11px var(--mono,monospace);color:#9fb0c3;text-transform:uppercase;letter-spacing:.04em;margin-right:2px}
+.yr-btn{background:#0f151d;color:#c9d4e2;border:1px solid #2f3b4c;border-radius:4px;padding:4px 10px;font:600 12px var(--mono,monospace);cursor:pointer;transition:all .15s}
+.yr-btn:hover{border-color:#60a5fa;color:#fff}
+.yr-btn.on{background:#2563eb;border-color:#3b82f6;color:#fff}
+.gdp-pos{color:#4ade80;font-weight:600}
+.gdp-neg{color:#f87171;font-weight:600}
 .num{text-align:right;font-family:var(--mono,monospace);white-space:nowrap}
 .tbl-scroll{overflow-x:auto}
 .bullet-track{position:relative;height:14px;background:#1f2937;border-radius:2px;overflow:hidden;min-width:110px}
@@ -231,13 +242,46 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
     </section>
 
     <section class="iv-card">
-      <div class="iv-head">
+      <div class="iv-head" style="flex-wrap:wrap;gap:10px">
         <div class="iv-title-box">
-          <h2 class="iv-title">Военные расходы ключевых стран (% от ВВП, Всемирный банк)</h2>
+          <h2 class="iv-title">ВВП и макроэкономика ключевых стран (МВФ WEO)</h2>
+          <span class="badge b-ok" id="ves-imf-badge">2026 год · МВФ WEO</span>
+        </div>
+        <div class="yr-bar">
+          <span class="yr-lbl">Год:</span>
+          <div class="yr-bar" id="ves-imf-years"></div>
+          <span class="yr-lbl" style="margin-left:8px">Сортировка:</span>
+          <div class="yr-bar" id="ves-imf-sort">
+            <button type="button" class="yr-btn on" data-sort="gdp_growth">Рост ВВП</button>
+            <button type="button" class="yr-btn" data-sort="gdp_usd_bn">Объём ВВП</button>
+            <button type="button" class="yr-btn" data-sort="inflation_pct">Инфляция</button>
+            <button type="button" class="yr-btn" data-sort="debt_pct_gdp">Госдолг</button>
+          </div>
+        </div>
+      </div>
+      <div class="iv-body" id="ves-imf-body" style="min-height:260px"></div>
+      <details class="iv-foot">
+        <summary>Методика и источник макроэкономических показателей (МВФ WEO)</summary>
+        <p>Официальный источник: Международный валютный фонд (МВФ), база «Перспективы развития мировой экономики» (IMF World Economic Outlook, DataMapper API). Данные за 2024–2025 гг. отражают итоги и актуальные оценки МВФ, за 2026 г. — действующую оценку и прогноз на текущий год. <b>Реальный рост ВВП</b> (<code>NGDP_RPCH</code>) — годовое изменение объёма экономики в сопоставимых ценах (без влияния инфляции), %. <b>Номинальный ВВП</b> (<code>NGDPD</code>) — объём экономики в текущих ценах, млрд долл. США. <b>Инфляция</b> (<code>PCPIPCH</code>) — среднегодовой рост потребительских цен (ИПЦ), %. <b>Госдолг</b> (<code>GGXWDG_NGDP</code>) — валовой государственный долг в % от ВВП.</p>
+      </details>
+    </section>
+
+    <section class="iv-card">
+      <div class="iv-head" style="flex-wrap:wrap;gap:10px">
+        <div class="iv-title-box">
+          <h2 class="iv-title">Военные расходы ключевых стран (% от ВВП, Всемирный банк / SIPRI)</h2>
           <span class="badge b-neu" id="ves-wb-badge">MS.MIL.XPND.GD.ZS</span>
+        </div>
+        <div class="yr-bar">
+          <span class="yr-lbl">Год:</span>
+          <div class="yr-bar" id="ves-wb-years"></div>
         </div>
       </div>
       <div class="iv-body" id="ves-wb-body" style="min-height:240px"></div>
+      <details class="iv-foot">
+        <summary>Методика и периодичность публикации (Всемирный банк / SIPRI)</summary>
+        <p>Показатель <code>MS.MIL.XPND.GD.ZS</code> — доля военных расходов в валовом внутреннем продукте (ВВП) страны по данным Всемирного банка на основе ежегодного учёта Стокгольмского института исследования проблем мира (SIPRI). Последний опубликованный годовой выпуск — <b>2025 год</b> (итоговые годовые данные за 2026 год публикуются SIPRI весной 2027 года).</p>
+      </details>
     </section>
 
     <section class="iv-card">
@@ -805,23 +849,106 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
       '<svg viewBox="0 0 200 38" style="width:100%;height:38px;margin-top:6px"><polyline points="'+pts+'" fill="none" stroke="'+col+'" stroke-width="1.8"/></svg></div>';
   }).join("") : '<p style="color:var(--muted)">Рыночные ряды будут загружены при сборке на сервере super-nsrv.</p>';
 
+  var IMF = VES.imf_weo || [];
+  var IMF_YEARS = VES.imf_weo_years && VES.imf_weo_years.length ? VES.imf_weo_years : ["2026","2025","2024"];
+  var curImfYear = IMF_YEARS[0] || "2026";
+  var curImfSort = "gdp_growth";
+
+  function renderImf(){
+    var rows = IMF.map(function(x){
+      var d = (x.years && x.years[curImfYear]) ? x.years[curImfYear] : null;
+      return d ? {iso3:x.iso3, country:x.country, gdp_growth:d.gdp_growth, gdp_usd_bn:d.gdp_usd_bn, inflation_pct:d.inflation_pct, debt_pct_gdp:d.debt_pct_gdp} : null;
+    }).filter(Boolean);
+    rows.sort(function(a,b){
+      var av = a[curImfSort], bv = b[curImfSort];
+      if (av == null && bv == null) return 0;
+      if (av == null) return 1;
+      if (bv == null) return -1;
+      return bv - av;
+    });
+    document.getElementById("ves-imf-badge").textContent = curImfYear + " год · " + rows.length + " стран · МВФ WEO";
+    var maxAbsG = Math.max.apply(null, rows.map(function(r){ return Math.abs(r.gdp_growth || 0); }).concat([5]));
+    document.getElementById("ves-imf-body").innerHTML = rows.length ? '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Страна</th><th class="num">Рост ВВП, % г/г</th><th>Динамика ВВП</th><th class="num">Номин. ВВП, млрд $</th><th class="num">Инфляция, %</th><th class="num">Госдолг, % ВВП</th></tr></thead><tbody>' +
+      rows.map(function(r){
+        var g = r.gdp_growth;
+        var gCls = g == null ? "" : (g >= 0 ? "gdp-pos" : "gdp-neg");
+        var gTxt = g == null ? "—" : ((g > 0 ? "+" : "") + nf(g, 1) + "%");
+        var w = g == null ? "0" : Math.min(100, (Math.abs(g) / maxAbsG) * 100).toFixed(1);
+        var col = g == null ? "#64748b" : (g >= 3 ? "#22c55e" : (g >= 0 ? "#3b82f6" : "#ef4444"));
+        var gdpTxt = r.gdp_usd_bn == null ? "—" : nf(r.gdp_usd_bn, r.gdp_usd_bn >= 1000 ? 0 : 1);
+        var cpiTxt = r.inflation_pct == null ? "—" : (nf(r.inflation_pct, 1) + "%");
+        var debtTxt = r.debt_pct_gdp == null ? "—" : (nf(r.debt_pct_gdp, 1) + "%");
+        var hl = r.iso3 === "BLR" ? ' style="background:rgba(37,99,235,.16)"' : (r.iso3 === "WLD" ? ' style="background:rgba(148,163,184,.12)"' : "");
+        return '<tr'+hl+'><td><b>'+esc(r.country)+'</b> <span style="color:#9fb0c3">('+esc(r.iso3)+')</span></td>' +
+          '<td class="num '+gCls+'">'+gTxt+'</td>' +
+          '<td><div class="bullet-track"><div class="bullet-fill" style="width:'+w+'%;background:'+col+'"></div></div></td>' +
+          '<td class="num">'+gdpTxt+'</td>' +
+          '<td class="num">'+cpiTxt+'</td>' +
+          '<td class="num">'+debtTxt+'</td></tr>';
+      }).join("") + '</tbody></table></div>' : '<p class="vt-note">Нет данных МВФ WEO за выбранный год.</p>';
+  }
+
+  var imfYrEl = document.getElementById("ves-imf-years");
+  imfYrEl.innerHTML = IMF_YEARS.map(function(y){
+    return '<button type="button" class="yr-btn'+(y===curImfYear?' on':'')+'" data-yr="'+esc(y)+'">'+esc(y)+'</button>';
+  }).join("");
+  imfYrEl.addEventListener("click", function(ev){
+    var b = ev.target.closest("button[data-yr]");
+    if (!b) return;
+    curImfYear = b.getAttribute("data-yr");
+    Array.prototype.forEach.call(imfYrEl.querySelectorAll("button"), function(x){ x.classList.toggle("on", x===b); });
+    renderImf();
+  });
+  var imfSortEl = document.getElementById("ves-imf-sort");
+  imfSortEl.addEventListener("click", function(ev){
+    var b = ev.target.closest("button[data-sort]");
+    if (!b) return;
+    curImfSort = b.getAttribute("data-sort");
+    Array.prototype.forEach.call(imfSortEl.querySelectorAll("button"), function(x){ x.classList.toggle("on", x===b); });
+    renderImf();
+  });
+  renderImf();
+
   var WB = VES.wb_mil_gdp || [];
-  document.getElementById("ves-wb-badge").textContent = WB.length + " стран · Всемирный банк";
-  var maxWb = Math.max.apply(null, WB.map(function(x){return x.pct_gdp;}).concat([5]));
-  document.getElementById("ves-wb-body").innerHTML = WB.length ? '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Страна</th><th class="num">Год</th><th class="num">% от ВВП</th><th>Относительная шкала</th></tr></thead><tbody>' +
-    WB.map(function(x){
-      var w = Math.min(100, (x.pct_gdp/maxWb)*100).toFixed(1);
-      var col = x.pct_gdp>=4?"#ef4444":(x.pct_gdp>=2.5?"#f59e0b":"#3b82f6");
-      return '<tr><td><b>'+esc(x.country)+'</b> ('+esc(x.iso3)+')</td><td class="num">'+esc(x.year)+'</td><td class="num"><b>'+nf(x.pct_gdp,2)+'%</b></td>' +
-        '<td><div class="bullet-track"><div class="bullet-fill" style="width:'+w+'%;background:'+col+'"></div></div></td></tr>';
-    }).join("") + '</tbody></table></div>' : '<p style="color:var(--muted)">Нет данных Всемирного банка.</p>';
+  var WB_YEARS = VES.wb_mil_years && VES.wb_mil_years.length ? VES.wb_mil_years : ["2025","2024","2023","2022"];
+  var curWbYear = WB_YEARS[0] || "2025";
+
+  function renderWb(){
+    var rows = WB.map(function(x){
+      var v = (x.years && x.years[curWbYear] != null) ? x.years[curWbYear] : (x.year === curWbYear ? x.pct_gdp : null);
+      return v != null ? {iso3:x.iso3, country:x.country, year:curWbYear, pct_gdp:v} : null;
+    }).filter(Boolean).sort(function(a,b){ return b.pct_gdp - a.pct_gdp; });
+    document.getElementById("ves-wb-badge").textContent = curWbYear + " год · " + rows.length + " стран · Всемирный банк";
+    var maxWb = Math.max.apply(null, rows.map(function(x){return x.pct_gdp;}).concat([5]));
+    document.getElementById("ves-wb-body").innerHTML = rows.length ? '<div class="tbl-scroll"><table class="vt"><thead><tr><th>Страна</th><th class="num">Год</th><th class="num">% от ВВП</th><th>Относительная шкала</th></tr></thead><tbody>' +
+      rows.map(function(x){
+        var w = Math.min(100, (x.pct_gdp/maxWb)*100).toFixed(1);
+        var col = x.pct_gdp>=4?"#ef4444":(x.pct_gdp>=2.5?"#f59e0b":"#3b82f6");
+        var hl = x.iso3 === "BLR" ? ' style="background:rgba(37,99,235,.16)"' : (x.iso3 === "WLD" ? ' style="background:rgba(148,163,184,.12)"' : "");
+        return '<tr'+hl+'><td><b>'+esc(x.country)+'</b> <span style="color:#9fb0c3">('+esc(x.iso3)+')</span></td><td class="num">'+esc(x.year)+'</td><td class="num"><b>'+nf(x.pct_gdp,2)+'%</b></td>' +
+          '<td><div class="bullet-track"><div class="bullet-fill" style="width:'+w+'%;background:'+col+'"></div></div></td></tr>';
+      }).join("") + '</tbody></table></div>' : '<p class="vt-note">Нет данных Всемирного банка за выбранный год.</p>';
+  }
+
+  var wbYrEl = document.getElementById("ves-wb-years");
+  wbYrEl.innerHTML = WB_YEARS.map(function(y){
+    return '<button type="button" class="yr-btn'+(y===curWbYear?' on':'')+'" data-yr="'+esc(y)+'">'+esc(y)+'</button>';
+  }).join("");
+  wbYrEl.addEventListener("click", function(ev){
+    var b = ev.target.closest("button[data-yr]");
+    if (!b) return;
+    curWbYear = b.getAttribute("data-yr");
+    Array.prototype.forEach.call(wbYrEl.querySelectorAll("button"), function(x){ x.classList.toggle("on", x===b); });
+    renderWb();
+  });
+  renderWb();
 
   var EUS = VES.eu_sanctions_sample || [];
   document.getElementById("ves-eu-badge").textContent = nf(VES.eu_sanctions_total,0) + " режимов";
   document.getElementById("ves-eu-body").innerHTML = EUS.length ? '<table class="vt"><thead><tr><th>ID</th><th>Санкционный режим ЕС</th><th>Пояснение</th></tr></thead><tbody>' +
     EUS.map(function(x){
-      return '<tr><td class="num">'+esc(x.code)+'</td><td><b>'+esc(x.name)+'</b></td><td style="font-size:12px;color:var(--muted)">'+esc(x.notes)+'</td></tr>';
-    }).join("") + '</tbody></table>' : '<p style="color:var(--muted)">Нет данных Карты санкций ЕС.</p>';
+      return '<tr><td class="num">'+esc(x.code)+'</td><td><b>'+esc(x.name)+'</b></td><td class="vt-note">'+esc(x.notes)+'</td></tr>';
+    }).join("") + '</tbody></table>' : '<p class="vt-note">Нет данных Карты санкций ЕС.</p>';
 })();
 </script>
 </body></html>
