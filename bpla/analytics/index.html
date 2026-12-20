@@ -328,7 +328,7 @@ function drawLayers(){
     } else if(p.obj){
       var dt=(EF.t && p.byd_t && p.byd_t[EF.t])?EF.t:(p.dom_t||"atk");
       var oc=dt==="atk"?"#f97316":(dt==="inc"?"#a78bfa":"#38bdf8");
-      var showNm=(zm>=6 || p.prio || nn>=8);
+      var showNm=(zm>=6 || p.prio);
       var h='<div class="bpla-obj'+(showNm?'':' compact')+'" style="--mc:'+oc+'">'+evSvg(dt,oc)+'<span class="nm">'+escH(p.name)+'</span><span class="cnt">'+nn+'</span></div>';
       m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:600+(p.prio?120:0)+Math.min(80,nn)});
       tip=p.name+" · "+nn+" ноч."+(p.kind?" ("+p.kind+")":""); permTip=false;
