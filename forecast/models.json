@@ -384,9 +384,9 @@
      "title": "VIX"
     }
    },
-   "computed_at": "2026-12-20T09:40:42+03:00",
+   "computed_at": "2026-12-20T19:25:38+03:00",
    "gold": "дневного ряда золота в открытых источниках без ключа нет (FRED LBMA снят, Yahoo 429, LBMA 403)",
-   "bytes": 1323008
+   "bytes": 1327104
   },
   "hapi": {
    "ok": true,
@@ -398,7 +398,7 @@
    "countries": 38,
    "bytes": 1744896,
    "lag_days": 14,
-   "computed_at": "2026-12-19T19:32:37+03:00",
+   "computed_at": "2026-12-20T19:37:11+03:00",
    "source": "HDX HAPI coordination-context/conflict-events (помесячные агрегаты ACLED, admin 0)",
    "note": "В модели месяц доступен только через 14 суток после конца периода — без утечки будущего."
   },
