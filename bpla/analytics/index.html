@@ -139,6 +139,11 @@
     transform:translate(-50%,-50%); position:relative; border-radius:3px; }
   .bpla-hl:after { content:""; position:absolute; inset:6px; border:2px solid #fff; border-radius:1px; }
   .bpla-arr { width:7px; height:7px; transform:translate(-50%,-50%) rotate(45deg); border:1px solid #0b0e14; }
+  /* t355u: переключатель подписей объектов */
+  #lbltg.on { border-color:var(--accent); color:var(--accent); }
+  #map.bpla-hide-labels .bpla-obj .nm, #map.bpla-hide-labels .bpla-sq span, #map.bpla-hide-labels .bpla-stat span,
+  #map.bpla-hide-labels .leaflet-tooltip.lblp { display:none !important; }
+  #map.bpla-hide-labels .bpla-obj { padding:1px 4px; height:18px; }
   @media (max-width:760px) {
     .bpla-obj .nm { max-width:95px; }
     .mlg { max-width:225px; font-size:10.5px; }
@@ -233,7 +238,7 @@ function drawSlbar(){
     SL.forEach(function(x,i){ h+='<option value="'+i+'"'+(i===ci?' selected':'')+'>'+sliceLabel(x,i)+'</option>'; });
     h+='</select><button type="button" id="sln" title="Следующий (новее)">▶</button><button type="button" id="sll">актуальный</button></div>';
   }
-  h+='<h2>Карта</h2><div class="row"><button type="button" data-fly="55.2,29.5,6">Беларусь</button><button type="button" data-fly="55.75,37.6,7">Москва</button><button type="button" data-fly="59.9,30.3,8">Санкт-Петербург</button><button type="button" data-fly="45.3,36.5,7">Крым / Юг</button><button type="button" data-fly="53.5,25,5">Европа</button></div>';
+  h+='<h2>Карта</h2><div class="row"><button type="button" data-fly="55.2,29.5,6">Беларусь</button><button type="button" data-fly="55.75,37.6,7">Москва</button><button type="button" data-fly="59.9,30.3,8">Санкт-Петербург</button><button type="button" data-fly="45.3,36.5,7">Крым / Юг</button><button type="button" data-fly="53.5,25,5">Европа</button><button type="button" id="lbltg" aria-pressed="true" title="Показать или скрыть подписи и названия объектов на карте (название остаётся во всплывающей подсказке и в карточке по клику)">Подписи: вкл</button></div>';
   h+='<h2>Период (дата события; иначе дата публикации)</h2><div class="row"><input type="date" id="d1"> — <input type="date" id="d2"></div><div class="row" id="presets"></div><div class="row nm-slider" id="nmslider"></div>';
   h+='<h2>Фильтры событий</h2><div class="row"><select id="fet" title="Тип события">'+EV_T.map(function(x){return '<option value="'+x[0]+'"'+(EF.t===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join("")+'</select>'+
      '<select id="fer" title="Регион">'+EV_R.map(function(x){return '<option value="'+x[0]+'"'+(EF.r===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join("")+'</select></div>'+
@@ -246,6 +251,9 @@ function drawSlbar(){
     $("slp").disabled=ci>=SL.length-1; $("sln").disabled=ci<=0; $("sll").disabled=ci===0;
     $("slp").onclick=function(){ showSlice(ci+1); }; $("sln").onclick=function(){ showSlice(ci-1); }; $("sll").onclick=function(){ showSlice(0); };
   }
+  (function(){ var LK="bpla_map_labels_v1", tb=$("lbltg"), on=true; try{ on=localStorage.getItem(LK)!=="0"; }catch(e){}
+    function ap(){ var mp=$("map"); if(mp) mp.classList.toggle("bpla-hide-labels",!on); if(tb){ tb.textContent="Подписи: "+(on?"вкл":"выкл"); tb.className=on?"on":""; tb.setAttribute("aria-pressed",on?"true":"false"); } }
+    window.bplaLblApply=ap; ap(); if(tb) tb.onclick=function(){ on=!on; try{ localStorage.setItem(LK,on?"1":"0"); }catch(e){} ap(); }; })();
   Array.prototype.forEach.call($("slbar").querySelectorAll("[data-fly]"),function(b){ b.onclick=function(){ var v=b.getAttribute("data-fly").split(","); if(map) map.setView([+v[0],+v[1]],+v[2]); }; });
   var d1=$("d1"), d2=$("d2"), mx=s.as_of.slice(0,10), mn=s.from||mx;
   PD.mn=mn; PD.mx=mx; PD.d1=mn; PD.d2=mx; d1.value=mn; d2.value=mx; d1.min=d2.min=mn; d1.max=d2.max=mx;
@@ -290,7 +298,7 @@ function doHL(el){ if(!map) return; if(HLel===el){ clearHL(); return; } clearHL(
   if(el.getAttribute("data-hll") && pts.length>1){ L.polyline(pts,{color:"#ffffff",weight:9,opacity:.3}).addTo(HL); L.polyline(pts,{color:c,weight:4,opacity:1}).addTo(HL); }
   pts.forEach(function(p,i){ var ic=L.divIcon({className:"bpla-ic",html:'<div class="bpla-hl" style="border-color:'+c+'"></div>',iconSize:[0,0]});
     var m=L.marker(p,{icon:ic,zIndexOffset:950});
-    if(i===0 && t) m.bindTooltip(t,{permanent:true,direction:"right",offset:[14,0],className:"lbl"}); m.addTo(HL); });
+    if(i===0 && t) m.bindTooltip(t,{permanent:true,direction:"right",offset:[14,0],className:"lbl lblp"}); m.addTo(HL); });
   HL.addTo(map); HLel=el; el.classList.add("hlsel");
   if(pts.length>1) map.fitBounds(L.latLngBounds(pts).pad(0.25),{maxZoom:8}); else map.setView(pts[0],Math.max(map.getZoom(),6));
   if(window.innerWidth<=760){ try{ $("map").scrollIntoView({behavior:"smooth"}); }catch(e){} } }
@@ -329,7 +337,7 @@ function drawLayers(){
       var dt=(EF.t && p.byd_t && p.byd_t[EF.t])?EF.t:(p.dom_t||"atk");
       var oc=dt==="atk"?"#f97316":(dt==="inc"?"#a78bfa":"#38bdf8");
       var showNm=(zm>=6 || p.prio);
-      var h='<div class="bpla-obj'+(showNm?'':' compact')+'" style="--mc:'+oc+'">'+evSvg(dt,oc)+'<span class="nm">'+escH(p.name)+'</span><span class="cnt">'+nn+'</span></div>';
+      var h='<div class="bpla-obj'+(showNm?'':' compact')+'" title="'+escH(p.name)+'" style="--mc:'+oc+'">'+evSvg(dt,oc)+'<span class="nm">'+escH(p.name)+'</span><span class="cnt">'+nn+'</span></div>';
       m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:600+(p.prio?120:0)+Math.min(80,nn)});
       tip=p.name+" · "+nn+" ноч."+(p.kind?" ("+p.kind+")":""); permTip=false;
     } else if(p.et && nn!==null){
@@ -337,7 +345,7 @@ function drawLayers(){
       m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:300+Math.min(100,nn)});
       tip=(p.name?p.name+" · ":"")+({pvo:"ПВО/перехват",atk:"атака",inc:"залёт"}[p.et]||p.et)+": "+nn+" ноч."; permTip=false;
     } else if(p.sq){
-      var h='<div class="bpla-sq" style="--mc:'+col+'">'+evSvg("inc",col)+'<span>'+escH(p.lbl||"инцидент")+'</span></div>';
+      var h='<div class="bpla-sq" title="'+escH(p.lbl||"инцидент")+'" style="--mc:'+col+'">'+evSvg("inc",col)+'<span>'+escH(p.lbl||"инцидент")+'</span></div>';
       m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:450});
       tip=""; permTip=false;
     } else if(p.perm){
@@ -347,14 +355,14 @@ function drawLayers(){
       m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:220});
     } else if(p.lbl && (nn!==null || (p.r||0)>=7)){
       var parts=p.lbl.split(":"); var nm_=parts[0], cnt_=parts.length>1?parts.slice(1).join(":").trim():(nn!=null?String(nn):"");
-      var h='<div class="bpla-stat" style="--mc:'+col+'"><span>'+escH(nm_)+'</span>'+(cnt_?'<b>'+escH(cnt_)+'</b>':'')+'</div>';
+      var h='<div class="bpla-stat" title="'+escH(p.lbl)+'" style="--mc:'+col+'"><span>'+escH(nm_)+'</span>'+(cnt_?'<b>'+escH(cnt_)+'</b>':'')+'</div>';
       m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:h,iconSize:[0,0]}),zIndexOffset:400});
       tip=""; permTip=false;
     } else {
       m=L.marker(p.ll,{icon:L.divIcon({className:"bpla-ic",html:'<div class="bpla-ep" style="--mc:'+col+';--mbg:'+col+'"></div>',iconSize:[0,0]}),zIndexOffset:200});
     }
     if(p.pop) m.bindPopup(p.pop);
-    if(tip) m.bindTooltip(tip,{permanent:permTip,direction:"right",offset:[8,0],className:"lbl"});
+    if(tip) m.bindTooltip(tip,{permanent:permTip,direction:"right",offset:[8,0],className:permTip?"lbl lblp":"lbl"});
     m.addTo(grp(p.g));
   });
   if(!onSet){ onSet={}; (M.on||[]).forEach(function(n){ onSet[n]=1; }); }
@@ -366,6 +374,7 @@ function render(P){
   document.body.className="open";
   SL=(P.slices&&P.slices.length)?P.slices:[{id:"x",as_of:P.as_of,from:(P.as_of||"").slice(0,10),html:P.html,map:P.map,counts:P.counts,new:{first:true}}];
   if(map){ map.remove(); map=null; } G={}; lc=null; onSet=null;
+  setTimeout(function(){ if(window.bplaLblApply) window.bplaLblApply(); },0);
   map=L.map("map",{attributionControl:false,zoomControl:false,minZoom:4,maxZoom:12});
   L.control.zoom({position:"topleft"}).addTo(map); L.control.scale({position:"bottomleft",imperial:false}).addTo(map);
   var lg=L.control({position:"bottomright"}); lg.onAdd=function(){ var d=L.DomUtil.create("div","mlg");   /* t351u: легенда структурированных индикаторов */
