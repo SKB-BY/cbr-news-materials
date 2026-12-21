@@ -42,6 +42,7 @@ INDEXNOW_KEY = hashlib.sha256(b"cbr-kontur-iosint-by-indexnow-t199u").hexdigest(
 NAV = [
     ("Главная", ""),
     ("Актуальный отчёт", REPORT_HTML),
+    ("Карта напряжённости", "tension/"),  # t362u
     ("ИИД-100", "iid/"),
     ("Таймлайн сюжетов", "iid/timeline/"),
     ("Прогноз 15 суток", "forecast/"),  # t225u
