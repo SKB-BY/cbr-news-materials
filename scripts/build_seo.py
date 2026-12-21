@@ -428,6 +428,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="{html.escape(css)}?v=t248u">
+<link rel="stylesheet" href="{html.escape(prefix)}news-map/kontur_pdf_report.css?v=t360u">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {extra_head}
 </head>
@@ -446,6 +447,7 @@ def chrome(title: str, desc: str, canonical: str, as_of: str, body: str, crumbs:
 <footer class="cbr-foot">{html.escape(SITE_NAME)} · сведения на {html.escape(as_of or '—')} Europe/Minsk · <a href="https://github.com/SKB-BY/cbr-news-materials">репозиторий</a> · <a href="https://github.com/SKB-BY/cbr-news-materials/issues/new/choose" rel="noopener">обратная связь</a><br>© 2026 {html.escape(AUTHOR)}. Все права защищены. Разработчик — {html.escape(AUTHOR)}. · новости — собственность их источников</footer>
 <script src="{html.escape(asof_js)}"></script>
 <script src="{html.escape(explain_js)}"></script>
+<script src="{html.escape(prefix)}news-map/kontur_pdf_report.js?v=t360u"></script>
 </body>
 </html>
 """
