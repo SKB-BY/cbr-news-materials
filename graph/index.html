@@ -223,9 +223,10 @@ const KIND = {
   company:{label:"Компания", color:"#1a56c4", shape:"ellipse"},
   research:{label:"НИИ / университет / лаборатория", color:"#0e7490", shape:"hexagon"},
   person:{label:"Публичное лицо", color:"#b45fcf", shape:"triangle"},
+  vessel:{label:"Судно «теневого флота» (IMO)", color:"#dc2626", shape:"diamond"},
   external:{label:"Внешний узел (нет в реестре)", color:"#d08a1e", shape:"octagon"}
 };
-const GROUP = {"реестр":{label:"Реестр (основание + URL)", color:"#16a34a"}, "DARPA":{label:"DARPA (evidence_url, darpa.mil)", color:"#0e7490"}, "контур":{label:"Контур (цитаты из материалов)", color:"#9333ea"}};
+const GROUP = {"реестр":{label:"Реестр (основание + URL)", color:"#16a34a"}, "DARPA":{label:"DARPA (evidence_url, darpa.mil)", color:"#0e7490"}, "контур":{label:"Контур (цитаты из материалов)", color:"#9333ea"}, "санкции ЕС":{label:"Санкции ЕС (пакеты 1–22, Официальный журнал ЕС)", color:"#dc2626"}};
 const SCOL = {"-2":"#e5484d","-1":"#f08c3a","0":"#8b98a8","1":"#9fdc8a","2":"#2fd36b"};
 function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 function st(c){ if(!c||c.length!==2) return ""; if(c[1]==="1") return "новость"; if(c[1]==="2"&&"АБВ".includes(c[0])) return "утверждение"; return "слух"; }

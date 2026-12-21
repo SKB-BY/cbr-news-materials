@@ -219,6 +219,13 @@
         <div class="row"><button type="button" id="freset" class="f" style="width:auto;cursor:pointer">Сбросить фильтры</button><span class="muted" id="fstate"></span></div>
       </div>
       <select class="f" id="fsrc"><option value="">Узлы: реестр и контур</option><option value="реестр">только реестр</option><option value="контур">только контур (нет в реестре)</option><option value="nopt">только без точки на карте</option></select>
+      <div id="eu-sanc-box" style="margin:8px 0;padding:8px 10px;border:1px solid #dc262666;border-radius:8px;background:rgba(127,29,29,.14)">
+        <label style="display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;cursor:pointer"><input type="checkbox" id="eu-sanc-on" checked> Санкции ЕС (пакеты 1–22, РФ и РБ)</label>
+        <div style="display:flex;gap:4px;margin-top:6px">
+          <select class="f" id="eu-sanc-pkg" style="font-size:11.5px;margin:0"><option value="22_blr">22-й пакет + РБ (по умолч.)</option><option value="22">Только 22-й пакет (17.12.2026)</option><option value="blr">Только РБ (EU-BLR)</option><option value="2026">Пакеты 2026 г. (20–22)</option><option value="all">Все геопривязанные (1–22)</option></select>
+        </div>
+        <div id="eu-sanc-stat" class="muted" style="font-size:11px;margin-top:4px"></div>
+      </div>
       <div class="muted" id="orgs-h"></div>
       <ul id="orgs"></ul>
       <h2 id="unloc-h">Без точки на карте</h2>
@@ -323,6 +330,7 @@ function card(n){
   const rel = D.links.filter(l=>l.from===n.id||l.to===n.id).map(l=>
     `<li><b>${esc(LINK[l.type].short)}</b>: ${esc(short(byId[l.from]))} → ${esc(short(byId[l.to]))}. ${esc(l.basis)}<br>${urls(l.source)}</li>`).join("");
   let h=`<div class="pp"><h3>${esc(n.name)}</h3><span class="tag" style="background:${KIND[c].color}">${esc(KIND[c].label)}</span>`;
+  if(C.nodes[n.id] && C.nodes[n.id].eu_sanc){ const _es=C.nodes[n.id].eu_sanc; h+=` <span class="tag" style="background:#b91c1c;color:#fff">Санкции ЕС (пакет ${esc((_es.k||[]).join(", "))})</span>`; }
   if(c==="threat") h+=`<div class="warn">Объект анализа угроз и цепочек поставок. Запись в реестре — для картирования, не признак сотрудничества.</div>`;
   if(isApprox(n)) h+=approxBlock(n);
   const row=(k,v)=> v?`<dt>${k}</dt><dd>${v}</dd>`:"";
@@ -495,7 +503,43 @@ fetch("vendor/countries_ref.json").then(r=>r.ok?r.json():null).then(d=>{
 const LIVE = C.live || null, NEWP = new Set((LIVE&&LIVE.new_pts)||[]);
 const vis = {contour:true, program:true, agency:true, research:true, company:true, outside:true, cis:true, threat:true, external:true};
 const markers = {}, lines = [];
-const mLayer = L.layerGroup().addTo(map), lLayer = L.layerGroup().addTo(map);
+const mLayer = L.layerGroup().addTo(map), lLayer = L.layerGroup().addTo(map), euLayer = L.layerGroup().addTo(map);
+function renderEuSanctionsLayer(){
+  euLayer.clearLayers();
+  const box = document.getElementById("eu-sanc-box"), stat = document.getElementById("eu-sanc-stat");
+  const EUS = C.eu_sanctions;
+  if(!EUS || !EUS.points || !EUS.points.length){ if(box) box.style.display="none"; return; }
+  const on = document.getElementById("eu-sanc-on") && document.getElementById("eu-sanc-on").checked;
+  const mode = (document.getElementById("eu-sanc-pkg")||{}).value || "22_blr";
+  if(!on){ if(stat) stat.textContent = "Слой выключен · всего точек: " + EUS.total; return; }
+  const pts = EUS.points.filter(function(p){
+    const ks = p.k || [], ps = p.p || [];
+    if(mode==="22") return ks.indexOf("22")>=0;
+    if(mode==="blr") return ps.indexOf("EU-BLR")>=0;
+    if(mode==="22_blr") return ks.indexOf("22")>=0 || ps.indexOf("EU-BLR")>=0;
+    if(mode==="2026") return (p.d||"").indexOf("2026-")===0;
+    return true;
+  });
+  const byCoord = {};
+  pts.forEach(function(p){ const k = p.lat+","+p.lon; (byCoord[k]=byCoord[k]||[]).push(p); });
+  Object.keys(byCoord).forEach(function(k){
+    const arr = byCoord[k], p0 = arr[0];
+    const isBlr = arr.some(function(x){ return (x.p||[]).indexOf("EU-BLR")>=0; });
+    const is22 = arr.some(function(x){ return (x.k||[]).indexOf("22")>=0; });
+    const col = isBlr ? "#d97706" : (is22 ? "#dc2626" : "#991b1b");
+    const rad = Math.min(13, 5 + Math.floor(Math.log2(arr.length + 1) * 2.2));
+    const mk = L.circleMarker([p0.lat, p0.lon], {radius:rad, color:"#fff", weight:1.2, fillColor:col, fillOpacity:0.86});
+    const rows = arr.slice(0, 12).map(function(x){
+      return '<li style="margin:3px 0"><b>'+esc(x.n)+'</b> <span class="muted">('+esc((x.p||[]).join("/"))+' · пакет '+esc((x.k||[]).join(", "))+(x.d?' · '+esc(x.d):'')+')</span>'+(x.r?'<br><span style="font-size:11px">'+esc(x.r)+'</span>':'')+'</li>';
+    }).join("");
+    const more = arr.length > 12 ? '<p class="muted">…и ещё '+(arr.length-12)+' организаций в этой точке.</p>' : "";
+    mk.bindPopup('<div class="pp"><h3>'+esc(p0.pl || "Точка санкций ЕС")+'</h3><span class="tag" style="background:'+col+';color:#fff">Санкции ЕС: '+arr.length+' орг./объектов</span><ul style="margin:6px 0 4px 16px;padding:0;font-size:12px">'+rows+'</ul>'+more+'<p class="muted" style="font-size:11px">Источник: Официальный журнал ЕС · <a href="../vpo/" style="color:#60a5fa">Таблица 22 пакетов (ВПО)</a> · <a href="../graph/" style="color:#60a5fa">Граф связей</a></p></div>', {maxWidth:360});
+    mk.addTo(euLayer);
+  });
+  if(stat) stat.textContent = "Показано: "+pts.length+" из "+EUS.total+" орг. ("+Object.keys(byCoord).length+" локаций) · совпадений с реестром: "+(EUS.matched_nodes||0);
+}
+["eu-sanc-on","eu-sanc-pkg"].forEach(function(id){ const el=document.getElementById(id); if(el) el.addEventListener("change", renderEuSanctionsLayer); });
+setTimeout(renderEuSanctionsLayer, 80);
 let showApprox = true;
 function visibleAt(p){ return p.nodes.filter(n=>vis[cat(n)] && (showApprox || !isApprox(n)) && matchGeo(n)); }
 function makeMarker(p){

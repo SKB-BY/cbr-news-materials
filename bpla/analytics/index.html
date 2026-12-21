@@ -140,6 +140,11 @@
   .bpla-hl:after { content:""; position:absolute; inset:6px; border:2px solid #fff; border-radius:1px; }
   .bpla-arr { width:7px; height:7px; transform:translate(-50%,-50%) rotate(45deg); border:1px solid #0b0e14; }
   /* t355u: переключатель подписей объектов */
+  .hyp-arr { background:transparent !important; border:2px solid #facc15; }
+  .hyp-st { color:#facc15; font-weight:600; }
+  .hyp-src { margin-top:4px; font-size:12px; }
+  .hyp-src q { color:var(--muted,#9aa4b2); }
+  .leaflet-popup-content .hyp-pop { max-width:360px; }
   #lbltg.on { border-color:var(--accent); color:var(--accent); }
   #map.bpla-hide-labels .bpla-obj .nm, #map.bpla-hide-labels .bpla-sq span, #map.bpla-hide-labels .bpla-stat span,
   #map.bpla-hide-labels .leaflet-tooltip.lblp { display:none !important; }
@@ -312,12 +317,43 @@ function evSvg(t,col){
   if(t==="inc") return '<svg viewBox="0 0 12 12"><polygon points="6,1 11.2,10.5 0.8,10.5" fill="'+col+'" stroke="#0b0e14" stroke-width="0.9"/></svg>';
   return '<svg viewBox="0 0 12 12"><path d="M6 1L10.5 2.8V6.2C10.5 8.8 8.5 10.5 6 11.3C3.5 10.5 1.5 8.8 1.5 6.2V2.8Z" fill="'+col+'" stroke="#0b0e14" stroke-width="0.9"/></svg>';
 }
+/* t357u: предполагаемые маршруты атак (РФ-Запад / Крым / Калининград) — период по списку подтверждающих ночей l.nights; слой выключен по умолчанию */
+function hypNights(l){ return (l.nights||[]).filter(function(n){ return inP(n); }); }
+function hypIn(a){ return (a||[]).filter(function(n){ return inP(n); }).length; }
+function hypPopup(l,ns){
+  var h='<div class="hyp-pop"><b>'+escH(l.name)+'</b><br><span class="hyp-st">Предположение на основе открытых источников — обобщение сообщений, не трек аппарата</span>.';
+  h+='<br>Направление: '+escH((l.path||[]).join(' → '));
+  if(l.alert){
+    h+='<br>Эпизодов тревоги в выбранном периоде: <b>'+ns.length+'</b> — тревога, угроза не подтверждена.';
+  } else {
+    h+='<br>Подтверждающих ночей в выбранном периоде: <b>'+ns.length+'</b>';
+    h+='<br>Из них: направление прямо указано в сообщении — '+hypIn(l.expl)+'; совпадения событий в соседних регионах в одну ночь — '+hypIn(l.coin)+'; предупреждения мониторинговых каналов — '+hypIn(l.warn);
+  }
+  if(l.note) h+='<br><i>'+escH(l.note)+'</i>';
+  h+='<br>Ночи: '+ns.slice(-12).reverse().map(dmy).join(', ')+(ns.length>12?' …':'');
+  var links=[], seen={};
+  ns.slice().reverse().forEach(function(n){ ((l.ev||{})[n]||[]).forEach(function(e){ if(e.u && !seen[e.u] && links.length<8){ seen[e.u]=1; links.push('<div class="hyp-src">'+dmy(n)+' · <a href="'+escH(e.u)+'" target="_blank" rel="noopener noreferrer">источник</a> — <span class="muted">'+escH(e.k)+'</span>'+(e.q?'<br><q>'+escH(e.q)+'</q>':'')+'</div>'); } }); });
+  if(links.length) h+='<div class="hyp-srcs"><b>Первоисточники:</b>'+links.join('')+'</div>';
+  return h+'</div>';
+}
+function drawHyp(l,grp){
+  if(!inFx(l)) return; var ns=hypNights(l); if(!ns.length) return;
+  var w=1.6+Math.min(2.4,Math.log(1+ns.length)/1.5);
+  var pl=L.polyline(l.pts,{color:l.color,weight:w,opacity:.9,dashArray:l.dash||"2 7",className:"hyp-route"});
+  pl.bindPopup(function(){ return hypPopup(l,hypNights(l)); },{maxWidth:380}); pl.addTo(grp(l.g));
+  for(var i=1;i<l.pts.length-1;i++){ /* t351u: промежуточные точки — конкретные названные места */
+    var nm=(l.path||[])[i]||'';
+    L.circleMarker(l.pts[i],{radius:3.5,color:l.color,weight:1.5,fillColor:'#0b0e14',fillOpacity:.9,className:'hyp-mid'}).bindTooltip(escH(nm),{direction:'top',className:'lbl'}).bindPopup(function(){ return hypPopup(l,hypNights(l)); },{maxWidth:380}).addTo(grp(l.g));
+  }
+  var e=l.pts[l.pts.length-1];
+  L.marker(e,{icon:L.divIcon({className:'bpla-ic',html:'<div class="bpla-arr hyp-arr" style="border-color:'+l.color+'"></div>',iconSize:[0,0]}),zIndexOffset:100}).bindPopup(function(){ return hypPopup(l,hypNights(l)); },{maxWidth:380}).addTo(grp(l.g));
+}
 function drawLayers(){
   if(!map) return; var M=SL[ci].map; var zm=map.getZoom();
   if(lc){ map.removeControl(lc); lc=null; }
   Object.keys(G).forEach(function(n){ map.removeLayer(G[n]); }); G={};
   function grp(n){ return G[n]||(G[n]=L.layerGroup()); }
-  (M.lines||[]).forEach(function(l){ if(!inP(l.d) || !inFx(l)) return;
+  (M.lines||[]).forEach(function(l){ if(l.hyp){ drawHyp(l,grp); return; } if(!inP(l.d) || !inFx(l)) return;
     var pl=L.polyline(l.pts,{color:l.color,weight:l.w||3,opacity:l.op==null?.8:l.op,dashArray:l.dash||null}); if(l.pop) pl.bindPopup(l.pop); pl.addTo(grp(l.g));
     if(l.arrow){ var e=l.pts[l.pts.length-1];
       L.marker(e,{icon:L.divIcon({className:"bpla-ic",html:'<div class="bpla-arr" style="background:'+l.color+'"></div>',iconSize:[0,0]}),zIndexOffset:100}).bindPopup(l.pop||"").addTo(grp(l.g)); }
@@ -388,6 +424,11 @@ function render(P){
       '<div class="lg-row"><span class="lg-ic"><span style="display:inline-block;width:8px;height:8px;background:#f2555a;transform:rotate(45deg)"></span></span>вероятно (балл ≥0,7) · сплошная линия</div>'+
       '<div class="lg-row"><span class="lg-ic"><span style="display:inline-block;width:8px;height:8px;background:rgba(242,85,90,.55);border:1px solid #f2555a;transform:rotate(45deg)"></span></span>возможно (0,45–0,7)</div>'+
       '<div class="lg-row"><span class="lg-ic"><span style="display:inline-block;width:8px;height:8px;border:1px dashed #f2555a;transform:rotate(45deg)"></span></span>не подтверждено (&lt;0,45) · пунктир</div>'+
+      '<b>Предполагаемые маршруты атак</b> (слой выключен по умолчанию)'+
+      '<div class="lg-row"><span class="lg-ic"><span style="display:inline-block;width:22px;border-top:2px dotted #facc15"></span></span>Запад РФ · предположение по открытым данным</div>'+
+      '<div class="lg-row"><span class="lg-ic"><span style="display:inline-block;width:22px;border-top:2px dotted #a3e635"></span></span>Северо-Запад РФ (Санкт-Петербург / Лен. обл.)</div>'+
+      '<div class="lg-row"><span class="lg-ic"><span style="display:inline-block;width:22px;border-top:2px dotted #fb7185"></span></span>Крым</div>'+
+      '<div class="lg-row"><span class="lg-ic"><span style="display:inline-block;width:22px;border-top:2px dotted #c084fc"></span></span>Калининградская обл. (тревога, угроза не подтверждена)</div>'+
       '<div class="lg-row"><span class="lg-pill" style="background:#ffd166;color:#0b0e14;border-color:#fff">НОВОЕ</span>новое в срезе · рамка — выбрано слева</div></details>';
     L.DomEvent.disableClickPropagation(d); return d; }; lg.addTo(map);
   var osm="https://tile.openstreetmap.org/{z}/{x}/{y}.png", to={maxZoom:19,crossOrigin:true};

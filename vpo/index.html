@@ -944,11 +944,79 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
   renderWb();
 
   var EUS = VES.eu_sanctions_sample || [];
-  document.getElementById("ves-eu-badge").textContent = nf(VES.eu_sanctions_total,0) + " режимов";
-  document.getElementById("ves-eu-body").innerHTML = EUS.length ? '<table class="vt"><thead><tr><th>ID</th><th>Санкционный режим ЕС</th><th>Пояснение</th></tr></thead><tbody>' +
-    EUS.map(function(x){
-      return '<tr><td class="num">'+esc(x.code)+'</td><td><b>'+esc(x.name)+'</b></td><td class="vt-note">'+esc(x.notes)+'</td></tr>';
-    }).join("") + '</tbody></table>' : '<p class="vt-note">Нет данных Карты санкций ЕС.</p>';
+  var EUF = VES.eu_sanctions_full || null;
+  var euHost = document.getElementById("ves-eu-body");
+  if (EUF && EUF.totals) {
+    document.getElementById("ves-eu-badge").textContent = "22 пакета · " + nf(EUF.totals.unique_targets,0) + " фигурантов РФ/РБ";
+    var p22 = EUF.package_22 || {};
+    var bp = EUF.by_program || {};
+    var html = '<div style="border:1px solid #ef444466;background:rgba(127,29,29,.22);border-radius:10px;padding:12px 14px;margin-bottom:14px">' +
+      '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px">' +
+      '<b style="color:#fca5a5;font-size:14px">22-й пакет санкций ЕС против РФ и РБ (17–18.12.2026)</b>' +
+      '<span style="font-size:12px;color:#fecaca;background:#7f1d1d;padding:2px 8px;border-radius:999px">'+nf(p22.unique_entries,0)+' уникальных фигурантов · '+nf(p22.vessels_added,0)+' судов · продление до конца 2029</span></div>' +
+      '<ul style="margin:6px 0 8px 18px;padding:0;font-size:12.5px;line-height:1.5;color:#e2e8f0">' +
+      (p22.highlights_ru || []).map(function(h){ return '<li>'+esc(h)+'</li>'; }).join("") +
+      '</ul>' +
+      '<div style="font-size:11.5px;color:#cbd5e1"><b>Акты Официального журнала ЕС:</b> ' + esc((p22.acts || []).join(", ")) + '</div>' +
+      (p22.belarus_entries && p22.belarus_entries.length ? '<div style="font-size:11.5px;color:#fde68a;margin-top:6px"><b>Субъекты РБ в 22-м пакете ('+p22.belarus_entries.length+'):</b> ' +
+        p22.belarus_entries.map(function(b){ return esc(b.name)+' ('+esc(b.date)+')'; }).join(" · ") + '</div>' : '') +
+      '</div>';
+
+    html += '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;margin-bottom:14px">' +
+      '<div style="background:#0f172a;border:1px solid #334155;border-radius:8px;padding:9px"><div style="font-size:11px;color:#94a3b8">Всего фигурантов РФ/РБ</div><div style="font-size:19px;font-weight:700;color:#f8fafc">'+nf(EUF.totals.unique_targets,0)+'</div><div style="font-size:10.5px;color:#94a3b8">4 программы ЕС</div></div>' +
+      '<div style="background:#0f172a;border:1px solid #334155;border-radius:8px;padding:9px"><div style="font-size:11px;color:#94a3b8">Организации и компании</div><div style="font-size:19px;font-weight:700;color:#93c5fd">'+nf(EUF.totals.organizations,0)+'</div><div style="font-size:10.5px;color:#94a3b8">+ '+nf(EUF.totals.assets,0)+' объектов (НПЗ, порты)</div></div>' +
+      '<div style="background:#0f172a;border:1px solid #334155;border-radius:8px;padding:9px"><div style="font-size:11px;color:#94a3b8">Физические лица</div><div style="font-size:19px;font-weight:700;color:#fcd34d">'+nf(EUF.totals.persons,0)+'</div><div style="font-size:10.5px;color:#94a3b8">без персональных контактов</div></div>' +
+      '<div style="background:#0f172a;border:1px solid #334155;border-radius:8px;padding:9px"><div style="font-size:11px;color:#94a3b8">Суда «теневого флота»</div><div style="font-size:19px;font-weight:700;color:#fca5a5">'+nf(EUF.totals.vessels,0)+'</div><div style="font-size:10.5px;color:#94a3b8">с номерами IMO</div></div>' +
+      '<div style="background:#0f172a;border:1px solid #334155;border-radius:8px;padding:9px"><div style="font-size:11px;color:#94a3b8">Программа по Беларуси</div><div style="font-size:19px;font-weight:700;color:#86efac">'+nf(bp["EU-BLR"]||0,0)+'</div><div style="font-size:10.5px;color:#94a3b8">Регламент 765/2006 (EU-BLR)</div></div>' +
+      '<div style="background:#0f172a;border:1px solid #334155;border-radius:8px;padding:9px"><div style="font-size:11px;color:#94a3b8">Подтверждённые связи</div><div style="font-size:19px;font-weight:700;color:#c4b5fd">'+nf(EUF.totals.relations,0)+'</div><div style="font-size:10.5px;color:#94a3b8">нанесены на <a href="../graph/" style="color:#93c5fd">Граф связей</a></div></div>' +
+      '</div>';
+
+    html += '<div style="font-size:11.5px;color:#94a3b8;margin-bottom:10px"><b>Пояснение программ ЕС:</b> <b>EU-UKR</b> ('+nf(bp["EU-UKR"]||0,0)+') — персональные и корпоративные санкции по Регламенту 269/2014; <b>EU-RUS</b> ('+nf(bp["EU-RUS"]||0,0)+') — секторальные ограничения и суда по Регламенту 833/2014; <b>EU-BLR</b> ('+nf(bp["EU-BLR"]||0,0)+') — санкции в отношении Республики Беларусь (765/2006); <b>EU-RUSDA</b> ('+nf(bp["EU-RUSDA"]||0,0)+') — режим против гибридной деятельности (2024/2642). Часть фигурантов входит в два режима одновременно. Также см. <a href="../map/" style="color:#93c5fd">Карту реестра</a> и <a href="../iid/" style="color:#93c5fd">ИИД-100</a>.</div>';
+
+    html += '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px" id="ves-pkg-flt">' +
+      '<button type="button" class="pill on" data-f="all">Все пакеты (1–22)</button>' +
+      '<button type="button" class="pill" data-f="blr">Затрагивают РБ</button>' +
+      '<button type="button" class="pill" data-f="2026">2026 год (20–22)</button>' +
+      '</div><div id="ves-pkg-tbl"></div>';
+
+    if (EUS.length) {
+      html += '<details style="margin-top:12px"><summary style="cursor:pointer;color:#93c5fd;font-size:12.5px">Показать общий список всех '+nf(VES.eu_sanctions_total,0)+' санкционных режимов мира (EU Sanctions Map)</summary>' +
+        '<table class="vt" style="margin-top:8px"><thead><tr><th>ID</th><th>Санкционный режим ЕС</th><th>Пояснение</th></tr></thead><tbody>' +
+        EUS.map(function(x){ return '<tr><td class="num">'+esc(x.code)+'</td><td><b>'+esc(x.name)+'</b></td><td class="vt-note">'+esc(x.notes)+'</td></tr>'; }).join("") +
+        '</tbody></table></details>';
+    }
+    euHost.innerHTML = html;
+
+    var PKGS = (EUF.packages || []).slice().reverse();
+    function renderPkgs(mode){
+      var list = PKGS.filter(function(p){
+        if (mode === "blr") return String(p.scope || "").indexOf("BLR") >= 0;
+        if (mode === "2026") return String(p.date || "").indexOf("2026-") === 0;
+        return true;
+      });
+      document.getElementById("ves-pkg-tbl").innerHTML = '<table class="vt"><thead><tr><th>Пакет</th><th>Дата</th><th>Контур</th><th class="num">Фигурантов</th><th>Ключевые меры и регламенты ЕС</th></tr></thead><tbody>' +
+        list.map(function(p){
+          var is22 = p.num === "22";
+          var st = is22 ? ' style="background:rgba(127,29,29,.22)"' : '';
+          return '<tr'+st+'><td><b>'+esc(p.num === "pre-2022" ? "База 2014–21" : (p.num === "21b-MIC" ? "ВПК (10.2026)" : "Пакет №"+p.num))+'</b></td>' +
+            '<td class="num">'+esc(p.date)+'</td><td>'+esc(p.scope)+'</td><td class="num"><b>'+nf(p.eu_journal_entries,0)+'</b></td>' +
+            '<td>'+esc(p.title)+'<div class="vt-note" style="margin-top:2px">'+esc((p.acts||[]).join(" · "))+'</div></td></tr>';
+        }).join("") + '</tbody></table>';
+    }
+    document.getElementById("ves-pkg-flt").addEventListener("click", function(ev){
+      var b = ev.target.closest("button[data-f]");
+      if (!b) return;
+      Array.prototype.forEach.call(document.getElementById("ves-pkg-flt").querySelectorAll("button"), function(x){ x.classList.toggle("on", x===b); });
+      renderPkgs(b.getAttribute("data-f"));
+    });
+    renderPkgs("all");
+  } else {
+    document.getElementById("ves-eu-badge").textContent = nf(VES.eu_sanctions_total,0) + " режимов";
+    euHost.innerHTML = EUS.length ? '<table class="vt"><thead><tr><th>ID</th><th>Санкционный режим ЕС</th><th>Пояснение</th></tr></thead><tbody>' +
+      EUS.map(function(x){
+        return '<tr><td class="num">'+esc(x.code)+'</td><td><b>'+esc(x.name)+'</b></td><td class="vt-note">'+esc(x.notes)+'</td></tr>';
+      }).join("") + '</tbody></table>' : '<p class="vt-note">Нет данных Карты санкций ЕС.</p>';
+  }
 })();
 </script>
 </body></html>

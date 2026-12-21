@@ -32,7 +32,11 @@ MINSK = timezone(timedelta(hours=3))
 csv.field_size_limit(10 ** 8)
 
 LINK_TYPES = {"contract": "контракт (реестр)", "partner": "партнёрство (реестр)", "structure": "структура (реестр)",
-              "ubo": "бенефициар (реестр)", "customer": "заказчик (реестр)"}
+              "ubo": "бенефициар (реестр)", "customer": "заказчик (реестр)",
+              "eu_owner": "бенефициар / руководитель (санкции ЕС)",
+              "eu_holding": "входит в холдинг / группу (санкции ЕС)",
+              "eu_shared_addr": "общий юрадрес (санкции ЕС)",
+              "eu_vessel": "капитан / оператор судна (санкции ЕС)"}
 DARPA_ROLES = {"performer": "исполнитель программы DARPA", "performer (grant)": "исполнитель по гранту DARPA",
                "prime": "головной исполнитель DARPA", "SETA": "SETA-поддержка DARPA", "grew-from": "выросла из программы DARPA"}
 
@@ -393,6 +397,42 @@ def build(roots):
                           basis="цитаты из материалов (контур)", url=ev[0][0], date=r.get("event_date") or "",
                           n=r.get("evidence_count") or len(ev), s2=s.get("score_pm2"), s1=s.get("score_pm1"), ev=ev,
                           **ev_meta(ev)))  # t197u-w3: oi/sp/nd/d0/d1 и у связей персон
+
+    # 5b) t356u (21.12.2026): подтверждённые связи санкций ЕС (пакеты 1-22, РФ и РБ)
+    for _eud in (Path("/agg/eu_sanctions"), Path("/data/setup/news-aggregator/eu_sanctions")):
+        _egp = _eud / "eu_sanctions_graph.json"
+        if _egp.exists():
+            try:
+                _eg = json.loads(_egp.read_text(encoding="utf-8"))
+                _eu_idmap = {}
+                for _en in _eg.get("nodes", []):
+                    _lbl = _en.get("label") or _en["id"]
+                    _ex_id = byname.get(norm(_lbl)) if _en.get("kind") != "person" else None
+                    if _ex_id and _ex_id in nodes:
+                        _eu_idmap[_en["id"]] = _ex_id
+                    else:
+                        _nid = "eu:" + _en["id"]
+                        _eu_idmap[_en["id"]] = _nid
+                        _ek = _en.get("kind")
+                        _mk = "person" if _ek == "person" else ("vessel" if _ek == "vessel" else "company")
+                        add_node(_nid, label=_lbl, kind=_mk, country=_en.get("country") or "",
+                                 src="санкции ЕС", n=1, url=_en.get("url") or "https://sanctionsmap.eu/",
+                                 role=_en.get("role") or "", reg=False)
+                for _i, _ee in enumerate(_eg.get("edges", [])):
+                    _sa = _eu_idmap.get(_ee["a"])
+                    _tb = _eu_idmap.get(_ee["b"])
+                    if _sa and _tb and _sa != _tb:
+                        edges.append(dict(
+                            id="eu:" + str(_i), s=_sa, t=_tb,
+                            type=LINK_TYPES.get(_ee.get("type"), _ee.get("type") or "санкции ЕС"),
+                            g="санкции ЕС",
+                            basis=_ee.get("basis") or "Официальный журнал ЕС",
+                            url=_ee.get("url") or "https://sanctionsmap.eu/",
+                            date="", n=1, s2=None, s1=None, ev=[],
+                        ))
+            except Exception as _ege:
+                print("t356u eu_sanctions graph warning:", str(_ege)[:200], file=sys.stderr)
+            break
 
     # 6) заготовка «названы в одном материале» — выключена
     if COMENTION_ENABLED:  # pragma: no cover

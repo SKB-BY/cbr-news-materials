@@ -246,6 +246,15 @@ table.iv-tbl tbody tr:hover td{background-image:linear-gradient(rgba(255,255,255
 <div id="iid-repro"></div>
 <p class="small">Выгрузка суточного ряда: <a href="#" id="iid-csv">CSV</a> · <a href="#" id="iid-json">JSON</a></p>
 <details open id="iid-series-details"><summary>Суточный ряд с промежуточными суммами</summary><div id="iid-viz8"></div><details style="margin-top:10px"><summary class="small muted">Полная таблица промежуточных сумм (N, M30, B, Σn, |M⁻|, ΣSubj, Σr, Σc)</summary><div style="overflow-x:auto"><table class="iid" id="iid-series"></table></div></details></details>
+
+<section id="iid-eu-sanctions" style="margin:22px 0;padding:16px 18px;border:1px solid #334155;border-radius:12px;background:#0f172a;color:#e2e8f0">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+    <h2 style="margin:0;font-size:17px;color:#f8fafc">Санкционный контекст ЕС против РБ и РФ (пакеты 1–22) и взаимосвязь с ИИД-100</h2>
+    <span id="iid-eu-badge" style="font-size:12px;background:#7f1d1d;color:#fecaca;padding:3px 10px;border-radius:999px"></span>
+  </div>
+  <p style="margin:0 0 12px;font-size:12.5px;color:#94a3b8;line-height:1.5">Справочный аналитический блок на основе официальных документов Совета ЕС (включая 22-й пакет от 17–18.12.2026). <b>Формула, калибровка и веса ИИД-100 (V=0,25 · O=0,25 · S=0,20 · R=0,15 · C=0,15) не изменены.</b></p>
+  <div id="iid-eu-body"></div>
+</section>
 </main>
 <footer class="cbr-copy">© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. · <a href="https://github.com/SKB-BY/cbr-news-materials/blob/main/LICENSE">Лицензия</a> · Новости — собственность их источников.</footer>
 <!-- t296u-kgate: данные открываются ключом «Аналитики» -->
@@ -1002,4 +1011,68 @@ function heat(){
 })();
 })();
 </script>
+<script src="eu_sanctions_iid.js"><\/script>
+<script type="text/cbr-deferred">
+(function(){
+  var E = window.IID_EU_SANCTIONS;
+  var I = window.IID || {};
+  var host = document.getElementById("iid-eu-body");
+  var badge = document.getElementById("iid-eu-badge");
+  if (!E || !host) return;
+  var esc = function(s){ return String(s==null?"":s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
+  var p22 = E.package_22 || {};
+  var bp = E.by_program || {};
+  if (badge) badge.textContent = "22 пакета · РБ (EU-BLR): " + (bp["EU-BLR"]||0) + " · всего РФ/РБ: " + ((E.totals||{}).unique_targets||0);
+
+  // Correlate 30-day ИИД-100 series with recent EU sanctions waves (especially 17-18.12.2026 22nd package)
+  var series = (I.series && I.series.days) || I.series_30d || I.days || [];
+  var pkgByDate = {};
+  (E.packages || []).forEach(function(p){ pkgByDate[p.date] = p; });
+  var matchedDays = [];
+  if (Array.isArray(series)) {
+    series.forEach(function(d){
+      var dt = d.date || d.day || "";
+      if (pkgByDate[dt] || dt === "2026-12-17" || dt === "2026-12-18") {
+        matchedDays.push({date: dt, iid: d.iid != null ? d.iid : d.index, n: d.N != null ? d.N : d.n, pkg: pkgByDate[dt] || pkgByDate["2026-12-17"]});
+      }
+    });
+  }
+
+  // Match current ИИД-100 stories mentioning sanctions or sanctioned Belarusian entities
+  var kws = (E.keywords || []).map(function(k){ return k.toLowerCase(); });
+  var stories = I.stories || I.top_stories || [];
+  var linkedStories = [];
+  if (Array.isArray(stories)) {
+    stories.forEach(function(st){
+      var txt = ((st.title||"") + " " + (st.title_ru||"") + " " + (st.summary||"")).toLowerCase();
+      var hit = kws.filter(function(k){ return txt.indexOf(k) >= 0; });
+      if (hit.length) linkedStories.push({st: st, hits: hit.slice(0,4)});
+    });
+  }
+
+  var h = '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:12px">' +
+    '<div style="background:#1e293b;border-radius:8px;padding:10px"><div style="font-size:11px;color:#94a3b8">22-й пакет ЕС (17–18.12.2026)</div><div style="font-size:15px;font-weight:700;color:#fca5a5;margin:3px 0">'+(p22.unique_entries||0)+' фигурантов (в т.ч. '+((p22.belarus_entries||[]).length)+' по РБ)</div><div style="font-size:11.5px;color:#cbd5e1">' +
+    (p22.belarus_entries||[]).map(function(b){ return esc(b.name); }).join(", ") + '</div></div>' +
+    '<div style="background:#1e293b;border-radius:8px;padding:10px"><div style="font-size:11px;color:#94a3b8">Совпадения волн санкций с рядом ИИД-100</div><div style="font-size:15px;font-weight:700;color:#93c5fd;margin:3px 0">'+(matchedDays.length ? matchedDays.length + ' дат в окне 30 сут.' : '22-й пакет: 17–18.12.2026')+'</div><div style="font-size:11.5px;color:#cbd5e1">' +
+    (matchedDays.length ? matchedDays.map(function(m){ return esc(m.date)+': ИИД <b>'+esc(m.iid)+'</b> (N='+esc(m.n)+')'; }).join(" · ") : 'См. всплески давления вокруг 17–18.12.2026 на графике выше.') + '</div></div>' +
+    '<div style="background:#1e293b;border-radius:8px;padding:10px"><div style="font-size:11px;color:#94a3b8">Сюжеты текущего среза ИИД-100 по санкциям</div><div style="font-size:15px;font-weight:700;color:#86efac;margin:3px 0">'+linkedStories.length+' сюжетов</div><div style="font-size:11.5px;color:#cbd5e1">Связь с <a href="../vpo/" style="color:#93c5fd">ВПО (ВЭС)</a>, <a href="../map/" style="color:#93c5fd">Картой реестра</a> и <a href="../graph/" style="color:#93c5fd">Графом связей</a></div></div>' +
+    '</div>';
+
+  if (linkedStories.length) {
+    h += '<div style="margin-bottom:10px"><b style="font-size:12.5px;color:#f8fafc">Сюжеты ИИД-100, связанные с санкциями ЕС и подсанкционными субъектами:</b><ul style="margin:6px 0 0 18px;font-size:12px;line-height:1.5;color:#cbd5e1">' +
+      linkedStories.slice(0, 8).map(function(x){
+        var t = x.st.title_ru || x.st.title || "Сюжет";
+        return '<li>'+esc(t)+' <span style="color:#94a3b8">['+esc(x.hits.join(", "))+']</span></li>';
+      }).join("") + '</ul></div>';
+  }
+
+  var blrPkgs = (E.packages || []).filter(function(p){ return String(p.scope||"").indexOf("BLR") >= 0; }).reverse();
+  h += '<details><summary style="cursor:pointer;color:#93c5fd;font-size:12.5px">Хронология пакетов санкций ЕС, затрагивающих Республику Беларусь ('+blrPkgs.length+' волн, 2022–2026)</summary>' +
+    '<div style="overflow-x:auto;margin-top:8px"><table style="width:100%;border-collapse:collapse;font-size:12px"><thead><tr style="border-bottom:1px solid #334155;color:#94a3b8;text-align:left"><th style="padding:5px">Пакет</th><th style="padding:5px">Дата</th><th style="padding:5px">Фигурантов</th><th style="padding:5px">Содержание</th></tr></thead><tbody>' +
+    blrPkgs.map(function(p){
+      return '<tr style="border-bottom:1px solid #1e293b"><td style="padding:5px"><b>№'+esc(p.num)+'</b></td><td style="padding:5px">'+esc(p.date)+'</td><td style="padding:5px">'+esc(p.entries)+'</td><td style="padding:5px;color:#cbd5e1">'+esc(p.title)+'</td></tr>';
+    }).join("") + '</tbody></table></div></details>';
+  host.innerHTML = h;
+})();
+<\/script>
 </body></html>
