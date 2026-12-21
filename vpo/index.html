@@ -80,6 +80,11 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
 .flt-bar select,.flt-bar input{background:var(--bg-2,#0d1219);border:1px solid var(--line,#2a3441);color:var(--text,#e6edf3);padding:7px 10px;border-radius:4px;font:13px var(--sans,sans-serif)}
 .flt-bar input{flex:1 1 200px;min-width:180px}
 .story-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:12px}
+.vpo-sort-note{margin:0 0 10px;font-size:12.5px;color:var(--muted,#94a3b8);background:rgba(30,41,59,.45);border-left:3px solid #3b82f6;padding:7px 10px;border-radius:4px}
+.st-prio{margin-top:6px;font-size:12px;color:var(--muted,#94a3b8)}
+.st-prio summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;color:#cbd5e1;font-weight:600;list-style:none}
+.st-prio summary::-webkit-details-marker{display:none}
+.st-prio-box{margin-top:5px;padding:7px 9px;background:#0b111a;border:1px solid #243042;border-radius:5px;display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:4px 10px;font-size:11.5px;color:#cbd5e1}
 .st-card{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:5px;padding:13px 14px;display:flex;flex-direction:column;gap:8px}
 .st-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:11.5px var(--mono,monospace);color:var(--muted,#8b949e)}
 .st-title{margin:0;font:600 14.5px/1.35 var(--sans,sans-serif);color:var(--text,#e6edf3)}
@@ -148,6 +153,7 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
   <a class="cbr-mark" href="../"><b class="cbr-logo" tabindex="0">CBR</b><span>КОНТУР - I-OSINT BY</span></a>
   <nav class="cbr-nav">
     <a href="../%D0%90%D0%9A%D0%A2%D0%A3%D0%90%D0%9B%D0%AC%D0%9D%D0%AB%D0%99_%D0%9E%D0%A2%D0%A7%D0%81%D0%A2.html">Актуальный отчёт</a>
+    <a href="../tension/">Карта напряжённости</a>
     <a class="on" href="../vpo/">ВПО (мир)</a>
     <a href="../iid/">ИИД-100</a>
     <a href="../forecast/">Прогноз 15 суток</a>
@@ -203,6 +209,7 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
         </div>
       </div>
       <div class="iv-body" style="min-height:200px">
+        <p class="vpo-sort-note">Отсортировано по убыванию важности: сначала наиболее острые силовые события и кризисы последних суток (тяжесть темы + силовое событие + подтверждения + надёжность источника − возраст новости; в топ-10 не более 3 материалов одного источника).</p>
         <div class="flt-bar">
           <select id="flt-reg"><option value="">Все 7 макрорегионов</option></select>
           <select id="flt-sub"><option value="">Все 6 подтем ВПО</option></select>
@@ -763,8 +770,21 @@ svg.vchart{display:block;width:100%;height:auto;max-width:100%}
     if(layer==="scores"){
       var sc = st.scores||{};
       var lCls = sc.tension_1_5>=4?"b-cr":(sc.tension_1_5===3?"b-hi":"b-mid");
+      var pp = sc.priority_parts;
+      var prioHtml = "";
+      if(pp && typeof sc.priority_score === "number"){
+        var pCls = sc.priority_score>=60?"b-cr":(sc.priority_score>=40?"b-hi":"b-mid");
+        prioHtml = '<details class="st-prio"><summary>Балл важности: <span class="badge '+pCls+'">'+sc.priority_score+'</span> <span style="font-weight:400;color:#60a5fa">(разбивка ▾)</span></summary>' +
+          '<div class="st-prio-box">' +
+            '<span>Тяжесть темы ('+pp.theme_severity+'/5): <b>+'+pp.theme_pts+'</b></span>' +
+            '<span>Силовое событие: <b>'+(pp.kinetic?'+'+pp.kinetic_pts:'0')+'</b></span>' +
+            '<span>Подтверждения ('+pp.confirmations_capped+'): <b>+'+pp.confirmations_pts+'</b></span>' +
+            '<span>Надёжность ('+pp.reliability+'/5): <b>+'+pp.reliability_pts+'</b></span>' +
+            '<span>Возраст ('+pp.age_days+' сут): <b>'+pp.age_penalty+'</b></span>' +
+          '</div></details>';
+      }
       return '<div>Уровень напряжённости: <span class="badge '+lCls+'">'+sc.tension_1_5+' / 5</span> · Масштаб: <b>'+esc(sc.scale)+'</b> · След ВЭС: <b>'+esc(sc.ves_impact)+'</b></div>' +
-        '<div style="margin-top:6px;color:var(--muted)">Регион: '+esc(st.region_label)+' · Подтема: '+esc(st.subtheme_label)+'</div>';
+        '<div style="margin-top:6px;color:var(--muted)">Регион: '+esc(st.region_label)+' · Подтема: '+esc(st.subtheme_label)+'</div>' + prioHtml;
     }
     if(layer==="evidence"){
       var ev = st.evidence||{};

@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Карта напряжённости мира — КОНТУР - I-OSINT BY</title>
+<meta name="description" content="Интерактивная карта напряжённости по континентам и странам мира за 30 суток: 5 уровней интенсивности, силовые события, рейтинг континентов и таблица стран по убыванию.">
+<link rel="stylesheet" href="../assets/cbr-ops.css">
+<link rel="stylesheet" href="../news-map/kontur_pdf_report.css?v=t360u">
+<style>
+:root{
+  --tm-bg:#0b1017;--tm-card:#111824;--tm-card2:#0d1420;--tm-line:#243042;
+  --tm-text:#e6edf3;--tm-muted:#94a3b8;
+  --lv4:#b91c1c;--lv3:#ea580c;--lv2:#eab308;--lv1:#4ade80;--lv0:#334155;
+}
+body{background:var(--tm-bg);color:var(--tm-text);margin:0;font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.tm-wrap{max-width:1380px;margin:0 auto;padding:16px 18px 40px}
+.tm-hero{background:linear-gradient(135deg,#131c2b 0%,#0f1724 100%);border:1px solid var(--tm-line);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+.tm-hero h1{margin:0 0 6px;font-size:22px;line-height:1.25}
+.tm-sub{margin:0;color:var(--tm-muted);font-size:13.5px;max-width:980px}
+.tm-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-bottom:16px}
+.tm-kpi{background:var(--tm-card);border:1px solid var(--tm-line);border-radius:8px;padding:12px 14px}
+.tm-kpi .k-lbl{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--tm-muted)}
+.tm-kpi .k-val{font-size:24px;font-weight:700;margin:3px 0 2px;line-height:1.1}
+.tm-kpi .k-sub{font-size:12px;color:var(--tm-muted)}
+
+.tm-card{background:var(--tm-card);border:1px solid var(--tm-line);border-radius:10px;padding:16px;margin-bottom:16px}
+.tm-card-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.tm-card-head h2{margin:0;font-size:17px}
+
+.tm-cont-bar{display:flex;flex-wrap:wrap;gap:6px}
+.tm-cbtn{background:#162030;border:1px solid var(--tm-line);color:var(--tm-text);padding:6px 11px;border-radius:6px;cursor:pointer;font-size:12.5px;transition:.15s}
+.tm-cbtn:hover{border-color:#60a5fa}
+.tm-cbtn.on{background:#1d4ed8;border-color:#3b82f6;color:#fff;font-weight:600}
+
+.tm-legend{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:12.5px;color:var(--tm-muted);margin-bottom:10px}
+.tm-leg-item{display:inline-flex;align-items:center;gap:6px}
+.tm-swatch{width:14px;height:14px;border-radius:3px;display:inline-block;border:1px solid rgba(255,255,255,.18)}
+
+.tm-map-stage{position:relative;background:#070c13;border:1px solid var(--tm-line);border-radius:8px;overflow:hidden}
+.tm-svg{display:block;width:100%;height:auto;max-height:620px;user-select:none}
+.tm-country{stroke:#0b1017;stroke-width:.55;cursor:pointer;transition:opacity .15s,stroke-width .12s,filter .12s}
+.tm-country:hover{stroke:#f8fafc;stroke-width:1.3;filter:brightness(1.16)}
+.tm-country.dim{opacity:.18}
+.tm-country.sel{stroke:#fff;stroke-width:1.8}
+.tm-pin{stroke:#0b1017;stroke-width:.8;cursor:pointer;transition:r .12s,opacity .15s}
+.tm-pin:hover{stroke:#fff;stroke-width:1.4}
+.tm-pin.dim{opacity:.18}
+
+.tm-tip{position:fixed;z-index:900;pointer-events:none;display:none;max-width:360px;background:rgba(13,20,32,.97);border:1px solid #475569;border-radius:8px;padding:11px 13px;box-shadow:0 12px 32px rgba(0,0,0,.6);font-size:12.5px;line-height:1.4}
+.tm-tip.pinned{pointer-events:auto;border-color:#60a5fa}
+.tm-tip-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.tm-tip-title{font-size:14.5px;font-weight:700;color:#fff}
+.tm-tip-close{background:none;border:none;color:#94a3b8;font-size:16px;cursor:pointer;padding:0 4px;line-height:1}
+.tm-tip-close:hover{color:#fff}
+.tm-tip-stats{display:flex;flex-wrap:wrap;gap:8px;color:#cbd5e1;margin-bottom:7px;font-size:12px}
+.tm-tip-list{margin:6px 0 0;padding-left:16px}
+.tm-tip-list li{margin-bottom:5px}
+.tm-tip-list a{color:#93c5fd;text-decoration:none}
+.tm-tip-list a:hover{text-decoration:underline}
+.tm-tip-hint{margin-top:6px;font-size:11px;color:#64748b}
+
+.badge{display:inline-block;padding:2px 7px;border-radius:4px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.b-lv4{background:rgba(185,28,28,.25);color:#fca5a5;border:1px solid rgba(239,68,68,.5)}
+.b-lv3{background:rgba(234,88,12,.25);color:#fdba74;border:1px solid rgba(249,115,22,.5)}
+.b-lv2{background:rgba(234,179,8,.22);color:#fde047;border:1px solid rgba(234,179,8,.45)}
+.b-lv1{background:rgba(74,222,128,.20);color:#86efac;border:1px solid rgba(74,222,128,.45)}
+.b-lv0{background:rgba(51,65,85,.35);color:#94a3b8;border:1px solid rgba(100,116,139,.4)}
+.b-kin{background:rgba(220,38,38,.25);color:#fca5a5;border:1px solid rgba(220,38,38,.5);font-size:10.5px;padding:1px 5px;margin-right:4px}
+
+.tm-cont-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.tm-cont-card{background:var(--tm-card2);border:1px solid var(--tm-line);border-radius:8px;padding:12px 14px;cursor:pointer;transition:.15s}
+.tm-cont-card:hover{border-color:#60a5fa}
+.tm-cont-card.on{border-color:#3b82f6;box-shadow:0 0 0 1px #3b82f6}
+.tm-cont-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.tm-cont-name{font-weight:700;font-size:14.5px}
+.tm-bar-bg{height:8px;background:#1e293b;border-radius:4px;overflow:hidden;margin:6px 0 8px}
+.tm-bar-fg{height:100%;border-radius:4px}
+.tm-cont-meta{font-size:12px;color:var(--tm-muted);display:flex;flex-wrap:wrap;gap:10px}
+.tm-cont-hot{margin-top:6px;font-size:12px;color:#cbd5e1}
+
+.tm-flt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.tm-flt input,.tm-flt select{background:#0d1420;border:1px solid var(--tm-line);color:var(--tm-text);padding:7px 10px;border-radius:6px;font:13px inherit}
+.tm-flt input{flex:1 1 220px;min-width:180px}
+.tm-flt label{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--tm-muted);cursor:pointer}
+
+.tm-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.tm-tbl{width:100%;border-collapse:collapse;font-size:13px}
+table.tm-tbl th,table.tm-tbl td{padding:9px 10px;border-bottom:1px solid #1e293b;text-align:left;vertical-align:top}
+table.tm-tbl th{color:var(--tm-muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;background:#0d1420}
+table.tm-tbl tr:hover td{background:rgba(30,41,59,.4)}
+.tm-score-cell{min-width:110px}
+.tm-score-num{font-weight:700;font-size:14px;margin-right:6px}
+.tm-mini-bar{display:inline-block;width:54px;height:7px;background:#1e293b;border-radius:4px;overflow:hidden;vertical-align:middle}
+.tm-mini-bar i{display:block;height:100%}
+.tm-ev-list{margin:0;padding-left:15px;font-size:12.2px}
+.tm-ev-list li{margin-bottom:3px}
+.tm-ev-list a{color:#93c5fd;text-decoration:none}
+.tm-ev-list a:hover{text-decoration:underline}
+
+.tm-method{background:#0d1420;border:1px solid var(--tm-line);border-radius:8px;padding:14px 16px;font-size:13px;color:#cbd5e1}
+.tm-method h3{margin:0 0 8px;font-size:15px;color:#fff}
+.tm-method ul{margin:6px 0 0;padding-left:18px}
+.tm-method li{margin-bottom:5px}
+
+@media (max-width:640px){
+  .tm-wrap{padding:10px 10px 28px}
+  .tm-hero h1{font-size:18px}
+  .tm-tip{max-width:92vw}
+}
+</style>
+</head>
+<body>
+<header class="cbr-bar">
+  <a class="cbr-mark" href="../"><b class="cbr-logo" tabindex="0">CBR</b><span>КОНТУР - I-OSINT BY</span></a>
+  <nav class="cbr-nav">
+    <a href="../%D0%90%D0%9A%D0%A2%D0%A3%D0%90%D0%9B%D0%AC%D0%9D%D0%AB%D0%99_%D0%9E%D0%A2%D0%A7%D0%81%D0%A2.html">Актуальный отчёт</a>
+    <a class="on" href="../tension/">Карта напряжённости</a>
+    <a href="../vpo/">ВПО (мир)</a>
+    <a href="../iid/">ИИД-100</a>
+    <a href="../forecast/">Прогноз 15 суток</a>
+    <a href="../news-map/">Новостная карта</a>
+    <a href="../map/">Карта реестра</a>
+    <a href="../graph/">Граф связей</a>
+    <a href="../OI_5x5.html">ОИ 5×5</a>
+    <a href="../SOURCES.html">Источники сбора</a>
+    <a href="../#search">Поиск</a>
+  </nav>
+  <span class="cbr-asof" id="cbr-asof"><i></i></span>
+</header>
+
+<main class="tm-wrap" id="tension-app">
+  <section class="tm-hero">
+    <h1>Карта напряжённости по континентам и странам мира</h1>
+    <p class="tm-sub">
+      Наглядное распределение военно-политической напряжённости в мире по открытому срезу «Контура» за последние 30 суток:
+      от наиболее острых горячих точек (тёмно-красный) до спокойного фона (светло-зелёный) и стран без упоминаний в срезе (серый).
+      Наведите на страну, чтобы увидеть сводку, или <b>нажмите</b>, чтобы закрепить карточку и перейти по ссылкам на материалы.
+      <span id="tm-asof-line"></span>
+    </p>
+  </section>
+
+  <section class="tm-kpis" id="tm-kpis"></section>
+
+  <section class="tm-card">
+    <div class="tm-card-head">
+      <h2>Интерактивная карта мира (195 стран + территории)</h2>
+      <div class="tm-cont-bar" id="tm-cont-bar"></div>
+    </div>
+    <div class="tm-legend">
+      <span class="tm-leg-item"><i class="tm-swatch" style="background:var(--lv4)"></i>Критический (75–100)</span>
+      <span class="tm-leg-item"><i class="tm-swatch" style="background:var(--lv3)"></i>Высокий (50–74)</span>
+      <span class="tm-leg-item"><i class="tm-swatch" style="background:var(--lv2)"></i>Повышенный (25–49)</span>
+      <span class="tm-leg-item"><i class="tm-swatch" style="background:var(--lv1)"></i>Низкий (1–24)</span>
+      <span class="tm-leg-item"><i class="tm-swatch" style="background:var(--lv0)"></i>Нет данных в срезе (0)</span>
+    </div>
+    <div class="tm-map-stage" id="tm-map-stage">
+      <svg id="tm-svg" class="tm-svg" viewBox="0 0 1000 490" role="img" aria-label="Карта напряжённости стран мира"></svg>
+    </div>
+  </section>
+
+  <section class="tm-card">
+    <div class="tm-card-head">
+      <h2>Рейтинг континентов по убыванию напряжённости</h2>
+      <span style="font-size:12px;color:var(--tm-muted)">Нажмите на континент, чтобы отфильтровать карту и таблицу</span>
+    </div>
+    <div class="tm-cont-grid" id="tm-cont-grid"></div>
+  </section>
+
+  <section class="tm-card">
+    <div class="tm-card-head">
+      <h2>Таблица стран по убыванию напряжённости</h2>
+      <span class="badge b-lv0" id="tm-tbl-count">0 стран</span>
+    </div>
+    <div class="tm-flt">
+      <input type="text" id="tm-q" placeholder="Поиск по стране, заголовку или источнику...">
+      <select id="tm-f-cont"><option value="">Все континенты</option></select>
+      <select id="tm-f-lvl">
+        <option value="">Любой уровень</option>
+        <option value="4">Критический (75–100)</option>
+        <option value="3">Высокий (50–74)</option>
+        <option value="2">Повышенный (25–49)</option>
+        <option value="1">Низкий (1–24)</option>
+        <option value="0">Нет данных в срезе (0)</option>
+      </select>
+      <label><input type="checkbox" id="tm-show-empty"> Показать страны без данных в срезе</label>
+    </div>
+    <div class="tm-tbl-wrap">
+      <table class="tm-tbl">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Страна</th>
+            <th>Континент</th>
+            <th>Индекс (0–100)</th>
+            <th>Уровень</th>
+            <th>Материалов (30д / 7д)</th>
+            <th>Силовых событий</th>
+            <th>Топ-3 материала со ссылками</th>
+          </tr>
+        </thead>
+        <tbody id="tm-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="tm-method">
+    <h3>Методика расчёта и честные ограничения</h3>
+    <ul>
+      <li><b>Что именно измеряет индекс (0–100):</b> интенсивность и остроту военно-политических событий, упомянутых в открытом срезе «Контура» и мировых лентах безопасности за последние <b>30 суток</b>. Это прозрачный расчёт по формуле — без скрытых нейросетевых оценок.</li>
+      <li><b>Как считается балл страны:</b> каждый профильный материал получает вес по тяжести темы (боевые действия и эскалации — <b>1,5</b>; ядерная безопасность — <b>1,3</b>; учения и союзы — <b>1,0</b>; гибридные угрозы и диверсии — <b>0,95</b>; санкции и военные расходы — <b>0,85</b>; дипломатия — <b>0,45</b>), умножается на <b>1,8</b> при подтверждённом силовом событии (удары, обстрелы, боестолкновения, потери — без срабатывания на одиночные упоминания техники) и на коэффициент свежести (<b>1,0</b> за последние 7 суток, <b>0,65</b> за 8–15 суток, <b>0,40</b> за 16–30 суток). Накопленная сумма <code>W</code> переводится в шкалу 0–100 по логарифмической формуле <code>min(100, 22 · ln(1 + W / 1,8))</code>.</li>
+      <li><b>Как считается рейтинг континента:</b> объединяет средний балл трёх наиболее напряжённых стран континента (65% веса — чтобы очаг кризиса не размывался спокойными соседями) и средний балл всех стран континента, попавших в срез (35% веса).</li>
+      <li><b>Важное ограничение:</b> карта отражает только то, что попало в открытый 30-суточный срез отслеживаемых источников. Статус <b>«Нет данных в срезе»</b> (серый цвет) означает отсутствие профильных материалов за 30 суток, а не гарантию полной безопасности. Закрытые источники ИИД-100 в расчёт не входят.</li>
+      <li><b>География:</b> контуры стран — облегчённый набор Natural Earth 110m (общественное достояние), привязанный к справочнику из 195 стран «Контура».</li>
+    </ul>
+  </section>
+</main>
+
+<div class="tm-tip" id="tm-tip" role="dialog" aria-live="polite"></div>
+
+<footer class="cbr-foot">КОНТУР - I-OSINT BY · Карта напряжённости мира · <a href="https://github.com/SKB-BY/cbr-news-materials">репозиторий</a><br>© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. · <a href="https://github.com/SKB-BY/cbr-news-materials/blob/main/LICENSE">Лицензия</a> · новости — собственность их источников</footer>
+
+<script src="../assets/asof.js"></script>
+<script src="tension_data.js"></script>
+<script src="../news-map/kontur_pdf_report.js?v=t360u"></script>
+<script>
+(function(){
+  var D = window.TENSION_DATA;
+  if(!D){
+    document.getElementById("tm-kpis").innerHTML = '<div class="tm-kpi"><div class="k-lbl">Ошибка</div><div class="k-val">—</div><div class="k-sub">Не удалось загрузить tension_data.js</div></div>';
+    return;
+  }
+
+  function esc(s){
+    return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});
+  }
+  function nf(n){ return Number(n||0).toLocaleString("ru-RU"); }
+
+  var LVL_COLOR = {4:"#b91c1c",3:"#ea580c",2:"#eab308",1:"#4ade80",0:"#334155"};
+  var LVL_LABEL = {4:"Критический",3:"Высокий",2:"Повышенный",1:"Низкий",0:"Нет данных"};
+  var LVL_CLS   = {4:"b-lv4",3:"b-lv3",2:"b-lv2",1:"b-lv1",0:"b-lv0"};
+
+  var COUNTRIES = D.countries || [];
+  var CONTINENTS = D.continents || [];
+  var BY_ISO = {};
+  COUNTRIES.forEach(function(c){ BY_ISO[c.iso] = c; });
+
+  var activeCont = "";
+  var pinnedIso = null;
+
+  var asofEl = document.getElementById("tm-asof-line");
+  if(asofEl && D.as_of) asofEl.innerHTML = ' · Срез на <b>' + esc(D.as_of) + ' Europe/Minsk</b> (окно ' + esc(D.cutoff_30) + ' — ' + esc(String(D.as_of).slice(0,10)) + ').';
+
+  // KPIs
+  var S = D.sources_summary || {};
+  var hot1 = COUNTRIES[0];
+  var hotCont = CONTINENTS[0];
+  var critCnt = COUNTRIES.filter(function(c){ return c.level >= 3; }).length;
+  document.getElementById("tm-kpis").innerHTML =
+    '<div class="tm-kpi"><div class="k-lbl">Самая напряжённая страна</div><div class="k-val" style="color:'+(hot1?LVL_COLOR[hot1.level]:"#fff")+'">'+(hot1?esc(hot1.name):"—")+'</div><div class="k-sub">'+(hot1?('Индекс '+hot1.score+'/100 · '+nf(hot1.kinetic)+' силовых событий'):'')+'</div></div>' +
+    '<div class="tm-kpi"><div class="k-lbl">Самый напряжённый континент</div><div class="k-val" style="color:'+(hotCont?LVL_COLOR[hotCont.level]:"#fff")+'">'+(hotCont?esc(hotCont.name):"—")+'</div><div class="k-sub">'+(hotCont?('Индекс '+hotCont.score+'/100 · '+nf(hotCont.kinetic)+' силовых'):'')+'</div></div>' +
+    '<div class="tm-kpi"><div class="k-lbl">Стран с высоким/крит. уровнем</div><div class="k-val">'+nf(critCnt)+'</div><div class="k-sub">Всего в срезе: '+nf(S.countries_active)+' из '+nf(S.countries_total)+' стран</div></div>' +
+    '<div class="tm-kpi"><div class="k-lbl">Профильных материалов (30 сут)</div><div class="k-val">'+nf(S.matched_items)+'</div><div class="k-sub">Упоминаний силовых событий: '+nf(S.total_kinetic_mentions)+'</div></div>';
+
+  // Continent filter buttons & select
+  var contBar = document.getElementById("tm-cont-bar");
+  var fCont = document.getElementById("tm-f-cont");
+  var contNames = CONTINENTS.map(function(c){ return c.name; });
+  contBar.innerHTML = '<button class="tm-cbtn on" data-c="">Весь мир</button>' +
+    contNames.map(function(n){ return '<button class="tm-cbtn" data-c="'+esc(n)+'">'+esc(n)+'</button>'; }).join("");
+  contNames.forEach(function(n){
+    var o = document.createElement("option"); o.value = n; o.textContent = n; fCont.appendChild(o);
+  });
+
+  function setContinent(c){
+    activeCont = c || "";
+    fCont.value = activeCont;
+    contBar.querySelectorAll(".tm-cbtn").forEach(function(b){
+      b.classList.toggle("on", (b.getAttribute("data-c")||"") === activeCont);
+    });
+    document.querySelectorAll(".tm-cont-card").forEach(function(card){
+      card.classList.toggle("on", (card.getAttribute("data-c")||"") === activeCont && activeCont !== "");
+    });
+    document.querySelectorAll(".tm-country,.tm-pin").forEach(function(el){
+      var ec = el.getAttribute("data-cont") || "";
+      el.classList.toggle("dim", activeCont !== "" && ec !== activeCont);
+    });
+    renderTable();
+  }
+
+  contBar.addEventListener("click", function(e){
+    var b = e.target.closest(".tm-cbtn");
+    if(b) setContinent(b.getAttribute("data-c")||"");
+  });
+
+  // Continent rating cards
+  document.getElementById("tm-cont-grid").innerHTML = CONTINENTS.map(function(c, idx){
+    var col = LVL_COLOR[c.level] || "#334155";
+    var topHtml = (c.top3||[]).map(function(t){
+      return '<b>'+esc(t.name)+'</b> ('+t.score+')';
+    }).join(", ") || "нет активных стран";
+    return '<div class="tm-cont-card" data-c="'+esc(c.name)+'">' +
+      '<div class="tm-cont-top"><span class="tm-cont-name">'+(idx+1)+'. '+esc(c.name)+'</span><span class="badge '+LVL_CLS[c.level]+'">'+c.score+' / 100 · '+LVL_LABEL[c.level]+'</span></div>' +
+      '<div class="tm-bar-bg"><div class="tm-bar-fg" style="width:'+c.score+'%;background:'+col+'"></div></div>' +
+      '<div class="tm-cont-meta"><span>Стран в срезе: <b>'+c.countries_active+'</b>/'+c.countries_total+'</span><span>Материалов: <b>'+nf(c.total)+'</b></span><span>Силовых: <b>'+nf(c.kinetic)+'</b></span></div>' +
+      '<div class="tm-cont-hot">Главные очаги: '+topHtml+'</div>' +
+    '</div>';
+  }).join("");
+
+  document.getElementById("tm-cont-grid").addEventListener("click", function(e){
+    var card = e.target.closest(".tm-cont-card");
+    if(!card) return;
+    var cn = card.getAttribute("data-c") || "";
+    setContinent(activeCont === cn ? "" : cn);
+  });
+
+  // Tooltip logic
+  var tip = document.getElementById("tm-tip");
+  function buildTipHtml(iso, fallbackName, fallbackCont, isPinned){
+    var c = BY_ISO[iso] || {iso:iso, name:fallbackName||iso, continent:fallbackCont||"", score:0, level:0, total:0, total_7d:0, kinetic:0, top3:[]};
+    var topHtml = (c.top3 && c.top3.length)
+      ? '<ul class="tm-tip-list">' + c.top3.map(function(ev){
+          var kBadge = ev.kinetic ? '<span class="b-kin">СИЛОВОЕ</span>' : '';
+          var link = ev.url ? '<a href="'+esc(ev.url)+'" target="_blank" rel="noopener">'+esc(ev.title)+'</a>' : esc(ev.title);
+          return '<li>'+kBadge+link+' <span style="color:#64748b">('+esc(ev.day)+', '+esc(ev.source)+')</span></li>';
+        }).join("") + '</ul>'
+      : '<div style="color:#94a3b8;margin-top:4px">В открытом срезе за 30 суток профильных материалов нет.</div>';
+
+    return '<div class="tm-tip-head">' +
+      '<span class="tm-tip-title">'+esc(c.name)+' <span style="color:#64748b;font-weight:400;font-size:12px">('+esc(c.continent||fallbackCont||"—")+')</span></span>' +
+      (isPinned ? '<button class="tm-tip-close" id="tm-tip-x" title="Закрыть">×</button>' : '') +
+      '</div>' +
+      '<div class="tm-tip-stats">' +
+        '<span class="badge '+LVL_CLS[c.level]+'">Индекс: '+c.score+' / 100 · '+LVL_LABEL[c.level]+'</span>' +
+        '<span>Материалов: <b>'+nf(c.total)+'</b> (7д: '+nf(c.total_7d)+')</span>' +
+        '<span>Силовых: <b>'+nf(c.kinetic)+'</b></span>' +
+      '</div>' +
+      topHtml +
+      (!isPinned ? '<div class="tm-tip-hint">Нажмите на страну, чтобы закрепить карточку и открыть ссылки</div>' : '');
+  }
+
+  function posTip(ev){
+    var pad = 14;
+    var w = tip.offsetWidth || 340, h = tip.offsetHeight || 180;
+    var x = ev.clientX + pad, y = ev.clientY + pad;
+    if(x + w > window.innerWidth - 10) x = Math.max(10, ev.clientX - w - pad);
+    if(y + h > window.innerHeight - 10) y = Math.max(10, ev.clientY - h - pad);
+    tip.style.left = x + "px";
+    tip.style.top = y + "px";
+  }
+
+  function unpin(){
+    pinnedIso = null;
+    tip.classList.remove("pinned");
+    tip.style.display = "none";
+    document.querySelectorAll(".tm-country.sel").forEach(function(el){ el.classList.remove("sel"); });
+  }
+
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") unpin(); });
+  document.addEventListener("click", function(e){
+    if(pinnedIso && !e.target.closest("#tm-tip") && !e.target.closest(".tm-country") && !e.target.closest(".tm-pin")){
+      unpin();
+    }
+  });
+
+  // Load SVG world map geometry
+  fetch("world_110m.json").then(function(r){ return r.json(); }).then(function(geo){
+    var svg = document.getElementById("tm-svg");
+    if(geo.viewBox) svg.setAttribute("viewBox", geo.viewBox.join(" "));
+    var ns = "http://www.w3.org/2000/svg";
+
+    // Subtle ocean graticule
+    var gGrid = document.createElementNS(ns, "g");
+    gGrid.setAttribute("stroke", "rgba(148,163,184,0.08)");
+    gGrid.setAttribute("stroke-width", "0.7");
+    for(var y=80; y<480; y+=80){
+      var ln = document.createElementNS(ns, "line");
+      ln.setAttribute("x1","0"); ln.setAttribute("x2","1000"); ln.setAttribute("y1",y); ln.setAttribute("y2",y);
+      gGrid.appendChild(ln);
+    }
+    svg.appendChild(gGrid);
+
+    function bindEl(el, iso, name, cont){
+      el.addEventListener("mouseenter", function(ev){
+        if(pinnedIso) return;
+        tip.innerHTML = buildTipHtml(iso, name, cont, false);
+        tip.style.display = "block";
+        posTip(ev);
+      });
+      el.addEventListener("mousemove", function(ev){
+        if(pinnedIso) return;
+        posTip(ev);
+      });
+      el.addEventListener("mouseleave", function(){
+        if(pinnedIso) return;
+        tip.style.display = "none";
+      });
+      el.addEventListener("click", function(ev){
+        ev.stopPropagation();
+        document.querySelectorAll(".tm-country.sel").forEach(function(x){ x.classList.remove("sel"); });
+        el.classList.add("sel");
+        pinnedIso = iso;
+        tip.classList.add("pinned");
+        tip.innerHTML = buildTipHtml(iso, name, cont, true);
+        tip.style.display = "block";
+        posTip(ev);
+        var xBtn = document.getElementById("tm-tip-x");
+        if(xBtn) xBtn.addEventListener("click", unpin);
+      });
+    }
+
+    var gMap = document.createElementNS(ns, "g");
+    (geo.countries || []).forEach(function(f){
+      var st = BY_ISO[f.iso];
+      var lvl = st ? st.level : 0;
+      var path = document.createElementNS(ns, "path");
+      path.setAttribute("d", f.d);
+      path.setAttribute("fill", LVL_COLOR[lvl] || LVL_COLOR[0]);
+      path.setAttribute("class", "tm-country");
+      path.setAttribute("data-iso", f.iso);
+      path.setAttribute("data-cont", st ? st.continent : (f.cont || ""));
+      bindEl(path, f.iso, st ? st.name : f.name, st ? st.continent : f.cont);
+      gMap.appendChild(path);
+    });
+    svg.appendChild(gMap);
+
+    // Microstate pins (render active ones larger)
+    var gPins = document.createElementNS(ns, "g");
+    (geo.pins || []).forEach(function(p){
+      var st = BY_ISO[p.iso];
+      var lvl = st ? st.level : 0;
+      var circ = document.createElementNS(ns, "circle");
+      circ.setAttribute("cx", p.cx);
+      circ.setAttribute("cy", p.cy);
+      circ.setAttribute("r", lvl > 0 ? "4.2" : "2.3");
+      circ.setAttribute("fill", LVL_COLOR[lvl] || LVL_COLOR[0]);
+      circ.setAttribute("class", "tm-pin");
+      circ.setAttribute("data-iso", p.iso);
+      circ.setAttribute("data-cont", st ? st.continent : (p.cont || ""));
+      bindEl(circ, p.iso, st ? st.name : p.name, st ? st.continent : p.cont);
+      gPins.appendChild(circ);
+    });
+    svg.appendChild(gPins);
+  }).catch(function(){
+    document.getElementById("tm-map-stage").innerHTML = '<p style="padding:18px;color:#fca5a5">Не удалось загрузить контуры карты world_110m.json.</p>';
+  });
+
+  // Table rendering
+  var fQ = document.getElementById("tm-q");
+  var fLvl = document.getElementById("tm-f-lvl");
+  var fEmpty = document.getElementById("tm-show-empty");
+
+  function renderTable(){
+    var q = (fQ.value || "").trim().toLowerCase();
+    var cont = activeCont || fCont.value;
+    var lvl = fLvl.value;
+    var showEmpty = fEmpty.checked || lvl === "0";
+
+    var rows = COUNTRIES.filter(function(c){
+      if(!showEmpty && c.total === 0) return false;
+      if(cont && c.continent !== cont) return false;
+      if(lvl !== "" && String(c.level) !== lvl) return false;
+      if(q){
+        var hay = (c.name + " " + c.continent + " " + c.iso + " " + (c.top3||[]).map(function(e){ return e.title+" "+e.source; }).join(" ")).toLowerCase();
+        if(hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+
+    document.getElementById("tm-tbl-count").textContent = rows.length + " из " + COUNTRIES.length + " стран";
+    var tbody = document.getElementById("tm-tbody");
+    if(!rows.length){
+      tbody.innerHTML = '<tr><td colspan="8" style="color:var(--tm-muted);padding:16px">По выбранным фильтрам стран не найдено.</td></tr>';
+      return;
+    }
+
+    tbody.innerHTML = rows.map(function(c, idx){
+      var col = LVL_COLOR[c.level] || "#334155";
+      var evHtml = (c.top3 && c.top3.length)
+        ? '<ul class="tm-ev-list">' + c.top3.map(function(ev){
+            var kb = ev.kinetic ? '<span class="b-kin">СИЛОВОЕ</span>' : '';
+            var lnk = ev.url ? '<a href="'+esc(ev.url)+'" target="_blank" rel="noopener">'+esc(ev.title)+'</a>' : esc(ev.title);
+            return '<li>'+kb+lnk+' <span style="color:#64748b">('+esc(ev.day)+')</span></li>';
+          }).join("") + '</ul>'
+        : '<span style="color:#64748b">—</span>';
+      return '<tr>' +
+        '<td style="color:#64748b">'+(idx+1)+'</td>' +
+        '<td><b>'+esc(c.name)+'</b> <span style="color:#64748b;font-size:11px">'+esc(c.iso)+'</span></td>' +
+        '<td>'+esc(c.continent)+'</td>' +
+        '<td class="tm-score-cell"><span class="tm-score-num" style="color:'+col+'">'+c.score+'</span><span class="tm-mini-bar"><i style="width:'+c.score+'%;background:'+col+'"></i></span></td>' +
+        '<td><span class="badge '+LVL_CLS[c.level]+'">'+LVL_LABEL[c.level]+'</span></td>' +
+        '<td><b>'+nf(c.total)+'</b> <span style="color:#64748b">/ '+nf(c.total_7d)+'</span></td>' +
+        '<td>'+(c.kinetic>0?'<b style="color:#fca5a5">'+nf(c.kinetic)+'</b>':'<span style="color:#64748b">0</span>')+'</td>' +
+        '<td>'+evHtml+'</td>' +
+      '</tr>';
+    }).join("");
+  }
+
+  fQ.addEventListener("input", renderTable);
+  fCont.addEventListener("change", function(){ setContinent(fCont.value); });
+  fLvl.addEventListener("change", renderTable);
+  fEmpty.addEventListener("change", renderTable);
+  renderTable();
+})();
+</script>
+</body>
+</html>
