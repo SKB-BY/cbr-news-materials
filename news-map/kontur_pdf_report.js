@@ -63,6 +63,7 @@
   function isSectionLocked() {
     var b = document.body;
     if (!b) return false;
+    if (b.classList.contains("tl-news-open") && !b.classList.contains("tl-iid-locked")) return false;
     if (
       b.classList.contains("cbr-locked") ||
       b.classList.contains("locked") ||
@@ -150,6 +151,7 @@
     var oiPart = info.oi ? (" · Проход ОИ 5×5: " + info.oi + " Europe/Minsk") : "";
     var localPart = sec.closed ? " · Сформировано локально в браузере из расшифрованных данных" : "";
     var urlClean = location.origin + location.pathname;
+    try { urlClean = decodeURI(urlClean); } catch (e) {}
 
     hdr.innerHTML = "";
     var brandRow = document.createElement("div");
