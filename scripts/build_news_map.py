@@ -208,7 +208,7 @@ with open(OUT / "news_points.csv", "w", encoding="utf-8", newline="") as fh:
     for k, c in enumerate(clusters):
         for h in c["items"]:
             it = items[h]; code = it["oi1"] or it["oi0"]
-            for p in c["places"]:
+            for p in (places_of[h] or c["places"]):  # t363u: собственные места новости, иначе места главной новости сюжета
                 w.writerow([h, k + 1, int(h == c["head"] and c["current"]), it["lift"], it["pub"], it["ev"], it["evp"], it["src"], it["url"],
                             it["t"], it["oi0"], it["oi1"], status_of(code), p,
                             PRECR[AREA[p]["properties"]["precision"]], AREA[p]["properties"]["src"]])
