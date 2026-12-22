@@ -659747,7 +659747,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": -0.3,
+"score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный",
 "subjectivity": 0.1,
@@ -659766,7 +659766,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": -0.7,
+"score_pm1": -0.6,
 "score_pm2": -2,
 "label": "резко негативный",
 "subjectivity": 0.1,
@@ -659827,7 +659827,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": -0.7,
+"score_pm1": -0.6,
 "score_pm2": -2,
 "label": "резко негативный",
 "subjectivity": 0.1,
@@ -659871,7 +659871,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": 0.4,
+"score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный",
 "subjectivity": 0.1,
@@ -659894,7 +659894,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": 0.4,
+"score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный",
 "subjectivity": 0.1,
@@ -660012,9 +660012,9 @@
 }
 ],
 "sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный",
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
 "subjectivity": 0.1,
 "risk_tags": []
 }
@@ -660092,9 +660092,9 @@
 }
 ],
 "sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный",
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
 "subjectivity": 0.1,
 "risk_tags": []
 }
@@ -660132,7 +660132,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": -0.3,
+"score_pm1": -0.5,
 "score_pm2": -1,
 "label": "умеренно негативный",
 "subjectivity": 0.1,
@@ -660319,7 +660319,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": 0.5,
+"score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный",
 "subjectivity": 0.1,
@@ -660376,9 +660376,9 @@
 }
 ],
 "sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный",
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
 "subjectivity": 0.1,
 "risk_tags": []
 }
@@ -660598,7 +660598,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": -0.3,
+"score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный",
 "subjectivity": 0.2,
@@ -660636,7 +660636,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": 0.3,
+"score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный",
 "subjectivity": 0.1,
@@ -660693,9 +660693,9 @@
 }
 ],
 "sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный",
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный",
 "subjectivity": 0.1,
 "risk_tags": []
 }
@@ -660712,9 +660712,9 @@
 }
 ],
 "sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный",
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
 "subjectivity": 0.2,
 "risk_tags": []
 }
@@ -660731,7 +660731,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": -0.8,
+"score_pm1": -0.7,
 "score_pm2": -2,
 "label": "резко негативный",
 "subjectivity": 0.1,
@@ -660858,7 +660858,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": -0.8,
+"score_pm1": -0.7,
 "score_pm2": -2,
 "label": "резко негативный",
 "subjectivity": 0.1,
@@ -660976,7 +660976,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": 0.2,
+"score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный",
 "subjectivity": 0.1,
@@ -661018,7 +661018,7 @@
 }
 ],
 "sentiment": {
-"score_pm1": 0.7,
+"score_pm1": 0.6,
 "score_pm2": 2,
 "label": "резко позитивный",
 "subjectivity": 0.1,
@@ -661116,6 +661116,239 @@
 "score_pm1": -0.5,
 "score_pm2": -1,
 "label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "33230bb84a092f9cf588c3030c54c853c0838879b22721daa4df225a3f7915b2",
+"url": "https://t.me/vpkgovby/6254",
+"published_at": "2026-12-22T13:16:01Z",
+"event_date": "2026-12-17",
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "58b8dc4b76b53a31d3467bb2ad68fb9da6c100d391bd4358c71c8ea73be469ce",
+"url": "https://t.me/VOLATAVTO/2213",
+"published_at": "2026-12-22T13:17:04Z",
+"event_date": "2026-12-17",
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0c8eefaca69fd4eb15a637db4c74a7228f5068cc67e4f61ecea1fc9f08aae295",
+"url": "https://t.me/zavod_2566/1928",
+"published_at": "2026-12-22T13:17:41Z",
+"event_date": "2026-12-17",
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "91b6f4c16520947a88aa77825e17cfffe8c21974645dff279ea1af2704fd14a0",
+"url": "https://t.me/bsvt_by/1037",
+"published_at": "2026-12-22T13:16:12Z",
+"event_date": "2026-12-17",
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4c38e008ed1772686e368921f230a1af2f78c60abc609fe37b161c0879718bfc",
+"url": "https://t.me/alevkurp/1813",
+"published_at": "2026-12-22T13:17:50Z",
+"event_date": "2026-12-17",
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "32fd149a6ac3a84764871dbb45788ce141f136d23d33402b9e2ef64e77f1cefd",
+"url": "https://t.me/GKB_Luch/5587",
+"published_at": "2026-12-22T13:16:27Z",
+"event_date": "2026-12-17",
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "293f312b35cf780263cbb1b0659019bbd11ea74e635d4ca6fa30ddfb38458160",
+"url": "https://t.me/sbbytoday_by/206111",
+"published_at": "2026-12-22T13:13:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.7,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Regulatory"
+]
+}
+},
+{
+"dedupe_hash": "ccea865abc99b8e9b458ffe981f34da0246b364b35067d26b3cd7b6eaa7606cf",
+"url": "https://tvnet.lv/8606152/valdiba-pagarina-pastiprinatas-robezapsardzibas-rezimu-baltkrievijas-pierobeza",
+"published_at": "2026-12-22T11:49:39Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ad5fa07e9b52df5632fd84782453736156413b2cf6a0e0c301796ff7a4cb048b",
+"url": "https://focus.ua/voennye-novosti/779125-kill-zona-uvelichilas-do-30-km-brovdi-o-voyne-dronov-v-2027-godu-i-poteryah-sbs",
+"published_at": "2026-12-22T13:03:00Z",
+"event_date": "2026-12-21",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Regulatory"
+]
+}
+},
+{
+"dedupe_hash": "1e395fd9807b8726a37062c72ffc70c0accd19dff1e611a67e2ce698623cc429",
+"url": "https://delfi.lv/46713439/arzemes/120147518/brovdi-atklaj-ukrainas-bezpilota-sistemu-speku-zaudejumus-18-menesu-laika",
+"published_at": "2026-12-22T12:25:44Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.4,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "5c9a74c67ee4a94fb954dff01daa1092bbc6d3c03325974cb89ec59c32190442",
+"url": "https://lsm.lv/raksts/zinas/latvija/22.12.2026-baltkrievijas-pierobeza-pagarinas-pastiprinatu-robezapsardzibas-rezimu.a677243/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+"published_at": "2026-12-22T11:35:00Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a3e845fc23e54836d628420fce46976ffa78a1c0d35fd6a30b1eca13bc7836dc",
+"url": "https://militarnyi.com/uk/news/ukrayinski-rozrobnyky-perevely-udarnyy-dron-ronni-na-suputnykove-keruvannia",
+"published_at": "2026-12-22T14:13:47Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "средства связи и коммуникаций",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.4,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0f4c23cffca2c717fac273b9c0ab0cbef33dc3edc4aaaff6676cf0664e9ab6ba",
+"url": "https://militarnyi.com/uk/news/akhilles-urazyv-rosiysku-rszv-tornado-s-z-iakoyi-obstriliuvaly-kharkiv",
+"published_at": "2026-12-22T13:50:59Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "артиллерийские системы",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.4,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d1a7517e64f49d371f6f514b434c26bfff680aff41db9708bda54d16b020bfbd",
+"url": "https://dprte.co.uk/2026/12/22/navy-takes-delivery-of-advanced-countermeasures-training-simulator",
+"published_at": "2026-12-22T12:22:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
 "subjectivity": 0.1,
 "risk_tags": []
 }
