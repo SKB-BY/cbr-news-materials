@@ -5,8 +5,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 1209,
+"evidence_count": 1210,
 "evidence": [
+{
+"url": "https://tass.ru/proisshestviya/28444023",
+"published_at": "2026-12-22T17:21:23Z",
+"quote": "Такое количество дронов ВСУ уничтожили с 08:00 до 20:00 мск"
+},
 {
 "url": "https://tvzvezda.ru/news/202612221737-2DVxO.html",
 "published_at": "2026-12-22T15:38:09Z",
@@ -26,11 +31,6 @@
 "url": "https://ria.ru/20261222/udary-2140438655.html",
 "published_at": "2026-12-22T14:15:28Z",
 "quote": "В Белгородской области четыре человека ранены при ударах дронов ВСУ"
-},
-{
-"url": "https://tass.ru/politika/28443255",
-"published_at": "2026-12-22T14:09:28Z",
-"quote": "Мирошник назвал циничным удар дрона ВСУ по автобусу на трассе \"Новороссия\""
 }
 ],
 "sentiment": {
@@ -125,8 +125,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 135,
+"evidence_count": 136,
 "evidence": [
+{
+"url": "https://focus.ua/voennye-novosti/779157-balisticheskaya-raketa-fp-7-udarila-po-baze-operatorov-bpla-rf-video",
+"published_at": "2026-12-22T15:55:52Z",
+"quote": "22 декабря Украина действительно применила баллистическую ракету FP-7 для удара по военной цели ВС РФ, говорится в сообщении компании-производителя Fire Point."
+},
 {
 "url": "https://t.me/mod_russia/70168",
 "published_at": "2026-12-21T16:11:49Z",
@@ -146,11 +151,6 @@
 "url": "https://tass.ru/armiya-i-opk/28437249",
 "published_at": "2026-12-21T02:00:56Z",
 "quote": "Артиллерия ВС РФ поразила \"Краснополем\" заглубленный пункт управления БПЛА ВСУ"
-},
-{
-"url": "https://rg.ru/2026/12/21/sv-raschetam-bpla-vsu-prikazali-unichtozhat-sdaiushchihsia-v-plen-ukrainskih-soldat.html",
-"published_at": "2026-12-20T22:40:09Z",
-"quote": "Командование ВСУ приказало всем операторам БПЛА на линии соприкосновения в Сумской и Харьковской областях уничтожать любого, кто попытается сдаться ВС РФ."
 }
 ],
 "sentiment": {
@@ -165,8 +165,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "поставка",
 "event_date": null,
-"evidence_count": 114,
+"evidence_count": 115,
 "evidence": [
+{
+"url": "https://topwar.ru/295696-zelenskij-pogovoril-s-trampom-i-vyprosil-postavki-sredstv-pvo-dlja-vsu.html",
+"published_at": "2026-12-22T17:58:02Z",
+"quote": "Зеленский поговорил с Трампом и выпросил поставки средств ПВО для ВСУ"
+},
 {
 "url": "https://focus.ua/voennye-novosti/779093-istrebiteli-f-16-dlya-ukrainy-v-kongresse-ssha-prizvali-prodat-vvs-vsu-100-samoletov",
 "published_at": "2026-12-22T09:31:11Z",
@@ -186,11 +191,6 @@
 "url": "https://vpk.name/news/1181231_rossiiskoe_vooruzhenie_prevoshodit_obrazcy_vsu_zayavil_gerasimov.html",
 "published_at": "2026-12-20T21:00:01Z",
 "quote": "Герасимов: российское вооружение превосходит западные образцы, поставляемые ВСУ Характеристики отечественных образцов вооружения, поставляемых в войска, превосходят изделия, получаемые ВСУ от стран Запада, заявил начальник Генштаба ВС РФ – "
-},
-{
-"url": "https://tvzvezda.ru/news/202612202319-YqK2w.html",
-"published_at": "2026-12-20T20:19:27Z",
-"quote": "Кандидат в президенты Франции от правой партии «Национальное объединение» Марин Ле Пен заявила, что в случае победы на выборах продолжит поставки оружия киевскому режиму и обучение солдат ВСУ."
 }
 ],
 "sentiment": {
@@ -2440,6 +2440,86 @@
 }
 },
 {
+"id": "rel_cfc5492ee8cb7e7e",
+"from": "ent_e075b2ff37cd5b37",
+"to": "ent_e55238bf82c70aa9",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 12,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/patria-to-assemble-cv90-infantry-fighting-vehicles-with-anti-drone-capabilities-for-finland",
+"published_at": "2026-12-22T18:18:40Z",
+"quote": "The CV9035 MkIV Nordic Edition is part of a five-country joint procurement programme involving Finland, Sweden, Norway, Lithuania and the Netherlands, with BAE Systems Hägglunds acting as the prime contractor and Sweden’s Defence Materiel A"
+},
+{
+"url": "https://edrmagazine.eu/patria-to-supply-infantry-fighting-vehicles-to-the-finnish-defence-forces-in-partnership-with-bae-systems",
+"published_at": "2026-12-21T17:33:02Z",
+"quote": "Patria is a supplier and partner in the five-country joint procurement of CV9035 MkIV Nordic Edition infantry fighting vehicles from prime contractor BAE Systems."
+},
+{
+"url": "https://army-technology.com/news/saab-utaas-bae-systems-cv90",
+"published_at": "2026-12-14T16:40:34Z",
+"quote": "Saab secures $277m UTAAS order from BAE Systems for CV90"
+},
+{
+"url": "https://vpk.name/news/1179486_takoi_korol_boya_nam_ne_nuzhen_chehiya_priostanovila_postavki_bmp_cv90.html",
+"published_at": "2026-12-13T21:00:01Z",
+"quote": "Прага в мае 2023 года заказала за €2,52 млрд у шведской компании BAE Systems Hägglunds 246 гусеничных бронемашин CV90 MkIV в 7 вариантах (141 машина в модификации БМП), из которых 39 единиц должны быть изготовлены в Швеции, а 207 – в Чехии."
+},
+{
+"url": "https://shephardmedia.com/news/landwarfareintl/new-orders-and-a-long-future-are-positive-signs-for-the-cv90-updated-december-2026",
+"published_at": "2026-12-09T12:55:51Z",
+"quote": "Growing European demand for the CV90 is driving investment in manufacturing capacity and supply chain resilience as BAE Systems Hägglunds positions the vehicle for further orders."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_1111cdc4a691a8d1",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_d54ac6fc23eb6450",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 11,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/22/romania-nato-counter-drone-jammers-interceptors-january",
+"published_at": "2026-12-22T17:45:00Z",
+"quote": "com/world/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount-3017336\">told Reuters</a> that the allies are still offering help: <strong>“We have clear messages from Allies: tell us what else you need."
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28440491",
+"published_at": "2026-12-21T21:14:01Z",
+"quote": "Reuters: страны НАТО развернули в Румынии комплексы противодействия БПЛА"
+},
+{
+"url": "https://cyprus-mail.com/2026/12/21/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
+"published_at": "2026-12-21T18:36:00Z",
+"quote": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount"
+},
+{
+"url": "https://theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+"published_at": "2026-12-20T02:20:41Z",
+"quote": "com/world/2026/oct/20/nato-black-sea-deployment-escalating-russian-attacks-ships\">hit by drones in the Black Sea</a> off the coasts of Romania and Bulgaria, both Nato members."
+},
+{
+"url": "https://albeu.com/english/drone-attacks-near-romania-bucharest-accuses-russia-and-nato-deploys-f-16-jets/1147537",
+"published_at": "2026-12-19T20:37:29Z",
+"quote": "Drone attacks near Romania: Bucharest accuses Russia and NATO deploys F-16 jets"
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_58fef7162b6e3a35",
 "from": "ent_a9338747cf31985c",
 "to": "ent_605d5251eb35436f",
@@ -2880,46 +2960,6 @@
 }
 },
 {
-"id": "rel_cfc5492ee8cb7e7e",
-"from": "ent_e075b2ff37cd5b37",
-"to": "ent_e55238bf82c70aa9",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 11,
-"evidence": [
-{
-"url": "https://edrmagazine.eu/patria-to-supply-infantry-fighting-vehicles-to-the-finnish-defence-forces-in-partnership-with-bae-systems",
-"published_at": "2026-12-21T17:33:02Z",
-"quote": "Patria is a supplier and partner in the five-country joint procurement of CV9035 MkIV Nordic Edition infantry fighting vehicles from prime contractor BAE Systems."
-},
-{
-"url": "https://army-technology.com/news/saab-utaas-bae-systems-cv90",
-"published_at": "2026-12-14T16:40:34Z",
-"quote": "Saab secures $277m UTAAS order from BAE Systems for CV90"
-},
-{
-"url": "https://vpk.name/news/1179486_takoi_korol_boya_nam_ne_nuzhen_chehiya_priostanovila_postavki_bmp_cv90.html",
-"published_at": "2026-12-13T21:00:01Z",
-"quote": "Прага в мае 2023 года заказала за €2,52 млрд у шведской компании BAE Systems Hägglunds 246 гусеничных бронемашин CV90 MkIV в 7 вариантах (141 машина в модификации БМП), из которых 39 единиц должны быть изготовлены в Швеции, а 207 – в Чехии."
-},
-{
-"url": "https://shephardmedia.com/news/landwarfareintl/new-orders-and-a-long-future-are-positive-signs-for-the-cv90-updated-december-2026",
-"published_at": "2026-12-09T12:55:51Z",
-"quote": "Growing European demand for the CV90 is driving investment in manufacturing capacity and supply chain resilience as BAE Systems Hägglunds positions the vehicle for further orders."
-},
-{
-"url": "https://c4defence.com/en/cv90-simulators-denmark",
-"published_at": "2026-12-01T08:43:08Z",
-"quote": "BAE Systems has received a $90 million contract from the Danish Ministry of Defence Acquisition and Logistics Organisation (DALO) to produce training simulators for the Danish Armed Forces’ CV90 MkIIIC vehicles."
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_c64b13e2332ef00f",
 "from": "ent_14d1757585b55c53",
 "to": "ent_42945ce6b8f796c3",
@@ -2997,46 +3037,6 @@
 "score_pm1": 0.5,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_1111cdc4a691a8d1",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_d54ac6fc23eb6450",
-"type": "дислокация",
-"event_date": null,
-"evidence_count": 10,
-"evidence": [
-{
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28440491",
-"published_at": "2026-12-21T21:14:01Z",
-"quote": "Reuters: страны НАТО развернули в Румынии комплексы противодействия БПЛА"
-},
-{
-"url": "https://cyprus-mail.com/2026/12/21/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
-"published_at": "2026-12-21T18:36:00Z",
-"quote": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount"
-},
-{
-"url": "https://theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
-"published_at": "2026-12-20T02:20:41Z",
-"quote": "com/world/2026/oct/20/nato-black-sea-deployment-escalating-russian-attacks-ships\">hit by drones in the Black Sea</a> off the coasts of Romania and Bulgaria, both Nato members."
-},
-{
-"url": "https://albeu.com/english/drone-attacks-near-romania-bucharest-accuses-russia-and-nato-deploys-f-16-jets/1147537",
-"published_at": "2026-12-19T20:37:29Z",
-"quote": "Drone attacks near Romania: Bucharest accuses Russia and NATO deploys F-16 jets"
-},
-{
-"url": "https://defence24.com/defence-policy/germany-wants-to-deploy-ballistic-missile-defence-radars-in-poland-and-romania",
-"published_at": "2026-12-11T09:12:30Z",
-"quote": "Germany is negotiating with Poland and Romania over the deployment of up to ten long-range radars on NATO’s eastern flank."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -3717,6 +3717,46 @@
 "score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_00612a898738cc3c",
+"from": "ent_45d9dae4c70823d7",
+"to": "ent_fa323d4f8a738909",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 9,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/l3harris-wins-us-25-million-contract-to-sustain-us-army-avenger-air-defence-system",
+"published_at": "2026-12-22T17:06:29Z",
+"quote": "L3Harris wins USD 25 million contract to sustain US Army Avenger air defence system"
+},
+{
+"url": "https://c4defence.com/en/fms-communications-contract",
+"published_at": "2026-12-20T11:08:17Z",
+"quote": "L3Harris Technologies announced that the ceiling of its Indefinite Delivery, Indefinite Quantity (IDIQ) contract, which enables foreign armed forces to procure communications systems through the U."
+},
+{
+"url": "https://army-technology.com/news/l3harris-us-army-tactical-communication",
+"published_at": "2026-12-16T16:18:12Z",
+"quote": "L3Harris Technologies has secured a $6bn extension to a US Army Foreign Military Sales contract, raising the agreement’s total ceiling to $9."
+},
+{
+"url": "https://l3harris.com/newsroom/press-release/2026/12/l3harris-receives-6b-foreign-military-sales-contract-extension",
+"published_at": "2026-12-15T15:08:35Z",
+"quote": "L3Harris Technologies has received an extension of $6 billion to an Indefinite Delivery, Indefinite Quantity (IDIQ) contract that enables international militaries to acquire communications systems through the U."
+},
+{
+"url": "https://israeldefense.co.il/en/node/73924",
+"published_at": "2026-12-10T00:00:00Z",
+"quote": "sharing L3Harris Wins $500M Army Counter-Drone Sensor Contract The U."
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -4480,6 +4520,46 @@
 }
 },
 {
+"id": "rel_b45bf2e248ac02cd",
+"from": "ent_76aae9f116d88191",
+"to": "ent_f1c6d57cb1dda813",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 8,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202612222148-gvya1.html",
+"published_at": "2026-12-22T18:53:13Z",
+"quote": "Италия передаст Украине 12 истребителей Eurofighter старого поколения."
+},
+{
+"url": "https://focus.ua/voennye-novosti/779178-istrebiteli-eurofighter-dlya-ukrainy-italiya-gotovit-paket-pomoshchi-na-2-mlrd-evro",
+"published_at": "2026-12-22T17:43:42Z",
+"quote": "2026 в 19:43 47 Италия включила истребители Eurofighter в пакет помощи для Украины | Фото: коллаж Фокус В новый пакет военной помощи Украине Италия включила двенадцать истребителей Eurofighter, а общая стоимость поставок может…"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28443989",
+"published_at": "2026-12-22T17:34:45Z",
+"quote": "Bloomberg: Италия передаст Украине 12 Eurofighter старого поколения с отсрочкой"
+},
+{
+"url": "https://rg.ru/2026/12/22/italiia-vkliuchila-v-novyj-paket-pomoshchi-ukraine-12-istrebitelej-eurofighter.html",
+"published_at": "2026-12-22T17:29:01Z",
+"quote": "Италия намерена передать Украине 12 истребителей Eurofighter Typhoon в рамках нового пакета военной помощи стоимостью около 2 миллиардов евро."
+},
+{
+"url": "https://armyrecognition.com/news/aerospace-news/2026/italy-considers-transfer-of-eurofighter-typhoon-fighter-jets-to-ukraine-amid-fleet-renewal",
+"published_at": "2026-11-26T08:55:38Z",
+"quote": "Italy considers transfer of Eurofighter Typhoon fighter jets to Ukraine amid fleet renewal"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_2fbd29bd3b3876fa",
 "from": "ent_b677547c4bb180c5",
 "to": "ent_7c4278bb1c2365e3",
@@ -4515,46 +4595,6 @@
 ],
 "sentiment": {
 "score_pm1": 0.2,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_00612a898738cc3c",
-"from": "ent_45d9dae4c70823d7",
-"to": "ent_fa323d4f8a738909",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 8,
-"evidence": [
-{
-"url": "https://c4defence.com/en/fms-communications-contract",
-"published_at": "2026-12-20T11:08:17Z",
-"quote": "L3Harris Technologies announced that the ceiling of its Indefinite Delivery, Indefinite Quantity (IDIQ) contract, which enables foreign armed forces to procure communications systems through the U."
-},
-{
-"url": "https://army-technology.com/news/l3harris-us-army-tactical-communication",
-"published_at": "2026-12-16T16:18:12Z",
-"quote": "L3Harris Technologies has secured a $6bn extension to a US Army Foreign Military Sales contract, raising the agreement’s total ceiling to $9."
-},
-{
-"url": "https://l3harris.com/newsroom/press-release/2026/12/l3harris-receives-6b-foreign-military-sales-contract-extension",
-"published_at": "2026-12-15T15:08:35Z",
-"quote": "L3Harris Technologies has received an extension of $6 billion to an Indefinite Delivery, Indefinite Quantity (IDIQ) contract that enables international militaries to acquire communications systems through the U."
-},
-{
-"url": "https://israeldefense.co.il/en/node/73924",
-"published_at": "2026-12-10T00:00:00Z",
-"quote": "sharing L3Harris Wins $500M Army Counter-Drone Sensor Contract The U."
-},
-{
-"url": "https://army-technology.com/news/l3harris-us-army-counter-drone-sensors",
-"published_at": "2026-12-08T18:10:26Z",
-"quote": "L3Harris wins US Army contract for counter-drone sensors"
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
 "score_pm2": 1,
 "label": "умеренно позитивный"
 }
@@ -7040,6 +7080,46 @@
 }
 },
 {
+"id": "rel_441d29979a236cf7",
+"from": "ent_c32678e4a0ae4599",
+"to": "ent_f1c6d57cb1dda813",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28444137",
+"published_at": "2026-12-22T18:56:04Z",
+"quote": "Министерство обороны Италии опровергло сообщения о передаче Киеву Eurofighter"
+},
+{
+"url": "https://bastion-karpenko.ru/%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%8f-%d0%be%d0%b1%d1%81%d1%83%d0%b6%d0%b4%d0%b0%d0%b5%d1%82-%d1%81-%d0%ba%d0%b8%d0%b5%d0%b2%d0%be%d0%bc-%d0%bf%d0%be%d1%81%d1%82%d0%b0%d0%b2%d0%ba%d1%83-%d0%be%d1%82-10",
+"published_at": "2026-11-26T10:17:19Z",
+"quote": "ИТАЛИЯ ОБСУЖДАЕТ С КИЕВОМ ПОСТАВКУ ОТ 10 ДО 20 ИСТРЕБИТЕЛЕЙ EUROFIGHTER"
+},
+{
+"url": "https://topwar.ru/294194-italija-gotovitsja-peredat-kievu-istrebiteli-eurofighter-znachit-pozvoljaem.html",
+"published_at": "2026-11-26T05:49:15Z",
+"quote": "Италия готовится передать Киеву истребители Eurofighter: значит, позволяем"
+},
+{
+"url": "https://vpk.name/news/1174844_la_repubblica_italiya_obsuzhdaet_peredachu_ukraine_20_istrebitelei_eurofighter.html",
+"published_at": "2026-11-25T21:00:01Z",
+"quote": "Лукашенко не исключил вывода ядерного оружия из страны Рим обсуждает с Киевом возможность поставки от 10 до 20 истребителей Eurofighter, сообщила газета La Repubblica."
+},
+{
+"url": "https://t.me/newsby_btrc/210521",
+"published_at": "2026-11-25T19:37:01Z",
+"quote": "Италия может поставить Киеву от 10 до 20 истребителей Eurofighter, пишет La Repubblica"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_09cc01f6d7fc54d7",
 "from": "ent_c32678e4a0ae4599",
 "to": "ent_ff878af017a8077e",
@@ -7960,6 +8040,46 @@
 }
 },
 {
+"id": "rel_6c49fbfd90940173",
+"from": "ent_e66a2be7fe38d473",
+"to": "ent_76aae9f116d88191",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://focus.ua/voennye-novosti/779157-balisticheskaya-raketa-fp-7-udarila-po-baze-operatorov-bpla-rf-video",
+"published_at": "2026-12-22T15:55:52Z",
+"quote": "2026 в 17:55 208 Украина запустила ракету FP-7 по военной цели ВС РФ | Фото: Денис Штилерман (Denys Shtilierman) / X Силы обороны Украины получили как минимум три баллистические ракеты FP-7, показали фото компании-производителя."
+},
+{
+"url": "https://vpk.name/news/1181231_rossiiskoe_vooruzhenie_prevoshodit_obrazcy_vsu_zayavil_gerasimov.html",
+"published_at": "2026-12-20T21:00:01Z",
+"quote": "Герасимов: российское вооружение превосходит западные образцы, поставляемые ВСУ Характеристики отечественных образцов вооружения, поставляемых в войска, превосходят изделия, получаемые ВСУ от стран Запада, заявил начальник Генштаба ВС РФ – "
+},
+{
+"url": "https://t.me/mod_russia/69206",
+"published_at": "2026-11-21T09:22:07Z",
+"quote": "✈️ Оперативно-тактической авиацией, ударными беспилотными летательными аппаратами, ракетными войсками и артиллерией группировок войск Вооруженных Сил Российской Федерации нанесено поражение объектам энергетической, транспортной инфраструкту"
+},
+{
+"url": "https://t.me/uav_tech/36435",
+"published_at": "2026-06-15T15:35:17Z",
+"quote": "ТАСС со ссылкой на экс-сотрудника СБУ Прозорова опубликовало информацию о том, что \"львиная доля\" поставок дронов и комплектующих из Европы выполнялась для ВСУ через терминал \"Новой почты\" в Киеве, который был поражен ВС РФ."
+},
+{
+"url": "https://t.me/uav_tech/35818",
+"published_at": "2026-04-06T11:06:04Z",
+"quote": "The Sunday Times со ссылкой на высокопоставленных украинских военных чиновников пишет, что ВС РФ меняют тактику на Украине, ставя задачей истощить системы ПВО, такие как американские ракеты Patriot..."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_013b420cf019dfc7",
 "from": "ent_cc536968c15118bb",
 "to": "ent_7c4278bb1c2365e3",
@@ -8715,46 +8835,6 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_441d29979a236cf7",
-"from": "ent_c32678e4a0ae4599",
-"to": "ent_f1c6d57cb1dda813",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 5,
-"evidence": [
-{
-"url": "https://bastion-karpenko.ru/%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%8f-%d0%be%d0%b1%d1%81%d1%83%d0%b6%d0%b4%d0%b0%d0%b5%d1%82-%d1%81-%d0%ba%d0%b8%d0%b5%d0%b2%d0%be%d0%bc-%d0%bf%d0%be%d1%81%d1%82%d0%b0%d0%b2%d0%ba%d1%83-%d0%be%d1%82-10",
-"published_at": "2026-11-26T10:17:19Z",
-"quote": "ИТАЛИЯ ОБСУЖДАЕТ С КИЕВОМ ПОСТАВКУ ОТ 10 ДО 20 ИСТРЕБИТЕЛЕЙ EUROFIGHTER"
-},
-{
-"url": "https://topwar.ru/294194-italija-gotovitsja-peredat-kievu-istrebiteli-eurofighter-znachit-pozvoljaem.html",
-"published_at": "2026-11-26T05:49:15Z",
-"quote": "Италия готовится передать Киеву истребители Eurofighter: значит, позволяем"
-},
-{
-"url": "https://vpk.name/news/1174844_la_repubblica_italiya_obsuzhdaet_peredachu_ukraine_20_istrebitelei_eurofighter.html",
-"published_at": "2026-11-25T21:00:01Z",
-"quote": "Лукашенко не исключил вывода ядерного оружия из страны Рим обсуждает с Киевом возможность поставки от 10 до 20 истребителей Eurofighter, сообщила газета La Repubblica."
-},
-{
-"url": "https://t.me/newsby_btrc/210521",
-"published_at": "2026-11-25T19:37:01Z",
-"quote": "Италия может поставить Киеву от 10 до 20 истребителей Eurofighter, пишет La Repubblica"
-},
-{
-"url": "https://news.by/news/v_mire/smi-italiya-mozhet-postavit-kievu-do-20-istrebiteley-eurofighter",
-"published_at": "2026-11-25T12:34:31Z",
-"quote": "СМИ: Италия может поставить Киеву до 20 истребителей Eurofighter"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -9680,6 +9760,46 @@
 }
 },
 {
+"id": "rel_8b1e4ce855762fbc",
+"from": "ent_d9a8389643477bb7",
+"to": "ent_f1c6d57cb1dda813",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28444137",
+"published_at": "2026-12-22T18:56:04Z",
+"quote": "Министерство обороны Италии опровергло сообщения о передаче Киеву Eurofighter"
+},
+{
+"url": "https://tvzvezda.ru/news/202612222148-gvya1.html",
+"published_at": "2026-12-22T18:53:13Z",
+"quote": "Италия передаст Украине 12 истребителей Eurofighter старого поколения."
+},
+{
+"url": "https://focus.ua/voennye-novosti/779178-istrebiteli-eurofighter-dlya-ukrainy-italiya-gotovit-paket-pomoshchi-na-2-mlrd-evro",
+"published_at": "2026-12-22T17:43:42Z",
+"quote": "2026 в 19:43 47 Италия включила истребители Eurofighter в пакет помощи для Украины | Фото: коллаж Фокус В новый пакет военной помощи Украине Италия включила двенадцать истребителей Eurofighter, а общая стоимость поставок может…"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28443989",
+"published_at": "2026-12-22T17:34:45Z",
+"quote": "Bloomberg: Италия передаст Украине 12 Eurofighter старого поколения с отсрочкой"
+},
+{
+"url": "https://rg.ru/2026/12/22/italiia-vkliuchila-v-novyj-paket-pomoshchi-ukraine-12-istrebitelej-eurofighter.html",
+"published_at": "2026-12-22T17:29:01Z",
+"quote": "Италия намерена передать Украине 12 истребителей Eurofighter Typhoon в рамках нового пакета военной помощи стоимостью около 2 миллиардов евро."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_2c6cfd6630ff9d94",
 "from": "ent_c91088d26303c660",
 "to": "ent_28fea1c77915c37a",
@@ -10200,41 +10320,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.4,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_6c49fbfd90940173",
-"from": "ent_e66a2be7fe38d473",
-"to": "ent_76aae9f116d88191",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://vpk.name/news/1181231_rossiiskoe_vooruzhenie_prevoshodit_obrazcy_vsu_zayavil_gerasimov.html",
-"published_at": "2026-12-20T21:00:01Z",
-"quote": "Герасимов: российское вооружение превосходит западные образцы, поставляемые ВСУ Характеристики отечественных образцов вооружения, поставляемых в войска, превосходят изделия, получаемые ВСУ от стран Запада, заявил начальник Генштаба ВС РФ – "
-},
-{
-"url": "https://t.me/mod_russia/69206",
-"published_at": "2026-11-21T09:22:07Z",
-"quote": "✈️ Оперативно-тактической авиацией, ударными беспилотными летательными аппаратами, ракетными войсками и артиллерией группировок войск Вооруженных Сил Российской Федерации нанесено поражение объектам энергетической, транспортной инфраструкту"
-},
-{
-"url": "https://t.me/uav_tech/36435",
-"published_at": "2026-06-15T15:35:17Z",
-"quote": "ТАСС со ссылкой на экс-сотрудника СБУ Прозорова опубликовало информацию о том, что \"львиная доля\" поставок дронов и комплектующих из Европы выполнялась для ВСУ через терминал \"Новой почты\" в Киеве, который был поражен ВС РФ."
-},
-{
-"url": "https://t.me/uav_tech/35818",
-"published_at": "2026-04-06T11:06:04Z",
-"quote": "The Sunday Times со ссылкой на высокопоставленных украинских военных чиновников пишет, что ВС РФ меняют тактику на Украине, ставя задачей истощить системы ПВО, такие как американские ракеты Patriot..."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -11395,41 +11480,6 @@
 }
 },
 {
-"id": "rel_b45bf2e248ac02cd",
-"from": "ent_76aae9f116d88191",
-"to": "ent_f1c6d57cb1dda813",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://armyrecognition.com/news/aerospace-news/2026/italy-considers-transfer-of-eurofighter-typhoon-fighter-jets-to-ukraine-amid-fleet-renewal",
-"published_at": "2026-11-26T08:55:38Z",
-"quote": "Italy considers transfer of Eurofighter Typhoon fighter jets to Ukraine amid fleet renewal"
-},
-{
-"url": "https://vpk.name/news/1174844_la_repubblica_italiya_obsuzhdaet_peredachu_ukraine_20_istrebitelei_eurofighter.html",
-"published_at": "2026-11-25T21:00:01Z",
-"quote": "La Repubblica: Италия обсуждает передачу Украине 20 истребителей Eurofighter"
-},
-{
-"url": "https://defence-ua.com/army_and_war/chi_dijsno_v_italiji_je_vinischuvachi_eurofighter_typhoon_dlja_peredachi_ukrajini_ta_jaki_njuansi_v_istoriji_z_mozhlivim_popovnennjam_parku_ps_zsu-24847.html",
-"published_at": "2026-11-25T17:09:00Z",
-"quote": "Італія дійсно збирається списувати частину винищувачів Eurofighter Typhoon, але питання їхньої передачі Україні складніше ніж здається на перший погляд"
-},
-{
-"url": "https://rg.ru/2026/11/25/la-repubblica-italiia-poobeshchala-otpravit-ukraine-istrebiteli-eurofighter.html",
-"published_at": "2026-11-25T12:33:07Z",
-"quote": "Италия намерена передать Украине истребители Eurofighter."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_a3ccd1c3fb73ea94",
 "from": "ent_b677547c4bb180c5",
 "to": "ent_d380c846b4a97fed",
@@ -12375,6 +12425,41 @@
 }
 },
 {
+"id": "rel_13fddcb1abbe76ca",
+"from": "ent_518a6691e94e4b3d",
+"to": "ent_5dddbe1543725e73",
+"type": "должность",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://focus.ua/voennye-novosti/779157-balisticheskaya-raketa-fp-7-udarila-po-baze-operatorov-bpla-rf-video",
+"published_at": "2026-12-22T15:55:52Z",
+"quote": "Совладелец оборонной компании Fire Point Денис Штилерман опубликовал видео с кадрами запуска украинской баллистической ракеты."
+},
+{
+"url": "https://aerotime.aero/articles/ukraine-freyja-missile-defense-system-2027-tests",
+"published_at": "2026-12-17T16:07:13Z",
+"quote": "An early presentation of Freyja shared by Fire Point co-founder and chief designer Denys Shtilierman in May 2026 identified several radar options for target detection, including Saab’s Giraffe 4A and 8A, Thales’ Ground Master 400 and Hensol"
+},
+{
+"url": "https://focus.ua/voennye-novosti/778571-ballistika-ot-fire-point-kompaniya-poluchila-kontrakty-kontrakty-ot-gosudarstva-na-1-02-tlrn-grn-shabunin",
+"published_at": "2026-12-16T19:55:16Z",
+"quote": "Также сообщалось, что в августе совладелец и главный конструктор украинской оборонной компании Fire Point Денис Штилерман говорил, что запуск антибаллистической программы Freyja состоится не раньше середины следующего года."
+},
+{
+"url": "https://focus.ua/voennye-novosti/778060-rossiyane-mogli-poteryat-vertolet-ka-52-i-bombardirovshchik-tu-95",
+"published_at": "2026-12-11T22:24:22Z",
+"quote": "Соучредитель и главный конструктор Fire Point Денис Штилерман 11 декабря написал на своей странице в сети X о ряде возможных потерь у противника."
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_24f0b0c6264d293f",
 "from": "ent_f1e5477b20cb4b66",
 "to": "ent_78f83e842cf8146c",
@@ -12547,6 +12632,41 @@
 "score_pm1": 0.4,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_256b4fc3c0491d22",
+"from": "ent_fa85491592e3eb56",
+"to": "ent_5dddbe1543725e73",
+"type": "должность",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+"published_at": "2026-12-22T18:21:37Z",
+"quote": "It required building the whole new infrastructure specifically for casting solid rocket propellants in such a huge amount,” Fire Point CEO Iryna Terekh told TWZ in an interview earlier this year."
+},
+{
+"url": "https://aerotime.aero/articles/ukraine-freyja-missile-defense-system-2027-tests",
+"published_at": "2026-12-17T16:07:13Z",
+"quote": "The timeline is consistent with what Fire Point CEO Iryna Terekh told Janes in July 2026 , when she outlined plans for a first interception attempt around July 2027 and an annual production target of 2,000 interceptors."
+},
+{
+"url": "https://focus.ua/voennye-novosti/776081-antiballisticheskaya-sistema-freyja-zelenskiy-nazval-sroki-ispytaniy-pvo",
+"published_at": "2026-11-25T20:29:04Z",
+"quote": "В то же время в сентябре генеральный директор Fire Point Ирина Терех сообщала, что первое боевое испытание с перехватом баллистической цели планируется провести до середины 2027 года."
+},
+{
+"url": "https://vpk.name/news/1171278_ukrainskaya_fire_point_zayavila_o_sposobnosti_obhodit_zapret_starshield.html",
+"published_at": "2026-11-12T21:00:01Z",
+"quote": "Fire Point заявила о способности обходить запрет Starshield Генеральный директор украинской компании Fire Point Ирина Терех призвала компанию SpaceX расширить зону покрытия спутниковой сети Starshield на 200–300 км за пределы границ страны,"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -16075,6 +16195,36 @@
 }
 },
 {
+"id": "rel_8f39f31f884bf102",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_f1c6d57cb1dda813",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://defence-ua.com/weapon_and_tech/ukrajina_taki_matime_eurofighter_typhoon_ale_nevidomo_koli_italija_vkljuchila_vinischuvachi_do_13_go_paketa_dopomogi-25120.html",
+"published_at": "2026-12-22T17:52:23Z",
+"quote": "Італія відповіла на запит України та передасть ПС ЗСУ винищувачі Eurofighter Typhoon, які збирається списувати, але який тут є нюанс"
+},
+{
+"url": "https://defence-ua.com/minds_and_ideas/jak_mozhna_ozbrojiti_eurofighter_typhoon_proti_geranej_ta_shahediv_raketami_apkws_jakscho_tsi_litaki_mozhut_peredati_zsu-24957.html",
+"published_at": "2026-12-08T14:14:22Z",
+"quote": "Як можна озброїти Eurofighter Typhoon проти \"Гераней\" та \"Шахедів\" ракетами APKWS, якщо ці літаки можуть передати ЗСУ"
+},
+{
+"url": "https://defence-ua.com/army_and_war/chi_dijsno_v_italiji_je_vinischuvachi_eurofighter_typhoon_dlja_peredachi_ukrajini_ta_jaki_njuansi_v_istoriji_z_mozhlivim_popovnennjam_parku_ps_zsu-24847.html",
+"published_at": "2026-11-25T17:09:00Z",
+"quote": "Чи дійсно в Італії є винищувачі Eurofighter Typhoon для передачі Україні та які нюанси в історії з можливим поповненням парку ПС ЗСУ"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_1d046f669937e407",
 "from": "ent_54a6fa8993794d9e",
 "to": "ent_7902a5283b8ea891",
@@ -16306,6 +16456,66 @@
 "url": "https://rg.ru/2026/11/26/v-kitae-prokachali-t-72-osnastiv-ego-novoj-zashchitoj-i-pricelami.html",
 "published_at": "2026-11-26T11:21:06Z",
 "quote": "Модернизированный в Китае Т-72 оснастили оборудованием, которое используется на серийных танках КНР."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_c96f2940881270d8",
+"from": "ent_e075b2ff37cd5b37",
+"to": "ent_e55238bf82c70aa9",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/patria-to-assemble-cv90-infantry-fighting-vehicles-with-anti-drone-capabilities-for-finland",
+"published_at": "2026-12-22T18:18:40Z",
+"quote": "Finnish defence company Patria has agreed a partnership with BAE Systems to assemble and integrate turrets and deliver complete CV9035 MkIV Nordic Edition infantry fighting vehicles to the Finnish Defence Forces and international customers."
+},
+{
+"url": "https://edrmagazine.eu/patria-to-supply-infantry-fighting-vehicles-to-the-finnish-defence-forces-in-partnership-with-bae-systems",
+"published_at": "2026-12-21T17:33:02Z",
+"quote": "Patria and BAE Systems have agreed on significant cooperation under which Patria will assemble and integrate turrets and deliver complete CV9035 MkIV Nordic Edition infantry fighting vehicles to the Finnish Defence Forces and international "
+},
+{
+"url": "https://army-technology.com/news/bae-systems-denmark-cv90-simulators",
+"published_at": "2026-11-27T18:14:17Z",
+"quote": "The Danish Ministry of Defence Acquisition and Logistics Organisation (DALO) has awarded BAE Systems a contract worth $90m for the supply of CV90 MkIIIC vehicle simulators to be used by the Danish Armed Forces."
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_c97e54643131dedc",
+"from": "ent_c00d60278e21bf7e",
+"to": "ent_e55238bf82c70aa9",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/patria-to-assemble-cv90-infantry-fighting-vehicles-with-anti-drone-capabilities-for-finland",
+"published_at": "2026-12-22T18:18:40Z",
+"quote": "Finnish defence company Patria has agreed a partnership with BAE Systems to assemble and integrate turrets and deliver complete CV9035 MkIV Nordic Edition infantry fighting vehicles to the Finnish Defence Forces and international customers."
+},
+{
+"url": "https://edrmagazine.eu/patria-to-supply-infantry-fighting-vehicles-to-the-finnish-defence-forces-in-partnership-with-bae-systems",
+"published_at": "2026-12-21T17:33:02Z",
+"quote": "Patria and BAE Systems have agreed on significant cooperation under which Patria will assemble and integrate turrets and deliver complete CV9035 MkIV Nordic Edition infantry fighting vehicles to the Finnish Defence Forces and international "
+},
+{
+"url": "https://overtdefense.com/2026/11/27/sweden-norway-finland-lithuania-and-the-netherlands-place-joint-cv90-ifv-order",
+"published_at": "2026-11-28T03:23:23Z",
+"quote": "The Finnish defense ministry says that Patria will lead Finnish involvement in the CV90 supply chain, with over 10 Finnish companies to be subcontracted."
 }
 ],
 "sentiment": {
@@ -18325,36 +18535,6 @@
 }
 },
 {
-"id": "rel_13fddcb1abbe76ca",
-"from": "ent_518a6691e94e4b3d",
-"to": "ent_5dddbe1543725e73",
-"type": "должность",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/ukraine-freyja-missile-defense-system-2027-tests",
-"published_at": "2026-12-17T16:07:13Z",
-"quote": "An early presentation of Freyja shared by Fire Point co-founder and chief designer Denys Shtilierman in May 2026 identified several radar options for target detection, including Saab’s Giraffe 4A and 8A, Thales’ Ground Master 400 and Hensol"
-},
-{
-"url": "https://focus.ua/voennye-novosti/778571-ballistika-ot-fire-point-kompaniya-poluchila-kontrakty-kontrakty-ot-gosudarstva-na-1-02-tlrn-grn-shabunin",
-"published_at": "2026-12-16T19:55:16Z",
-"quote": "Также сообщалось, что в августе совладелец и главный конструктор украинской оборонной компании Fire Point Денис Штилерман говорил, что запуск антибаллистической программы Freyja состоится не раньше середины следующего года."
-},
-{
-"url": "https://focus.ua/voennye-novosti/778060-rossiyane-mogli-poteryat-vertolet-ka-52-i-bombardirovshchik-tu-95",
-"published_at": "2026-12-11T22:24:22Z",
-"quote": "Соучредитель и главный конструктор Fire Point Денис Штилерман 11 декабря написал на своей странице в сети X о ряде возможных потерь у противника."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_e74f78d78888e1d7",
 "from": "ent_f7af5ce0ce7dec13",
 "to": "ent_7b56aec508ebcd06",
@@ -18562,36 +18742,6 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_256b4fc3c0491d22",
-"from": "ent_fa85491592e3eb56",
-"to": "ent_5dddbe1543725e73",
-"type": "должность",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/ukraine-freyja-missile-defense-system-2027-tests",
-"published_at": "2026-12-17T16:07:13Z",
-"quote": "The timeline is consistent with what Fire Point CEO Iryna Terekh told Janes in July 2026 , when she outlined plans for a first interception attempt around July 2027 and an annual production target of 2,000 interceptors."
-},
-{
-"url": "https://focus.ua/voennye-novosti/776081-antiballisticheskaya-sistema-freyja-zelenskiy-nazval-sroki-ispytaniy-pvo",
-"published_at": "2026-11-25T20:29:04Z",
-"quote": "В то же время в сентябре генеральный директор Fire Point Ирина Терех сообщала, что первое боевое испытание с перехватом баллистической цели планируется провести до середины 2027 года."
-},
-{
-"url": "https://vpk.name/news/1171278_ukrainskaya_fire_point_zayavila_o_sposobnosti_obhodit_zapret_starshield.html",
-"published_at": "2026-11-12T21:00:01Z",
-"quote": "Fire Point заявила о способности обходить запрет Starshield Генеральный директор украинской компании Fire Point Ирина Терех призвала компанию SpaceX расширить зону покрытия спутниковой сети Starshield на 200–300 км за пределы границ страны,"
-}
-],
-"sentiment": {
-"score_pm1": 0.2,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -24150,6 +24300,31 @@
 }
 },
 {
+"id": "rel_dc74dfe1a9539688",
+"from": "ent_76aae9f116d88191",
+"to": "ent_ff94773595f94176",
+"type": "производство",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://armyinform.com.ua/2026/12/22/samp-t-ng-rakety-aster-30-ta-spilne-vyrobnycztvo-zbroyi-ukrayina-vidkryvaye-novi-mozhlyvosti-spivpraczi-z-yevropejskym-opk",
+"published_at": "2026-12-22T17:45:35Z",
+"quote": "SAMP/T NG, ракети ASTER 30 та спільне виробництво зброї: Україна відкриває нові можливості співпраці з європейським ОПК"
+},
+{
+"url": "https://vpk.name/news/1174169_franciya_i_ukraina_perehodyat_k_sovmestnomu_proizvodstvu_zrk_sampt_ng.html",
+"published_at": "2026-11-23T21:00:01Z",
+"quote": "Франция и Украина переходят к совместному производству ЗРК SAMP/T NG"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_490061b548cbacd3",
 "from": "ent_a6df7175414b7cd4",
 "to": "ent_ff94773595f94176",
@@ -24850,31 +25025,6 @@
 }
 },
 {
-"id": "rel_8f39f31f884bf102",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_f1c6d57cb1dda813",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://defence-ua.com/minds_and_ideas/jak_mozhna_ozbrojiti_eurofighter_typhoon_proti_geranej_ta_shahediv_raketami_apkws_jakscho_tsi_litaki_mozhut_peredati_zsu-24957.html",
-"published_at": "2026-12-08T14:14:22Z",
-"quote": "Як можна озброїти Eurofighter Typhoon проти \"Гераней\" та \"Шахедів\" ракетами APKWS, якщо ці літаки можуть передати ЗСУ"
-},
-{
-"url": "https://defence-ua.com/army_and_war/chi_dijsno_v_italiji_je_vinischuvachi_eurofighter_typhoon_dlja_peredachi_ukrajini_ta_jaki_njuansi_v_istoriji_z_mozhlivim_popovnennjam_parku_ps_zsu-24847.html",
-"published_at": "2026-11-25T17:09:00Z",
-"quote": "Чи дійсно в Італії є винищувачі Eurofighter Typhoon для передачі Україні та які нюанси в історії з можливим поповненням парку ПС ЗСУ"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_4bf259993a474d9e",
 "from": "ent_54a6fa8993794d9e",
 "to": "ent_82e26e90a014009e",
@@ -25350,31 +25500,6 @@
 }
 },
 {
-"id": "rel_c96f2940881270d8",
-"from": "ent_e075b2ff37cd5b37",
-"to": "ent_e55238bf82c70aa9",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://edrmagazine.eu/patria-to-supply-infantry-fighting-vehicles-to-the-finnish-defence-forces-in-partnership-with-bae-systems",
-"published_at": "2026-12-21T17:33:02Z",
-"quote": "Patria and BAE Systems have agreed on significant cooperation under which Patria will assemble and integrate turrets and deliver complete CV9035 MkIV Nordic Edition infantry fighting vehicles to the Finnish Defence Forces and international "
-},
-{
-"url": "https://army-technology.com/news/bae-systems-denmark-cv90-simulators",
-"published_at": "2026-11-27T18:14:17Z",
-"quote": "The Danish Ministry of Defence Acquisition and Logistics Organisation (DALO) has awarded BAE Systems a contract worth $90m for the supply of CV90 MkIIIC vehicle simulators to be used by the Danish Armed Forces."
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_1796c67c30009dba",
 "from": "ent_76aae9f116d88191",
 "to": "ent_e55238bf82c70aa9",
@@ -25397,31 +25522,6 @@
 "score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_c97e54643131dedc",
-"from": "ent_c00d60278e21bf7e",
-"to": "ent_e55238bf82c70aa9",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://edrmagazine.eu/patria-to-supply-infantry-fighting-vehicles-to-the-finnish-defence-forces-in-partnership-with-bae-systems",
-"published_at": "2026-12-21T17:33:02Z",
-"quote": "Patria and BAE Systems have agreed on significant cooperation under which Patria will assemble and integrate turrets and deliver complete CV9035 MkIV Nordic Edition infantry fighting vehicles to the Finnish Defence Forces and international "
-},
-{
-"url": "https://overtdefense.com/2026/11/27/sweden-norway-finland-lithuania-and-the-netherlands-place-joint-cv90-ifv-order",
-"published_at": "2026-11-28T03:23:23Z",
-"quote": "The Finnish defense ministry says that Patria will lead Finnish involvement in the CV90 supply chain, with over 10 Finnish companies to be subcontracted."
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -32500,6 +32600,31 @@
 }
 },
 {
+"id": "rel_efb1164a9ce48145",
+"from": "ent_107d601683252a11",
+"to": "ent_8fb86f78250fd022",
+"type": "должность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202612222148-gvya1.html",
+"published_at": "2026-12-22T18:53:13Z",
+"quote": "Ранее глава Евросовета Антониу Кошта заявил, что Евросоюз отложил до января 2027 года согласование программы дополнительной финансовой помощи Украине на 70 миллиардов евро."
+},
+{
+"url": "https://vpk.name/news/1180708_es_otlozhil_na_yanvar_2027_goda_reshenie_o_dopolnitelnom_finansirovanii_ukrainy.html",
+"published_at": "2026-12-17T21:00:01Z",
+"quote": "Евросоюз отложил решение по выделению Украине дополнительных средств, следует из заявления главы Евросовета Антониу Кошты."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_c7778fffe86008dc",
 "from": "ent_108f5c34b430d90e",
 "to": "ent_7af60e51312772aa",
@@ -33000,6 +33125,31 @@
 }
 },
 {
+"id": "rel_67dfba67a5338df2",
+"from": "ent_527a2ac401f21732",
+"to": "ent_e55238bf82c70aa9",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/patria-to-assemble-cv90-infantry-fighting-vehicles-with-anti-drone-capabilities-for-finland",
+"published_at": "2026-12-22T18:18:40Z",
+"quote": "Finnish defence company Patria has agreed a partnership with BAE Systems to assemble and integrate turrets and deliver complete CV9035 MkIV Nordic Edition infantry fighting vehicles to the Finnish Defence Forces and international customers."
+},
+{
+"url": "https://edrmagazine.eu/patria-to-supply-infantry-fighting-vehicles-to-the-finnish-defence-forces-in-partnership-with-bae-systems",
+"published_at": "2026-12-21T17:33:02Z",
+"quote": "Patria and BAE Systems have agreed on significant cooperation under which Patria will assemble and integrate turrets and deliver complete CV9035 MkIV Nordic Edition infantry fighting vehicles to the Finnish Defence Forces and international "
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_fd9d6bd531b127fb",
 "from": "ent_ac7bda7536b13c9b",
 "to": "ent_411ae866c912c3f4",
@@ -33072,6 +33222,31 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_a5b9139f1aacb9f5",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_fb73255b9eaa3f2e",
+"type": "производство",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://warfiles.ru/274763-moschnyj-vzryv-otbrosil-bashnju-germanskoj-marder-1a3.html",
+"published_at": "2026-12-22T18:25:25Z",
+"quote": "ВСУ продолжают терять боевые машины пехоты Marder 1А3 германского производства."
+},
+{
+"url": "https://rg.ru/2026/12/22/germanskoj-marder-1a3-v-zone-specoperacii-sorvalo-bashniu.html",
+"published_at": "2026-12-22T12:00:09Z",
+"quote": "ВСУ продолжают терять боевые машины пехоты Marder 1А3 германского производства."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -54041,26 +54216,6 @@
 "url": "https://vpk.name/news/1174163_vs_germanii_proveli_pervye_ispytaniya_dronov-kamikadze_na_ucheniyah_v_litve.html",
 "published_at": "2026-11-23T21:00:01Z",
 "quote": "Вооруженные силы Германии (Бундесвер) впервые провели испытания дронов-камикадзе производства немецких компаний Helsing и Stark в рамках учений в Литве, передает \"РИА Новости\" со ссылкой на агентство Рейтер."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_dc74dfe1a9539688",
-"from": "ent_76aae9f116d88191",
-"to": "ent_ff94773595f94176",
-"type": "производство",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://vpk.name/news/1174169_franciya_i_ukraina_perehodyat_k_sovmestnomu_proizvodstvu_zrk_sampt_ng.html",
-"published_at": "2026-11-23T21:00:01Z",
-"quote": "Франция и Украина переходят к совместному производству ЗРК SAMP/T NG"
 }
 ],
 "sentiment": {
@@ -94910,26 +95065,6 @@
 }
 },
 {
-"id": "rel_efb1164a9ce48145",
-"from": "ent_107d601683252a11",
-"to": "ent_8fb86f78250fd022",
-"type": "должность",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://vpk.name/news/1180708_es_otlozhil_na_yanvar_2027_goda_reshenie_o_dopolnitelnom_finansirovanii_ukrainy.html",
-"published_at": "2026-12-17T21:00:01Z",
-"quote": "Евросоюз отложил решение по выделению Украине дополнительных средств, следует из заявления главы Евросовета Антониу Кошты."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_63a5059fcec6b138",
 "from": "ent_469aac1a6973d563",
 "to": "ent_28fea1c77915c37a",
@@ -100770,26 +100905,6 @@
 }
 },
 {
-"id": "rel_67dfba67a5338df2",
-"from": "ent_527a2ac401f21732",
-"to": "ent_e55238bf82c70aa9",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://edrmagazine.eu/patria-to-supply-infantry-fighting-vehicles-to-the-finnish-defence-forces-in-partnership-with-bae-systems",
-"published_at": "2026-12-21T17:33:02Z",
-"quote": "Patria and BAE Systems have agreed on significant cooperation under which Patria will assemble and integrate turrets and deliver complete CV9035 MkIV Nordic Edition infantry fighting vehicles to the Finnish Defence Forces and international "
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_cb4dd1d1c5f3bd69",
 "from": "ent_5fd2d47d5bf87c3b",
 "to": "ent_e075b2ff37cd5b37",
@@ -101970,26 +102085,6 @@
 }
 },
 {
-"id": "rel_a5b9139f1aacb9f5",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_fb73255b9eaa3f2e",
-"type": "производство",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://rg.ru/2026/12/22/germanskoj-marder-1a3-v-zone-specoperacii-sorvalo-bashniu.html",
-"published_at": "2026-12-22T12:00:09Z",
-"quote": "ВСУ продолжают терять боевые машины пехоты Marder 1А3 германского производства."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_4bf09755bc2c308b",
 "from": "ent_80fe56654d755a8e",
 "to": "ent_286ac1a705054b05",
@@ -102407,6 +102502,266 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_1dc5f8564eeb0081",
+"from": "ent_f909a0d518a2c21d",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+"published_at": "2026-12-22T18:21:37Z",
+"quote": "For the first time, Ukrainian authorities have released strike footage they say shows a Fire Point FP-7 short-range ballistic missile hitting Russian forces."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_2d1bc63fc272854f",
+"from": "ent_f909a0d518a2c21d",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+"published_at": "2026-12-22T18:21:37Z",
+"quote": "For the first time, Ukrainian authorities have released strike footage they say shows a Fire Point FP-7 short-range ballistic missile hitting Russian forces."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_dbfbdc7574e3dc02",
+"from": "ent_e66a2be7fe38d473",
+"to": "ent_28fea1c77915c37a",
+"type": "дислокация",
+"event_date": "2026-12-22",
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+"published_at": "2026-12-22T18:21:37Z",
+"quote": "com/9ZR3MuxXwN — Cyber Boroshno (@cyber_boroshno) December 22, 2026 Ballistic strikes with FP-7 missiles on a Russian Armed Forces deployment site on the territory of the former \"Poseidon\" and \"Tavria\" recreation centers near the village of"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_1b76c8a5bf85ee4b",
+"from": "ent_45d9dae4c70823d7",
+"to": "ent_75017966e780ebec",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/l3harris-wins-us-25-million-contract-to-sustain-us-army-avenger-air-defence-system",
+"published_at": "2026-12-22T17:06:29Z",
+"quote": "L3Harris Technologies has received a USD 25 million contract from the US Defense Logistics Agency (DLA) to sustain production and maintain the operational readiness of the US Army’s Avenger Forward-Looking Infrared (FLIR) targeting system."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_4140203167bfdfc3",
+"from": "ent_45d9dae4c70823d7",
+"to": "ent_f47e220a05f9d7dc",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/l3harris-wins-us-25-million-contract-to-sustain-us-army-avenger-air-defence-system",
+"published_at": "2026-12-22T17:06:29Z",
+"quote": "L3Harris Technologies has received a USD 25 million contract from the US Defense Logistics Agency (DLA) to sustain production and maintain the operational readiness of the US Army’s Avenger Forward-Looking Infrared (FLIR) targeting system."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_1d2a338eef351432",
+"from": "ent_75017966e780ebec",
+"to": "ent_fa323d4f8a738909",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/l3harris-wins-us-25-million-contract-to-sustain-us-army-avenger-air-defence-system",
+"published_at": "2026-12-22T17:06:29Z",
+"quote": "L3Harris Technologies has received a USD 25 million contract from the US Defense Logistics Agency (DLA) to sustain production and maintain the operational readiness of the US Army’s Avenger Forward-Looking Infrared (FLIR) targeting system."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_31ffb932223c380e",
+"from": "ent_75017966e780ebec",
+"to": "ent_f47e220a05f9d7dc",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/l3harris-wins-us-25-million-contract-to-sustain-us-army-avenger-air-defence-system",
+"published_at": "2026-12-22T17:06:29Z",
+"quote": "L3Harris Technologies has received a USD 25 million contract from the US Defense Logistics Agency (DLA) to sustain production and maintain the operational readiness of the US Army’s Avenger Forward-Looking Infrared (FLIR) targeting system."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_901bb19f9d9b090c",
+"from": "ent_fa323d4f8a738909",
+"to": "ent_f47e220a05f9d7dc",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/l3harris-wins-us-25-million-contract-to-sustain-us-army-avenger-air-defence-system",
+"published_at": "2026-12-22T17:06:29Z",
+"quote": "L3Harris Technologies has received a USD 25 million contract from the US Defense Logistics Agency (DLA) to sustain production and maintain the operational readiness of the US Army’s Avenger Forward-Looking Infrared (FLIR) targeting system."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_aa2e0cbdd9afd078",
+"from": "ent_9fd39938cc6ffa53",
+"to": "ent_d54ac6fc23eb6450",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/22/romania-nato-counter-drone-jammers-interceptors-january",
+"published_at": "2026-12-22T17:45:00Z",
+"quote": "ro/romania-nu-e-lasata-singura-sisteme-antidrona-vor-fi-transferate-rapid-de-aliati-iar-in-2027-vin-rachetele-mistral-sau-radare-thales_653462."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_ae7e6267c712b909",
+"from": "ent_430b91ccbed0ed0a",
+"to": "ent_57f92d294a871254",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/22/daegu-mystery-aircraft-rq-170-stealth-drone-video",
+"published_at": "2026-12-22T17:33:00Z",
+"quote": "</p> <h2 id=\"two-rq-170s-were-sent-to-kunsan-in-2009-and-reports-place-them-nearby-in-2017\">Two RQ-170s Were Sent to Kunsan in 2009, and Reports Place Them Nearby in 2017</h2> <p>Two RQ-170s were temporarily deployed to Kunsan Air Base in 2"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_2b480601ab568d8c",
+"from": "ent_76aae9f116d88191",
+"to": "ent_d52fc6875f65eb53",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://armyinform.com.ua/2026/12/22/samp-t-ng-rakety-aster-30-ta-spilne-vyrobnycztvo-zbroyi-ukrayina-vidkryvaye-novi-mozhlyvosti-spivpraczi-z-yevropejskym-opk",
+"published_at": "2026-12-22T17:45:35Z",
+"quote": "SAMP/T NG, ракети ASTER 30 та спільне виробництво зброї: Україна відкриває нові можливості співпраці з європейським ОПК"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_ca3abdbe1ef85312",
+"from": "ent_259ba3b67a5c43a9",
+"to": "ent_3fbad649a9f64883",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://aerotime.aero/articles/fp-7-ballistic-missile-hits-russian-target-in-first-100-effective-strike",
+"published_at": "2026-12-22T16:12:51Z",
+"quote": "(Credit: Clement Charpentreau / AeroTime) Ukrainian reporting has consistently described the design as drawing on the Soviet 48N6 surface-to-air missile used by the S-300 and S-400 families."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_1d93422e1a0b999b",
+"from": "ent_7860e29c38c4ce40",
+"to": "ent_a87f1bb977c62f1f",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://c4defence.com/en/desan-and-east-coast-repair",
+"published_at": "2026-12-22T18:15:16Z",
+"quote": "DESAN Shipyard Chairman Cenk İsmail Kaptanoğlu stated that they wanted to be part of the solution by contributing to the expansion of the country’s shipbuilding capacity to meet the US Navy’s requirements."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 }
 ]
