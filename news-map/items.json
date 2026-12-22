@@ -649236,5 +649236,5261 @@
 "subjectivity": 0.1,
 "risk_tags": []
 }
+},
+{
+"dedupe_hash": "a9baec25c1b176942c0a3730c6f53203c123ec732453961df96f3971277f5824",
+"url": "https://twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
+"published_at": "2026-12-21T19:56:33Z",
+"event_date": "2026-12-21",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "вооружение",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0c0931c974e8b2a15405f139b0c076523001748c189d7461343f94cf647487b9",
+"url": "https://defence-industry.eu/u-s-navy-says-boeing-mq-25a-stingray-completes-first-ferry-flight-moving-closer-to-carrier-deck",
+"published_at": "2026-12-21T19:32:55Z",
+"event_date": "2026-12-21",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ec0a978ef4257fa97e6e8b25cc54e5d647b82f3ca304988cdeb267cda9e54f58",
+"url": "https://dronedj.com/2026/12/21/canada-avss-drone-flying-beehive",
+"published_at": "2026-12-21T19:03:56Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "5b23be87320ca3fff29aeeb0d09c86500dab68a30f99ec8946d4d3f852263cf1",
+"url": "https://war.gov/News/News-Stories/Article/Article/4683078/home-for-the-holidays-uss-oregon-returns-from-maiden-deployment",
+"published_at": "2026-12-21T18:42:53Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b67c7a7bbe0524d0f0886c3d05ed974f9748b8f6555e1340a6cd9038e486bd1c",
+"url": "https://tass.ru/sport/28440355",
+"published_at": "2026-12-21T19:41:42Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": "гранаты"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "cbc8365083c3d3389d2876efacbf626d3031e64fc979b6215446030793ca7e28",
+"url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia",
+"published_at": "2026-12-21T19:43:47Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9a7b6776818fbee25fa61f87fcb36baa618be1e42b7d334450f18ebf1eec8110",
+"url": "https://defence-blog.com/saildrone-and-six-other-firms-to-collect-ocean-data-for-noaa",
+"published_at": "2026-12-21T20:27:40Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9f0db2a8ea8e76735c5593a347ff1b9dbf357151b95ecd96aaf3400aadd041ce",
+"url": "https://defence-blog.com/u-s-navys-mq-25-stingray-completes-first-ferry-flight",
+"published_at": "2026-12-21T20:18:40Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "c1a4e582d91f66c84fea612c7f3de8ee912819dd5757db4f1c6e1f86679ec683",
+"url": "https://defence-blog.com/canada-puts-five-local-drones-to-the-test-for-its-artillery",
+"published_at": "2026-12-21T20:15:36Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "артиллерийские системы",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "018228ee0cab81f25a595e39f34c4a60e7c9ff13d96cb392bebe63edf8e3529b",
+"url": "https://ria.ru/20261221/bajden-2140230901.html",
+"published_at": "2026-12-21T20:54:49Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "тактика и стратегия",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "40d7f5bdbd65f62088690e92fcff39b1af4b503c2575b02b36d79ba6035076e0",
+"url": "https://ria.ru/20261221/husity-2140230534.html",
+"published_at": "2026-12-21T20:46:44Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f6b4e1d16b14942c117b0a06cc1170f82faf21f064aebb9220f1a023ae7c4b28",
+"url": "https://belvpo.com/soyuzniki-po-nato-otpravili-v-rumyniyu-sredstva-borby-s-bpla-pishet-reuters",
+"published_at": "2026-12-21T19:28:03Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "cb1365eca90f7652e815f687db350d826f761341694df7ee06fc912ae95327c3",
+"url": "https://defensedaily.com/matrixspace-selected-as-finalist-in-u-s-armys-xtech-c-uas-fly-away-kit-competition/advanced-transformational-technology",
+"published_at": "2026-12-21T20:17:23Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "56e3156e325db435214ba13a3207392a5087f215a8fdadc0fca2434ba4102c13",
+"url": "https://defence24.com/defence-policy/space-deep-strike-capability-and-modernisation-of-the-patriot-systems-eur20-billion-in-bundeswehr-procurement",
+"published_at": "2026-12-21T19:00:03Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b77d9617498c68a76ebc8f76ad5349c3853f5b153c6d0fc68fdcfbf15e55510c",
+"url": "https://defence24.pl/sily-zbrojne/najszybszy-samolot-cywilny-od-czasow-concordea-bundeswehra-kupuje-ich-szesc",
+"published_at": "2026-12-21T20:05:43Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7a34c6c16fdc63e4952631fbcb935d268a08fd6f7a27664ce5b3d53beaf08824",
+"url": "https://defensedaily.com/rheinmetall-plans-new-frigate-shipyard-in-tampa/navy-usmc",
+"published_at": "2026-12-21T20:11:13Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2549d9f0b2d3dadc43be03d8fdd9d39cf9f0da84ed8d58c74cbb5d8d7c935e64",
+"url": "https://zona-militar.com/2026/12/21/a-poco-de-finalizar-la-guerra-de-malvinas-el-reino-unido-considero-vender-el-portaaviones-hms-hermes-y-aviones-jaguar-a-chile",
+"published_at": "2026-12-21T20:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "42478a7db5a80585dd4c1ce40216a4708139aad894070ba9948183049b4d543c",
+"url": "https://zona-militar.com/2026/12/21/en-imagenes-asi-fue-la-presentacion-de-los-primeros-uh-60l-black-hawk-del-ejercito-argentino",
+"published_at": "2026-12-21T19:05:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ec36c0a37ef269d2468abc0741d8c0dff9efa5a696134c9411139b35ec2eef89",
+"url": "https://rg.ru/2026/12/21/passazhirka-vybezhala-na-vzletnuiu-polosu-aeroporta-v-frg-pytaias-dognat-samolet.html",
+"published_at": "2026-12-21T19:13:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3d3b2ff927efa08f3fdea2401126de78142f32a9bef73f8cd230b4e45ff7418c",
+"url": "https://kyivpost.com/post/93599",
+"published_at": "2026-12-21T19:41:15Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.6,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e1e00630af0b11c31008a463cad59124243d5d52a78f416ca4146951d17f8022",
+"url": "https://en.mehrnews.com/news/250280/Vehicle-targeted-in-potential-US-drone-attack-in-Iraq",
+"published_at": "2026-12-21T19:20:39Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2a6be1325c117ced211023e9faf1cbb05fcafaac3feb2444892962525af1a642",
+"url": "https://en.mehrnews.com/news/250279/Iran-Army-shoots-down-second-US-drone-on-Monday",
+"published_at": "2026-12-21T19:04:34Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "dbbaaf348a2cb493b6dd7b0caa3d8d557502728902700df0b3d49229ac1e3f50",
+"url": "https://khabaronline.ir/news/2317731/%D8%A7%D9%86%D9%87%D8%AF%D8%A7%D9%85-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF-MQ-%DB%B1-%D8%A8%D8%B1-%D9%81%D8%B1%D8%A7%D8%B2-%D8%AE%D9%84%DB%8C%D8%AC-%D9%81%D8%A7%D8%B1%D8%B3-%D9%81%DB%8C%D9%84%D9%85",
+"published_at": "2026-12-21T19:25:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b48516fbc4dd8f11d52762882ac77c045d489e78f92dfb4c7a7d9bd9de6a8d95",
+"url": "https://standaard.be/economie/oekraense-f-16s-stranden-in-belgische-loods-van-sabena-engineering-niet-genoeg-wisselstukken/166571282.html",
+"published_at": "2026-12-21T18:48:34Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e2ac75c2b8029dde17e06fec284d034e1da64828f1b3dbe47c8f02fc5448c711",
+"url": "https://lalibre.be/belgique/politique-belge/2026/12/21/achat-des-f-35-lambassadeur-americain-bill-white-secrase-sur-le-mur-des-affaires-courantes-ZHFYZRJ4TJBCVF5ZFLYP2DRIPE",
+"published_at": "2026-12-21T20:36:08Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0bf8049c94d76e4156545c1e41c1d7d7f987cc3025a7bf5416f484bffd664e2a",
+"url": "https://cyprusnews.eu/protothema-kosmos/i-techerani-leei-oti-katerripse-dyo-amerikanika-drones-konta-sta-stena-tou-ormouz-mesa-se-24-ores",
+"published_at": "2026-12-21T19:53:39Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3c3bc58541f83828e66e3b5c56e5b930e9ff1c464dbc61a435859cdc05f62cc6",
+"url": "https://cyprusnews.eu/skai-ellada/israil-i-amerikaniki-stratiotiki-voitheia-ta-f-35-kai-oi-anisychies-aizenkot",
+"published_at": "2026-12-21T19:41:26Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6b1eb5ce7ae8648d07e57468044370bf2744a7432877ffd809bed2482e917e60",
+"url": "https://manchestereveningnews.co.uk/news/greater-manchester-news/killer-prisoner-who-orchestrated-drug-35085406",
+"published_at": "2026-12-21T19:03:46Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e8c14e550d8e4252dcf3c11be7f816ea248ab4c37ff2becdfd82a73d0d6c4e5d",
+"url": "https://n1info.hr/vijesti/gotovo-pet-godina-od-pada-drona-u-zagrebu-istinu-bismo-mogli-cekati-jos-desetljecima",
+"published_at": "2026-12-21T19:33:59Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "faaa1c9b6a17007efe42aa82258088ebe9ac4936ac5effb40b92dfae38cf005b",
+"url": "https://dnews.gr/eidhseis/kosmos/629701/erntogan-gia-f-35-poly-thetiki-i-proseggisi-tramp-orgi-gia-to-made-in-europe",
+"published_at": "2026-12-21T17:15:42Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.7,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9159d21a2333ca54c28bdfe349f1e13ca66861d7712054d4a36bde29ba397260",
+"url": "https://ria.ru/20261221/bavarija-2140220760.html",
+"published_at": "2026-12-21T19:09:09Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a8bc9880312f28a5b8a4bf84c89138b814a3cb5eac3c232770f9cd4a4aaa6910",
+"url": "https://ria.ru/20261221/rumynija-2140219713.html",
+"published_at": "2026-12-21T19:05:40Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "da84c274ba01738fdc0f8415a1a0ce8bb8b11c8c92b58f84170a570e2134c374",
+"url": "https://stiripesurse.ro/drona-romania-nato-reuters_3946419",
+"published_at": "2026-12-21T20:22:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "184d320485704d7ff739f4b6bb694e1dad0726274355a65a33724d6b4245905a",
+"url": "https://zf.ro/business-hi-tech/pavel-popescu-vicepresedintele-ancom-anuntat-demisia-alatura-1-ianuarie-2027-unei-companii-americane-industria-aparare-domeniul-dronelor-investi-romania-pleaca-dupa-putin-peste-trei-ani-dintr-mandat-23313453",
+"published_at": "2026-12-21T20:24:38Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "260e2cb8929cc823f33401c7f19ea0e6e09342eb7c2e78ab97f9465e95bfa8fd",
+"url": "https://war.gov/News/Releases/Release/Article/4683204/jiatf-401-publishes-counter-drone-fundamentals-handbook-to-accelerate-joint-for",
+"published_at": "2026-12-21T18:48:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6852655f252159aa33da43c6fb97422da35653992d1963d73684fb1acecd1962",
+"url": "https://aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570",
+"published_at": "2026-12-21T20:47:34Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "374e8df336bc66fd18ef8f5f5c7551adc49c61a44d6a725c75a2d5bd206d5a49",
+"url": "https://foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+"published_at": "2026-12-21T20:25:51Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.7,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.2,
+"risk_tags": [
+"Regulatory"
+]
+}
+},
+{
+"dedupe_hash": "ee39e534d4f9a094c0240553bb6d4f2b375bd67fd5bd195b03baa5d1a8362bba",
+"url": "https://haber7.com/dunya/haber/3686883-iran-ordusu-duyurdu-abdye-ait-iha-dusuruldu",
+"published_at": "2026-12-21T19:37:00Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9d6761692292514a942011855de0ba417a48c3e10ee410992a635a9cc4155a4b",
+"url": "https://yenisafak.com/ekonomi/avrupa-ulkesi-hava-savunmasinda-turkiyeyi-tercih-etti-sungura-talip-oldular-4884704",
+"published_at": "2026-12-21T20:59:18Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "62285bdcc5e453c0a3a03df729b686d41b12ff072f349b04d7f938dcf00c1a7f",
+"url": "https://yenisafak.com/video/gundem/mete-yarar-gecmisteki-ambargolari-hatirlatarak-anlatti-s-400-olmasaydi-da-turkiye-f-35-projesinden-cikarilacakti-4884701",
+"published_at": "2026-12-21T20:52:31Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "1a7efe02b8297d6d1ebf371225f7f2845acb9193c259cb3ffeaa330a1837d72c",
+"url": "https://yenisafak.com/dunya/irakta-otomobile-iha-saldirisi-olenler-arasinda-hizbullah-sorumlusu-da-var-4884696",
+"published_at": "2026-12-21T20:12:05Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.7,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8d3f9c95840acd2904197ec7e4e04492702b00a19eea4872da43c3304db38791",
+"url": "https://t.me/dronesrussia/26972",
+"published_at": "2026-12-21T19:54:46Z",
+"event_date": "2026-10-01",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "c9c8769a9f9653844c8ee8e5dfa8eff199c588073fb48b1d2a81a30e78581b79",
+"url": "https://eadaily.com/ru/news/2026/12/21/rossiya-aktivno-atakuet-zaporozhe-ukrainskaya-reb-bessilna-sovetnik-zelenskogo",
+"published_at": "2026-12-21T21:23:00Z",
+"event_date": "2026-12-21",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "42ecc84b70a5c5bc5141b3ad1bb0a742df2ed8eb9654f04a920070f2c1d4cbc9",
+"url": "https://twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+"published_at": "2026-12-21T21:10:18Z",
+"event_date": "2026-12-21",
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "25c2aa9cd6d6e4c33d07f89e0d6f90c90062768dda882f508d44c8c1776f7503",
+"url": "https://t.me/milinfolive/185211",
+"published_at": "2026-12-21T21:40:33Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.5,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "44e3eab75e8670731ff38d15bfd3a916a318e401cbcc52a8f8ea35ca5f282051",
+"url": "https://dronexl.co/2026/12/21/dji-fcc-set-aside-approvals-30-day-window-osmo-360-ii",
+"published_at": "2026-12-21T22:33:00Z",
+"event_date": "2026-11-23",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Legal"
+]
+}
+},
+{
+"dedupe_hash": "47bed81f221f6ed352c08c27f1fcf284298e0e89e8b4e81adb4f07084dc5538e",
+"url": "https://dronexl.co/2026/12/21/navy-ea-18g-growler-aim-9x-drone-kill-mark",
+"published_at": "2026-12-21T20:58:00Z",
+"event_date": "2026-11-03",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3581a1dd24cd62e713b598c46e9f0f567a78a71f02221d5a121715fe7abac035",
+"url": "https://dronexl.co/2026/12/21/droneshield-rfupdate-kit-rfpatrol-air-gapped-updates",
+"published_at": "2026-12-21T20:43:00Z",
+"event_date": "2026-12-21",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "12aba3c078dba62d85d6b1e37742545a059d1509cb86096cf969905e1b08dd0f",
+"url": "https://dronexl.co/2026/12/21/coventry-police-drone-finds-missing-80-year-old-woman-woods",
+"published_at": "2026-12-21T20:29:00Z",
+"event_date": "2026-12-19",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "1ddc292c8193d9cb93c80548e52379635379a19878927b9e5d7eb54ac27b3e61",
+"url": "https://dronexl.co/2026/12/21/bulloch-county-sheriff-drone-finds-missing-child-georgia",
+"published_at": "2026-12-21T20:15:00Z",
+"event_date": "2021-05",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.7,
+"score_pm2": 2,
+"label": "резко позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "03ba9a970b5ca1326155b7ab3a8f2faf8d77708f9fd64353a1f8732067b79cf7",
+"url": "https://dronexl.co/2026/12/21/reims-prison-drone-cannabis-resin-fo-justice",
+"published_at": "2026-12-21T20:02:00Z",
+"event_date": "2026-12-18",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.6,
+"score_pm2": 2,
+"label": "резко позитивный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Legal",
+"Regulatory"
+]
+}
+},
+{
+"dedupe_hash": "5cca83551f3a444a94875a281df3d4ba279b569d0629e59bb260f5fb07b72fd2",
+"url": "https://aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+"published_at": "2026-12-21T21:05:29Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.7,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "433106b37966f0cfede78a0b9d3dbd428d5437bbd49aa99dddac60de5e610199",
+"url": "https://militarytimes.com/news/your-military/2026/12/21/uss-arlington-enters-dry-dock-for-unplanned-maintenance",
+"published_at": "2026-12-21T21:12:20Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "71d0bfa103fea82dba95f0ab6afde1d66018effdda4a47a50b0583c6f2765df0",
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28440543",
+"published_at": "2026-12-21T22:14:38Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4caf3a2def1516fa5ad813ad72fa58656009e45b6fe3787d25e28f1245aed0ca",
+"url": "https://airandspaceforces.com/f-16-fires-inert-siaw-weapon-developmental-test",
+"published_at": "2026-12-21T22:43:40Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+},
+{
+"sphere": "вооружение",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "46d7ca1e6a77eab4c70ac7a23104c4990674ede88d6224fff629903b953c5f30",
+"url": "https://vpk.name/news/1181898_sarmat_oreshnik_i_luchi_smerti_glavnye_boevye_premery_goda.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9e695eb33cd6c41e38d3e843fd707194688573b594ee7b6bacfecdfbeab3266c",
+"url": "https://airandspaceforces.com/air-force-narrows-candidate-list-f-35-guard-bases",
+"published_at": "2026-12-21T22:30:21Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.8,
+"score_pm2": 2,
+"label": "резко позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0acf59662e03306764798ed1c3354324c4c9faed2602f8dfa7148e7f3b3e9a17",
+"url": "https://vpk.name/news/1181679_estonskii_general_vpk_rf_imeet_vozmozhnost_vypuska_tankov_dazhe_dlya_skladov.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8e17847d9650aba20c70a6baf1041f84e5f6080ff7af9b44db9a2a0b65de1fa8",
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28440537",
+"published_at": "2026-12-21T22:03:54Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e80cf78b4cdef540e34b2aec78fd3644267201659d3371079c0c14c682ab896f",
+"url": "https://vpk.name/news/1181843_otvetka_budet_boleznennoi_chto_delat_posle_atak_vsu_na_krymskii_most.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": "2026-12-20",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b3dfebd155e2f06081a3898ce087a902d149c29c6609407fca12f9ef0da0425c",
+"url": "https://tass.ru/ekonomika/28440523",
+"published_at": "2026-12-21T21:54:46Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "394ebcb30072f049bf324ea57b43fc4187efcb88f6de7a127b041ee857ddf4ea",
+"url": "https://vpk.name/news/1181800_k_udaram_po_krymskomu_mostu_kiev_gotovilsya_na_specialnom_poligone_v_evrope.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "fcc80241084d704e09bdf5888471d41e4d72f92399715413457ba097ca13b096",
+"url": "https://tass.ru/sport/28440505",
+"published_at": "2026-12-21T21:29:26Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": "гранаты"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "cded99b34e3cded5bc6faeba4e4e5253096892ad7b360caa092e9f9d53b0b0a5",
+"url": "https://vpk.name/news/1181716_byudzhet_azerbaidzhana_na_oboronu_i_bezopasnost_v_2027_godu_prevysit_5_mlrd_doll.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e3440bae8a579fd65a363024d52c0a15198e383f1904ce3793e1e1992b4a07f1",
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28440491",
+"published_at": "2026-12-21T21:14:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6ff635b7280469f4a710ed3278ea3ad5ef47e754540f4b5c6c6e8d86049a4595",
+"url": "https://vpk.name/news/1181917_baku_i_london_podpisali_plan_voennogo_sotrudnichestva_na_2027_god.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "88fb58002c16ccce638108c4081c5bc3cd78610b1bdf7454dc02b174c7b318cf",
+"url": "https://tass.ru/armiya-i-opk/28440463",
+"published_at": "2026-12-21T21:04:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "238e7d69cff8c7aa513789dad0041430e81bd7ae2c815246d06c7520b0af66c3",
+"url": "https://vpk.name/news/1181687_ssha_odobrili_prodazhu_gruzii_oruzhiya_na_117_mln_doll_vopreki_vozrazheniyam_v_senate.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4d5abb6420d45e0caac08d322ac6681f795b7a79aed8fe165cca564e939101e6",
+"url": "https://vpk.name/news/1181696_evrokomissiya_odobrila_novyi_kredit_litve_po_programme_safe.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9d2027ff2780e5a0237ad2a883a7d712c05706ef3d63e7ddc560a315234cf56a",
+"url": "https://vpk.name/news/1181818_evropeiskaya_oboronka_uzhestochaet_mery_bezopasnosti.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "94389f31c535d3880f0c215d2a78bafdbc2e2bf7f782a43ea90daac4dba81232",
+"url": "https://vpk.name/news/1181861_ssha_pomogut_evropeiskoi_strane_uluchshit_voennye_bazy_na_400_mln.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "08e804eef667f57c05eec8b6278b397ced0dd12156628321c057db4474d2ca0e",
+"url": "https://vpk.name/news/1181684_ministr_oborony_taivanya_ku_prokommentiroval_zaderzhku_postavok_oruzhiya_iz_ssha.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0a2233aa9dee52db9368b6260a690879a07bbdb4fe440636c967606640a152ca",
+"url": "https://belta.by/world/view/husity-zajavili-o-124-udarah-saudovskoj-aviatsii-po-jemenu-za-sutki-816708-2026",
+"published_at": "2026-12-21T21:28:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "67fdbbe4699c3b1c3c5b936711fae5ba2b82562afc8c795bfaf73e9924a4fd1b",
+"url": "https://vpk.name/news/1181621_nedoocenennyi_potencial_samoleta_indiiskie_mig-23_passivno_vyslezhivali_celi.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "11e1bfe65fdf75b0b39d196e3c514ac271b31469fa3a3dd6cf21162d8f89940c",
+"url": "https://ria.ru/20261222/rakety-2140238507.html",
+"published_at": "2026-12-21T22:50:39Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8619bd4c4a77240d603faedd11bbb846b35e0d826fe7b433e3655cccfd138b38",
+"url": "https://vpk.name/news/1181877_bespilotniki_stali_simvolom_svo_kak_rossiya_prevoshodit_protivnika_i_menyaet_pravila_sovremennoi_voiny.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f3bb8188d04fb7ab411859e0f5b3e325119ed45a6028ddf678062b3319034d0c",
+"url": "https://ria.ru/20261222/iran-2140235235.html",
+"published_at": "2026-12-21T21:40:54Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "армейские джипы",
+"subfilter": "мотоциклы"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "89e6cc6b92ea5485c913e63dca7dd5b47b1e06ff52e74da6245d96e512b50be8",
+"url": "https://vpk.name/news/1181880_dron_s_revolvernoi_sistemoi_i_boz-25_primenili_v_konstantinovke.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "вооружение",
+"subfilter": "мины"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "17066ac1536a84ce50bbe8cf75be33ec3e392caddb9d78fba52a099b9d39fcb2",
+"url": "https://ria.ru/20261222/spetsoperatsiya-2140234650.html",
+"published_at": "2026-12-21T21:34:36Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d5fa8625be952b6fab74ee6a433d800ee741efc70daa7fa747ece68a9f88697b",
+"url": "https://vpk.name/news/1181886_kalashnikov_vypolnil_postavki_udarnyh_kubov.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "aef64ad5b9f95fd8d3c477b1d9e5e3112f07a603673f89eebbe71ed869ae3ecd",
+"url": "https://vpk.name/news/1181918_minoborony_pokazalo_kadry_primeneniya_dan-t_s_zemli.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e627fe28c9b531fa9d8ccf3588019876f996906b5758484e3e5378c55ce98088",
+"url": "https://vpk.name/news/1181698_mobilnyi_aerostatnyi_kompleks_svyazi_i_reb_vyshel_na_etap_ispytanii.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "79705804bbe745d2535dca43afc8feacec12f04c8d563f9eed5c51c203e53586",
+"url": "https://vpk.name/news/1181625_intensivnoe_ispolzovanie_f-16_na_ukraine_obernulos_ostrym_deficitom_boegotovyh_samoletov__evropa_ne_uspevaet_ih_obsluzhivat_i_postavlyat_boepripasy_military_watch_magazine_ssha.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+},
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "988403429937b8732422f06b42e56ae7bcb8c1f2d11c3f3e1ae048af388e08e4",
+"url": "https://defensedaily.com/senate-confirms-navy-officials-top-two-civilians-punted-to-new-congress/navy-usmc",
+"published_at": "2026-12-21T22:19:35Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2f5425a28665a0f32fb86320890e3d64ae0de45a67ccf630b94571e12fc3a657",
+"url": "https://defensedaily.com/tote-tags-fincantieri-as-lead-lsm-shipyard-with-1-2-billion-contract/navy-usmc",
+"published_at": "2026-12-21T22:07:09Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2ee44135df4b4dfe0183aee1d688dfc46d286efd3c2ae6c934dcae8dfae05e5f",
+"url": "https://vpk.name/news/1181661_na_ukraine_ostalos_menee_desyati_boegotovyh_f-16_onetpl_polsha.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "152611ce7e9713c999ea64c8f5f52071b40c04cb9db206000d7e9b73693f6978",
+"url": "https://vpk.name/news/1181723_niderlandy_planiruyut_organizovat_tehnicheskoe_obsluzhivanie_peredannyh_ukraine_f-16.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0df9912641d93b1661bcc6acfff37f57df99b6556ce5a66c8ff6a6d08d565125",
+"url": "https://vpk.name/news/1181913_wp_ukraina_taino_postavlyaet_bpla_i_obuchaet_boevikov_v_mali.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "cbae7f91c85366ad868a6637f964c44d4bca8b5ead7c89f7ee8ab38966ab796c",
+"url": "https://vpk.name/news/1181681_v_estonii_sozdadut_centr_innovacii_v_oblasti_bla_i_radioelektronnoi_borby.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "bd5b9f4b32bbc7ac16be4930783142d34ef1fc5a9cc2d01fd4faa6ab2fbcc514",
+"url": "https://vpk.name/news/1181634_spisyvat_vertolety_ne_prishlos_chehiya_svoimi_silami_remontiruet_mi-17.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": "2022-07",
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d2459be57c4fcc9889dedeb908907ae5695aadff0deb58508aa284d9852a6dd1",
+"url": "https://vpk.name/news/1181862_ssha_prigrozili_belgii_posledstviyami_iz-za_sryva_sdelki_po_f-35.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7b5fb57b94c6dc24200700c14e35f9b6f17e830c196b80b1406216282f381938",
+"url": "https://vpk.name/news/1181904_v_kitae_podnyali_v_nebo_samolet_vertikalnogo_vzleta_i_posadki.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "01846c7d85c1962ef8742f440dd0046d6a46d7ae3ed312666881c647d9326429",
+"url": "https://vpk.name/news/1181713_razocharoval_svoim_poletom_v_zapadnoi_presse_raskritikovali_istrebitel_j-35a.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "97e228c6cf295ecb017d4b200b9bd5a8c20bbaea9ef1ea356737833c9857f587",
+"url": "https://vpk.name/news/1181636_v_kitae_zamechen_polet_novogo_samoleta_konkurent_su-75_uzhe_v_vozduhe.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "93a380689beb366dc15cc92985b94123a71b1885200380d0463db8875e94ff0b",
+"url": "https://vpk.name/news/1181666_saab_postavit_dopolnitelnye_istrebiteli_gripen_vvs_brazilii.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": "2026-12-18",
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8d257662e47c007faf2f712b36f237f0cbec444b68cfc4dd24dd9c5a3edb38e0",
+"url": "https://vpk.name/news/1181911_rossiiskii_otvet_starlink_na_orbite_uzhe_50_sputnikov.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "средства связи и коммуникаций",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "618a7a8327f28a84c0b1db6ca19ec3197bcc2cd17d9b9f3d3c46304af8ec8bf7",
+"url": "https://vpk.name/news/1181890_eskiznoe_proektirovanie_rossiiskogo_spektra-rgn_zavershat.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": "2026-12-21",
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "10e4568d43ea0906dbbf472ebca2e7a89d0b578d5a3dac4ced3c1118d61ec39b",
+"url": "https://vpk.name/news/1181742_amazon_vyvela_na_orbitu_bolee_450_sputnikov_seti_leo__konkurenta_starlink.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "средства связи и коммуникаций",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "347264a3e1c0ce4a3e77c56e688cabc7fed106a3da3f1518426636ff369ac9b7",
+"url": "https://vpk.name/news/1181706_stroika_na_vzorvannoi_ploshadke_dlya_soyuzov_gotov_startovyi_stol_dlya_maia.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": "2026-12-16",
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8e4f3795b4275af4d799a639db6603b253820e8f7fa6a115c0ad5003ccfa56d7",
+"url": "https://vpk.name/news/1181892_kitai_ispytal_lazernuyu_rezku_za_predelami_orbitalnoi_stancii.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "af1cf89eeb4eaec4e9ee910931682846f16439a2b1ee14c3306e1511603bd1bc",
+"url": "https://vpk.name/news/1181819_kitai_provel_32-i_zapusk_gruppy_sputnikov_satnet.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "bcffb0d8eb579ea1bf341319659ca1d390c33c5534b40496449c8f180b4a98e2",
+"url": "https://vpk.name/news/1181888_nazvana_klyuchevaya_osobennost_antidronovogo_holma_rossii.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b6dbb52a2556b739156c6bccd69743999ba894ad4a24b10190c200371ce34e19",
+"url": "https://vpk.name/news/1181821_kak_rossiya_vyigryvaet_voinu_algoritmov_v_nebe_specoperacii.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e496efba0430af0e24f9ce783f2062ad412006e6e6ebe2319efbb46fd80cd019",
+"url": "https://vpk.name/news/1181035_kompleks_zubr_sposoben_sbivat_bpla_na_rasstoyanii_do_1_kilometra.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "271f463a775c2a0dc1587098252c2f1b9819b9249fce2e9dc6dd399a264a759c",
+"url": "https://vpk.name/news/1181809_vs_rossii_unichtozhili_novyi_ukrainskii_reaktivnyi_bespilotnik_bars.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ea26a95395233f18f886b091c5607a99ff4cbc8fe8dbb0c720e1fc09ba48fe6b",
+"url": "https://vpk.name/news/1181747_kompaniya_epirus_soobshila_ob_uspeshnyh_demonstracionnyh_ispytaniyah_mikrovolnovoi_sistemy_leonidas.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0ed34e23318e951559aa1f243617702ea7a409304eb9ff3d84fe30bba730bda6",
+"url": "https://vpk.name/news/1181771_saab_postavit_sredstva_pvo_minoborony_moldovy.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": "2026-12-17",
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "81a8bd22272c55c007870c17f0d206c3c1feee72fdb624a1aedc480d06e7d92f",
+"url": "https://vpk.name/news/1181677_goskomvoenprom_belarusi_provel_uspeshnye_ispytaniya_obnovlennogo_ptrk.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": "тяжелое"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3f9658961f6118a4c1409080f9e62fef4d3c5517b89bdb38869f4d6671e94191",
+"url": "https://vpk.name/news/1181700_v_kndr_prodemonstrirovali_ptur_bulsae-5.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": "2026-12-16",
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "dd4d5ea6c9e9ccb2fe1286ab69251cd976f69ff40a53557d2afdfcce8b58346d",
+"url": "https://vpk.name/news/1181797_elbit_systems_zaklyuchila_krupnyi_kontrakt_na_postavku_reaktivnyh_snaryadov_dlya_vs_germanii.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": "2026-12-17",
+"spheres": [
+{
+"sphere": "артиллерийские системы",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "73d6421e55d9309e7f424a9193326cdce39be592bd0d0bebf6384afd0779a544",
+"url": "https://vpk.name/news/1181884_dalnost_sbitoi_na_puti_k_moskve_ballisticheskoi_rakety_vsu_raskryli.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7b95f94177ecd9d0ee7cac120d57045edcfb0a9279e067ce162490518ac06f05",
+"url": "https://vpk.name/news/1181864_niderlandy_proveryat_rabotu_destinus_na_ukraine.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Legal"
+]
+}
+},
+{
+"dedupe_hash": "6da961944d824bdf7d1795bbba7c339b69c92f385477a3fb20a60989337543a2",
+"url": "https://vpk.name/news/1181882_ekspert_dopustil_dorabotku_sbitoi_na_puti_k_moskve_ballisticheskoi_rakety_vsu.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a89dde18d4ebdc973746a54c1758eb02de8c7983f4b2bf84811cd421f29413b1",
+"url": "https://vpk.name/news/1181865_amerikanskie_vlasti_mogut_otkazatsya_ot_odnogo_iz_komponentov_yadernoi_triady.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f6a8550a61167a41ca175a72964f8b9d1969c53e9062478e7a6f8a71c007542e",
+"url": "https://vpk.name/news/1181878_v_rossii_rasskazali_ob_ekosisteme_bronetehniki_s_bmpt_i_tankami.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "БМП"
+},
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ac46d92327600e9d081ae70543f346a64424f90fd47917375e1df76ed64d8e8f",
+"url": "https://vpk.name/news/1181900_shilka_s_iskusstvennym_intellektom_vetnam_pokazal_ubiicu_dronov.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d26e9c773cdbbff01a3f25c4b18fdc972d125eed23baf28f6dc45ba477674514",
+"url": "https://vpk.name/news/1181902_vesti_s_indiiskih_poligonov_starye_tanki_moderniziruyut_i_prevratyat_v_terminator.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a35588f7e8f4931d0128ec1a4094c915c993ff91d6a4e151543a077d006dfba9",
+"url": "https://vpk.name/news/1181693_vlasti_germanii_podpisali_dogovor_o_pokupke_50_akcii_koncerna_knds.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4213c9d4238a469e4a737606b8fba368834721c7a60653688ca4e0882335d78e",
+"url": "https://vpk.name/news/1181923_rosatom_testiruet_robosobaku_dlya_radiacionnogo_monitoringa.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e8d05dbc1db515bf783925fc4485f466bb4550370674409b6ad49df7683fba2d",
+"url": "https://vpk.name/news/1181711_vs_belarusi_prinyali_na_vooruzhenie_pyat_novyh_obrazcov_sredstv_reb_v_etom_godu.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8909c13ff9d11a1955951bc882ba1094f4782a003db38d8334310a6f2cd90f43",
+"url": "https://vpk.name/news/1181915_rossiya_zamykaet_litievuyu_tehnologicheskuyu_cepochku.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7e50ce2d082627f8f7654588591c3c30d24e282dc7a31a56898809900fc7e744",
+"url": "https://vpk.name/news/1181838_nashe_dazhe_luchshe_v_odk_zayavili_ob_uspeshnom_zameshenii_zapadnyh_gazovyh_turbin.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "305e44c5390d0b130bfa0a5d276e2ab5f5b86de8b2e57eba7e0a9fdf01cf1eb2",
+"url": "https://vpk.name/news/1181792_sevmash_uspeshno_spravlyaetsya_s_gosoboronzakazom.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6f3d549b6c6e8be898dd06b7be8fa7d4dd54e0a2ab99d3586edc238962553fca",
+"url": "https://vpk.name/news/1181840_amerikanskie_vms_poluchili_noveishuyu_podlodku_tipa_virdzhiniya.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ee78801410ea0b15d4d0dfe37409d8aaa98b6a3941235fc6e13de758ff14f842",
+"url": "https://vpk.name/news/1181645_sposoben_perezhit_razbushevavshuyusya_stihiyu_ispytaniya_britanskogo_bek_pioneer.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7f6f130768ae001ed8f249f7c298b240f0bf15f07307b2f2a3a691e09f241c8a",
+"url": "https://vpk.name/news/1181922_vms_ssha_zakazali_bolee_40_podvodnyh_apparatov_sea_dart.html",
+"published_at": "2026-12-21T21:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8c7c6dbe24ac58e10c91ed1cbd1bc2131b710b01bf57f1ff8efe9b07f2e8ad18",
+"url": "https://defensa.com/defensa-naval/marina-estados-unidos-recibe-submarino-nuclear-clase-virginia",
+"published_at": "2026-12-21T21:03:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0414527cfc9a253fe3a296f4cb87c2b7cb6ae2ba1b0d3ddbd1c686080de892db",
+"url": "https://aerotime.aero/articles/mystery-chinese-fighter-jet-f35b-rival",
+"published_at": "2026-12-21T21:30:54Z",
+"event_date": "2026-12-20",
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Legal"
+]
+}
+},
+{
+"dedupe_hash": "1165443f7a76a3234ec069e7fd28ae6e406e573af895599f7a329699b49f4941",
+"url": "https://grosswald.org/signal-no-215-sulina-drone-strikes-romania-names-russia",
+"published_at": "2026-12-21T22:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9da20b67cee9729f4d6926a3ed4289f4a7dfabc3c308f90a2c97555029dc109e",
+"url": "https://warfiles.ru/274747-unichtozhena-redkaja-v-vsu-razvedmashina-na-baze-skorostnogo-tanka-skorpion.html",
+"published_at": "2026-12-21T21:23:30Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f5d852dac231bf9a0558a90d539778d20afb8f0b5749929e16a9022010dcfbf4",
+"url": "https://kyivpost.com/post/93607",
+"published_at": "2026-12-21T21:56:26Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "средства связи и коммуникаций",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f980d29a4a21f84e82261e00f7c0862cdb1822ace8638747c50f6164da2cb037",
+"url": "https://kyivpost.com/post/93606",
+"published_at": "2026-12-21T21:34:13Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0c9724f40bb7217d0edb764b182537578563a327542d6c61d7eb9f50e44bd57e",
+"url": "https://sharghdaily.com/fa/tiny/news-1151270",
+"published_at": "2026-12-21T21:22:41Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "637cddc012ae40fae87bf193a111a8e4ba72ee74617f96f933fa6bf783eb7a18",
+"url": "https://t.me/mil_hub/142078",
+"published_at": "2026-12-21T22:08:19Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "336c3217185818d846fdffc226087c29e62229edf065a42ea57ab01dcdd5ddd0",
+"url": "https://sharghdaily.com/fa/tiny/news-1151268",
+"published_at": "2026-12-21T21:17:26Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7457286c66e2485202a44df84988dce4f8626311386aeecd3a3a78efbb180ae6",
+"url": "https://khabaronline.ir/news/2317744/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D9%86%D8%AE%D8%B3%D8%AA-%D9%88%D8%B2%DB%8C%D8%B1-%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%AA%D8%AD%D9%82%DB%8C%D9%82%D8%A7%D8%AA-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D9%85%D9%84%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1",
+"published_at": "2026-12-21T22:37:53Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7f52adb057f40c9bfb6d087156d0689c94b80ff8affaff1f79b36983784dbb64",
+"url": "https://hamshahrionline.ir/news/1096858/%D8%A7%D8%B3%D8%A7%D9%85%DB%8C-%DB%B4-%D8%B4%D9%87%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%B0%DB%8C-%D9%82%D8%A7%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+"published_at": "2026-12-21T22:36:40Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "152c64d03593907e8f54186b98c1cda643605e462dd368b935191eb887297bdd",
+"url": "https://hamshahrionline.ir/news/1096857/%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D8%B1%D8%A7%D9%86%D9%86%D8%AF%D9%87-%D8%A7%DB%8C-%DA%A9%D9%87-%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D9%87-%D9%85%D8%B1%DA%AF%D8%A8%D8%A7%D8%B1-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B9%D8%B1%D8%A7%D9%82-%D8%AC%D8%A7%D9%86-%D8%B3%D8%A7%D9%84%D9%85-%D8%A8%D9%87",
+"published_at": "2026-12-21T22:29:30Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d81a86de61529c71209e6dd1b33e2de33595814db8f9e43d24a6b297140699ec",
+"url": "https://hamshahrionline.ir/news/1096855/%D9%81%D9%88%D8%B1%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D9%88-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%A8%D9%87-%DA%A9%D8%B4%D9%88%D8%B1-%D9%87%D9%85%D8%B3%D8%A7%DB%8C%D9%87-%D8%A2%DA%98%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87",
+"published_at": "2026-12-21T22:12:25Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "1350ad3608e7393991945c5b078374b010b96781e662abe6cf56c28da58472f8",
+"url": "https://hamshahrionline.ir/news/1096853/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%AF%D9%88%D9%84%D8%AA-%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D9%87-%D8%AD%D9%85%D9%84%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B0%DB%8C-%D9%82%D8%A7%D8%B1-%D8%AA%D8%B1%D9%88%D8%B1-%D8%B4%D9%87%D8%B1%D9%88%D9%86%D8%AF%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C",
+"published_at": "2026-12-21T21:23:05Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "cfc39f7188516f57a9e156793fa6d7d65847889703a2b64206a4cb20b4eaa5cd",
+"url": "https://balkanweb.com/irani-pretendon-se-rrezoi-dy-drone-amerikane-brenda-nje-dite-prane-hormuzit-ushtria-i-dyti-u-shkaterrua-ne-lindje-te-ngushtices",
+"published_at": "2026-12-21T21:55:56Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "839fa71d52ac07c3a74fff49e11fdeb17e38cc9f653f2e21e8d5eb13752cba4b",
+"url": "https://fakti.bg/world/1113663-nato-razpoloji-protivodronno-oborudvane-v-rumania",
+"published_at": "2026-12-21T21:23:17Z",
+"event_date": "2026-12-20",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "93eb7c3801e3665686fd8247d8edae9c93bb9c235e0c2736f5f7c0a50d8f49d3",
+"url": "https://ria.ru/20261222/apl-2140236749.html",
+"published_at": "2026-12-21T22:06:43Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8e5aafcbd173158b101ed645934f77560921e2fd5ef1c73381fdac578e1f336b",
+"url": "https://ria.ru/20261222/polet-2140233798.html",
+"published_at": "2026-12-21T21:26:29Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4cf1349744c0da46f8d8d93e3ccd0528d18e7d51cfcb7c24ddae07f1cec37212",
+"url": "https://realitatea.net/stiri/extern/nato-trimite-in-romania-sisteme-anti-drona-pentru-bruiaj-si-interceptare-dupa-atacurile-rusesti-din-marea-neagra-candvor-deveni-operationale-echipamentele-8bfpgm",
+"published_at": "2026-12-21T21:35:46Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4cb9254514c118eeb015320d2b03562e6258e8d160487d1cd98a112bc5da27e6",
+"url": "https://kurir.rs/vesti/drustvo/10198701/obuka-za-upotrebu-dronova-u-podrsci-specijalnim-dejstvima",
+"published_at": "2026-12-21T22:45:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "fb067195f9137567b439f06cb6afefc8d9988f84245bf652b6d34990b05e5ead",
+"url": "https://kurir.rs/planeta/10198889/poljska-priprema-miniranje-granice-sa-rusijom",
+"published_at": "2026-12-21T21:07:25Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "194b03b3892109c163cb37ee62aa8313499c8c5c70dbd0484fa48549e77afb05",
+"url": "https://aa.com.tr/tr/dunya/kuveyt-ordusu-fuze-ve-iha-saldirilarini-onlemeye-calistigini-duyurdu/4166634",
+"published_at": "2026-12-21T22:21:19Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b1df25e16d87124a35acfdc20151621f8a6d3423bd072b966586aa4a9cc432f9",
+"url": "https://haber7.com/guncel/haber/3686900-slovakya-turkiyenin-hava-savunma-fuze-sistemine-talip-oldu-kac-adet-alacaklar",
+"published_at": "2026-12-21T21:18:00Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b1ba61dc119d700f8438a344d5bae8cf9498b994d14ff5a2407a666115a5bff4",
+"url": "https://twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
+"published_at": "2026-12-22T00:20:15Z",
+"event_date": "2026-12-20",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "66d80a616638494a38f30f2900fea50837365c0725c1bd405dfd8554296abb3b",
+"url": "https://aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+"published_at": "2026-12-21T23:38:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8776b1ca2277e0de4530b394e7b4165695f9cc92d5f435ebff383b335863445c",
+"url": "https://aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+"published_at": "2026-12-21T23:35:31Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "99ff9b3459e4d561f593a90095fef0bb2dfba2c5c8770b3bf4260b0b725f4ea1",
+"url": "https://topwar.ru/295572-oruzhie-i-ljudi-dikogo-zapada-vintovki-karabiny-i-revolvery.html",
+"published_at": "2026-12-22T00:31:55Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": "легкое"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3f9ce877a6900db2c47e790ca814354f4d49968f5ca1d2d3749ba0084e5d7d90",
+"url": "https://tass.ru/proisshestviya/28440637",
+"published_at": "2026-12-21T23:55:13Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "69e7ec314127891e09aed8afb363927cae093481842c732525622f8101f189b8",
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28440591",
+"published_at": "2026-12-21T23:11:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "91e38cfefcc90a21b2191ba2c90eb9464fe395c76b9e2836085bffc0977da5bd",
+"url": "https://tass.ru/proisshestviya/28440581",
+"published_at": "2026-12-21T23:00:48Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ad1f2e3ef01c4e3d68f6ea42915536bb89e8c60874a995bf0e7f479c086637a5",
+"url": "https://ria.ru/20261222/samolet-2140240895.html",
+"published_at": "2026-12-22T00:03:54Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "dd743866cbe4211985ffc2a8b0191dc6f87ae6e21ef18a9d8c520491a3df9d6e",
+"url": "https://ria.ru/20261222/udar-2140239884.html",
+"published_at": "2026-12-21T23:27:41Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a15a225504f7835594c6fae652d2fe5b34ddccdcea530eb3e9dbb66b5f379226",
+"url": "https://ria.ru/20261222/ssha-2140239733.html",
+"published_at": "2026-12-21T23:24:51Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "60833c073903314d5ba3117e83e207bcd05b15f25431dc8aeae9e499c08412cc",
+"url": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
+"published_at": "2026-12-21T23:08:16Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "77ec9fbe44b8d3ea10d312f75be88d27f34c9b01e930dfcacd6f56ba6bb299d2",
+"url": "https://naval-technology.com/news/fincantieri-contract-mcclung-class-vessels",
+"published_at": "2026-12-21T15:01:57Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f9866c41403b3c381037f9e714a1219ccf51874a3a75cbf3622bbd55f5a4c5e0",
+"url": "https://defensa.com/africa-asia-pacifico/singapur-convertira-quinto-operador-f-35b",
+"published_at": "2026-12-22T00:04:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "68cc509459e4429426968912c5078e4c8eeb5ad372e83b736d0b3df5a0702c73",
+"url": "https://tvzvezda.ru/news/20261222319-Le0wh.html",
+"published_at": "2026-12-22T00:19:17Z",
+"event_date": "2026-04",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.6,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6a0fe874a47e874e860b5bec5ee80f33bd1ab1a6239ca29ef59e1e4f5979c40a",
+"url": "https://aviation21.ru/v-konce-1980-goda-blizhnemagistralnyj-samolyot-yak-42-nachal-vypolnyat-perevozki-passazhirov",
+"published_at": "2026-12-22T00:01:41Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2479c9ad3f55faab8da383d6fe38aacf1987283c94ff5650f163e44e5baaca8e",
+"url": "https://warfiles.ru/274749-shilka-s-iskusstvennym-intellektom-vetnam-pokazal-ubijcu-dronov.html",
+"published_at": "2026-12-21T23:03:05Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9c5d33078276c4987e37fce1bcbd2be57329d3d19275813b759ba54cee18bc99",
+"url": "https://rg.ru/2026/12/22/reg-ufo/v-krasnodare-zasniali-obstanovku-vo-vremia-raboty-siren-i-otrazheniia-ataki-bpla.html",
+"published_at": "2026-12-22T00:18:09Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9e303de0b898722942d978cad3a09989e11bd1313871ea6cd5157013d2a6f404",
+"url": "https://rg.ru/2026/12/22/reg-ufo/krasnodar-tretiu-noch-podriad-atakuiut-bpla-v-gorode-zvuchat-sireny.html",
+"published_at": "2026-12-21T23:58:09Z",
+"event_date": "2025-12-22",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "57fe23df93e47f32d7712d509baaf757324e585df9ccc3839a3c877179d39b10",
+"url": "https://rg.ru/2026/12/22/politico-v-ssha-kongressmeny-hotiat-peredat-kievu-100-istrebitelej-f-16.html",
+"published_at": "2026-12-21T23:57:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f4e13aa9f0f7dc5689b0e64bf755154c05d4943e754eee16b7a363f2dcf3faab",
+"url": "https://rg.ru/2026/12/22/prioritet-iadernye-sily-i-ekonomika-v-kndr-zavershilsia-plenum-ck-partii.html",
+"published_at": "2026-12-21T23:09:09Z",
+"event_date": "2025-12-22",
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e2d8d9a09b19bb8be3b0a86cd82170aa2ff4a2e4f2b0c0ba03b86e8dac2a3942",
+"url": "https://observador.pt/2026/12/22/universidade-de-portalegre-lidera-projeto-para-utilizacao-de-drones-na-agricultura",
+"published_at": "2026-12-22T00:32:16Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4145e94223b137273298f6518483db8340924dcb6804efda5bc8e63f891d1ad1",
+"url": "https://foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+"published_at": "2026-12-22T00:18:08Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.7,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "560bac134e0280f3f8fbc7bb57f3ecfd87b07d4c2dedb37e412d09dd8eef4b08",
+"url": "https://eadaily.com/ru/news/2026/12/22/krasnodar-podvergsya-atake-dronov",
+"published_at": "2026-12-22T03:30:00Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8b5e5ad97d620b789cb56f8a7c4dc5cfc7c2be2c19723975b9e2960432a1bed6",
+"url": "https://eadaily.com/ru/news/2026/12/22/kuveyt-podvergsya-atake-dronov",
+"published_at": "2026-12-22T02:30:00Z",
+"event_date": "2026-12-15",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.8,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a85737da669528cc2c058274dd6bcb429c22fc6cc14cae2a02bf6e057c5ff131",
+"url": "https://topwar.ru/295648-ksir-soobschil-ob-unichtozhenii-zrk-patriot-na-voennoj-baze-ssha-v-kuvejte.html",
+"published_at": "2026-12-22T02:52:26Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6e5194051b52084fde0e5d63728f0c8e87186aa28d34911f883a6fd85af4c94b",
+"url": "https://tass.ru/armiya-i-opk/28440787",
+"published_at": "2026-12-22T02:31:04Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "efead378bcbc87ddb2e57f050f76194bc6ea92a501123e28202869c79a177f11",
+"url": "https://tass.ru/obschestvo/28440755",
+"published_at": "2026-12-22T02:13:03Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9246708c47f3e652db34e689b0e2a8943fdbbbb76bcf44a442fb969ec6f3bd15",
+"url": "https://tass.ru/armiya-i-opk/28440737",
+"published_at": "2026-12-22T02:05:03Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "55be19590ceee16b8b1f1a276fa53fc61c5627d90d4fd1bd404b5f58e1c030ec",
+"url": "https://tass.ru/armiya-i-opk/28440735",
+"published_at": "2026-12-22T02:00:59Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e9e6236705e5d44e2bbfaa3fdde72f2c5e42e6896b973ce5654399d5d077c173",
+"url": "https://tass.ru/armiya-i-opk/28440731",
+"published_at": "2026-12-22T02:00:49Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "17141899ffe93494d90ffe8111f1857cd721e9d8da2eef81e7ff0017a819fc15",
+"url": "https://tass.ru/armiya-i-opk/28440739",
+"published_at": "2026-12-22T02:00:45Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "артиллерийские системы",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "dda15f708d33738ecf7eccd0f63e2f9a5da6c755799493de4bdb5979d2585f77",
+"url": "https://tass.ru/armiya-i-opk/28440733",
+"published_at": "2026-12-22T02:00:40Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "c86ec88a2f22b66913a97f84e7486cc60efbbb011f8ff3a7bd16310c19d00327",
+"url": "https://ria.ru/20261222/spetsoperatsiya-2140244588.html",
+"published_at": "2026-12-22T02:05:24Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "24a0e6dd3c364c89b6d8f3f5ba91c38679cad49cad98441bf11b1e62e297dce2",
+"url": "https://ria.ru/20261222/medved-2140243070.html",
+"published_at": "2026-12-22T01:11:12Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ce2467dc5751fe84fe57ab25a540a1827e8266a772a3bfb52185db9d37133edc",
+"url": "https://tvzvezda.ru/news/20261222430-LbSTC.html",
+"published_at": "2026-12-22T01:30:28Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e44d6f18ad3dc9d6ccec5af2097dc0a5d4816116b56c292105ed432917828e55",
+"url": "https://tvzvezda.ru/news/2026122246-GDxWG.html",
+"published_at": "2026-12-22T01:06:32Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.8,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "618fde771240e8a9cbb34951a62c815cc5c41be56987a5c3049c04a94b9417fd",
+"url": "https://rg.ru/2026/12/22/schaste-ne-stoit-otkladyvat.html",
+"published_at": "2026-12-22T03:00:16Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "тактика и стратегия",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a8950b7c28de5661c927613b31f6c393c2d147bb88929481a9e10581c62f9a45",
+"url": "https://rg.ru/2026/12/22/minoborony-bojcy-rf-otbivali-sdavshegosia-v-plen-soldata-vsu-ot-atak-bpla.html",
+"published_at": "2026-12-22T02:26:07Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3aea9242e0583e4287ca495b5ca1393f1200d527da24e67677f98afe63db9bc3",
+"url": "https://rg.ru/2026/12/22/ekspert-fedutinov-nado-sozdavat-novye-sredstva-pvo-s-kratno-menshej-cenoj.html",
+"published_at": "2026-12-22T02:00:38Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "162bccc7ed21a548f1e7c3c49e10bc1d1f1271a7fd4ddc07c576397cf8e396fd",
+"url": "https://rg.ru/2026/12/22/flightradar-ekipazh-il-76-podal-signal-bedstviia-vo-vremia-raboty-pvo-v-kuvejte.html",
+"published_at": "2026-12-22T01:23:02Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "005c8a9022f617c71b8a39c6dd284df41a6083227cba770f1dbf9888d75f7f13",
+"url": "https://en.mehrnews.com/news/250282/IRGC-targets-US-Patriot-system-at-Kuwait-base",
+"published_at": "2026-12-22T02:27:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d76ea364c76fb6bdd7a6f28c3a09e78aaa99dcd3600a2d47c9444cefdaf2f7f0",
+"url": "https://hamshahrionline.ir/news/1096865/%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA-%D8%AA%D8%A7%D8%B2%D9%87-%D8%A7%D8%B2-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%DB%B3-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AD%D9%85%D9%84%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B9%D8%B1%D8%A7%D9%82",
+"published_at": "2026-12-22T01:48:09Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "1e62fd93de78f8076a2dec5de9ffd6cf30f37ccd7226967aeea86d3f2f875b9e",
+"url": "https://fakti.bg/world/1113708-nad-60-kongresmeni-iskat-100-novi-f-16-za-ukraina",
+"published_at": "2026-12-22T02:52:29Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a11bf1b5ad0916d04e6aca8358dc91fde41af264349861a08d72bcf9aa2ab46f",
+"url": "https://fakti.bg/world/1113690-kuveit-prehvana-dronove-i-raketi-sasht-vaorajavat-riad",
+"published_at": "2026-12-22T02:03:45Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "56b90f32f31a4c567de26f65180e8036896046d5568bc379e71108c3670c70f5",
+"url": "https://spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden-a-fec8bbbe-1a7b-403f-8468-5b33cbd44150",
+"published_at": "2026-12-22T01:50:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "45636e2c59e85b6628294cdc2504966b2a88338a35ba6e71fce32e702cc3006e",
+"url": "https://cumhuriyet.com.tr/yazarlar/orhan-bursali/s-400-lerle-bati-ya-cekilen-restin-alicisi-olmayinca-2567027",
+"published_at": "2026-12-22T01:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "162ec7951dd34182761ea5d29a1b2dd5768134a28d24b2998978c1e8652eb84d",
+"url": "https://armadainternational.com/2026/12/babcock-and-leonardo-partner-to-offer-next-generation-uk-jet-training-system",
+"published_at": "2026-12-22T02:46:44Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "28e6e4199581e2dbb2ad0e4a93efbb87264f9096a560ba77db377af3aaffd5af",
+"url": "https://armadainternational.com/2026/12/hanwha-aerospace-displays-expanded-combat-vehicle-line-foc",
+"published_at": "2026-12-22T02:14:26Z",
+"event_date": "2026-12-09",
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "БМП"
+},
+{
+"sphere": "бронетехника",
+"subfilter": "САУ и ПТ САУ"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "098ef784e7e8eb09178c10602c4677a410aae9b7a603c720127b4fa07e5f4da9",
+"url": "https://armyinform.com.ua/2026/12/22/shtuchnyj-intelekt-proty-fpv-i-ruh-za-avtopilotom-shkola-varan-pershoyu-v-zsu-perejshla-na-novu-stancziyu-keruvannya-nrk",
+"published_at": "2026-12-22T04:47:50Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "988714d1b0d40e04f960f8ae57184780b40b8ab10af1fd59dd78b5c17210e437",
+"url": "https://tass.ru/armiya-i-opk/28441005",
+"published_at": "2026-12-22T04:32:14Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a809204d43fbf5476dc466755a20a4a80a32eced5e84aceb059d10d06beac09a",
+"url": "https://tass.ru/armiya-i-opk/28441001",
+"published_at": "2026-12-22T04:31:23Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "1d7a9a48445cdb62c476c68e813282b9e982da229d505abc067ec6598aecfb0f",
+"url": "https://tass.ru/armiya-i-opk/28440943",
+"published_at": "2026-12-22T04:02:55Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "средства связи и коммуникаций",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a713aa5a251ba63ff7f93f5ad80e29b5d63e13210df9f8c2c0e3133317f7cc28",
+"url": "https://tass.ru/armiya-i-opk/28440931",
+"published_at": "2026-12-22T04:02:44Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6a96c6e674ddede380a386addf146bdce4a403f2411be5e9ef96a13006b9c594",
+"url": "https://tass.ru/armiya-i-opk/28440937",
+"published_at": "2026-12-22T04:02:16Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7da64985e24719a010290b35b39253b382e4db1deb776dbd7a0e866a18811d75",
+"url": "https://tass.ru/armiya-i-opk/28440895",
+"published_at": "2026-12-22T03:39:20Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "армейские джипы",
+"subfilter": "квадроциклы"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e93a5f02d4b73c00df53809c9dce1db9ec027e93e14470a899889706d261bd2f",
+"url": "https://tass.ru/ekonomika/28440871",
+"published_at": "2026-12-22T03:27:32Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "343e5ee1bad1b768480029d097db3410bd72d0a63e799bbf05f23cb46b95626e",
+"url": "https://tass.ru/armiya-i-opk/28440829",
+"published_at": "2026-12-22T03:02:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "fed4ebfae7aeb0e65faffd4e3522f6fbebb0eab5ee9c65908cf09e501db9c453",
+"url": "https://tass.ru/armiya-i-opk/28440817",
+"published_at": "2026-12-22T03:01:44Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8823ed2e3b6d510ea364a502b27621c8fbf125980c3c4f18de786a5afaa90ff4",
+"url": "https://tass.ru/armiya-i-opk/28440821",
+"published_at": "2026-12-22T03:00:42Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "624f73629f520aa92501106f266580e65aa9d34568615cd67762895dfd4a68d5",
+"url": "https://ria.ru/20261222/spetsoperatsiya-2140250663.html",
+"published_at": "2026-12-22T04:32:16Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a2dcb5d3731fa63958ab18a9bf89a4911b98bd50587d41fc8f2845ecf132c75b",
+"url": "https://ria.ru/20261222/svo-2140249610.html",
+"published_at": "2026-12-22T04:03:37Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4f582d495f0a99ce7f10c182877fd4f0d9f6bb8f47497b45b7b4fa1dc438d75a",
+"url": "https://ria.ru/20261222/spetsoperatsiya-2140249298.html",
+"published_at": "2026-12-22T04:02:21Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6e7ffcd51692fea0a3769934329755c3880cf7e79e99ac0127b0f030f8556359",
+"url": "https://ria.ru/20261222/ataka-2140249080.html",
+"published_at": "2026-12-22T03:57:29Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6adefca8ad5d574fc55f3122fe6638d3ababd42f1c045b10205f6858ca4b5bf9",
+"url": "https://belvpo.com/operator-bpla-severa-rasskazal-o-dostavkah-gruzov-na-liniyu-oborony",
+"published_at": "2026-12-22T03:31:34Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "694adb45310d4d0d51771e79f3049a1de2095633665fcef2a9f68395f59fda76",
+"url": "https://defence24.pl/polityka-obronna/ukrainski-samolot-wojskowy-nad-polska-krotki-postoj-w-strategicznym-miejscu",
+"published_at": "2026-12-22T04:30:03Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a37b1dc337f2d5a41a086211ea6a50f8c70d8d3c90b5e242b21106822bbd9596",
+"url": "https://t.me/rostecru/13334",
+"published_at": "2026-12-22T04:01:41Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b758520230750743d526ec408763be034a50358ebf58d9b6af8715f223fcc412",
+"url": "https://zona-militar.com/2026/12/22/tras-volar-mas-de-1-400-kilometros-sin-escalas-el-mq-25a-de-ee-uu-se-prepara-para-sus-pruebas-en-el-mar",
+"published_at": "2026-12-22T04:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3bdec941ad20fe47777f439c853aca1446fa81dffbde7c20d7616ab2f00bf2a5",
+"url": "https://tvzvezda.ru/news/20261222750-fIGOg.html",
+"published_at": "2026-12-22T04:53:05Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b9f8cb8bb24499fccc3f701f0da3afbdc6717af20032fbafbc0124f5ac78f0bd",
+"url": "https://defensa.com/espana/halvex-presenta-sistema-antidron-espanol-detecta-drones-fpv-sin",
+"published_at": "2026-12-22T05:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ebb1d0cc877183b5d7c2906cb1991227286cf306a286be231a67a723d5092b7c",
+"url": "https://tvzvezda.ru/news/20261222555-ToNVj.html",
+"published_at": "2026-12-22T02:55:31Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "00b9448a6073ad2e39775f54a5c50298f7f2799ee2ad8bda82f65f1223b16f54",
+"url": "https://t.me/rusengineer/11022",
+"published_at": "2026-12-22T04:29:02Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a74e28ff4a30708b7b6354cd3716fe46f0b7492d8e5c2f2f85698c5568b22dab",
+"url": "https://rg.ru/2026/12/22/reg-hersonskaya/bpla-atakovali-most-na-arabatskoj-strelke-v-genicheske-dvizhenie-priostanovleno.html",
+"published_at": "2026-12-22T04:47:15Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ab5efab3b34db0e29f1721cf143b7b60b71365e2e538f75f2c83d683162991fb",
+"url": "https://rg.ru/2026/12/22/reg-zaporozhskaya/operatory-dronov-vsu-pridumali-novoe-razvlechenie-ohota-za-detmi-v-zaporozhe.html",
+"published_at": "2026-12-22T03:24:40Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4a2e42890e9587cab280082b6ab2b1d4f24b1d60f5a2c22716d907c0e25d9266",
+"url": "https://news.by/news/v_mire/ksir-zayavil-o-raketnom-udare-po-kompleksam-patriot-na-aviabaze-v-kuveyte",
+"published_at": "2026-12-22T04:15:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "de8f44446e766766cf1ea1a7e3efff97200774e8e04a284527d9d6aeb2dd3d7b",
+"url": "https://fakti.bg/world/1113750-dronove-na-vsu-atakuvaha-most-v-hersonska-oblast",
+"published_at": "2026-12-22T05:01:16Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d5f83f7461846cbe1c7c16830e79b0f43f713ca5ae94f15194f0ee8497fdeb53",
+"url": "https://t.me/news_UAV/6110",
+"published_at": "2026-12-22T03:12:09Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4417817a31b6ec987ba2312c5659ef417f2c5e84b3dad5e684b7fc7a726aeec1",
+"url": "https://t.me/news_UAV/6111",
+"published_at": "2026-12-22T03:12:09Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "307f21edb633ccc2a48f66264a716bcf0e18bfa500145ae9b7b1c4fe113939db",
+"url": "https://fakti.bg/mnenia/1113590-moje-li-ukraina-da-se-prebori-s-ruskite-reaktivni-dronove",
+"published_at": "2026-12-22T05:00:22Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3c94647a7381e80a054818b4934641f20adf0064aa4a81505c7abd3eac313728",
+"url": "https://ejercitos.org/guerra-de-ucrania-dia-1762-mas-de-60-congresistas-piden-la-venta-de-al-menos-100-f-16-a-ucrania",
+"published_at": "2026-12-21T23:59:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+},
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7c03674d94baa3b191783efd0fdc7a14950bf9ab248337982e32b0293b2996aa",
+"url": "https://lenta.ru/news/2026/12/22/v-rossiyskom-gorode-obratilis-k-roditelyam-shkolnikov-iz-za-ugrozy",
+"published_at": "2026-12-22T03:43:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "1742bd77981921a796de8b1792a1ecdd987160fc399354c17bde44458c6e9c42",
+"url": "https://lenta.ru/news/2026/12/22/v-zaporozhskoy-oblasti-rasskazali-o-razvlechenii-operatorov-bpla-vsu",
+"published_at": "2026-12-22T03:34:35Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3d697d06575cb7085638c4709146f5890c1f3477d620e507e903fd854ab31d3e",
+"url": "https://ria.ru/20261222/spetsoperatsiya-2140246387.html",
+"published_at": "2026-12-22T03:03:20Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e6920ef22ef88265f34a539bca4fced220e7dc324a1aeac65badcd16b68611f4",
+"url": "https://stiripesurse.ro/video-atac-cu-rachete-si-drone-asupra-kuweitului-iranul-spune-ca-a-vizat-un-sistem-patriot_3946463",
+"published_at": "2026-12-22T04:15:11Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "91a082b9f26bddfeb5a9892b0611e68f2bfaf13c6ee47619a6fcd9dca6a0c630",
+"url": "https://auto.dziennik.pl/aktualnosci/artykuly/11421293,drony-i-patrole-pod-centrami-handlowymi-policja-taryfy-ulgowej-nie-bedzie.html",
+"published_at": "2026-12-22T04:28:06Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "629d10cf5a7e2db745071baff1f1429ce3ad5ffc7e8dbaaed86fc4fdbeaa5529",
+"url": "https://tvnet.lv/8605757/rumanija-sakusi-notriekt-tas-gaisa-telpa-ielidojosos-krievijas-dronus",
+"published_at": "2026-12-21T20:36:02Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "c00fba0661db9a46a12a4e59a3999e0e8db6003c6bb3b606e1a407f4c2792578",
+"url": "https://libertatea.ro/stiri/nato-echipamente-anti-drona-romania-atacuri-marea-neagra-fyp35np",
+"published_at": "2026-12-21T20:58:26Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.6,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ad6dce2d4eddb3466aad8b3aa05424cd4242548cec0f6c80721dffd4240ee7a1",
+"url": "https://militarnyi.com/uk/news/rosiyska-bronehrupa-zastriahla-v-boloti-pid-robotynym-i-bula-rozbyta",
+"published_at": "2026-12-21T21:27:57Z",
+"event_date": "2026-12-21",
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e45bb67cc7c0bdb1d547bbe0d00d4e482d8b4d69572d382417a38c3833a03cad",
+"url": "https://militarnyi.com/uk/news/268-vynyshchuvachiv-f-15ex-dlia-zakhystu-ssha-pentahon-rizko-zbilshuye-plany-zakupivli",
+"published_at": "2026-12-21T20:17:22Z",
+"event_date": "2026-12-21",
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "5aaba8385ffbb46cd12f6eaaa56db2899da7117af47e8db766139672b16b26ed",
+"url": "https://militarnyi.com/uk/news/shveytsariia-posylytsia-dvoma-dodatkovymy-kompleksamy-ppo-iris-t-slm",
+"published_at": "2026-12-21T17:50:02Z",
+"event_date": "2026-09-15",
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "98b8b6e2186ca608f4507a7ec14c520f25cf3c5b7b4ded526a66a7dbfec6238a",
+"url": "https://uasvision.com/2026/12/22/drawn-up-drones-crowned-champions-of-the-2026-rtx-quadcopter-challenge",
+"published_at": "2026-12-22T06:20:20Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4bd8092f721f566a120e29ba75a5752e3121767af68f43293c02c1af8ce64267",
+"url": "https://t.me/vrv_radar/116374",
+"published_at": "2026-12-22T05:27:42Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0e338408ad610e70d94a8befdb166e53395e8396faa07e1a895c1fc36df963eb",
+"url": "https://topwar.ru/295410-osobennosti-zagruzki-lajnera-il-86.html",
+"published_at": "2026-12-22T06:00:57Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ae430effd58eefcb35bc8337563d58061d922cfca4a81c994ebf3025714d6b1e",
+"url": "https://topwar.ru/295655-zaderzhki-v-stroitelstve-apl-svarschiki-v-ssha-ne-hotjat-idti-na-verf-za-40-v-chas.html",
+"published_at": "2026-12-22T05:33:34Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "033fd887919a12f03ab712f9326563c9abafe3b577206c55ac9b9b32aa185833",
+"url": "https://tass.ru/proisshestviya/28441275",
+"published_at": "2026-12-22T06:28:06Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9c2290a54cb998634af8c687c7af9503291a7070f9bbb28cc446bbc8c1ac9020",
+"url": "https://tass.ru/proisshestviya/28441237",
+"published_at": "2026-12-22T06:15:49Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2857ede688ba9f4114a9d7a3d54fbcf3c2654041fa13b78ceee6aee4f13dc526",
+"url": "https://tass.ru/proisshestviya/28441235",
+"published_at": "2026-12-22T06:13:26Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "fc3b5a8433ee9492ee23074be23739d818cd836760751b4aa361ad926c0f285e",
+"url": "https://tass.ru/armiya-i-opk/28441121",
+"published_at": "2026-12-22T05:15:23Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "de817dbe7d0b7913ba159ce005eaa8f4463ba42072bdb32a19c018ae5f6657da",
+"url": "https://armyinform.com.ua/2026/12/22/okupanty-vnochi-vypustyly-po-ukrayini-154-udarni-bpla-114-z-yakyh-vdalosya-zneshkodyty",
+"published_at": "2026-12-22T06:12:50Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "bb4ee3c4803b956097cb42202fb14d07bcf93d82301c172597fb330f8b2a07be",
+"url": "https://belta.by/world/view/strany-nato-peredali-rumynii-oborudovanie-dlja-borby-s-bespilotnikami-smi-816718-2026",
+"published_at": "2026-12-22T05:31:44Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3a42807e3dcb6697bc473a9e0cc9a6d5d6938db5d4797f835d2899234f615272",
+"url": "https://defence-ua.com/army_and_war/kitaj_uzhe_maje_116_j_15_na_bazi_su_33_ta_uzhe_30_palubnih_j_35_ale_chomu_najbilsha_uvaga_treba_awacs_tipu_kj_600-25092.html",
+"published_at": "2026-12-22T05:43:22Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "fd2787fecac5a58df57483d3a9755a5b21461b56ddb73bf7b22eec98f2f14aec",
+"url": "https://belvpo.com/samolet-nato-kruzhit-nad-polshej-vdol-graniczy-ukrainy",
+"published_at": "2026-12-22T06:12:34Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "744e3dc976c1b947aa88075705a4e9c9c2ba00aa9898b5b629718900edfc8f10",
+"url": "https://ria.ru/20261222/samolet-zapravschik-2140261547.html",
+"published_at": "2026-12-22T06:17:19Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "87ecf47ea9fd4ea55853b04740ef11e0d4bd4b089d9b43ebc3856de939ec9a96",
+"url": "https://ria.ru/20261222/donetsk-2140257908.html",
+"published_at": "2026-12-22T06:03:31Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0909608ed1a19083ef098a829ff808e4882455b7f377bac51a6a5ea80add13ac",
+"url": "https://ria.ru/20261222/samolet-2140257239.html",
+"published_at": "2026-12-22T05:54:51Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "015e4a01d19f626db5184daf709fd83aa5133f4bf5fca05a8535ba8a3ecfa1d2",
+"url": "https://defence24.com/armed-forces/the-chinese-have-done-it-again-a-light-stealth-fighter-in-flight",
+"published_at": "2026-12-22T06:00:02Z",
+"event_date": "2025-12-26",
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "23421d26b5d37e39897614ec60d820b11a278a93aea75e0dc5650a359b97d08e",
+"url": "https://ria.ru/20261222/bespilotniki-2140256716.html",
+"published_at": "2026-12-22T05:52:53Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "407b97b83f6cc27fb03cbd048db8200ffbc172fa46b24acd48b1df28b61b481e",
+"url": "https://defence24.pl/przemysl/wszystkie-czolgi-arjun-sa-niesprawne-od-13-lat-druzgocacy-raport",
+"published_at": "2026-12-22T06:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "62e136c2705603eab3eb8ceab037aeb80afd573090d61eb0d72128275ac79d77",
+"url": "https://defence24.pl/sily-zbrojne/kiedys-terminator-teraz-spirydon-rosjanie-odbieraja-wozy-wsparcia-czolgow",
+"published_at": "2026-12-22T05:30:02Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "cb950d71b72f63697c8ec0a5c5ae091bef3323b19cc61f55c599311c23c2180b",
+"url": "https://bastion-karpenko.ru/%d1%8d%d0%ba%d0%b8%d0%bf%d0%b0%d0%b6-%d0%b8%d1%81%d1%82%d1%80%d0%b5%d0%b1%d0%b8%d1%82%d0%b5%d0%bb%d1%8f-%d0%b1%d0%be%d0%bc%d0%b1%d0%b0%d1%80%d0%b4%d0%b8%d1%80%d0%be%d0%b2%d1%89%d0%b8%d0%ba%d0%b0-2",
+"published_at": "2026-12-22T06:25:54Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "954125cf99dbb21830f61336d3997dbbf6f5616897a21358a8989135baf9e020",
+"url": "https://bastion-karpenko.ru/%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%b8%d0%b5-%d0%b0%d0%bb%d0%bb%d0%b8%d0%b3%d0%b0%d1%82%d0%be%d1%80%d1%8b-%d0%bf%d1%80%d0%b8%d0%b3%d0%be%d1%82%d0%be%d0%b2%d0%b8%d0%bb%d0%b8",
+"published_at": "2026-12-22T06:03:50Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3605af237d2591d29cb2233c2d9729e123edc86d3552050285e8561ff0cc5d80",
+"url": "https://bastion-karpenko.ru/%d0%bf%d0%be-%d0%b2%d0%b0%d0%bd%d1%82%d0%be%d0%b2%d0%be%d0%bc%d1%83-%d0%bc%d0%be%d1%81%d1%82%d1%83-%d0%b2-%d0%b7%d0%b0%d0%bf%d0%be%d1%80%d0%be%d0%b6%d1%8c%d0%b5-%d1%83%d0%b4%d0%b0%d1%80%d0%b8%d0%bb",
+"published_at": "2026-12-21T17:14:02Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "84d7067a07aa2de9274114630dfcb0becc8b494ec47c6ab3797a3331e8dc3902",
+"url": "https://bastion-karpenko.ru/%d1%81%d0%b0%d0%bc%d0%be%d0%bb%d0%b5%d1%82-%d1%80%d0%b0%d0%b7%d0%b2%d0%b5%d0%b4%d1%87%d0%b8%d0%ba-%d0%bd%d0%b0%d1%82%d0%be-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d0%bb-%d0%bd%d0%b0%d0%b4-%d0%bd%d0%b5%d0%b9",
+"published_at": "2026-12-21T17:03:10Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f654af4fc9290492b52ad638581b8efe2744cf0d0288ce57037bca29964257c1",
+"url": "https://zona-militar.com/2026/12/22/mas-de-un-ano-despues-de-su-entrega-la-primera-fragata-fdi-de-la-marina-nacional-francesa-se-acerca-al-servicio-activo",
+"published_at": "2026-12-22T05:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "39a5b7783211cdc576dfdf7291075f16f73e2110af17d570a57f1bae93a009a5",
+"url": "https://zbiam.pl/arkansas-przekazany-us-navy",
+"published_at": "2026-12-22T06:00:08Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "74f9ad08fd5119fe3c63a9e216ab855b4c10a0935fbb69277ff3a3f0e453de4b",
+"url": "https://tvzvezda.ru/news/20261222849-eGei4.html",
+"published_at": "2026-12-22T06:19:40Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a4efa37c98560aeb5a45c1cb2737bb999b711e11b1bc0f0b0f67f7f1ea510b2f",
+"url": "https://tvzvezda.ru/news/20261222814-9Jrw9.html",
+"published_at": "2026-12-22T05:19:11Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "1a5cc734bb4cec734e75b9174bb7a38abd59e5389ec9233158f3241d4c001dc4",
+"url": "https://rg.ru/2026/12/22/sily-pvo-sbili-nochiu-73-bespilotnika-vsu-nad-piatiu-regionami-rossii.html",
+"published_at": "2026-12-22T05:47:07Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b314302b326126bf5aadf0e5fc0aac81c7a706e22348e3053870452b297810b7",
+"url": "https://ru.irna.ir/news/86356580/%D0%9A%D0%A1%D0%98%D0%A0-%D0%B7%D0%B0%D1%8F%D0%B2%D0%B8%D0%BB-%D1%87%D1%82%D0%BE-%D0%BD%D0%B0%D0%BD%D0%B5%D1%81-%D1%83%D0%B4%D0%B0%D1%80%D1%8B-%D0%BF%D0%BE-%D0%97%D0%A0%D0%9A-Patriot-%D0%BD%D0%B0-%D0%B0%D0%B2%D0%B8%D0%B0%D0%B1%D0%B0%D0%B7%D0%B5-%D0%B2-%D0%9A%D1%83%D0%B2%D0%B5%D0%B9%D1%82%D0%B5",
+"published_at": "2026-12-22T06:27:46Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e42d325b160cdbbf3e62c3630fa3d6b9ee8ae5fa8ee87d526bc8f1e99280fbb5",
+"url": "https://rg.ru/2026/12/22/reg-dfo/kak-v-aeroportu-iakutska-gotoviat-samolety-k-vyletu-v-50-gradusnyj-moroz.html",
+"published_at": "2026-12-22T05:15:32Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "efe6f57ea1700bc7870cda17772083fff9eea6366aa9e81fe1dec22013e24ca1",
+"url": "https://mashreghnews.ir/news/1861100/%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%DA%A9%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D9%85%D9%84%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%A8%D9%87-%D8%B0%DB%8C-%D9%82%D8%A7%D8%B1",
+"published_at": "2026-12-22T06:06:27Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9f7803ace21758bf5896de4b553cc57cd8fcc1c16c5644f44807c0a018f4e950",
+"url": "https://mashreghnews.ir/news/1861083/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D9%86%D8%AE%D8%B3%D8%AA-%D9%88%D8%B2%DB%8C%D8%B1-%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%AD%D9%82%DB%8C%D9%82-%D9%81%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D9%85%D9%84%D9%87-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B0%DB%8C-%D9%82%D8%A7%D8%B1",
+"published_at": "2026-12-22T05:45:34Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a5c747d58cc39c40f68e77feac4d822fd6fdea83739f6d6939dbbbcfa77bab34",
+"url": "https://t.me/belta_telegramm/408940",
+"published_at": "2026-12-22T05:33:54Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "1a850b4685e511f662657e72c07e66560fa0435afa9353e0bf99966c57150613",
+"url": "https://t.me/mod_russia/70181",
+"published_at": "2026-12-22T05:00:26Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ffb0e25a353532f2197917d1ba842acd2b61fd55fe967ca920470136a8af7f2d",
+"url": "https://t.me/mod_russia/70182",
+"published_at": "2026-12-22T05:27:25Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.3,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "46888dd2d465e7b415b2a44bf696171db377d38c060c2b5099dcd22c2104a4fa",
+"url": "https://t.me/rusengineer/11023",
+"published_at": "2026-12-22T06:32:26Z",
+"event_date": "2026-10-07",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
 }
 ]
