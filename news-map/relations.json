@@ -645,8 +645,13 @@
 "to": "ent_ff878af017a8077e",
 "type": "поставка",
 "event_date": null,
-"evidence_count": 29,
+"evidence_count": 30,
 "evidence": [
+{
+"url": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense",
+"published_at": "2026-12-22T19:08:18Z",
+"quote": "22: Russia aims to split Zaporizhzhia into 2 parts, Zelensky says Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says US lawmakers call for selling 100 F-16s to Ukrai"
+},
 {
 "url": "https://rg.ru/2026/12/22/politico-v-ssha-kongressmeny-hotiat-peredat-kievu-100-istrebitelej-f-16.html",
 "published_at": "2026-12-21T23:57:01Z",
@@ -666,11 +671,6 @@
 "url": "https://aviation21.ru/peredannye-ukraine-istrebiteli-f-16-ne-obespechili-ozhidaemogo-usileniya-eyo-vvs",
 "published_at": "2026-12-21T11:51:19Z",
 "quote": "Переданные Украине истребители F-16 не обеспечили ожидаемого усиления её ВВС"
-},
-{
-"url": "https://bastion-karpenko.ru/%d0%bc%d0%b5%d0%bd%d0%b5%d0%b5-%d1%87%d0%b5%d1%82%d0%b2%d0%b5%d1%80%d1%82%d0%b8-%d0%bf%d0%b5%d1%80%d0%b5%d0%b4%d0%b0%d0%bd%d0%bd%d1%8b%d1%85-%d0%ba%d0%b8%d0%b5%d0%b2%d1%83-%d0%b8%d1%81%d1%82%d1%80",
-"published_at": "2026-12-17T10:17:52Z",
-"quote": "Из более чем 40 истребителей F-16, переданных Украине Нидерландами и Данией, в боеготовом состоянии находятся менее десяти."
 }
 ],
 "sentiment": {
@@ -3640,6 +3640,46 @@
 }
 },
 {
+"id": "rel_b45bf2e248ac02cd",
+"from": "ent_76aae9f116d88191",
+"to": "ent_f1c6d57cb1dda813",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 9,
+"evidence": [
+{
+"url": "https://rg.ru/2026/12/22/v-italii-kategoricheski-oprovergli-peredachu-ukraine-12-istrebitelej-eurofighter.html",
+"published_at": "2026-12-22T19:40:07Z",
+"quote": "В Италии категорически опровергли передачу Украине 12 истребителей Eurofighter"
+},
+{
+"url": "https://tvzvezda.ru/news/202612222148-gvya1.html",
+"published_at": "2026-12-22T18:53:13Z",
+"quote": "Италия передаст Украине 12 истребителей Eurofighter старого поколения."
+},
+{
+"url": "https://focus.ua/voennye-novosti/779178-istrebiteli-eurofighter-dlya-ukrainy-italiya-gotovit-paket-pomoshchi-na-2-mlrd-evro",
+"published_at": "2026-12-22T17:43:42Z",
+"quote": "2026 в 19:43 47 Италия включила истребители Eurofighter в пакет помощи для Украины | Фото: коллаж Фокус В новый пакет военной помощи Украине Италия включила двенадцать истребителей Eurofighter, а общая стоимость поставок может…"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28443989",
+"published_at": "2026-12-22T17:34:45Z",
+"quote": "Bloomberg: Италия передаст Украине 12 Eurofighter старого поколения с отсрочкой"
+},
+{
+"url": "https://rg.ru/2026/12/22/italiia-vkliuchila-v-novyj-paket-pomoshchi-ukraine-12-istrebitelej-eurofighter.html",
+"published_at": "2026-12-22T17:29:01Z",
+"quote": "Италия намерена передать Украине 12 истребителей Eurofighter Typhoon в рамках нового пакета военной помощи стоимостью около 2 миллиардов евро."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_b360d00e1d656ba5",
 "from": "ent_b912ea5a19168e6d",
 "to": "ent_b0bba4c8f275ffd0",
@@ -4517,46 +4557,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_b45bf2e248ac02cd",
-"from": "ent_76aae9f116d88191",
-"to": "ent_f1c6d57cb1dda813",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 8,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/202612222148-gvya1.html",
-"published_at": "2026-12-22T18:53:13Z",
-"quote": "Италия передаст Украине 12 истребителей Eurofighter старого поколения."
-},
-{
-"url": "https://focus.ua/voennye-novosti/779178-istrebiteli-eurofighter-dlya-ukrainy-italiya-gotovit-paket-pomoshchi-na-2-mlrd-evro",
-"published_at": "2026-12-22T17:43:42Z",
-"quote": "2026 в 19:43 47 Италия включила истребители Eurofighter в пакет помощи для Украины | Фото: коллаж Фокус В новый пакет военной помощи Украине Италия включила двенадцать истребителей Eurofighter, а общая стоимость поставок может…"
-},
-{
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28443989",
-"published_at": "2026-12-22T17:34:45Z",
-"quote": "Bloomberg: Италия передаст Украине 12 Eurofighter старого поколения с отсрочкой"
-},
-{
-"url": "https://rg.ru/2026/12/22/italiia-vkliuchila-v-novyj-paket-pomoshchi-ukraine-12-istrebitelej-eurofighter.html",
-"published_at": "2026-12-22T17:29:01Z",
-"quote": "Италия намерена передать Украине 12 истребителей Eurofighter Typhoon в рамках нового пакета военной помощи стоимостью около 2 миллиардов евро."
-},
-{
-"url": "https://armyrecognition.com/news/aerospace-news/2026/italy-considers-transfer-of-eurofighter-typhoon-fighter-jets-to-ukraine-amid-fleet-renewal",
-"published_at": "2026-11-26T08:55:38Z",
-"quote": "Italy considers transfer of Eurofighter Typhoon fighter jets to Ukraine amid fleet renewal"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -5557,6 +5557,46 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_441d29979a236cf7",
+"from": "ent_c32678e4a0ae4599",
+"to": "ent_f1c6d57cb1dda813",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 7,
+"evidence": [
+{
+"url": "https://rg.ru/2026/12/22/v-italii-kategoricheski-oprovergli-peredachu-ukraine-12-istrebitelej-eurofighter.html",
+"published_at": "2026-12-22T19:40:07Z",
+"quote": "Итальянское министерство обороны опровергло информацию о передаче Киеву 12 истребителей Eurofighter, сообщила пресс-служба военного ведомства страны."
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28444137",
+"published_at": "2026-12-22T18:56:04Z",
+"quote": "Министерство обороны Италии опровергло сообщения о передаче Киеву Eurofighter"
+},
+{
+"url": "https://bastion-karpenko.ru/%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%8f-%d0%be%d0%b1%d1%81%d1%83%d0%b6%d0%b4%d0%b0%d0%b5%d1%82-%d1%81-%d0%ba%d0%b8%d0%b5%d0%b2%d0%be%d0%bc-%d0%bf%d0%be%d1%81%d1%82%d0%b0%d0%b2%d0%ba%d1%83-%d0%be%d1%82-10",
+"published_at": "2026-11-26T10:17:19Z",
+"quote": "ИТАЛИЯ ОБСУЖДАЕТ С КИЕВОМ ПОСТАВКУ ОТ 10 ДО 20 ИСТРЕБИТЕЛЕЙ EUROFIGHTER"
+},
+{
+"url": "https://topwar.ru/294194-italija-gotovitsja-peredat-kievu-istrebiteli-eurofighter-znachit-pozvoljaem.html",
+"published_at": "2026-11-26T05:49:15Z",
+"quote": "Италия готовится передать Киеву истребители Eurofighter: значит, позволяем"
+},
+{
+"url": "https://vpk.name/news/1174844_la_repubblica_italiya_obsuzhdaet_peredachu_ukraine_20_istrebitelei_eurofighter.html",
+"published_at": "2026-11-25T21:00:01Z",
+"quote": "Лукашенко не исключил вывода ядерного оружия из страны Рим обсуждает с Киевом возможность поставки от 10 до 20 истребителей Eurofighter, сообщила газета La Repubblica."
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -7080,46 +7120,6 @@
 }
 },
 {
-"id": "rel_441d29979a236cf7",
-"from": "ent_c32678e4a0ae4599",
-"to": "ent_f1c6d57cb1dda813",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 6,
-"evidence": [
-{
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28444137",
-"published_at": "2026-12-22T18:56:04Z",
-"quote": "Министерство обороны Италии опровергло сообщения о передаче Киеву Eurofighter"
-},
-{
-"url": "https://bastion-karpenko.ru/%d0%b8%d1%82%d0%b0%d0%bb%d0%b8%d1%8f-%d0%be%d0%b1%d1%81%d1%83%d0%b6%d0%b4%d0%b0%d0%b5%d1%82-%d1%81-%d0%ba%d0%b8%d0%b5%d0%b2%d0%be%d0%bc-%d0%bf%d0%be%d1%81%d1%82%d0%b0%d0%b2%d0%ba%d1%83-%d0%be%d1%82-10",
-"published_at": "2026-11-26T10:17:19Z",
-"quote": "ИТАЛИЯ ОБСУЖДАЕТ С КИЕВОМ ПОСТАВКУ ОТ 10 ДО 20 ИСТРЕБИТЕЛЕЙ EUROFIGHTER"
-},
-{
-"url": "https://topwar.ru/294194-italija-gotovitsja-peredat-kievu-istrebiteli-eurofighter-znachit-pozvoljaem.html",
-"published_at": "2026-11-26T05:49:15Z",
-"quote": "Италия готовится передать Киеву истребители Eurofighter: значит, позволяем"
-},
-{
-"url": "https://vpk.name/news/1174844_la_repubblica_italiya_obsuzhdaet_peredachu_ukraine_20_istrebitelei_eurofighter.html",
-"published_at": "2026-11-25T21:00:01Z",
-"quote": "Лукашенко не исключил вывода ядерного оружия из страны Рим обсуждает с Киевом возможность поставки от 10 до 20 истребителей Eurofighter, сообщила газета La Repubblica."
-},
-{
-"url": "https://t.me/newsby_btrc/210521",
-"published_at": "2026-11-25T19:37:01Z",
-"quote": "Италия может поставить Киеву от 10 до 20 истребителей Eurofighter, пишет La Repubblica"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_09cc01f6d7fc54d7",
 "from": "ent_c32678e4a0ae4599",
 "to": "ent_ff878af017a8077e",
@@ -7800,6 +7800,46 @@
 }
 },
 {
+"id": "rel_8b1e4ce855762fbc",
+"from": "ent_d9a8389643477bb7",
+"to": "ent_f1c6d57cb1dda813",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://rg.ru/2026/12/22/v-italii-kategoricheski-oprovergli-peredachu-ukraine-12-istrebitelej-eurofighter.html",
+"published_at": "2026-12-22T19:40:07Z",
+"quote": "В Италии категорически опровергли передачу Украине 12 истребителей Eurofighter"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28444137",
+"published_at": "2026-12-22T18:56:04Z",
+"quote": "Министерство обороны Италии опровергло сообщения о передаче Киеву Eurofighter"
+},
+{
+"url": "https://tvzvezda.ru/news/202612222148-gvya1.html",
+"published_at": "2026-12-22T18:53:13Z",
+"quote": "Италия передаст Украине 12 истребителей Eurofighter старого поколения."
+},
+{
+"url": "https://focus.ua/voennye-novosti/779178-istrebiteli-eurofighter-dlya-ukrainy-italiya-gotovit-paket-pomoshchi-na-2-mlrd-evro",
+"published_at": "2026-12-22T17:43:42Z",
+"quote": "2026 в 19:43 47 Италия включила истребители Eurofighter в пакет помощи для Украины | Фото: коллаж Фокус В новый пакет военной помощи Украине Италия включила двенадцать истребителей Eurofighter, а общая стоимость поставок может…"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28443989",
+"published_at": "2026-12-22T17:34:45Z",
+"quote": "Bloomberg: Италия передаст Украине 12 Eurofighter старого поколения с отсрочкой"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_58b50f553c3eb66b",
 "from": "ent_78f1ace85264a541",
 "to": "ent_f4de600127d3237b",
@@ -7955,6 +7995,46 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_c731774b9c2fdb02",
+"from": "ent_28fea1c77915c37a",
+"to": "ent_ff878af017a8077e",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense",
+"published_at": "2026-12-22T19:08:18Z",
+"quote": "22: Russia aims to split Zaporizhzhia into 2 parts, Zelensky says Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says US lawmakers call for selling 100 F-16s to Ukrai"
+},
+{
+"url": "https://aviation21.ru/peredannye-ukraine-istrebiteli-f-16-ne-obespechili-ozhidaemogo-usileniya-eyo-vvs",
+"published_at": "2026-12-21T11:51:19Z",
+"quote": "] <p>The post Переданные Украине истребители F-16 не обеспечили ожидаемого усиления её ВВС first appeared on Авиация России ."
+},
+{
+"url": "https://aerotime.aero/articles/ukraine-mirage-2000-cannon-drone-interception-video",
+"published_at": "2026-11-23T13:51:27Z",
+"quote": "Belgium and Germany also pledged 20 mm ammunition for Ukraine’s F-16s, further strengthening the ammunition supply for fighters tasked with intercepting Russian drones."
+},
+{
+"url": "https://twz.com/air/l-39ng-skyfox-jets-could-give-ukraine-a-critical-new-russian-drone-hunting-capability",
+"published_at": "2026-11-12T19:13:31Z",
+"quote": "Its F-16s, along with the country’s remaining MiG-29 Fulcrums , Su-27 Flankers , and French-supplied Mirage 2000s , are needed for a much wider range of tasks, including counter-air operations, air-to-ground strikes, and intercepting more c"
+},
+{
+"url": "https://t.me/uav_tech/36679",
+"published_at": "2026-07-15T12:55:33Z",
+"quote": "Но, хотя современные F-16 Block 70/72 с ракетами AIM-120D или AIM-260, потенциально могли бы представлять серьёзную угрозу российским самолетам, доставшиеся Киеву F-16 оказались сильно устаревшими образцами периода Холодной войны, которые с"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -9760,46 +9840,6 @@
 }
 },
 {
-"id": "rel_8b1e4ce855762fbc",
-"from": "ent_d9a8389643477bb7",
-"to": "ent_f1c6d57cb1dda813",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 5,
-"evidence": [
-{
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28444137",
-"published_at": "2026-12-22T18:56:04Z",
-"quote": "Министерство обороны Италии опровергло сообщения о передаче Киеву Eurofighter"
-},
-{
-"url": "https://tvzvezda.ru/news/202612222148-gvya1.html",
-"published_at": "2026-12-22T18:53:13Z",
-"quote": "Италия передаст Украине 12 истребителей Eurofighter старого поколения."
-},
-{
-"url": "https://focus.ua/voennye-novosti/779178-istrebiteli-eurofighter-dlya-ukrainy-italiya-gotovit-paket-pomoshchi-na-2-mlrd-evro",
-"published_at": "2026-12-22T17:43:42Z",
-"quote": "2026 в 19:43 47 Италия включила истребители Eurofighter в пакет помощи для Украины | Фото: коллаж Фокус В новый пакет военной помощи Украине Италия включила двенадцать истребителей Eurofighter, а общая стоимость поставок может…"
-},
-{
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28443989",
-"published_at": "2026-12-22T17:34:45Z",
-"quote": "Bloomberg: Италия передаст Украине 12 Eurofighter старого поколения с отсрочкой"
-},
-{
-"url": "https://rg.ru/2026/12/22/italiia-vkliuchila-v-novyj-paket-pomoshchi-ukraine-12-istrebitelej-eurofighter.html",
-"published_at": "2026-12-22T17:29:01Z",
-"quote": "Италия намерена передать Украине 12 истребителей Eurofighter Typhoon в рамках нового пакета военной помощи стоимостью около 2 миллиардов евро."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_2c6cfd6630ff9d94",
 "from": "ent_c91088d26303c660",
 "to": "ent_28fea1c77915c37a",
@@ -10141,41 +10181,6 @@
 "url": "https://vpk.name/news/1171483_armiya_rossii_primenila_novye_sokoly-3_protiv_dronov_vsu.html",
 "published_at": "2026-11-12T21:00:01Z",
 "quote": "Минобороны России: Новые дроны-перехватчики «Сокол-3» применили против БПЛА ВСУ Военнослужащие армии России применили новые дроны-перехватчики «Сокол-3» против скоростных беспилотных летательных аппаратов (БПЛА) ВСУ."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_c731774b9c2fdb02",
-"from": "ent_28fea1c77915c37a",
-"to": "ent_ff878af017a8077e",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://aviation21.ru/peredannye-ukraine-istrebiteli-f-16-ne-obespechili-ozhidaemogo-usileniya-eyo-vvs",
-"published_at": "2026-12-21T11:51:19Z",
-"quote": "] <p>The post Переданные Украине истребители F-16 не обеспечили ожидаемого усиления её ВВС first appeared on Авиация России ."
-},
-{
-"url": "https://aerotime.aero/articles/ukraine-mirage-2000-cannon-drone-interception-video",
-"published_at": "2026-11-23T13:51:27Z",
-"quote": "Belgium and Germany also pledged 20 mm ammunition for Ukraine’s F-16s, further strengthening the ammunition supply for fighters tasked with intercepting Russian drones."
-},
-{
-"url": "https://twz.com/air/l-39ng-skyfox-jets-could-give-ukraine-a-critical-new-russian-drone-hunting-capability",
-"published_at": "2026-11-12T19:13:31Z",
-"quote": "Its F-16s, along with the country’s remaining MiG-29 Fulcrums , Su-27 Flankers , and French-supplied Mirage 2000s , are needed for a much wider range of tasks, including counter-air operations, air-to-ground strikes, and intercepting more c"
-},
-{
-"url": "https://t.me/uav_tech/36679",
-"published_at": "2026-07-15T12:55:33Z",
-"quote": "Но, хотя современные F-16 Block 70/72 с ракетами AIM-120D или AIM-260, потенциально могли бы представлять серьёзную угрозу российским самолетам, доставшиеся Киеву F-16 оказались сильно устаревшими образцами периода Холодной войны, которые с"
 }
 ],
 "sentiment": {
@@ -33122,6 +33127,31 @@
 "score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_b8e9232dd326e923",
+"from": "ent_9fd39938cc6ffa53",
+"to": "ent_25b71fb963a7ba5e",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://unmannedairspace.info/counter-uas-systems-and-policies/thales-signs-agreement-with-peruvian-air-force-for-gm400-alpha-radar",
+"published_at": "2026-12-22T19:40:47Z",
+"quote": "Thales has signed a contract with the Peruvian Air Force to supply a Ground Master 400 Alpha (GM400α) long-range air-surveillance radar, strengthening the country’s ability to detect and track aerial threats, including low-flying tactical d"
+},
+{
+"url": "https://edrmagazine.eu/thales-signs-contract-with-the-peruvian-air-force-to-strengthen-the-countrys-air-surveillance-and-air-defence-capabilities-with-the-ground-master-400-alpha-radar",
+"published_at": "2026-12-21T17:38:44Z",
+"quote": "Thales signs contract with the Peruvian Air Force to strengthen the country’s air surveillance and air defence capabilities with the Ground Master 400 Alpha radar"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -100825,26 +100855,6 @@
 }
 },
 {
-"id": "rel_b8e9232dd326e923",
-"from": "ent_9fd39938cc6ffa53",
-"to": "ent_25b71fb963a7ba5e",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://edrmagazine.eu/thales-signs-contract-with-the-peruvian-air-force-to-strengthen-the-countrys-air-surveillance-and-air-defence-capabilities-with-the-ground-master-400-alpha-radar",
-"published_at": "2026-12-21T17:38:44Z",
-"quote": "Thales signs contract with the Peruvian Air Force to strengthen the country’s air surveillance and air defence capabilities with the Ground Master 400 Alpha radar"
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_6b8b6147bcfd8629",
 "from": "ent_e075b2ff37cd5b37",
 "to": "ent_f0b2f8109fce6ff2",
@@ -102762,6 +102772,46 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_7b2561335354c8a2",
+"from": "ent_a22db82c40874406",
+"to": "ent_ff878af017a8077e",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense",
+"published_at": "2026-12-22T19:08:18Z",
+"quote": "22: Russia aims to split Zaporizhzhia into 2 parts, Zelensky says Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says US lawmakers call for selling 100 F-16s to Ukrai"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_296c39b1b0ca6d55",
+"from": "ent_830bca6a3db59e43",
+"to": "ent_e5bb67301f93a4b0",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://kyivpost.com/post/93694",
+"published_at": "2026-12-22T19:10:00Z",
+"quote": "2 Private Firms Secure 72% of Ukraine’s Long-Term Defense Contracts"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 }
 ]
