@@ -661352,5 +661352,730 @@
 "subjectivity": 0.1,
 "risk_tags": []
 }
+},
+{
+"dedupe_hash": "7e79ff8e479e8f9be7cc587ae118fe3c7ae53a1434b69eacb6cfdc1018d8830d",
+"url": "https://dronelife.com/2026/12/22/solar-powered-drones-flight-endurance",
+"published_at": "2026-12-22T15:55:28Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "dfe3a2b759a6b2420e581bae5c03e4026a0fa2f468af94e35d3e1b12da9ee393",
+"url": "https://dronelife.com/2026/12/22/wing-drone-delivery-2026-most-popular-items",
+"published_at": "2026-12-22T15:38:58Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0b6d2a8d108e6a639f6b415bd35cba0d970c4cf67ab2140664b9f08a65f6d3e2",
+"url": "https://dronelife.com/2026/12/22/uk-defense-readiness-drone-deployment",
+"published_at": "2026-12-22T15:24:03Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "69f97b203eca0f2dd21f834a55677516683ade35a86150ab81113cd2d24554b7",
+"url": "https://dronexl.co/2026/12/22/chainsmokers-drew-taggart-drone-hit-head-gurugram-india",
+"published_at": "2026-12-22T15:28:00Z",
+"event_date": "2026-11-26",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.6,
+"score_pm2": -2,
+"label": "резко негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9b62af943e3dff48ebed2bde180343b0753a4a3e8917316e0695d187085f0a03",
+"url": "https://dronexl.co/2026/12/22/noaa-ocean-drone-data-contract-saildrone-seasats",
+"published_at": "2026-12-22T15:15:00Z",
+"event_date": "2026-12-21",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.2,
+"risk_tags": [
+"Legal"
+]
+}
+},
+{
+"dedupe_hash": "c3760f14250a84a921b7e02303eb1be772a4aab2b6324515f285a76f5466be03",
+"url": "https://dronexl.co/2026/12/22/birmingham-police-dfr-patrol-drones-crime-center",
+"published_at": "2026-12-22T14:59:00Z",
+"event_date": "2025-10",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.2,
+"risk_tags": [
+"Regulatory"
+]
+}
+},
+{
+"dedupe_hash": "ff56252a782aeca8659be68a6fc885fecaf3ee6796439d8f3fa44fed9ef902ef",
+"url": "https://dronexl.co/2026/12/22/heathrow-27l-drone-report-ba923-unconfirmed",
+"published_at": "2026-12-22T14:47:00Z",
+"event_date": "2026-12-21",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.4,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "c6a008652651ee8a2af31eacfa4a6266321a8e798585b2df16ccb3a7c5fbee46",
+"url": "https://dronexl.co/2026/12/22/palm-desert-dfr-privacy-rules-axon-jan-7",
+"published_at": "2026-12-22T14:32:00Z",
+"event_date": "2026-12-20",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "892eebd06c61f9348486629c8805b77e40981e076e56cbee43dca06c1af5ccaa",
+"url": "https://defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200",
+"published_at": "2026-12-22T15:22:12Z",
+"event_date": "2025-11",
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7ba39d85e74f371eda03e38906ff6d4814e6b18da210b6a6a8de7d7b75b30a2c",
+"url": "https://militarytimes.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule",
+"published_at": "2026-12-22T15:31:28Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b6a8077088fe98f77fde219b9a50d61f5a7e48c24d13906629e105bf6fab6b58",
+"url": "https://overtdefense.com/2026/12/22/fincantieri-wins-1-2-billion-contract-for-us-landing-ship",
+"published_at": "2026-12-22T15:00:50Z",
+"event_date": "2026-12-17",
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8723186ff065e9b3a45dc2f618b6a3fbf5fa9381f894c34d1a0818fe44ec59e7",
+"url": "https://tass.ru/proisshestviya/28443647",
+"published_at": "2026-12-22T15:36:57Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9801011fb291f8ba8471ca0e060cde181cb8939ccba35729fb4b88dd0ec2170f",
+"url": "https://kyivindependent.com/zelensky-calls-trump-signals-new-air-defense-deliveries",
+"published_at": "2026-12-22T15:09:14Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "05551ee0ff7e9c3c04e6c6807877362cfc9fced787dcd01c3236db52663283cd",
+"url": "https://armyinform.com.ua/2026/12/22/vbyly-mene-ya-peredzvonyu-yak-vodij-bogdany-ryatuvav-palayuchu-samohidku-pislya-ataky-rosijskyh-droniv",
+"published_at": "2026-12-22T15:46:06Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9d68cb4462d95c4f50719092413e70ad9dff270cebdd687c86350dd23b26ac61",
+"url": "https://tass.ru/proisshestviya/28443659",
+"published_at": "2026-12-22T15:36:33Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "36cf71f5c85b1c8e444dbcd17a851fdcb023fcc4c34be937a9ae1d2b3c5ce34c",
+"url": "https://armyinform.com.ua/2026/12/22/povernennya-shhe-700-ukrayincziv-prypynennya-vognyu-na-svyata-ta-posylennya-ppo-volodymyr-zelenskyj-pogovoryv-iz-donaldom-trampom",
+"published_at": "2026-12-22T15:08:15Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "5273d022538b32f4d24933aa4e2a4b9a7edd413c98f56454e631861fa99ac9d2",
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28443527",
+"published_at": "2026-12-22T15:08:12Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6977be55f5dd978aaa6bd8cc08a88d3905b06d1d554c1723a2bba3aaa2847510",
+"url": "https://defence-blog.com/ethiopia-appears-to-receive-su-35-jets-from-russia-tracker-says",
+"published_at": "2026-12-22T15:54:52Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "91330dc5e1e1516e29aeb7227d81d93f7eb5456cd50262214ccb483962a9175d",
+"url": "https://t.me/mod_russia/70194",
+"published_at": "2026-12-22T15:07:22Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.4,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "fe491f432d3b283748c99dbaa3833c009139ffbd827973062a5e4c16dd6f8d20",
+"url": "https://defence-blog.com/pentagon-seeks-more-suppliers-for-armor-on-c-130-hercules-aircraft",
+"published_at": "2026-12-22T15:49:59Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "285f61ecfce61933cf6ba98ba252a8f7255bd0d59096d99f504f271c0f8f1739",
+"url": "https://defence-blog.com/u-s-navy-destroyer-uss-mustin-returns-to-japan-after-252-day-patrol",
+"published_at": "2026-12-22T15:42:40Z",
+"event_date": "2026-04-14",
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2d49cb03786bb7506dd7763cf15dc01e9cca1f9121534cb2d689f40f4d88f2a9",
+"url": "https://defence-blog.com/u-s-navy-picks-dozens-of-shipyards-for-3-5-billion-small-boat-program",
+"published_at": "2026-12-22T15:35:38Z",
+"event_date": "2026-12-18",
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e3f050c9b5745e0c132a258d31216a8289245f10f24e71369b69c90b4fc76def",
+"url": "https://defence-blog.com/british-jet-electric-drone-is-going-to-ukraine-for-testing",
+"published_at": "2026-12-22T15:29:18Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "983a69cd04e5d627d5c4967bc6bc3ca89a3fe5d399a613386c037b53049dc092",
+"url": "https://defence-blog.com/germany-to-get-75-more-leopard-2-a8-tanks-with-trophy-defense",
+"published_at": "2026-12-22T15:20:44Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "026c1e046e5b54986586c06943ae2ed39b24d4d8c852114905af1f080d5a1f1d",
+"url": "https://defence-blog.com/ukrainian-humvee-sized-protector-ugv-gets-a-rocket-launcher",
+"published_at": "2026-12-22T15:09:07Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "армейские джипы",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ee77c1bbd8862dff02f7a2f76805667ff6a8c976ef59b207d1760dfd6caa129e",
+"url": "https://ria.ru/20261222/moskva-2140480561.html",
+"published_at": "2026-12-22T15:40:42Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "924c6f871fa8610424449fbb6f0fe2d9d9e973d2d583b5a8ad4ea94548157a50",
+"url": "https://ukdefencejournal.org.uk/turkish-pilots-fly-first-solo-typhoon-sorties-with-the-raf",
+"published_at": "2026-12-22T16:00:20Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.6,
+"score_pm2": 2,
+"label": "резко позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "504e23bc76a720fb0fe71f030d5f4fdf022df28111cd44bc85ab7e3ddc3c764c",
+"url": "https://dronewatch.eu/remote-aero-urban-bvlos-flights-gothenburg/?utm_source=rss&utm_medium=rss&utm_campaign=remote-aero-urban-bvlos-flights-gothenburg",
+"published_at": "2026-12-22T15:46:06Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f4220a1227d2ec48778ca5cb0ad568d4d9b6ecf9471029f3dad45f056d55776b",
+"url": "https://navylookout.com/royal-navy-could-have-no-type-23-frigates-left-in-service-by-2028",
+"published_at": "2026-12-22T15:46:41Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "1dff0bb156d755caf56589e7c805688598c6a47fc928c6ca0c5351f238896aed",
+"url": "https://tvzvezda.ru/news/202612221737-2DVxO.html",
+"published_at": "2026-12-22T15:38:09Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d83dc1811132a24756f385b433e5f34e5c78c9addd676491dcdf6249b7b4c13b",
+"url": "https://tvzvezda.ru/news/202612221722-EVM6z.html",
+"published_at": "2026-12-22T15:34:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "629d13ec438ea9c2b43316b779d286b645aaf14ea6b3865387ef8961f82514ed",
+"url": "https://tvzvezda.ru/news/20261222184-C43On.html",
+"published_at": "2026-12-22T15:05:16Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "50bceed96299de1ceb79d87e11b01c8197e0e604bc6b07d7931191dd3c82401f",
+"url": "https://rg.ru/2026/12/22/chehiia-prodast-vsu-chetyre-protivodronnyh-l-39-skyfox-chto-o-nih-izvestno.html",
+"published_at": "2026-12-22T15:42:15Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f16d541de10dafe6ae5ef82356babffdcb6ea404da1083fb9dd35f0df91e92b8",
+"url": "https://rg.ru/2026/12/22/v-seule-somnevaiutsia-v-gotovnosti-ssha-pomoch-s-atomnymi-podlodkami.html",
+"published_at": "2026-12-22T15:29:09Z",
+"event_date": "2026-12-18",
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d3bc5154792aa12fc8890df93c067aa4fde778caf77129c21e595af8bfc9d080",
+"url": "https://sharghdaily.com/fa/tiny/news-1151434",
+"published_at": "2026-12-22T15:15:48Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "7db297d9c9af7e3792b69c90f45a47976873911d150de57f1d74aab2ab5b1f08",
+"url": "https://news.by/news/v_mire/finlyandiya-planiruet-prisoedinitsya-k-sisteme-pvo-nato-v-2027-godu",
+"published_at": "2026-12-22T15:13:37Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "8d88a0498b6de20cbca95642b9ff46f6f431012226ac1adc1abc14dd3cb92f4a",
+"url": "https://focus.ua/voennye-novosti/779164-zelenskiy-provel-telefonnyy-razgovor-s-trampom-o-pvo-i-peremirii-detali",
+"published_at": "2026-12-22T15:03:18Z",
+"event_date": "2026-12-22",
+"spheres": [
+{
+"sphere": "системы ПВО и РВСН",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.4,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Reputational"
+]
+}
 }
 ]
