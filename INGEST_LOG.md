@@ -1500,3 +1500,17 @@
 Разбор входящих 18:08: 5 файлов. Вставлено **13** материалов: Docker `cbrb` — `securitymagazin.cz` 1, `portalobronny.se.pl` 2; Docker legacy — `en.interfax.com.ua` 5, `israeldefense.co.il` 3, `vpk.gov.by` 1, `ee-emergencies-rescue` 1. С бокса — 46 в отдельную таблицу «только для расчёта ИИД-100» (не публикуются). Остальное — вне ключей или сферы (353). Выгрузка 18:18, проверка среза 18:21 — все проверки пройдены. До этого цикл 16:00 вставил 6 материалов с бокса и из Docker (`unian.net` 3, `lrt.lt` 1).
 
 **Очерёдность на боксе.** 8 сайтов GREEN идут в начале каждого прохода (`priority`), остальные 116 — по давности последней попытки.
+
+## Перечень «БЛА»: Эстония, ЮАР, Нигерия (24.12.2026, t365u)
+
+| Источник | Решение | Метод | Проба 24.12.2026 (бокс) |
+|---|---|---|---|
+| THREOD SYSTEMS AS — threod.com/news | уже подключён (t163u): threod.com-news, threod.com-events, threod.com-events-listing; не дублируется | RSS /feed/ (advisory) | лента HTTP 200, новейшая 11.12.2026 |
+| Denel Dynamics — deneldynamics.co.za/press | подключён deneldynamics-press | HTML-листинг по HTTP (HTTPS: сертификат на denel.co.za) | HTTP 200, 150 ссылок, новейшая 09.10.2026 |
+| Paramount Group — paramountgroup.com/media/news/ | подключён paramountgroup-news | HTML-листинг | HTTP 200, 152 ссылки, новейшая 02.12.2026 |
+| Milkor — milkor.com/latest-articles/ | подключён milkor-latest-articles | HTML-листинг ссылок на сторонние СМИ | HTTP 200, новейшая 21.09.2026; своя лента /feed/ остановилась в 10.2022 |
+| S-Plane — s-plane.com/news/ | подключён s-plane.com-news | RSS /feed/ | HTTP 200, 10 записей, новейшая 13.11.2026; Crawl-Delay 20 |
+| Terra Industries — terraindustries.co/newsroom | подключён terraindustries-newsroom | HTML-листинг | HTTP 200, 11 ссылок, новейшая 19.11.2026 |
+| BabaSky Technologies — blog.babasky.com | подключён blog.babasky.com | RSS /?feed=rss2 | HTTP 200, 10 записей, новейшая 02.11.2026 |
+
+Периодичность по перечню GREEN: THREOD — 1 неделя, остальные — 3 дня (записана в примечании источника; сбор идёт в общем цикле). Компании Denel Dynamics, Paramount Group, Milkor, S-Plane (ЮАР) и Terra Industries, BabaSky Technologies (Нигерия) внесены в реестр (регион outside) и на Карту реестра; THREOD SYSTEMS AS уже был в реестре.

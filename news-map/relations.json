@@ -20130,6 +20130,36 @@
 }
 },
 {
+"id": "rel_9412fdc0ec0b1c56",
+"from": "ent_be3dedcf0e550bcd",
+"to": "ent_af334fd8e3ed0aa0",
+"type": "принадлежность",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://blog.babasky.com/?p=85",
+"published_at": "2026-08-10T07:18:47Z",
+"quote": "ABUJA, NIGERIA — In a historic milestone for African indigenous defense capability, Babasky Technologies —the defense subsidiary of UNICCON Group—has successfully demonstrated a next-generation counter-unmanned aerial system (C-UAS) capable"
+},
+{
+"url": "https://blog.babasky.com/?p=63",
+"published_at": "2026-05-07T13:21:33Z",
+"quote": "Leading Technology Company, UNICCON Group, Through its Subsidiary, Babasky Technologies to Deploy the First Indigenous Loitering Munition (Kamikaze/Suicide) Drone."
+},
+{
+"url": "https://blog.babasky.com/?p=32",
+"published_at": "2026-01-22T07:58:22Z",
+"quote": "JAJI, NIGERIA — In a move that signals a paradigm shift for African defense self-reliance, UNICCON Group (An indigenous defense company through its subsidiary Babasky technologies) , whom is also in Joint Venture (JV) with the Defence Indus"
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_90764f505d1b282e",
 "from": "ent_625d6ffaa03583cc",
 "to": "ent_28fea1c77915c37a",
@@ -105331,6 +105361,186 @@
 "url": "https://twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii",
 "published_at": "2026-12-23T19:19:56Z",
 "quote": "BREAKING: Russia’s top general claims NATO is preparing plans to blockade the Kaliningrad region Valery Gerasimov, chief of Russia’s General Staff, described NATO’s growing military capabilities as a direct threat to Russia."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_e3372d10be05e00d",
+"from": "ent_e14e195cf6dd8d2e",
+"to": "ent_c65a5377ed918111",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://terraindustries.co/newsroom/pax-2-ghana",
+"published_at": "2026-04-19T00:00:00Z",
+"quote": "Newsroom N e w s r o o m Terra Industries To Open Africa’s Largest Drone Factory in Ghana Terra Industries To Open Africa’s Largest Drone Factory in Ghana 19th April 2026 Terra Industries, the African defense technology company building aut"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_bccf7331350d811c",
+"from": "ent_e14e195cf6dd8d2e",
+"to": "ent_7fecbd6ae8e26758",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://terraindustries.co/newsroom/pax-2-ghana",
+"published_at": "2026-04-19T00:00:00Z",
+"quote": "Newsroom N e w s r o o m Terra Industries To Open Africa’s Largest Drone Factory in Ghana Terra Industries To Open Africa’s Largest Drone Factory in Ghana 19th April 2026 Terra Industries, the African defense technology company building aut"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_ae7c6c0a1dc88d1d",
+"from": "ent_60f28e2ffc88a04a",
+"to": "ent_c65a5377ed918111",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://terraindustries.co/newsroom/pax-2-ghana",
+"published_at": "2026-04-19T00:00:00Z",
+"quote": "Newsroom N e w s r o o m Terra Industries To Open Africa’s Largest Drone Factory in Ghana Terra Industries To Open Africa’s Largest Drone Factory in Ghana 19th April 2026 Terra Industries, the African defense technology company building aut"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_7f1fd843ec958192",
+"from": "ent_60f28e2ffc88a04a",
+"to": "ent_7fecbd6ae8e26758",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://terraindustries.co/newsroom/pax-2-ghana",
+"published_at": "2026-04-19T00:00:00Z",
+"quote": "Newsroom N e w s r o o m Terra Industries To Open Africa’s Largest Drone Factory in Ghana Terra Industries To Open Africa’s Largest Drone Factory in Ghana 19th April 2026 Terra Industries, the African defense technology company building aut"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_e311b9f6aa1e1be0",
+"from": "ent_f8b27485599c4b8a",
+"to": "ent_e14e195cf6dd8d2e",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://terraindustries.co/newsroom/pax-2-ghana",
+"published_at": "2026-04-19T00:00:00Z",
+"quote": "” said Nathan Nwachuku, Co-founder and CEO of Terra Industries."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_5e8043355ff5d5bf",
+"from": "ent_499417af04b1c8a8",
+"to": "ent_fed38ffb6f05865c",
+"type": "испытание",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://blog.babasky.com/?p=71",
+"published_at": "2026-07-01T19:20:45Z",
+"quote": "In a significant milestone for modern tactical unmanned systems, the UNIKAM-FO1 (Fiber Optics Kamikaze) loitering munition has successfully completed a series of rigorous operational flight tests at the Nigerian Defence testing range, Milit"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_0d21b363e659e7bb",
+"from": "ent_ac5c262f5fe1468a",
+"to": "ent_1a66268263836655",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://blog.babasky.com/?p=71",
+"published_at": "2026-07-01T19:20:45Z",
+"quote": "Technical Specifications Breakdown Engineered for precision strike missions in highly contested airspace, the UNIKAM-FO01 balances hard-hitting kinetic capability with robust data-link security: Feature / Parameter Engineering Specification"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_c53111bc62a28eeb",
+"from": "ent_be3dedcf0e550bcd",
+"to": "ent_2ac335ac52b9a250",
+"type": "принадлежность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://blog.babasky.com/?p=32",
+"published_at": "2026-01-22T07:58:22Z",
+"quote": "JAJI, NIGERIA — In a move that signals a paradigm shift for African defense self-reliance, UNICCON Group (An indigenous defense company through its subsidiary Babasky technologies) , whom is also in Joint Venture (JV) with the Defence Indus"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_47c65d6916fab586",
+"from": "ent_af334fd8e3ed0aa0",
+"to": "ent_2ac335ac52b9a250",
+"type": "принадлежность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://blog.babasky.com/?p=32",
+"published_at": "2026-01-22T07:58:22Z",
+"quote": "JAJI, NIGERIA — In a move that signals a paradigm shift for African defense self-reliance, UNICCON Group (An indigenous defense company through its subsidiary Babasky technologies) , whom is also in Joint Venture (JV) with the Defence Indus"
 }
 ],
 "sentiment": {
