@@ -1001,3 +1001,17 @@ body.cbr-pdf-preview-only #cbr-pdf-doc {
 #cbr-pdf-doc .pd-endnote > div:last-child { white-space: nowrap; flex: none; }
 #cbr-pdf-doc .pd-kpi-row { break-inside: avoid; page-break-inside: avoid; }
 #cbr-pdf-doc .pd-hero-title { margin-top: 6pt; }
+
+/* t367u2: геокарта в документе */
+#cbr-pdf-doc .pd-map svg { width: 100%; height: auto; display: block; border: 0.5pt solid #e2e8f0; }
+
+/* t367u2: заголовок рисунка не сжимается в узкую колонку */
+#cbr-pdf-doc .pd-fig-title { flex: 1 1 52%; min-width: 0; }
+#cbr-pdf-doc .pd-fig-sub { white-space: normal; flex: 0 1 46%; text-align: right; }
+#cbr-pdf-doc td.pd-nowrap, #cbr-pdf-doc th.pd-nowrap { white-space: nowrap; }
+
+/* t367u2: перенос слов только по границам, подписи парных рисунков под заголовком */
+#cbr-pdf-doc table.pd-tbl td { overflow-wrap: break-word; word-break: normal; }
+#cbr-pdf-doc .pd-fig-pair .pd-fig-hd { flex-wrap: wrap; }
+#cbr-pdf-doc .pd-fig-pair .pd-fig-title,
+#cbr-pdf-doc .pd-fig-pair .pd-fig-sub { flex: 1 1 100%; text-align: left; }

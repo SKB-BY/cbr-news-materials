@@ -1,4 +1,4 @@
-/* КОНТУР - I-OSINT BY — единый модуль формирования PDF-отчёта раздела (t360u; t367u — аналитические документы A4, © 2026 GREEN-CBR) */
+/* КОНТУР - I-OSINT BY — единый модуль формирования PDF-отчёта раздела (t360u; t367u — аналитические документы A4; t367u2 — Карта напряжённости, Аналитика БПЛА, ИИД-100, Таймлайн, Прогноз, © 2026 GREEN-CBR) */
 (function () {
   "use strict";
   if (window.__KONTUR_PDF_REPORT_INIT) return;
@@ -18,6 +18,7 @@
     { re: /\/iid\/IID_METHOD/i, name: "Методика ИИД-100", slug: "iid_method", closed: false },
     { re: /\/iid\/IID_DICTIONARIES/i, name: "Словари ИИД-100", slug: "iid_dictionaries", closed: false },
     { re: /\/iid\/?/i, name: "ИИД-100", slug: "iid_100", closed: true },
+    { re: /\/tension\/?/i, name: "Карта напряжённости", slug: "tension_karta", closed: false },
     { re: /\/vpo\/?/i, name: "Военно-политическая обстановка (мир)", slug: "vpo_mir", closed: true },
     { re: /\/forecast\/FORMULAS/i, name: "Прогноз 15 суток — формулы", slug: "prognoz_formulas", closed: false },
     { re: /\/forecast\/CASES/i, name: "Прогноз 15 суток — кейсы", slug: "prognoz_cases", closed: false },
@@ -432,8 +433,7 @@
     });
     var imax = 0; series.forEach(function (s, i) { if (s.index > series[imax].index) imax = i; });
     if (n) {
-      var lx = Math.min(Math.max(X(imax), L + 30), L + pw - 30);
-      out.push('<text class="pd-svg-mono" x="' + lx + '" y="' + (Y(series[imax].index) - 6) + '" text-anchor="middle" font-size="7.6" font-weight="700" fill="' + C_RED_D + '">макс. ' + series[imax].index + " (" + dm(series[imax].day) + ")</text>");
+      out.push('<text class="pd-svg-mono" x="' + (L + pw - 2) + '" y="' + (T + 8) + '" text-anchor="end" font-size="7.6" font-weight="700" fill="' + C_RED_D + '">макс. ' + series[imax].index + " (" + dm(series[imax].day) + ")</text>");
     }
     out.push('<text class="pd-svg-lbl" x="' + (L + pw / 2) + '" y="' + (H - 3) + '" text-anchor="middle" font-size="7.4" fill="#64748b">' + esc(opt.xLabel || "Дата (день.месяц)") + "</text>");
     out.push("</svg>");
@@ -878,6 +878,1460 @@
     H.push('<div class="pd-endnote"><div><b>КОНТУР — I-OSINT BY</b> · Аналитический отчёт «ВПО (мир)» · срез ' + esc(genAt || asOf) + ' (Минск, UTC+3)<br>Отчёт сформирован локально в браузере из расшифрованных данных закрытого раздела и не публикуется на сервере. Новости и данные — собственность их источников.</div><div><b>© 2026 GREEN-CBR</b></div></div>');
     return H.join("\n");
   }
+
+
+  /* =====================================================================
+     t367u этап 2: генераторы A4-документов — Карта напряжённости, Аналитика БПЛА,
+     ИИД-100, Таймлайн сюжетов, Прогноз на 15 суток. Общие блоки документа.
+     ===================================================================== */
+  var C_AMB_D = "#b45309", C_SLATE = "#94a3b8", C_SLATE_D = "#64748b";
+  function txtOf(el) { return el ? String(el.textContent || "").replace(/\s+/g, " ").trim() : ""; }
+  function elVal(id) { var e = document.getElementById(id); return e ? String(e.value || "").trim() : ""; }
+  function elTxt(id) {
+    var e = document.getElementById(id);
+    if (!e) return "";
+    if (e.options && e.selectedIndex >= 0) return String(e.options[e.selectedIndex].textContent || "").trim();
+    return String(e.value || "").trim();
+  }
+  function elChk(id) { var e = document.getElementById(id); return !!(e && e.checked); }
+  function isHiddenEl(el) {
+    if (!el) return true;
+    if (el.hidden) return true;
+    var st = el.style;
+    if (st && st.display === "none") return true;
+    return false;
+  }
+  function numOf(s) {
+    var m = String(s == null ? "" : s).replace(/\s|\u00a0/g, "").replace(",", ".").match(/-?\d+(\.\d+)?/);
+    return m ? parseFloat(m[0]) : null;
+  }
+  function pct(a, b, d) { return b ? nf(100 * a / b, d == null ? 0 : d) + " %" : "—"; }
+  function plural(n, one, few, many) {
+    n = Math.abs(Math.round(n || 0)); var m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return one;
+    if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
+    return many;
+  }
+  function dtm(iso) {
+    var m = String(iso || "").match(/(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})/);
+    if (m) return m[3] + "." + m[2] + "." + m[1] + " " + m[4] + ":" + m[5];
+    return dmy(iso);
+  }
+  function loadJsonSync(url) {
+    try {
+      var x = new XMLHttpRequest();
+      x.open("GET", url, false);
+      x.send(null);
+      if ((x.status >= 200 && x.status < 300) || (x.status === 0 && x.responseText)) return JSON.parse(x.responseText);
+    } catch (e) {}
+    return null;
+  }
+  function linkHtml(title, url, src) {
+    var u = safeUrl(url);
+    var t = esc(cleanTitle(title));
+    return (u ? '<a class="pd-src-link" href="' + esc(u) + '">' + t + "</a>" : '<span class="pd-ev-title">' + t + "</span>") +
+      (src ? '<div class="pd-ev-sum">' + esc(src) + "</div>" : "");
+  }
+  function execCard2(cls, lbl, func, items) {
+    items = (items || []).filter(Boolean);
+    if (!items.length) items = ["Данных для этого вывода в текущем срезе нет."];
+    return '<div class="pd-exec-card ' + cls + '"><div class="pd-exec-head"><span class="pd-exec-lbl">' + lbl + '</span><span class="pd-exec-func">' + func + '</span></div><ul class="pd-exec-list">' +
+      items.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul></div>";
+  }
+  function execStack(what, why, act) {
+    return '<div class="pd-exec-stack">' +
+      execCard2("ec-what", "Что произошло", "информационная часть", what) +
+      execCard2("ec-why", "Почему это произошло", "диагностическая часть", why) +
+      execCard2("ec-act", "Что делать дальше / ключевые риски", "прогностическая часть", act) +
+      "</div>";
+  }
+  function coverBlock(o) {
+    var H = [];
+    H.push('<div class="pd-running-meta" data-meta="' + esc(o.short + " · срез " + o.asOf) + '"></div>');
+    H.push('<header class="pd-cover-top"><div class="pd-brand-group"><div class="pd-brand-mark">К</div><div><div class="pd-brand-name">КОНТУР — I-OSINT BY</div><div class="pd-brand-sub">Информационно-аналитический контур · © 2026 GREEN-CBR</div></div></div>' +
+      '<div class="pd-cover-badges"><span class="pd-class-pill">' + esc(o.badge) + "</span></div></header>");
+    H.push('<h1 class="pd-hero-title">' + esc(o.title) + "</h1>");
+    H.push('<p class="pd-hero-sub">' + o.sub + "</p>");
+    H.push('<div class="pd-meta-grid">' +
+      '<div class="pd-meta-cell"><div class="pd-meta-k">Дата и время среза (Минск, UTC+3)</div><div class="pd-meta-v">' + esc(o.genAt || "—") + "</div></div>" +
+      '<div class="pd-meta-cell"><div class="pd-meta-k">' + esc(o.asOfLabel || "Дата данных") + '</div><div class="pd-meta-v">' + esc(o.asOf2 || o.asOf) + "</div></div>" +
+      '<div class="pd-meta-cell"><div class="pd-meta-k">Анализируемый период</div><div class="pd-meta-v">' + esc(o.period) + "</div></div>" +
+      '<div class="pd-meta-cell"><div class="pd-meta-k">Активные фильтры раздела</div><div class="pd-meta-v">' + esc(o.filters) + "</div></div>" +
+      "</div>");
+    H.push('<nav class="pd-toc">' + o.toc.map(function (t) {
+      return '<div class="pd-toc-item"><span class="pd-toc-n">' + t[0] + '</span><span class="pd-toc-t">' + esc(t[1]) + '</span><span class="pd-toc-d">' + esc(t[2]) + "</span></div>";
+    }).join("") + "</nav>");
+    return H.join("\n");
+  }
+  function endNote2(name, genAt, closed) {
+    return '<div class="pd-endnote"><div><b>КОНТУР — I-OSINT BY</b> · Аналитический отчёт «' + esc(name) + '» · срез ' + esc(genAt) + ' (Минск, UTC+3)<br>' +
+      (closed ? "Отчёт сформирован локально в браузере из расшифрованных данных закрытого раздела и не публикуется на сервере. " : "Отчёт сформирован в браузере из данных последнего среза раздела. ") +
+      'Новости и данные — собственность их источников.</div><div><b>© 2026 GREEN-CBR</b></div></div>';
+  }
+  function defsTable(defs) {
+    return '<table class="pd-tbl compact"><thead><tr><th style="width:27%">Показатель</th><th>Определение и правило расчёта</th></tr></thead><tbody>' +
+      defs.map(function (d) { return "<tr><td><b>" + esc(d[0]) + "</b></td><td>" + d[1] + "</td></tr>"; }).join("") + "</tbody></table>";
+  }
+  function tblCap(t) { return '<div class="pd-tbl-cap">' + esc(t) + "</div>"; }
+  /* Таблица: cols = [{t, cls, w}], rows = массив массивов HTML-ячеек (или {cells, cls}) */
+  function tbl2(cols, rows, cls) {
+    return '<table class="pd-tbl compact ' + (cls || "") + '"><thead><tr>' + cols.map(function (c) {
+      return '<th' + (c.cls ? ' class="' + c.cls + '"' : "") + (c.w ? ' style="width:' + c.w + '"' : "") + ">" + c.t + "</th>";
+    }).join("") + "</tr></thead><tbody>" + rows.map(function (r) {
+      var cells = r.cells || r, rc = r.cls || "";
+      return "<tr" + (rc ? ' class="' + rc + '"' : "") + ">" + cells.map(function (v, i) {
+        var c = cols[i] || {};
+        return "<td" + (c.cls ? ' class="' + c.cls + '"' : "") + ">" + (v == null ? "—" : v) + "</td>";
+      }).join("") + "</tr>";
+    }).join("") + "</tbody></table>";
+  }
+  function ulList(items) {
+    return '<ul class="pd-exec-list" style="margin:2pt 0 6pt 12pt">' + items.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>";
+  }
+
+  /* ---------- SVG: столбцы по времени (динамика количества) ---------- */
+  function svgCols(items, opt) {
+    opt = opt || {};
+    var W = opt.w || 680, H = opt.h || 190, L = 32, R = 10, T = 14, B = 30;
+    var pw = W - L - R, ph = H - T - B, n = items.length || 1;
+    var mx = opt.max || Math.max.apply(null, items.map(function (s) { return s.value || 0; }).concat([1]));
+    var step = pw / n, bw = Math.max(1.5, step * 0.68);
+    var out = ['<svg viewBox="0 0 ' + W + " " + H + '" xmlns="http://www.w3.org/2000/svg" role="img">'];
+    for (var k = 0; k <= 4; k++) {
+      var tv = mx * k / 4, y = T + ph * (1 - k / 4);
+      out.push('<line x1="' + L + '" y1="' + y + '" x2="' + (L + pw) + '" y2="' + y + '" stroke="#e2e8f0" stroke-width="0.6"/>');
+      out.push('<text class="pd-svg-mono" x="' + (L - 4) + '" y="' + (y + 3) + '" text-anchor="end" font-size="7.4" fill="#64748b">' + nf(tv, mx < 8 && mx !== Math.round(mx) ? 1 : 0) + "</text>");
+    }
+    var imax = 0;
+    items.forEach(function (s, i) {
+      var v = s.value || 0, h = ph * v / mx;
+      if (v > (items[imax].value || 0)) imax = i;
+      out.push('<rect x="' + (L + step * i + (step - bw) / 2) + '" y="' + (T + ph - h) + '" width="' + bw + '" height="' + Math.max(0, h) + '" fill="' + (s.color || C_AMB) + '"/>');
+    });
+    var ls = Math.max(1, Math.ceil(n / (opt.maxLabels || 12)));
+    items.forEach(function (s, i) {
+      if (i % ls === 0 || i === n - 1) out.push('<text class="pd-svg-mono" x="' + (L + step * i + step / 2) + '" y="' + (T + ph + 12) + '" text-anchor="middle" font-size="7.2" fill="#64748b">' + esc(s.label) + "</text>");
+    });
+    if (items.length && (items[imax].value || 0) > 0) {
+      var lx = Math.min(Math.max(L + step * imax + step / 2, L + 24), L + pw - 24);
+      out.push('<text class="pd-svg-mono" x="' + lx + '" y="' + (T + ph - ph * (items[imax].value || 0) / mx - 4) + '" text-anchor="middle" font-size="7.4" font-weight="700" fill="#111827">макс. ' + nf(items[imax].value, 0) + "</text>");
+    }
+    out.push('<line x1="' + L + '" y1="' + (T + ph) + '" x2="' + (L + pw) + '" y2="' + (T + ph) + '" stroke="#94a3b8" stroke-width="0.6"/>');
+    if (opt.xLabel) out.push('<text class="pd-svg-lbl" x="' + (L + pw / 2) + '" y="' + (H - 3) + '" text-anchor="middle" font-size="7.4" fill="#64748b">' + esc(opt.xLabel) + "</text>");
+    out.push("</svg>");
+    return out.join("");
+  }
+
+  /* ---------- SVG: сгруппированные горизонтальные столбцы (сравнение двух периодов) ---------- */
+  function svgGroupBars(rows, opt) {
+    opt = opt || {};
+    var W = opt.w || 680, lw = opt.labelW || 190, rw = opt.rightW || 80, rh = opt.rowH || 26, top = 6;
+    var H = top + rows.length * rh + 20, pw = W - lw - rw;
+    var mx = opt.max || Math.max.apply(null, rows.map(function (r) { return Math.max(r.a || 0, r.b || 0); }).concat([1]));
+    var out = ['<svg viewBox="0 0 ' + W + " " + H + '" xmlns="http://www.w3.org/2000/svg" role="img">'];
+    rows.forEach(function (r, i) {
+      var y = top + i * rh, bh = (rh - 8) / 2;
+      out.push('<text class="pd-svg-lbl" x="' + (lw - 6) + '" y="' + (y + rh / 2 + 3) + '" text-anchor="end" font-size="9" fill="#1f2937">' + esc(r.label) + "</text>");
+      out.push('<rect x="' + lw + '" y="' + (y + 3) + '" width="' + Math.max(0.6, pw * (r.a || 0) / mx) + '" height="' + bh + '" fill="' + (r.colorA || C_SLATE) + '"/>');
+      out.push('<rect x="' + lw + '" y="' + (y + 4 + bh) + '" width="' + Math.max(0.6, pw * (r.b || 0) / mx) + '" height="' + bh + '" fill="' + (r.colorB || C_AMB) + '"/>');
+      out.push('<text class="pd-svg-mono" x="' + (lw + pw + 6) + '" y="' + (y + rh / 2 + 3) + '" font-size="8.4" font-weight="700" fill="#111827">' + esc(r.right != null ? r.right : nf(r.a, 0) + " / " + nf(r.b, 0)) + "</text>");
+    });
+    var yb = top + rows.length * rh;
+    out.push('<line x1="' + lw + '" y1="' + yb + '" x2="' + (lw + pw) + '" y2="' + yb + '" stroke="#94a3b8" stroke-width="0.6"/>');
+    [0, 0.25, 0.5, 0.75, 1].forEach(function (f) {
+      var x = lw + pw * f;
+      out.push('<text class="pd-svg-mono" x="' + x + '" y="' + (yb + 12) + '" text-anchor="middle" font-size="7.6" fill="#64748b">' + nf(mx * f, mx < 10 ? 1 : 0) + "</text>");
+    });
+    out.push("</svg>");
+    return out.join("");
+  }
+
+  /* ---------- SVG: линия индекса 0–100 с необязательными столбцами количества ---------- */
+  function svgIndexLine(series, opt) {
+    opt = opt || {};
+    var S = series.map(function (s) { return { day: s.day, index: isNum(s.value) ? s.value : 0, n: s.n || 0 }; });
+    return svgLine(S, { bands: opt.bands, bars: !!opt.bars, avgLine: opt.avgLine, h: opt.h || 205, xLabel: opt.xLabel });
+  }
+
+
+  /* ======================= ГЕНЕРАТОР: КАРТА НАПРЯЖЁННОСТИ ======================= */
+  var TM_LEVELS = [
+    { level: 4, label: "Критический", range: "75–100", color: "#b91c1c", tone: "red" },
+    { level: 3, label: "Высокий", range: "50–74", color: "#ea580c", tone: "amber" },
+    { level: 2, label: "Повышенный", range: "25–49", color: "#eab308", tone: "amber" },
+    { level: 1, label: "Низкий", range: "1–24", color: "#4ade80", tone: "green" },
+    { level: 0, label: "Нет данных в срезе", range: "0", color: "#cbd5e1", tone: "slate" }
+  ];
+  var TM_THEMES = [
+    ["conflicts", "Боевые действия и эскалации", "1,5", C_RED],
+    ["nuclear", "Ядерная и стратегическая безопасность", "1,3", C_RED_D],
+    ["alliances", "Военные союзы, учения и переброска сил", "1,0", C_AMB],
+    ["hybrid", "Гибридные угрозы, диверсии и кибератаки", "0,95", C_AMB_D],
+    ["sanctions_ves", "Санкции, ВПК и военные расходы", "0,85", C_AMB_L],
+    ["diplomacy", "Дипломатия и переговоры", "0,45", C_GRN]
+  ];
+  function tmLevel(lv) { for (var i = 0; i < TM_LEVELS.length; i++) if (TM_LEVELS[i].level === lv) return TM_LEVELS[i]; return TM_LEVELS[4]; }
+  function tmLevelOfScore(s) { if (!(s > 0)) return tmLevel(0); if (s < 25) return tmLevel(1); if (s < 50) return tmLevel(2); if (s < 75) return tmLevel(3); return tmLevel(4); }
+  function tmThemeName(k) { for (var i = 0; i < TM_THEMES.length; i++) if (TM_THEMES[i][0] === k) return TM_THEMES[i][1]; return k; }
+
+  function tensionMapFigure() {
+    var svg = document.getElementById("tm-svg");
+    if (!svg || !svg.querySelector("path")) return "";
+    var c = svg.cloneNode(true);
+    c.removeAttribute("id"); c.removeAttribute("class");
+    c.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+    c.removeAttribute("style");
+    var kids = c.querySelectorAll("*");
+    for (var i = 0; i < kids.length; i++) {
+      var el = kids[i];
+      el.removeAttribute("class");
+      if (el.tagName.toLowerCase() === "line") el.setAttribute("stroke", "#e2e8f0");
+      var f = (el.getAttribute("fill") || "").toLowerCase();
+      if (f === "#334155") el.setAttribute("fill", "#e2e8f0");
+      if (el.tagName.toLowerCase() === "path") { el.setAttribute("stroke", "#ffffff"); el.setAttribute("stroke-width", "0.45"); }
+      if (el.tagName.toLowerCase() === "circle") { el.setAttribute("stroke", "#475569"); el.setAttribute("stroke-width", "0.4"); }
+    }
+    var bg = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    bg.setAttribute("x", "0"); bg.setAttribute("y", "0"); bg.setAttribute("width", "1000"); bg.setAttribute("height", "490"); bg.setAttribute("fill", "#f8fafc");
+    c.insertBefore(bg, c.firstChild);
+    return c.outerHTML;
+  }
+
+  function buildTensionReport(sec, info) {
+    var D = window.TENSION_DATA;
+    if (!D || !D.countries) return null;
+    var S = D.sources_summary || {};
+    var all = D.countries.slice();
+    var F = { q: elVal("tm-q"), cont: elVal("tm-f-cont"), lvl: elVal("tm-f-lvl"), empty: elChk("tm-show-empty") };
+    var filtered = !!(F.q || F.cont || F.lvl || F.empty);
+    var ql = F.q.toLowerCase();
+    var rows = all.filter(function (c) {
+      if (!F.empty && !(c.total > 0)) return false;
+      if (F.cont && c.continent !== F.cont) return false;
+      if (F.lvl !== "" && String(c.level) !== F.lvl) return false;
+      if (ql) {
+        var hay = (c.name + " " + c.iso + " " + (c.top3 || []).map(function (t) { return t.title + " " + t.source; }).join(" ")).toLowerCase();
+        if (hay.indexOf(ql) < 0) return false;
+      }
+      return true;
+    }).sort(function (a, b) { return (b.score - a.score) || (b.kinetic - a.kinetic) || (b.total - a.total); });
+    var filterText = filtered ? [
+      F.q ? "поиск: «" + F.q + "»" : "", F.cont ? "континент: " + F.cont : "",
+      F.lvl !== "" ? "уровень: " + tmLevel(parseInt(F.lvl, 10)).label : "", F.empty ? "показаны страны без данных в срезе" : ""
+    ].filter(Boolean).join("; ") : "фильтры не заданы (все континенты, все уровни; страны без данных в срезе скрыты)";
+
+    var genAt = String(D.as_of || info.asof || "").replace("T", " ").replace(/Europe\/Minsk/i, "").trim();
+    var asOf = dmy(D.as_of || info.ymd);
+    var active = all.filter(function (c) { return c.total > 0; });
+    var byLvl = {}; TM_LEVELS.forEach(function (l) { byLvl[l.level] = all.filter(function (c) { return c.level === l.level; }).length; });
+    var hi = active.filter(function (c) { return c.level >= 3; });
+    var conts = (D.continents || []).slice().sort(function (a, b) { return (b.score - a.score) || (b.kinetic - a.kinetic); });
+    var top = rows.filter(function (c) { return c.total > 0; });
+    var hot1 = top[0] || null, hotC = conts[0] || null;
+    var t30 = sum(active.map(function (c) { return c.total; })), t7 = sum(active.map(function (c) { return c.total_7d; }));
+    var kin = sum(active.map(function (c) { return c.kinetic; }));
+    var themeTot = {}; TM_THEMES.forEach(function (t) { themeTot[t[0]] = sum(active.map(function (c) { return (c.by_theme || {})[t[0]] || 0; })); });
+    var themeAll = sum(TM_THEMES.map(function (t) { return themeTot[t[0]]; }));
+    var themesSorted = TM_THEMES.slice().sort(function (a, b) { return themeTot[b[0]] - themeTot[a[0]]; });
+    /* темп: доля материалов последних 7 суток; равномерный темп дал бы 7/30 ≈ 23 % */
+    function pace(c) { return c.total > 0 ? c.total_7d / c.total : null; }
+    var paceAll = t30 ? t7 / t30 : null;
+    var accel = top.filter(function (c) { return c.total >= 5 && pace(c) >= 0.35; }).sort(function (a, b) { return pace(b) - pace(a); });
+    var kinShare = function (c) { return c.total > 0 ? c.kinetic / c.total : 0; };
+    var kinTop = top.filter(function (c) { return c.kinetic > 0; }).sort(function (a, b) { return b.kinetic - a.kinetic; });
+
+    var H = [];
+    H.push(coverBlock({
+      short: "Карта напряжённости", asOf: asOf, genAt: genAt + " (Минск)", asOfLabel: "Дата данных",
+      badge: "Открытый раздел · открытый срез Контура",
+      title: "Аналитический отчёт: Карта напряжённости по континентам и странам мира",
+      sub: "Раздел «Карта напряжённости»: индекс военно-политической напряжённости стран и континентов по открытому срезу Контура и мировым лентам за 30 суток. Документ отвечает на три вопроса: что произошло, почему это произошло и что делать дальше.",
+      period: dmy(D.cutoff_30) + " – " + asOf + " (30 суток; последние 7 суток — с " + dmy(D.cutoff_7) + ")",
+      filters: filterText,
+      toc: [
+        ["1", "Управленческое резюме", "что произошло, почему, что делать дальше; ключевые показатели"],
+        ["2", "Методология и охват данных", "объём выборки, источники, формула индекса и уровни напряжённости"],
+        ["3", "Основная часть", "карта мира, континенты, страны, темы, сравнение 7 и 30 суток"],
+        ["4", "Диагностика, тренды и риски", "очаги напряжённости, ускорение за 7 суток, выводы и рекомендации"],
+        ["5", "Приложение: ключевые материалы по странам", "важнейшие материалы стран с наибольшим индексом, со ссылками"]
+      ]
+    }));
+
+    /* ---------- 1 ---------- */
+    H.push(secHd("1", "Управленческое резюме", "для принятия решений"));
+    H.push('<div class="pd-kpi-row pd-kpi-row-4">' +
+      kpiCell("Стран с высоким или критическим уровнем", nf(hi.length, 0), "критический: " + byLvl[4] + " · высокий: " + byLvl[3], hi.length ? "red" : "green") +
+      kpiCell("Самая напряжённая страна", hot1 ? esc(hot1.name) : "—", hot1 ? "индекс " + hot1.score + " / 100 · " + tmLevel(hot1.level).label.toLowerCase() : "", hot1 ? tmLevel(hot1.level).tone : "slate") +
+      kpiCell("Самый напряжённый континент", hotC ? esc(hotC.name) : "—", hotC ? "индекс " + hotC.score + " / 100 · " + tmLevel(hotC.level).label.toLowerCase() : "", hotC ? tmLevel(hotC.level).tone : "slate") +
+      kpiCell("Стран с данными в срезе", nf(active.length, 0) + " из " + nf(S.countries_total || all.length, 0), "без профильных материалов за 30 суток: " + (all.length - active.length), "slate") +
+      "</div>");
+    H.push('<div class="pd-kpi-row pd-kpi-row-3">' +
+      kpiCell("Профильных материалов за 30 суток", nf(S.matched_items, 0), "просмотрено материалов Контура: " + nf(S.kontur_items_scanned, 0) + " · лент ВПО: " + nf(S.vpo_items_scanned, 0), "slate") +
+      kpiCell("Упоминаний силовых событий", nf(S.total_kinetic_mentions, 0), "сумма по странам (материал о нескольких странах учтён у каждой): " + nf(kin, 0), kin ? "red" : "green") +
+      kpiCell("Доля материалов последних 7 суток", pct(t7, t30), "при равномерном темпе было бы около 23 %", paceAll != null && paceAll >= 0.3 ? "amber" : "slate") +
+      "</div>");
+    var what = [];
+    what.push("В срезе за 30 суток профильные материалы есть по <b>" + active.length + "</b> " + plural(active.length, "стране", "странам", "странам") + " из " + (S.countries_total || all.length) + ". Критический уровень (75–100) — у <b>" + byLvl[4] + "</b>, высокий (50–74) — у <b>" + byLvl[3] + "</b>, повышенный (25–49) — у " + byLvl[2] + ", низкий (1–24) — у " + byLvl[1] + ".");
+    if (top.length) what.push("Наибольший индекс: " + top.slice(0, 5).map(function (c) { return "<b>" + esc(c.name) + "</b> — " + c.score; }).join(", ") + ".");
+    if (conts.length) what.push("Континенты по убыванию индекса: " + conts.map(function (c) { return esc(c.name) + " — " + c.score + " (" + tmLevel(c.level).label.toLowerCase() + ")"; }).join("; ") + ".");
+    if (filtered) what.push("Отчёт учитывает фильтры таблицы стран: " + esc(filterText) + ". В выборке фильтра — " + rows.length + " " + plural(rows.length, "страна", "страны", "стран") + ".");
+    var why = [];
+    if (themeAll) why.push("По главной теме материалов (сумма по странам): " + themesSorted.slice(0, 3).map(function (t) { return "«" + esc(t[1]) + "» — " + pct(themeTot[t[0]], themeAll); }).join(", ") + ". Чем тяжелее тема, тем выше вес материала в индексе.");
+    if (kinTop.length) why.push("Больше всего материалов о силовых событиях: " + kinTop.slice(0, 4).map(function (c) { return esc(c.name) + " — " + c.kinetic + " из " + c.total + " (" + pct(c.kinetic, c.total) + ")"; }).join(", ") + ". Подтверждённое силовое событие увеличивает вес материала в 1,8 раза.");
+    if (hotC && hotC.top3) why.push("Индекс континента на 65 % определяется тремя самыми напряжёнными странами, поэтому " + esc(hotC.name) + " (" + hotC.score + ") держится на очагах: " + hotC.top3.map(function (t) { return esc(t.name) + " (" + t.score + ")"; }).join(", ") + ".");
+    var act = [];
+    if (hi.length) act.push("Первоочередное наблюдение — страны критического и высокого уровня: " + hi.slice().sort(function (a, b) { return b.score - a.score; }).slice(0, 8).map(function (c) { return esc(c.name); }).join(", ") + (hi.length > 8 ? " и др." : "") + ".");
+    if (accel.length) act.push("Ускорение за последние 7 суток (доля материалов 7 суток ≥ 35 % при не менее 5 материалах за 30 суток): " + accel.slice(0, 6).map(function (c) { return esc(c.name) + " (" + pct(c.total_7d, c.total) + ")"; }).join(", ") + ".");
+    else act.push("Стран с заметным ускорением за последние 7 суток (доля ≥ 35 % при не менее 5 материалах) в выборке нет.");
+    act.push("Индекс отражает только открытый срез отслеживаемых источников; «нет данных в срезе» не означает безопасности. Решения принимать вместе с оценкой достоверности материалов (ОИ 5×5) в Новостной карте.");
+    H.push(execStack(what, why, act));
+
+    /* ---------- 2 ---------- */
+    H.push(secHd("2", "Методология и охват данных", "как получены цифры"));
+    H.push(tblCap("Таблица 2.1. Охват данных среза"));
+    H.push(tbl2([{ t: "Показатель охвата" }, { t: "Значение", cls: "num" }, { t: "Пояснение" }], [
+      ["Просмотрено материалов открытого среза Контура", nf(S.kontur_items_scanned, 0), "открытый срез без материалов «только для расчёта ИИД»"],
+      ["Просмотрено материалов мировых лент ВПО", nf(S.vpo_items_scanned, 0), "открытые мировые новостные и аналитические ленты"],
+      ["Профильных материалов, отнесённых к странам", nf(S.matched_items, 0), "материал относится к военно-политической теме и упоминает хотя бы одну страну"],
+      ["Стран в справочнике / с данными в срезе", nf(S.countries_total || all.length, 0) + " / " + nf(active.length, 0), "справочник стран Контура"],
+      ["Упоминаний силовых событий", nf(S.total_kinetic_mentions, 0), "сумма по странам за 30 суток"]
+    ]));
+    H.push(tblCap("Таблица 2.2. Определения показателей"));
+    H.push(defsTable([
+      ["Индекс напряжённости страны (0–100)", "Каждый профильный материал получает вес по тяжести своей самой тяжёлой темы: боевые действия и эскалации — 1,5; ядерная безопасность — 1,3; военные союзы, учения и переброска сил — 1,0; гибридные угрозы, диверсии и кибератаки — 0,95; санкции, ВПК и военные расходы — 0,85; дипломатия и переговоры — 0,45. Вес умножается на 1,8, если в материале есть подтверждённое силовое событие, относящееся к этой стране (удары, обстрелы, боестолкновения, потери), и на коэффициент свежести: 1,0 за последние 7 суток, 0,65 за 8–15 суток, 0,40 за 16–30 суток. Сумма весов W переводится в шкалу 0–100 по формуле min(100; 22 · ln(1 + W / 1,8)); если материалы есть, индекс не ниже 1."],
+      ["Уровень напряжённости", "Критический — 75–100; высокий — 50–74; повышенный — 25–49; низкий — 1–24; «нет данных в срезе» — 0 (профильных материалов за 30 суток нет; это не гарантия безопасности)."],
+      ["Индекс континента (0–100)", "65 % · средний индекс трёх самых напряжённых стран континента + 35 % · средний индекс всех стран континента с данными в срезе. Так очаг кризиса не размывается спокойными соседями."],
+      ["Материалов (30 сут / 7 сут)", "Число профильных материалов, упоминающих страну, за 30 суток и за последние 7 суток."],
+      ["Силовых событий", "Число материалов, в которых подтверждено силовое событие, относящееся к этой стране. Отрицания («не погибли») и переносные выражения («удар по экономике») не учитываются."],
+      ["Доля материалов последних 7 суток", "Материалы страны за 7 суток / материалы страны за 30 суток. При равномерном темпе доля около 23 % (7 из 30); заметно большая доля означает ускорение потока в последнюю неделю."],
+      ["Привязка к стране", "Страна определяется по содержанию материала (упоминания стран и мест), а не по стране источника."],
+      ["Ограничения", "Учитывается только открытый 30-суточный срез отслеживаемых источников. Закрытые источники ИИД-100 в расчёт не входят. Контуры стран — Natural Earth 110m (общественное достояние)."]
+    ]));
+
+    /* ---------- 3 ---------- */
+    H.push(secHd("3", "Основная часть: напряжённость в цифрах и на карте", "диаграммы и таблицы"));
+    var mapSvg = tensionMapFigure();
+    if (mapSvg) {
+      H.push('<h3 class="pd-h3">3.1. Карта мира</h3>');
+      H.push(fig("Рис. 3.1", "Индекс напряжённости стран мира за 30 суток", "цвет страны — уровень напряжённости; точки — малые государства",
+        '<div class="pd-map">' + mapSvg + "</div>",
+        "Карта построена из тех же данных, что и раздел, без элементов интерфейса. Фильтры таблицы на окраску карты не влияют.",
+        legend(TM_LEVELS.map(function (l) { return { color: l.color, label: l.label + " (" + l.range + ")" }; }))));
+    }
+    H.push('<h3 class="pd-h3">3.' + (mapSvg ? "2" : "1") + '. Континенты</h3>');
+    var figN = mapSvg ? 2 : 1;
+    H.push(fig("Рис. 3." + figN, "Индекс напряжённости континентов", "шкала 0–100; цвет — уровень",
+      svgHBars(conts.map(function (c) { return { label: c.name, value: c.score, color: tmLevel(c.level).color, right: c.score + " · " + tmLevel(c.level).label.toLowerCase() }; }), { max: 100, labelW: 170, rightW: 110 }),
+      "Справа — индекс и уровень. Континенты упорядочены по убыванию индекса."));
+    H.push(tblCap("Таблица 3.1. Континенты по убыванию индекса"));
+    H.push(tbl2([{ t: "№", cls: "num" }, { t: "Континент" }, { t: "Индекс", cls: "num" }, { t: "Уровень" }, { t: "Стран с данными / всего", cls: "num" }, { t: "Материалов 30 / 7 сут", cls: "num" }, { t: "Силовых событий", cls: "num" }, { t: "Три самые напряжённые страны" }],
+      conts.map(function (c, i) {
+        var l = tmLevel(c.level);
+        return { cls: l.level >= 3 ? "pd-row-risk-hi" : (l.level === 2 ? "pd-row-risk-mid" : "pd-row-risk-lo"), cells: [i + 1, "<b>" + esc(c.name) + "</b>", c.score, pill(l.label, l.tone), c.countries_active + " / " + c.countries_total, nf(c.total, 0) + " / " + nf(c.total_7d, 0), nf(c.kinetic, 0), (c.top3 || []).map(function (t) { return esc(t.name) + " (" + t.score + ")"; }).join(", ")] };
+      })));
+
+    H.push('<h3 class="pd-h3">3.' + (figN + 1) + '. Страны с наибольшим индексом</h3>');
+    var topN = top.slice(0, 20);
+    H.push(fig("Рис. 3." + (figN + 1), "20 стран с наибольшим индексом напряжённости" + (filtered ? " (с учётом фильтров)" : ""), "шкала 0–100; цвет — уровень",
+      svgHBars(topN.map(function (c) { return { label: c.name, value: c.score, color: tmLevel(c.level).color, right: c.score + " · сил. " + c.kinetic }; }), { max: 100, labelW: 170, rightW: 80 }),
+      "Справа — индекс и число материалов о силовых событиях по стране."));
+    H.push('<div class="pd-fig-pair">' +
+      fig("Рис. 3." + (figN + 2), "Распределение стран по уровням", "число стран каждого уровня",
+        svgHBars(TM_LEVELS.filter(function (l) { return l.level > 0 || F.empty; }).map(function (l) { return { label: l.label + " (" + l.range + ")", value: byLvl[l.level], color: l.level ? l.color : C_SLATE }; }), { w: 340, labelW: 130, rightW: 36 }), "") +
+      fig("Рис. 3." + (figN + 3), "Структура материалов по главной теме", "сумма по странам; один материал учтён у каждой упомянутой страны",
+        svgShare(TM_THEMES.map(function (t) { return { value: themeTot[t[0]], color: t[3] }; }), { w: 340 }) +
+        '<table class="pd-tbl compact pd-tight-tbl" style="margin-top:4pt"><tbody>' + themesSorted.map(function (t) { return '<tr><td><i class="pd-sw" style="background:' + t[3] + '"></i> ' + esc(t[1]) + "</td><td class=\"num\">" + nf(themeTot[t[0]], 0) + "</td><td class=\"num\">" + pct(themeTot[t[0]], themeAll) + "</td></tr>"; }).join("") + "</tbody></table>", "") +
+      "</div>");
+
+    H.push(tblCap("Таблица 3.2. Страны по убыванию индекса" + (filtered ? " (с учётом фильтров)" : "") + (top.length > 45 ? " — первые 45" : "")));
+    H.push(tbl2([{ t: "№", cls: "num" }, { t: "Страна" }, { t: "Континент" }, { t: "Индекс", cls: "num" }, { t: "Уровень" }, { t: "Материалов 30 сут", cls: "num" }, { t: "7 сут", cls: "num" }, { t: "Доля 7 сут", cls: "num" }, { t: "Силовых событий", cls: "num" }, { t: "Главная тема" }],
+      rows.slice(0, 45).map(function (c, i) {
+        var l = tmLevel(c.level), bt = c.by_theme || {};
+        var mk = Object.keys(bt).sort(function (a, b) { return bt[b] - bt[a]; })[0];
+        return { cls: l.level >= 3 ? "pd-row-risk-hi" : (l.level === 2 ? "pd-row-risk-mid" : (l.level === 1 ? "pd-row-risk-lo" : "")), cells: [i + 1, "<b>" + esc(c.name) + "</b>", esc(c.continent), c.score, pill(l.label, l.tone), nf(c.total, 0), nf(c.total_7d, 0), c.total ? pct(c.total_7d, c.total) : "—", nf(c.kinetic, 0), mk ? esc(tmThemeName(mk)) : "—"] };
+      }), "pd-tight-tbl"));
+
+    /* ---------- 4 ---------- */
+    H.push('<div class="pd-page-break"></div>');
+    H.push(secHd("4", "Диагностика, тренды и риски", "сравнение 7 и 30 суток"));
+    var cmp = top.filter(function (c) { return c.total >= 5; }).slice(0, 15);
+    H.push('<h3 class="pd-h3">4.1. Темп последней недели</h3>');
+    H.push(fig("Рис. 4.1", "Доля материалов последних 7 суток у стран с наибольшим индексом", "пунктир 23 % — доля при равномерном темпе; цвет — выше или ниже равномерного",
+      svgHBars(cmp.map(function (c) { var p = 100 * pace(c); return { label: c.name, value: p, cap: 23.3, color: p >= 35 ? C_RED : (p >= 23.3 ? C_AMB : C_GRN), right: nf(p, 0) + " % (" + c.total_7d + "/" + c.total + ")" }; }), { max: 100, labelW: 170, rightW: 90 }),
+      "Красный — доля ≥ 35 % (ускорение), янтарный — от 23 до 35 %, зелёный — ниже 23 % (поток слабее, чем в среднем за месяц). Пунктирная рамка отмечает уровень 23 %."));
+    H.push('<h3 class="pd-h3">4.2. Силовые события</h3>');
+    H.push(fig("Рис. 4.2", "Страны с наибольшим числом материалов о силовых событиях", "за 30 суток",
+      svgHBars(kinTop.slice(0, 12).map(function (c) { return { label: c.name, value: c.kinetic, color: kinShare(c) >= 0.2 ? C_RED : C_AMB, right: c.kinetic + " · " + pct(c.kinetic, c.total) }; }), { labelW: 170, rightW: 80 }),
+      "Справа — число материалов о силовых событиях и их доля среди материалов страны. Красный — доля 20 % и выше."));
+    H.push('<h3 class="pd-h3">4.3. Выводы и рекомендации</h3>');
+    var concl = [];
+    if (hot1) concl.push("<b>Главный очаг:</b> " + esc(hot1.name) + " — индекс " + hot1.score + " (" + tmLevel(hot1.level).label.toLowerCase() + "), материалов за 30 суток " + hot1.total + ", из них о силовых событиях " + hot1.kinetic + ".");
+    concl.push("<b>Масштаб:</b> высокий или критический уровень у " + hi.length + " " + plural(hi.length, "страны", "стран", "стран") + "; " + (conts.length ? "наиболее напряжённый континент — " + esc(hotC.name) + " (" + hotC.score + ")." : ""));
+    if (paceAll != null) concl.push("<b>Темп:</b> за последние 7 суток вышло " + pct(t7, t30) + " материалов стран за 30 суток" + (paceAll > 0.26 ? " — поток выше равномерного." : (paceAll < 0.2 ? " — поток ниже равномерного." : " — темп близок к равномерному.")));
+    if (accel.length) concl.push("<b>Ускорение:</b> " + accel.slice(0, 6).map(function (c) { return esc(c.name) + " — " + pct(c.total_7d, c.total) + " материалов пришлось на последние 7 суток"; }).join("; ") + ".");
+    concl.push("<b>Рекомендация:</b> отслеживать страны критического уровня и страны с ускорением; при оценке отдельных сообщений учитывать достоверность источника. Сравнивать срезы следует по индексу и уровню, а не только по числу материалов.");
+    H.push(ulList(concl));
+
+    /* ---------- 5 ---------- */
+    H.push(secHd("5", "Приложение: ключевые материалы по странам", "по убыванию важности"));
+    H.push('<p class="pd-p">Для каждой из стран с наибольшим индексом' + (filtered ? " (с учётом фильтров)" : "") + " приведены до трёх важнейших материалов. Важность материала внутри страны учитывает тяжесть темы, силовое событие и свежесть; страны идут по убыванию индекса.</p>");
+    var appRows = [], n = 0;
+    top.slice(0, 15).forEach(function (c) {
+      (c.top3 || []).forEach(function (t) {
+        n++;
+        appRows.push({ cls: t.kinetic ? "pd-row-risk-hi" : "", cells: [n, "<b>" + esc(c.name) + "</b><div class=\"pd-ev-sum\">индекс " + c.score + "</div>", dmy(t.day), linkHtml(t.title, t.url, t.source), t.kinetic ? pill("силовое", "red") : "—"] });
+      });
+    });
+    if (appRows.length) H.push(tbl2([{ t: "№", cls: "num" }, { t: "Страна" }, { t: "Дата", cls: "pd-nowrap" }, { t: "Материал и источник" }, { t: "Признак" }], appRows, "pd-ev-tbl"));
+    else H.push('<p class="pd-p"><b>По выбранным фильтрам материалов не найдено.</b></p>');
+    H.push(endNote2("Карта напряжённости", genAt, false));
+    return H.join("\n");
+  }
+
+
+  /* ======================= ГЕНЕРАТОР: АНАЛИТИКА БПЛА ======================= */
+  function bplaRoot() { return document.getElementById("body"); }
+  function bplaSections() {
+    var root = bplaRoot(), out = { start: [], secs: {} };
+    if (!root) return out;
+    /* Разделы 3–5 и 7–11 обёрнуты в div, поэтому обход идёт по всем потомкам в порядке документа. */
+    var cur = "start", inside = null;
+    var all = root.querySelectorAll("*");
+    for (var i = 0; i < all.length; i++) {
+      var n = all[i];
+      if (inside && inside.contains(n)) continue;
+      inside = null;
+      if (n.tagName === "H2") {
+        var m = txtOf(n).match(/^(\d+)\./);
+        cur = m ? m[1] : txtOf(n);
+        out.secs[cur] = out.secs[cur] || [];
+        inside = n;
+        continue;
+      }
+      if (n.querySelector("h2")) continue; /* контейнер с заголовками разделов — спускаемся внутрь */
+      (cur === "start" ? out.start : out.secs[cur]).push(n);
+      inside = n;
+    }
+    return out;
+  }
+  function nodesQuery(nodes, sel) {
+    var res = [];
+    nodes.forEach(function (n) {
+      if (n.nodeType !== 1) return;
+      if (n.matches && n.matches(sel)) res.push(n);
+      Array.prototype.forEach.call(n.querySelectorAll(sel), function (x) { res.push(x); });
+    });
+    return res;
+  }
+  function cellTxt(c) {
+    /* Соседние блочные части ячейки (страна и место) разделяются точкой, а не склеиваются. */
+    var parts = [];
+    Array.prototype.forEach.call(c.childNodes, function (n) {
+      var t = n.nodeType === 3 ? n.nodeValue : (n.nodeType === 1 ? n.textContent : "");
+      t = String(t || "").replace(/\s+/g, " ").trim();
+      if (!t) return;
+      var block = n.nodeType === 1 && /^(DIV|P|LI|BR)$/.test(n.tagName);
+      if (parts.length && block) parts.push(" · ");
+      else if (parts.length) parts.push(" ");
+      parts.push(t);
+    });
+    return parts.join("").replace(/\s+/g, " ").trim() || txtOf(c);
+  }
+  function tableMatrix(tb) {
+    var rows = [];
+    Array.prototype.forEach.call(tb.querySelectorAll("tr"), function (tr) {
+      if (isHiddenEl(tr)) return;
+      var cells = Array.prototype.map.call(tr.children, function (c) { return cellTxt(c); });
+      if (cells.length) rows.push(cells);
+    });
+    return rows;
+  }
+  function findTable(nodes, headerStart) {
+    var tbs = nodesQuery(nodes, "table");
+    for (var i = 0; i < tbs.length; i++) {
+      var m = tableMatrix(tbs[i]);
+      if (m.length && (m[0][0] || "").indexOf(headerStart) === 0) return m;
+    }
+    return null;
+  }
+  function findTables(nodes, headerStart) {
+    return nodesQuery(nodes, "table").map(tableMatrix).filter(function (m) { return m.length && (m[0][0] || "").indexOf(headerStart) === 0; });
+  }
+  function pairSlash(s) {
+    var p = String(s || "").split("/");
+    return [numOf(p[0]), p.length > 1 ? numOf(p[1]) : null];
+  }
+  function bplaWave(ind) {
+    var s = String(ind || "").toLowerCase();
+    if (/рост|волн|актив/.test(s)) return { tone: "red", color: C_RED };
+    if (/фон/.test(s)) return { tone: "green", color: C_GRN };
+    return { tone: "amber", color: C_AMB };
+  }
+  function liItems(nodes, sel, limit) {
+    var lis = nodesQuery(nodes, sel || "li"), out = [];
+    for (var i = 0; i < lis.length && out.length < (limit || 40); i++) {
+      var li = lis[i];
+      if (isHiddenEl(li)) continue;
+      var clone = li.cloneNode(true);
+      Array.prototype.forEach.call(clone.querySelectorAll("div.m, .nw"), function (d) { d.parentNode.removeChild(d); });
+      var head = txtOf(clone);
+      var ms = Array.prototype.map.call(li.querySelectorAll("div.m"), function (d) { return { text: txtOf(d), links: Array.prototype.slice.call(d.querySelectorAll("a")) }; });
+      var links = Array.prototype.slice.call(li.querySelectorAll("a")).map(function (a) { return { href: a.getAttribute("href"), text: txtOf(a).replace(/^↗/, "") }; });
+      out.push({ head: head, ms: ms, links: links, el: li });
+    }
+    return out;
+  }
+
+  function buildBplaReport(sec, info) {
+    var root = bplaRoot();
+    if (!root || !root.querySelector("h2")) return null;
+    var BS = bplaSections();
+    var S = function (k) { return BS.secs[k] || []; };
+
+    var slSel = document.getElementById("sls");
+    var sliceText = slSel && slSel.selectedIndex >= 0 ? txtOf(slSel.options[slSel.selectedIndex]) : "";
+    var d1 = elVal("d1"), d2 = elVal("d2"), fet = elTxt("fet"), fer = elTxt("fer");
+    var fparts = [];
+    if (sliceText) fparts.push("срез: " + sliceText);
+    if (d1 || d2) fparts.push("период: " + (d1 ? dmy(d1) : "начало") + " – " + (d2 ? dmy(d2) : "конец среза"));
+    if (elVal("fet")) fparts.push("тип события: " + fet);
+    if (elVal("fer")) fparts.push("регион: " + fer);
+    var fcP = "", fcD = "", fcT = "";
+    nodesQuery(S("4"), "select").forEach(function (s) {
+      var k = s.getAttribute("data-k"), t = s.selectedIndex >= 0 ? txtOf(s.options[s.selectedIndex]) : "";
+      if (k === "p") fcP = s.value + "|" + t; if (k === "d") fcD = s.value ? t : ""; if (k === "t") fcT = s.value ? t : "";
+    });
+    var filterText = fparts.length ? fparts.join("; ") : "фильтры не заданы (актуальный срез, весь период данных, все типы и регионы)";
+
+    var startNodes = BS.start;
+    var newTbl = findTable(startNodes, "Новое");
+    var startText = startNodes.map(txtOf).join(" ");
+    var asofM = startText.match(/срез (\d{2}\.\d{2} \d{2}:\d{2})/);
+    var genAt = asofM ? asofM[1].replace(/^(\d{2}\.\d{2}) /, "$1." + (info.ymd || "").slice(0, 4) + " ") : String(info.asof || "").replace(/Europe\/Minsk/i, "").trim();
+    var asOf = asofM ? asofM[1] : dmy(info.ymd);
+    var lastTransit = (startText.match(/Последнее сообщение о транзите через РБ: ([^·]+)/) || [])[1] || "";
+    var lastEvent = (startText.match(/последнее событие \(сбит \/ атака \/ залёт\): ([^·]+)/) || [])[1] || "";
+
+    var srcTbl = findTable(S("1"), "Источник");
+    var monTbl = findTable(S("1"), "Месяц");
+    var corrTbl = findTable(S("2"), "Коридор");
+    var kvTbl = findTable(S("2"), "Показатель");
+    var relTbl = findTable(S("3"), "Коридор");
+    var fcTbl = findTable(S("4"), "Ряд");
+    var rtTbl = findTable(S("5"), "Маршрут");
+    var dirTbl = findTable(S("9"), "Направление");
+    var euTbl = findTable(S("10"), "Дата");
+    var evTbl = findTable(S("11"), "Период");
+    var regTbls = findTables(S("11"), "Регион");
+    var objTbls = findTables(S("11"), "Объект");
+
+    var corridors = (corrTbl || []).slice(1).map(function (r) {
+      var a24 = pairSlash(r[1]), a7 = pairSlash(r[2]), all = pairSlash(r[4]);
+      return { name: r[0], e24: a24[0], p24: a24[1], e7: a7[0], p7: a7[1], e30: numOf(r[3]), eAll: all[0], pAll: all[1], ind: r[5] || "" };
+    });
+    var corrNamed = corridors.filter(function (c) { return !/без коридора/.test(c.name); });
+    var e30sum = sum(corridors.map(function (c) { return c.e30; }));
+    var e7sum = sum(corridors.map(function (c) { return c.e7; }));
+    var hot = corridors.filter(function (c) { return bplaWave(c.ind).tone === "red"; });
+    var lead30 = corrNamed.slice().sort(function (a, b) { return (b.e30 || 0) - (a.e30 || 0); })[0];
+    var leadAll = corrNamed.slice().sort(function (a, b) { return (b.eAll || 0) - (a.eAll || 0); })[0];
+    var rel = (relTbl || []).slice(1).map(function (r) { return { name: r[0], hi: numOf(r[1]), mid: numOf(r[2]), lo: numOf(r[3]), avg: r[4] }; });
+    var relHi = sum(rel.map(function (r) { return r.hi; })), relMid = sum(rel.map(function (r) { return r.mid; })), relLo = sum(rel.map(function (r) { return r.lo; }));
+    var relAll = relHi + relMid + relLo;
+    var dirs = (dirTbl || []).slice(1).map(function (r) { var a = pairSlash(r[1]), b = pairSlash(r[2]); return { name: r[0], n7: a[0], n30: a[1], pvo: b[0], atk: b[1], last: r[3] }; });
+    var evRows = (evTbl || []).slice(1).map(function (r) { return { per: r[0], pvo: r[1], atk: r[2], inc: r[3], mod: r[4], mx: r[5] }; });
+    var ev7 = evRows.filter(function (r) { return /7 сут/.test(r.per); })[0], ev30 = evRows.filter(function (r) { return /30 сут/.test(r.per); })[0], ev24 = evRows.filter(function (r) { return /24 ч/.test(r.per); })[0];
+    function evN(s) { return numOf(String(s || "").split("(")[0]); }
+
+    /* прогноз: строки выбранного периода */
+    var fcPeriod = fcP ? fcP.split("|")[0] : "30";
+    var fcRows = [], curP = null, seen = {};
+    nodesQuery(S("4"), "table.fct tr").forEach(function (tr) {
+      if (!tr.classList.contains("fr")) return;
+      var p = tr.getAttribute("data-f-p");
+      if (p !== fcPeriod) return;
+      if (isHiddenEl(tr)) return;
+      var c = Array.prototype.map.call(tr.children, txtOf);
+      fcRows.push({ name: c[0], nights: numOf(c[1]), lam: numOf(c[2]), p24: numOf(c[3]), p7: numOf(c[4]), d: tr.getAttribute("data-f-d"), t: tr.getAttribute("data-f-t") });
+    });
+    var routes = (rtTbl || []).slice(1).map(function (r) {
+      var a = pairSlash(r[1]);
+      var nm = r[0];
+      return { raw: nm, all: a[0], e30: a[1], conf: r[2], ind: r[3] };
+    });
+    var recs = nodesQuery(S("6"), "li").map(txtOf).filter(Boolean);
+    if (!recs.length) recs = S("6").map(txtOf).filter(Boolean);
+
+    var H = [];
+    H.push(coverBlock({
+      short: "Аналитика БПЛА", asOf: asOf, genAt: genAt + " (Минск)", asOfLabel: "Срез раздела",
+      badge: "Закрытый раздел · сформировано локально в браузере",
+      title: "Аналитический отчёт: Аналитика транзита БПЛА",
+      sub: "Раздел «Аналитика: транзит БПЛА»: эпизоды пролёта беспилотников через Беларусь по коридорам, направления ударов на Москву, Санкт-Петербург, центр и юг России, инциденты в Европе и события «сбит / атака / залёт». Документ построен из данных открытого среза, показанного в разделе, и отвечает на три вопроса: что произошло, почему это произошло и что делать дальше.",
+      period: (d1 || d2) ? ((d1 ? dmy(d1) : "начало данных") + " – " + (d2 ? dmy(d2) : asOf)) : "весь период данных среза (сообщения мониторинга — с 28.01.2023); сводки за 24 ч, 7 и 30 суток",
+      filters: filterText,
+      toc: [
+        ["1", "Управленческое резюме", "что произошло, почему, что делать дальше; ключевые показатели"],
+        ["2", "Методология и охват данных", "источники мониторинга, определения эпизода, коридора, достоверности и базовой частоты"],
+        ["3", "Основная часть", "коридоры, достоверность, маршруты, направления, Европа, события «сбит / атака / залёт»"],
+        ["4", "Диагностика, тренды и прогноз", "помесячная динамика, базовая частота, рекомендации наблюдателю"],
+        ["5", "Приложение: ключевые эпизоды и события", "последние эпизоды транзита и события по убыванию значимости, со ссылками"]
+      ]
+    }));
+
+    /* ---------- 1 ---------- */
+    H.push(secHd("1", "Управленческое резюме", "для принятия решений"));
+    H.push('<div class="pd-kpi-row pd-kpi-row-4">' +
+      kpiCell("Эпизодов транзита через РБ за 30 суток", nf(e30sum, 0), "за 7 суток: " + nf(e7sum, 0) + (lead30 ? " · больше всего: " + esc(lead30.name) + " (" + nf(lead30.e30, 0) + ")" : ""), e30sum >= 10 ? "red" : (e30sum > 0 ? "amber" : "green")) +
+      kpiCell("Коридоры с индикатором роста", nf(hot.length, 0), hot.length ? hot.map(function (c) { return esc(c.name); }).join(", ") : "все коридоры — «фон»", hot.length ? "red" : "green") +
+      kpiCell("Достоверность эпизодов РБ", relAll ? pct(relHi, relAll) : "—", "«вероятно»; «возможно» — " + (relAll ? pct(relMid, relAll) : "—") + "; «не подтверждено» — " + (relAll ? pct(relLo, relAll) : "—"), relAll && relHi / relAll >= 0.3 ? "amber" : "slate") +
+      kpiCell("Сюжетов «атака» за 7 суток", ev7 ? esc(ev7.atk) : "—", ev7 ? "«сбит / перехвачен»: " + esc(ev7.pvo) + " · «залёт»: " + esc(ev7.inc) : "", "red") +
+      "</div>");
+    if (dirs.length) {
+      H.push('<div class="pd-kpi-row pd-kpi-row-4">' + dirs.slice(0, 4).map(function (d) {
+        return kpiCell(esc(d.name) + ": ночей с сообщениями", nf(d.n7, 0) + " / " + nf(d.n30, 0), "за 7 / 30 суток · последнее: " + esc(d.last || "—"), (d.n7 || 0) >= 5 ? "red" : ((d.n7 || 0) > 0 ? "amber" : "green"));
+      }).join("") + "</div>");
+    }
+    var what = [];
+    what.push("За 30 суток в доступных источниках зафиксировано <b>" + nf(e30sum, 0) + "</b> " + plural(e30sum, "эпизод", "эпизода", "эпизодов") + " транзита через Беларусь, за 7 суток — <b>" + nf(e7sum, 0) + "</b>." + (lead30 && lead30.e30 ? " Больше всего за 30 суток — коридор «" + esc(lead30.name) + "» (" + nf(lead30.e30, 0) + ")." : ""));
+    what.push("Индикатор активности: " + (hot.length ? "<b>рост</b> по коридорам " + hot.map(function (c) { return "«" + esc(c.name) + "»"; }).join(", ") : "все коридоры в состоянии <b>«фон»</b> (роста нет)") + "." + (lastTransit ? " Последнее сообщение о транзите через РБ: " + esc(lastTransit.trim()) + "." : ""));
+    if (ev7) what.push("События «сбит / перехвачен» за 7 суток: " + esc(ev7.pvo) + " (сюжетов (ночей)); «атака и последствия»: " + esc(ev7.atk) + "; «залёт / нарушение»: " + esc(ev7.inc) + "." + (lastEvent ? " Последнее событие: " + esc(lastEvent.trim()) + "." : ""));
+    if (newTbl && newTbl.length > 1) {
+      var ch = newTbl.slice(1).filter(function (r) { return /\+\d/.test(r[2] || ""); }).slice(0, 5);
+      if (ch.length) what.push("С прошлого среза (" + esc((newTbl[0][2] || "").replace("с прошлого среза", "").trim()) + "): " + ch.map(function (r) { return esc(r[0]) + " " + esc(r[2]); }).join("; ") + ".");
+    }
+    var why = [];
+    if (leadAll) why.push("За весь период наблюдений больше всего эпизодов у коридора «" + esc(leadAll.name) + "» (" + nf(leadAll.eAll, 0) + " из " + nf(sum(corridors.map(function (c) { return c.eAll; })), 0) + ").");
+    if (kvTbl) kvTbl.slice(1, 4).forEach(function (r) { why.push(esc(r[0]) + ": <b>" + esc(r[1]) + "</b>."); });
+    if (relAll) why.push("Достоверность: только " + pct(relHi, relAll) + " эпизодов имеют оценку «вероятно» — большинство сообщений мониторинга не подтверждены независимо, поэтому оценки маршрутов и принадлежности аппаратов остаются предположениями.");
+    var act = [];
+    fcRows.filter(function (r) { return r.d === "by"; }).sort(function (a, b) { return (b.p7 || 0) - (a.p7 || 0); }).slice(0, 2).forEach(function (r) {
+      act.push("Базовая частота, период " + esc(fcPeriod) + " сут: «" + esc(r.name) + "» — вероятность хотя бы одной ночи с эпизодом за 7 суток <b>" + nf(r.p7, 0) + " %</b>, за 24 ч — " + nf(r.p24, 0) + " % (ночей с эпизодом: " + nf(r.nights, 0) + ").");
+    });
+    recs.slice(0, 2).forEach(function (r) { act.push(esc(r)); });
+    act.push("Сообщения мониторинговых каналов не верифицированы; опираться следует на официальные заявления и совпадение независимых источников.");
+    H.push(execStack(what, why, act));
+
+    /* ---------- 2 ---------- */
+    H.push(secHd("2", "Методология и охват данных", "как получены цифры"));
+    if (srcTbl) {
+      H.push(tblCap("Таблица 2.1. Источники сбора раздела"));
+      H.push(tbl2(srcTbl[0].slice(0, 5).map(function (h, i) { return { t: esc(h), cls: i === 1 ? "num" : (i === 2 || i === 3 ? "pd-nowrap" : ""), w: i === 0 ? "46%" : (i === 2 || i === 3 ? "13%" : "") }; }), srcTbl.slice(1).map(function (r) { return r.slice(0, 5).map(esc); }), "pd-tight-tbl"));
+    }
+    H.push(tblCap("Таблица 2.2. Определения показателей"));
+    H.push(defsTable([
+      ["Эпизод транзита через РБ", "Группа сообщений мониторинга об одном пролёте беспилотников над территорией Беларуси, объединённых по времени и коридору. «Ноль» означает «в доступных источниках не найдено», а не «событий не было»."],
+      ["Коридор", "Устойчивое направление пролётов над Беларусью: Могилёвский, Гомельский, Витебско-Псковский, Западный (Гродно → Балтия), Полесский (Брест); «без коридора» — сообщения о Беларуси без указания области."],
+      ["Индикатор коридора", "«Рост» — за 7 суток не менее 3 эпизодов и вдвое выше средней недели за 4 предыдущие; «активность за 24 ч» — не менее 3 сообщений; иначе «фон»."],
+      ["Достоверность эпизода", "Балл от 0 до 0,9: сообщение мониторинга — 0,35; +0,15 за независимый канал; +0,10, если Минобороны РФ сообщало о той же ночи; +0,20 за официальное или редакционное подтверждение. 0,7 и выше — «вероятно», 0,45–0,7 — «возможно», ниже — «не подтверждено»."],
+      ["Базовая частота (прогноз)", "Модель Пуассона: λ = число ночей с событием / число суток выбранного периода; вероятность хотя бы одного события за T суток P = 1 − e^(−λ·T). Это фоновая частота, а не предсказание конкретного налёта."],
+      ["Направления", "Москва, Санкт-Петербург и Ленинградская область, центр (ЦФО) и юг (ЮФО и СКФО) России. «Ночей с сообщениями» — число ночей, когда были сообщения о налёте или событиях."],
+      ["События «сбит / атака / залёт»", "Сюжеты о сбитых или перехваченных БПЛА, атаках и последствиях, залётах и нарушениях границы. Заявления сторон независимо не проверены; перепечатки объединены; числа из сводок не суммируются."],
+      ["Маршруты", "Схемы — обобщение сообщений и прецедентов, а не треки конкретных аппаратов. «Свой/чужой» по открытым данным не определяется; принадлежность — оценка источника."]
+    ]));
+
+    /* ---------- 3 ---------- */
+    H.push(secHd("3", "Основная часть: коридоры, маршруты и направления", "диаграммы и таблицы"));
+    H.push('<h3 class="pd-h3">3.1. Коридоры транзита через Беларусь</h3>');
+    if (corrNamed.length) {
+      H.push(fig("Рис. 3.1", "Эпизоды транзита по коридорам: 30 суток и весь период", "верхний столбец — эпизоды за 30 суток, нижний — среднемесячное число эпизодов за весь период наблюдений",
+        svgGroupBars(corrNamed.map(function (c) { return { label: c.name, a: c.e30 || 0, b: c.eAll || 0, colorA: bplaWave(c.ind).tone === "red" ? C_RED : C_AMB, colorB: C_SLATE, right: nf(c.e30, 0) + " / " + nf(c.eAll, 0) }; }), { labelW: 180, rightW: 70 }),
+        "Справа — эпизоды за 30 суток / за весь период. Цвет верхнего столбца: красный — индикатор «рост», янтарный — «фон».",
+        legend([{ color: C_AMB, label: "эпизоды за 30 суток (фон)" }, { color: C_RED, label: "эпизоды за 30 суток (рост)" }, { color: C_SLATE, label: "эпизоды за весь период" }])));
+      H.push(tblCap("Таблица 3.1. Частота по коридорам (эпизоды / сообщения)"));
+      H.push(tbl2([{ t: "Коридор" }, { t: "24 ч", cls: "num" }, { t: "7 сут", cls: "num" }, { t: "30 сут", cls: "num" }, { t: "Всего", cls: "num" }, { t: "Индикатор" }],
+        corridors.map(function (c, i) { var r = corrTbl[i + 1]; var w = bplaWave(c.ind); return { cls: w.tone === "red" ? "pd-row-risk-hi" : "", cells: [esc(c.name), esc(r[1]), esc(r[2]), esc(r[3]), esc(r[4]), pill(c.ind || "—", w.tone)] }; })));
+    }
+    if (kvTbl) {
+      H.push(tblCap("Таблица 3.2. Дополнительные показатели анализа"));
+      H.push(tbl2([{ t: "Показатель", w: "55%" }, { t: "Значение" }], kvTbl.slice(1).map(function (r) { return [esc(r[0]), esc(r[1])]; })));
+    }
+    if (rel.length) {
+      H.push('<h3 class="pd-h3">3.2. Достоверность эпизодов</h3>');
+      H.push(fig("Рис. 3.2", "Достоверность эпизодов по коридорам", "число эпизодов по оценке достоверности за весь период",
+        svgHBars(rel.map(function (r) { return { label: r.name, value: (r.hi || 0) + (r.mid || 0) + (r.lo || 0), color: C_SLATE, right: "ср. балл " + (r.avg || "—") }; }), { labelW: 180, rightW: 80 }),
+        "Длина столбца — все эпизоды коридора; справа — средний балл достоверности за 30 суток."));
+      H.push(tblCap("Таблица 3.3. Достоверность эпизодов"));
+      H.push(tbl2([{ t: "Коридор" }, { t: "Вероятно", cls: "num" }, { t: "Возможно", cls: "num" }, { t: "Не подтверждено", cls: "num" }, { t: "30 сут: средний балл", cls: "num" }],
+        rel.map(function (r) { return [esc(r.name), '<span class="tc-green">' + nf(r.hi, 0) + "</span>", '<span class="tc-amber">' + nf(r.mid, 0) + "</span>", '<span class="tc-red">' + nf(r.lo, 0) + "</span>", esc(r.avg || "—")]; })));
+    }
+    if (routes.length) {
+      H.push('<h3 class="pd-h3">3.3. Предполагаемые маршруты (оценка)</h3>');
+      H.push(tblCap("Таблица 3.4. Маршруты: эпизоды и уверенность оценки"));
+      H.push(tbl2([{ t: "Маршрут (схема)", w: "48%" }, { t: "Эпизодов всего / 30 сут", cls: "num" }, { t: "Уверенность" }, { t: "Индикатор" }],
+        routes.map(function (r) {
+          var w = bplaWave(r.ind);
+          var name = r.raw.replace(/(км)\s*$/, "$1");
+          return [esc(name), nf(r.all, 0) + " / " + nf(r.e30, 0), esc(r.conf || "—"), pill(r.ind || "—", w.tone)];
+        })));
+      H.push('<p class="pd-sub-note">Схема — обобщение сообщений и прецедентов, а не трек аппаратов. Карта раздела в отчёт не вставляется: маршруты и объекты сведены в таблицы.</p>');
+    }
+    if (dirs.length) {
+      H.push('<h3 class="pd-h3">3.4. Направления: Москва, Санкт-Петербург, центр и юг России</h3>');
+      H.push(fig("Рис. 3.3", "Ночей с сообщениями по направлениям за 7 и 30 суток", "верхний столбец — 7 суток, нижний — 30 суток",
+        svgGroupBars(dirs.map(function (d) { return { label: d.name, a: d.n7 || 0, b: d.n30 || 0, colorA: C_RED, colorB: C_AMB, right: nf(d.n7, 0) + " / " + nf(d.n30, 0) }; }), { labelW: 170, rightW: 70 }),
+        "Справа — ночей за 7 суток / за 30 суток.",
+        legend([{ color: C_RED, label: "ночей за 7 суток" }, { color: C_AMB, label: "ночей за 30 суток" }])));
+      H.push(tblCap("Таблица 3.5. Направления"));
+      H.push(tbl2([{ t: "Направление" }, { t: "Ночей 7 / 30 сут", cls: "num" }, { t: "30 сут: сбит / атака (ночей)", cls: "num" }, { t: "Последнее" }],
+        dirs.map(function (d) { return [esc(d.name), nf(d.n7, 0) + " / " + nf(d.n30, 0), nf(d.pvo, 0) + " / " + nf(d.atk, 0), esc(d.last || "—")]; })));
+    }
+    if (evRows.length) {
+      H.push('<h3 class="pd-h3">3.5. Сбитые и перехваченные БПЛА, атаки и последствия</h3>');
+      H.push(tblCap("Таблица 3.6. События по периодам: сюжетов (ночей)"));
+      H.push(tbl2([{ t: "Период" }, { t: "Сбит / перехвачен", cls: "num" }, { t: "Атака", cls: "num" }, { t: "Залёт", cls: "num" }, { t: "Сводок МО РФ", cls: "num" }, { t: "Наиб. число в сводке МО", cls: "num" }],
+        evRows.map(function (r) { return [esc(r.per), esc(r.pvo), esc(r.atk), esc(r.inc), esc(r.mod), esc(r.mx)]; })));
+    }
+    if (regTbls.length) {
+      var rg = regTbls[0];
+      H.push(tblCap("Таблица 3.7. Регионы с наибольшим числом событий (первые 15)"));
+      H.push(tbl2(rg[0].map(function (h, i) { return { t: esc(h), cls: i ? "num" : "" }; }), rg.slice(1, 16).map(function (r) { return r.map(esc); }), "pd-tight-tbl"));
+    }
+    if (objTbls.length) {
+      var ob = objTbls[objTbls.length - 1];
+      H.push(tblCap("Таблица 3.8. Конкретные объекты и пункты (первые 15)"));
+      H.push(tbl2(ob[0].map(function (h, i) { return { t: esc(h), cls: i > 1 ? "num" : "" }; }), ob.slice(1, 16).map(function (r) { return r.map(esc); }), "pd-tight-tbl"));
+    }
+    if (euTbl) {
+      H.push('<h3 class="pd-h3">3.6. Инциденты в Европе</h3>');
+      H.push(tblCap("Таблица 3.9. Инциденты в Европе"));
+      H.push(tbl2(euTbl[0].map(function (h, i) { return { t: esc(h), cls: i === 0 ? "pd-nowrap" : "", w: i === 0 ? "11%" : "" }; }), euTbl.slice(1).map(function (r) { return r.map(esc); }), "pd-tight-tbl"));
+    }
+
+    /* ---------- 4 ---------- */
+    H.push(secHd("4", "Диагностика, тренды и прогноз", "динамика и базовая частота"));
+    if (monTbl && monTbl.length > 2) {
+      var months = monTbl.slice(1).filter(function (r) { return /^\d{2}\.\d{4}$/.test(String(r[0] || "").trim()); }).map(function (r) { return { m: r[0], rb: numOf(r[1]), msg: numOf(r[2]), msk: numOf(r[3]), spb: numOf(r[4]) }; }).reverse();
+      var last18 = months.slice(-18);
+      H.push('<h3 class="pd-h3">4.1. Помесячная динамика</h3>');
+      H.push(fig("Рис. 4.1", "Эпизоды транзита через Беларусь по месяцам", "последние " + last18.length + " месяцев; цвет — относительно среднего за показанный период",
+        (function () {
+          var av = avg(last18.map(function (x) { return x.rb; })) || 0;
+          return svgCols(last18.map(function (x) { return { label: x.m, value: x.rb || 0, color: (x.rb || 0) > av * 1.5 ? C_RED : ((x.rb || 0) >= av ? C_AMB : C_GRN) }; }), { xLabel: "Месяц" });
+        })(),
+        "Красный — месяц более чем в 1,5 раза выше среднего за показанный период, янтарный — не ниже среднего, зелёный — ниже среднего.",
+        legend([{ color: C_RED, label: "выше среднего более чем в 1,5 раза" }, { color: C_AMB, label: "не ниже среднего" }, { color: C_GRN, label: "ниже среднего" }])));
+      H.push('<div class="pd-fig-pair">' +
+        fig("Рис. 4.2", "Москва: ночей с сообщениями по месяцам", "последние " + last18.length + " месяцев", (function () { var av = avg(last18.map(function (x) { return x.msk; })) || 0; return svgCols(last18.map(function (x) { return { label: x.m, value: x.msk || 0, color: (x.msk || 0) > av * 1.5 ? C_RED : ((x.msk || 0) >= av ? C_AMB : C_GRN) }; }), { w: 340, maxLabels: 9 }); })(), "") +
+        fig("Рис. 4.3", "Санкт-Петербург и Лен. обл.: ночей с сообщениями", "последние " + last18.length + " месяцев", (function () { var av = avg(last18.map(function (x) { return x.spb; })) || 0; return svgCols(last18.map(function (x) { return { label: x.m, value: x.spb || 0, color: (x.spb || 0) > av * 1.5 ? C_RED : ((x.spb || 0) >= av ? C_AMB : C_GRN) }; }), { w: 340, maxLabels: 9 }); })(), "") +
+        "</div>");
+      var last3 = months.slice(-3), prev3 = months.slice(-6, -3);
+      var l3 = sum(last3.map(function (x) { return x.rb; })), p3 = sum(prev3.map(function (x) { return x.rb; }));
+      H.push('<p class="pd-p">Эпизоды транзита через РБ за последние три месяца (' + esc(last3.map(function (x) { return x.m; }).join(", ")) + "): <b>" + nf(l3, 0) + "</b>; за три предыдущих (" + esc(prev3.map(function (x) { return x.m; }).join(", ")) + "): <b>" + nf(p3, 0) + "</b>" + (p3 ? " (" + signed(100 * (l3 - p3) / p3, 0) + " %)" : "") + ". Текущий месяц может быть неполным.</p>");
+    }
+    if (fcRows.length) {
+      H.push('<h3 class="pd-h3">4.2. Базовая частота событий (период ' + esc(fcPeriod) + ' суток)</h3>');
+      H.push(fig("Рис. 4.4", "Вероятность хотя бы одного события за 7 суток по базовой частоте", "цвет — уровень вероятности: красный ≥ 60 %, янтарный 30–59 %, зелёный < 30 %",
+        svgHBars(fcRows.map(function (r) { var p = r.p7 || 0; return { label: r.name, value: p, color: p >= 60 ? C_RED : (p >= 30 ? C_AMB : C_GRN), right: nf(p, 0) + " %" }; }), { max: 100, labelW: 230, rightW: 50 }),
+        "Расчёт по модели Пуассона из частоты ночей с событием за выбранный период. Это фоновая частота, а не предсказание налёта." + (fcD || fcT ? " Фильтры прогноза: " + esc([fcD, fcT].filter(Boolean).join(", ")) + "." : "")));
+      H.push(tblCap("Таблица 4.1. Базовая частота"));
+      H.push(tbl2([{ t: "Ряд" }, { t: "Ночей с событием", cls: "num" }, { t: "λ в сутки", cls: "num" }, { t: "≥ 1 за 24 ч", cls: "num" }, { t: "≥ 1 за 7 сут", cls: "num" }],
+        fcRows.map(function (r) { return [esc(r.name), nf(r.nights, 0), nf(r.lam, 2), nf(r.p24, 0) + " %", nf(r.p7, 0) + " %"]; }), "pd-tight-tbl"));
+    }
+    H.push('<h3 class="pd-h3">4.3. Выводы и рекомендации</h3>');
+    var concl = [];
+    concl.push("<b>Транзит через РБ:</b> за 30 суток " + nf(e30sum, 0) + " эпизодов, за 7 суток " + nf(e7sum, 0) + "; индикатор — " + (hot.length ? "рост по " + hot.length + " " + plural(hot.length, "коридору", "коридорам", "коридорам") : "фон по всем коридорам") + ".");
+    if (dirs.length) concl.push("<b>Направления:</b> " + dirs.map(function (d) { return esc(d.name) + " — " + nf(d.n7, 0) + " из 7 ночей с сообщениями"; }).join("; ") + ".");
+    if (relAll) concl.push("<b>Достоверность:</b> «вероятно» — " + pct(relHi, relAll) + " эпизодов, «не подтверждено» — " + pct(relLo, relAll) + "; выводы о маршрутах следует считать оценкой.");
+    H.push(ulList(concl));
+    if (recs.length) {
+      H.push('<div class="pd-box pd-box-green"><div class="pd-box-title">Рекомендации наблюдателю и населению (из раздела)</div>' + ulList(recs.map(esc)) + "</div>");
+    }
+
+    /* ---------- 5 ---------- */
+    H.push(secHd("5", "Приложение: ключевые эпизоды и события", "новые сверху, со ссылками"));
+    var eps = liItems(S("3"), "#eplist li", 25);
+    H.push('<h3 class="pd-h3">5.1. Последние эпизоды транзита через Беларусь</h3>');
+    if (eps.length) {
+      H.push(tbl2([{ t: "№", cls: "num" }, { t: "Дата и коридор", w: "24%" }, { t: "Достоверность" }, { t: "Детали" }, { t: "Источники" }],
+        eps.map(function (e, i) {
+          var parts = e.head.split("·").map(function (x) { return x.trim(); });
+          var det = e.ms.length ? e.ms[0].text : "";
+          var rel = parts[2] || "";
+          var tone = /вероятно/.test(rel) && !/не/.test(rel) ? "green" : (/возможно/.test(rel) ? "amber" : "slate");
+          return [i + 1, "<b>" + esc(parts[0] || "") + "</b><div class=\"pd-ev-sum\">" + esc(parts[1] || "") + "</div>", pill(rel || "—", tone), esc(det),
+            e.links.slice(0, 3).map(function (l) { var u = safeUrl(l.href); return u ? '<a class="pd-src-link" href="' + esc(u) + '">' + esc(l.text) + "</a>" : esc(l.text); }).join(", ") + (e.links.length > 3 ? " и ещё " + (e.links.length - 3) : "")];
+        }), "pd-ev-tbl pd-tight-tbl"));
+    } else H.push('<p class="pd-p">Эпизодов по выбранным фильтрам нет.</p>');
+    var evs = liItems(S("11"), "#evl li", 25);
+    H.push('<h3 class="pd-h3">5.2. Последние события «сбит / атака / залёт»</h3>');
+    if (evs.length) {
+      H.push(tbl2([{ t: "№", cls: "num" }, { t: "Дата", cls: "pd-nowrap" }, { t: "Тип" }, { t: "Регион и сообщение" }, { t: "Источник" }],
+        evs.map(function (e, i) {
+          var parts = e.head.split("·").map(function (x) { return x.trim(); });
+          var typ = parts[1] || "";
+          var tone = /атака/.test(typ) ? "red" : (/залёт|наруш/.test(typ) ? "amber" : "slate");
+          var region = e.ms.length ? e.ms[0].text : "";
+          var quote = e.ms.length > 1 ? e.ms[1].text : "";
+          return { cls: tone === "red" ? "pd-row-risk-hi" : "", cells: [i + 1, esc((parts[0] || "").replace("НОВОЕ", "").trim()), pill(typ || "—", tone), "<b>" + esc(region) + "</b>" + (quote ? '<div class="pd-ev-sum">' + esc(quote) + "</div>" : ""),
+            e.links.slice(0, 2).map(function (l) { var u = safeUrl(l.href); return u ? '<a class="pd-src-link" href="' + esc(u) + '">' + esc(l.text) + "</a>" : esc(l.text); }).join(", ")] };
+        }), "pd-ev-tbl pd-tight-tbl"));
+    } else H.push('<p class="pd-p">Событий по выбранным фильтрам нет.</p>');
+    H.push('<p class="pd-sub-note">Заявления сторон и сообщения мониторинга независимо не проверены. Порядок — от новых к более ранним, как в журналах раздела.</p>');
+    H.push(endNote2("Аналитика: транзит БПЛА", genAt, true));
+    return H.join("\n");
+  }
+
+
+  /* ======================= ГЕНЕРАТОР: ИИД-100 ======================= */
+  function iidZone(v) {
+    if (!isNum(v)) return { label: "нет данных", tone: "slate", color: C_SLATE_D };
+    if (v <= 25) return { label: "спокойно", tone: "green", color: C_GRN };
+    if (v <= 50) return { label: "умеренно", tone: "amber", color: C_AMB_L };
+    if (v <= 75) return { label: "высокое", tone: "amber", color: C_AMB };
+    return { label: "критическое", tone: "red", color: C_RED };
+  }
+  var IID_COMP = [
+    ["V", "Объём", "насколько поток материалов о Беларуси за сутки выше обычного (обычный уровень — среднее за 30 суток)"],
+    ["O", "Негативность", "средняя сила негативного окраса материалов о Беларуси за сутки"],
+    ["S", "Субъективность", "средняя субъективность (оценочность) негативных материалов"],
+    ["R", "Вес источников", "средний вес источников негативных материалов (надёжность и достоверность по ОИ 5×5, охват, категория)"],
+    ["C", "Согласованность", "доля негативных материалов, которые за 24 часа поддержали не менее 3 разных издательских групп"]
+  ];
+  /* t319u: источники «только для расчёта» в PDF не раскрываются — остаётся обозначение «‹источник скрыт›» */
+  function iidTitle(t) {
+    return cleanTitle(t).replace(/\s*—\s*только для расчёта ИИД, новость не публикуется\s*$/, "");
+  }
+  function iidHidden(s) { return !!(s && (s.iid_only || /источник скрыт/.test(String(s.title || "")) || (s.sources || []).indexOf("‹источник скрыт›") >= 0)); }
+
+  function buildIidReport(sec, info) {
+    var I = window.IID;
+    if (!I || !I.day) return null;
+    var Dd = I.day, TP = I.today_partial || {}, SER = (I.series || []).slice(), W = (I.config || {}).weights || { V: 0.25, O: 0.25, S: 0.2, R: 0.15, C: 0.15 };
+    var fC = elVal("f-country"), fS = elVal("f-sphere"), fMin = elChk("f-min");
+    var filtered = !!(fC || fS || fMin);
+    var filterText = filtered ? [fC ? "страна источника: " + fC : "", fS ? "сфера: " + fS : "", fMin ? "только ячейки с N ≥ 3" : ""].filter(Boolean).join("; ") : "фильтры не заданы (все страны источников, все сферы)";
+    var genAt = dtm(I.computed_at);
+    var asOf = dmy(Dd.date);
+    var z = iidZone(Dd.iid), z7 = iidZone(I.iid7), zt = iidZone(TP.iid);
+    var rows = (I.rows || []).slice().sort(function (a, b) { return (b.iid - a.iid) || (b.N - a.N); });
+    if (fC) rows = rows.filter(function (r) { return r.country === fC; });
+    var rows7 = {}; (I.rows7 || []).forEach(function (r) { rows7[r.country] = r; });
+    var rowsT = {}; (I.rows_today || []).forEach(function (r) { rowsT[r.country] = r; });
+    var cols = (I.cols || []).slice().sort(function (a, b) { return (b.iid || 0) - (a.iid || 0); });
+    var cells = (I.cells || []).filter(function (c) {
+      if (fC && c.country !== fC) return false;
+      if (fS && c.sphere !== fS) return false;
+      if (fMin && !(c.N >= 3)) return false;
+      return true;
+    }).sort(function (a, b) { return (b.contrib || 0) - (a.contrib || 0); });
+    var stories = (I.stories || []).filter(function (s) {
+      if (fC && (s.countries || []).indexOf(fC) < 0) return false;
+      if (fS && s.sphere !== fS) return false;
+      return true;
+    });
+    var dayStories = stories.filter(function (s) { return String(s.t0 || "").slice(0, 10) === Dd.date; })
+      .sort(function (a, b) { return ((b.contrib_day || 0) - (a.contrib_day || 0)) || ((b.nneg || 0) - (a.nneg || 0)) || String(b.t0).localeCompare(String(a.t0)); });
+    var appStories = dayStories.length ? dayStories : stories.slice().sort(function (a, b) { return String(b.t0).localeCompare(String(a.t0)); });
+    var ser30 = SER.slice(-30);
+    var avg30 = avg(ser30.map(function (s) { return s.iid; }));
+    var peak = ser30.reduce(function (a, s) { return (!a || s.iid > a.iid) ? s : a; }, null);
+    var highDays = ser30.filter(function (s) { return s.iid > 50; }).length;
+    var pts = Dd.points || {}, kk = Dd.k || {};
+    var compSorted = IID_COMP.slice().sort(function (a, b) { return (pts[b[0]] || 0) - (pts[a[0]] || 0); });
+    var EF = I.effectiveness || {}, NR = I.no_response || {}, CN = I.counts || {};
+    var topCountries = rows.filter(function (r) { return r.iid > 0; });
+
+    var H = [];
+    H.push(coverBlock({
+      short: "ИИД-100", asOf: asOf, genAt: genAt + " (Минск)", asOfLabel: "Расчётные сутки", asOf2: asOf,
+      badge: "Закрытый раздел · сформировано локально в браузере",
+      title: "Аналитический отчёт: ИИД-100 — индекс информационного давления на Республику Беларусь",
+      sub: "Раздел «ИИД-100»: насколько неблагоприятная повестка складывается в отношении Республики Беларусь в собранных открытых источниках (шкала 0–100). Документ отвечает на три вопроса: что произошло, почему это произошло и что делать дальше. Источники «только для расчёта» в отчёте не раскрываются.",
+      period: (ser30.length ? dmy(ser30[0].date) + " – " + dmy(ser30[ser30.length - 1].date) : asOf) + " (суточный ряд, 30 суток); расчётные сутки — " + asOf,
+      filters: filterText,
+      toc: [
+        ["1", "Управленческое резюме", "что произошло, почему, что делать дальше; ключевые показатели"],
+        ["2", "Методология и охват данных", "какие материалы входят в расчёт, составляющие индекса, зоны, сюжеты и ответы"],
+        ["3", "Основная часть", "составляющие, динамика за 30 суток, страны источников, сферы, сюжеты давления"],
+        ["4", "Диагностика, тренды и эффективность ответов", "сравнение периодов, факторы, ответы официальных ресурсов"],
+        ["5", "Приложение: сюжеты давления", "сюжеты расчётных суток по убыванию вклада, с источниками по правилам раздела"]
+      ]
+    }));
+
+    /* ---------- 1 ---------- */
+    H.push(secHd("1", "Управленческое резюме", "для принятия решений"));
+    H.push('<div class="pd-kpi-row pd-kpi-row-4">' +
+      kpiCell("ИИД за сутки " + asOf, nf(Dd.iid, 0) + " / 100", "зона «" + esc(Dd.zone || z.label) + "» · " + signed(Dd.delta, 0) + " к предыдущим суткам (" + nf(Dd.prev_iid, 0) + ")", z.tone) +
+      kpiCell("ИИД за 7 дней", nf(I.iid7, 0) + " / 100", "зона «" + z7.label + "» · " + signed(I.delta7, 0) + " к предыдущим 7 дням (" + nf(I.iid7prev, 0) + ")", z7.tone) +
+      kpiCell("Сегодня на " + esc(TP.as_of || "") + " (неполные сутки)", nf(TP.iid, 0) + " / 100", "зона «" + esc(TP.zone || zt.label) + "» · материалов: " + nf(TP.N, 0), zt.tone) +
+      kpiCell("Материалов о Беларуси за сутки", nf(Dd.N, 0), "из них негативных: " + nf(Dd.nneg, 0) + " (" + pct(Dd.nneg, Dd.N) + ") · обычно в сутки: " + nf(Dd.B, 1), "slate") +
+      "</div>");
+    H.push('<div class="pd-kpi-row pd-kpi-row-3">' +
+      kpiCell("Главный вклад", I.top ? esc(I.top.country) : "—", I.top ? "«" + esc(I.top.sphere) + "» · " + nf(I.top.contrib, 1) + " п." : "негативных материалов нет", "amber") +
+      kpiCell("Сюжеты давления без ответа (7 дней)", nf(NR.without, 0) + " из " + nf(NR.recent_7d, 0), NR.window_open ? "у " + nf(NR.window_open, 0) + " окно ответа ещё открыто" : "", NR.recent_7d && NR.without / NR.recent_7d > 0.8 ? "red" : "amber") +
+      kpiCell("Сюжеты с ответом официальных ресурсов", nf(EF.share_with_response, 1) + " %", "сюжетов давления всего: " + nf(EF.stories_total, 0) + " · с ответом: " + nf(EF.with_response, 0), "slate") +
+      "</div>");
+    var what = [];
+    what.push("ИИД за расчётные сутки " + asOf + " — <b>" + nf(Dd.iid, 0) + " из 100</b> (зона «" + esc(Dd.zone || z.label) + "»), " + signed(Dd.delta, 0) + " к предыдущим суткам. За сутки учтено " + nf(Dd.N, 0) + " материалов о Беларуси, из них негативных (окрас ≤ −0,2) — " + nf(Dd.nneg, 0) + ".");
+    what.push("ИИД за 7 дней — <b>" + nf(I.iid7, 0) + "</b> (среднее суточных значений: " + (I.iid7days || []).join(", ") + "), " + signed(I.delta7, 0) + " к предыдущим 7 дням (" + nf(I.iid7prev, 0) + "). Среднее за 30 суток — " + nf(avg30, 1) + ".");
+    if (topCountries.length) what.push("Страны источников с наибольшим ИИД за сутки: " + topCountries.slice(0, 4).map(function (r) { return "<b>" + esc(r.country) + "</b> — " + r.iid + " (материалов " + r.N + ", негативных " + r.nneg + ")"; }).join("; ") + ".");
+    if (filtered) what.push("Фильтры раздела: " + esc(filterText) + ". Итоговые значения индекса на странице считаются по всем материалам; фильтры применены к таблицам ячеек и приложению.");
+    var why = [];
+    why.push("Наибольший вклад в индекс дали составляющие: " + compSorted.slice(0, 3).map(function (c) { return "«" + c[1] + "» — " + nf(pts[c[0]], 1) + " п. из " + nf(100 * (W[c[0]] || 0), 0); }).join(", ") + ".");
+    if (isNum(Dd.B) && Dd.B > 0) why.push("Поток материалов о Беларуси за сутки — " + nf(Dd.N, 0) + " при обычном уровне " + nf(Dd.B, 1) + " в сутки (" + nf(Dd.N / Dd.B, 2).replace(".", ",") + " обычного уровня).");
+    if (I.top) why.push("Главный вклад — " + esc(I.top.country) + ", сфера «" + esc(I.top.sphere) + "»: " + nf(I.top.contrib, 1) + " п. Вклад = ИИД ячейки × число негативных материалов ячейки / число негативных материалов суток.");
+    var act = [];
+    act.push("Сюжетов давления за 7 дней без ответа официальных ресурсов РБ — <b>" + nf(NR.without, 0) + "</b> из " + nf(NR.recent_7d, 0) + (NR.window_open ? "; у " + nf(NR.window_open, 0) + " окно ответа (72 ч) ещё открыто — ответ возможен" : "") + ".");
+    if (isNum(EF.decrease_share)) act.push("Среди сюжетов с ответом снижение давления после ответа отмечено в " + nf(EF.decrease_share, 0) + " % случаев; средняя задержка ответа — " + nf(EF.mean_delay_h, 1) + " ч. " + esc(EF.note || ""));
+    act.push("Следить за суточным ИИД и его составляющими; при росте объёма и негативности — проверять сюжеты с наибольшим вкладом (приложение) и наличие ответа в течение 72 часов.");
+    H.push(execStack(what, why, act));
+
+    /* ---------- 2 ---------- */
+    H.push(secHd("2", "Методология и охват данных", "как получены цифры"));
+    H.push(tblCap("Таблица 2.1. Охват данных"));
+    H.push(tbl2([{ t: "Показатель охвата" }, { t: "Значение", cls: "num" }], [
+      ["Загружено материалов", nf(CN.items_loaded, 0)],
+      ["Материалов о Беларуси в окне расчёта", nf(CN.iid_materials, 0)],
+      ["Материалов о Беларуси за расчётные сутки", nf(CN.iid_materials_day, 0)],
+      ["Из них материалов источников «только для расчёта» (за сутки)", nf(CN.iid_only_materials, 0) + " (" + nf(CN.iid_only_materials_day, 0) + ")"],
+      ["Сюжетов давления", nf(CN.pressure_stories, 0)],
+      ["Исключено: источник из Беларуси / язык вне словарей", nf((CN.excluded || {})["источник из Беларуси"], 0) + " / " + nf((CN.excluded || {})["язык вне словарей"], 0)],
+      ["Версия методики / словарей / источников", esc(I.method_version) + " / " + esc(I.lex_version) + " / " + esc(I.sources_version)]
+    ]));
+    H.push(tblCap("Таблица 2.2. Определения показателей"));
+    H.push(defsTable([
+      ["ИИД-100", "Индекс информационного давления на Республику Беларусь, шкала 0–100 (100 — максимальное давление). ИИД = округление(100 × (wV·kV + wO·kO + wS·kS + wR·kR + wC·kC)); веса: объём " + nf(W.V, 2) + ", негативность " + nf(W.O, 2) + ", субъективность " + nf(W.S, 2) + ", вес источников " + nf(W.R, 2) + ", согласованность " + nf(W.C, 2) + ". Сутки — 00:00–24:00 по Минску."],
+      ["Составляющие", IID_COMP.map(function (c) { return c[0] + " «" + c[1] + "» — " + c[2]; }).join("; ") + "."],
+      ["Зоны", "0–25 — спокойно; 26–50 — умеренно; 51–75 — высокое; 76–100 — критическое."],
+      ["Какие материалы входят", "Материалы с упоминанием Беларуси по словарю упоминаний. Материалы источников из Беларуси и на языках вне словарей в расчёт не входят. Страна — страна издателя; редакции, работающие на аудиторию РБ из-за рубежа, — отдельная категория «Белорусские СМИ за рубежом»."],
+      ["Негативный материал", "Окрас S ≤ −0,2. Окрас считается только по предложениям, где названа Беларусь."],
+      ["Сюжет давления", "Связная группа материалов за 72 часа об одном инфоповоде, в которой есть хотя бы один негативный материал."],
+      ["Ответ", "Материал официального ресурса РБ на тот же инфоповод в течение 72 часов от начала сюжета. Своевременный ответ — не позже 12 часов."],
+      ["Источники «только для расчёта»", "Материалы таких источников входят в расчёт, но их ссылки, заголовки в открытом виде и имена источников не публикуются; в отчёте они обозначены «‹источник скрыт›»."]
+    ]));
+
+    /* ---------- 3 ---------- */
+    H.push(secHd("3", "Основная часть: индекс и его составляющие", "диаграммы и таблицы"));
+    H.push('<h3 class="pd-h3">3.1. Составляющие индекса за расчётные сутки</h3>');
+    H.push(fig("Рис. 3.1", "Вклад составляющих в ИИД за сутки " + asOf, "пункты индекса; максимум составляющей = 100 × её вес",
+      svgHBars(IID_COMP.map(function (c) { var mx = 100 * (W[c[0]] || 0); var v = pts[c[0]] || 0; return { label: c[0] + " · " + c[1], value: v, color: mx && v / mx >= 0.66 ? C_RED : (mx && v / mx >= 0.33 ? C_AMB : C_GRN), right: nf(v, 1) + " из " + nf(mx, 0) + " п." }; }), { max: 25, labelW: 150, rightW: 90 }),
+      "Сумма вкладов составляющих равна индексу до округления: " + nf(Dd.raw, 1) + " → " + nf(Dd.iid, 0) + ". Цвет — доля от максимума составляющей: зелёный — менее трети, янтарный — от трети до двух третей, красный — две трети и более."));
+    H.push(tblCap("Таблица 3.1. Составляющие"));
+    H.push(tbl2([{ t: "Составляющая" }, { t: "Что измеряет" }, { t: "Вес", cls: "num" }, { t: "Значение k (0–1)", cls: "num" }, { t: "Вклад, п.", cls: "num" }],
+      IID_COMP.map(function (c) { return [c[0] + " · " + c[1], esc(c[2]), nf(W[c[0]], 2), nf(kk[c[0]], 3), nf(pts[c[0]], 2)]; })));
+
+    H.push('<h3 class="pd-h3">3.2. Динамика за 30 суток</h3>');
+    H.push(fig("Рис. 3.2", "Суточный ИИД-100 и число материалов о Беларуси", "линия — ИИД (0–100), цвет точки — зона; серые столбцы — число материалов о Беларуси за сутки",
+      svgIndexLine(ser30.map(function (s) { return { day: s.date, value: s.iid, n: s.N }; }), { bars: true, avgLine: avg30, bands: [
+        { from: 0, to: 25, color: C_GRN }, { from: 25, to: 50, color: C_AMB_L }, { from: 50, to: 75, color: C_AMB }, { from: 75, to: 100, color: C_RED }] }),
+      "Максимум за 30 суток: " + (peak ? peak.iid + " (" + dmy(peak.date) + ")" : "—") + "; суток с высоким или критическим уровнем (выше 50): " + highDays + "."));
+
+    H.push('<h3 class="pd-h3">3.3. Страны источников</h3>');
+    var rc = rows.filter(function (r) { return r.N > 0 || (rows7[r.country] || {}).N7 > 0; }).slice(0, 14);
+    H.push(fig("Рис. 3.3", "ИИД по странам источников за расчётные сутки и за 7 дней", "верхний столбец — сутки, нижний — 7 дней; цвет — зона суточного значения",
+      svgGroupBars(rc.map(function (r) { var r7 = rows7[r.country] || {}; return { label: r.country, a: r.iid || 0, b: r7.iid7 || 0, colorA: iidZone(r.iid).color, colorB: C_SLATE, right: nf(r.iid, 0) + " / " + nf(r7.iid7, 0) }; }), { max: 100, labelW: 190, rightW: 64 }),
+      "Справа — ИИД за сутки / за 7 дней.",
+      legend([{ color: C_GRN, label: "сутки: спокойно" }, { color: C_AMB_L, label: "сутки: умеренно" }, { color: C_AMB, label: "сутки: высокое" }, { color: C_RED, label: "сутки: критическое" }, { color: C_SLATE, label: "за 7 дней" }])));
+    H.push(tblCap("Таблица 3.2. Страны источников по убыванию ИИД за сутки"));
+    H.push(tbl2([{ t: "№", cls: "num" }, { t: "Страна источника" }, { t: "ИИД за сутки", cls: "num" }, { t: "Зона" }, { t: "Материалов", cls: "num" }, { t: "Негативных", cls: "num" }, { t: "Сегодня (неполн.)", cls: "num" }, { t: "ИИД за 7 дней", cls: "num" }, { t: "Материалов за 7 дней", cls: "num" }],
+      rows.map(function (r, i) {
+        var zz = iidZone(r.iid), r7 = rows7[r.country] || {}, rt = rowsT[r.country] || {};
+        return { cls: r.iid > 50 ? "pd-row-risk-hi" : (r.iid > 25 ? "pd-row-risk-mid" : ""), cells: [i + 1, "<b>" + esc(r.country) + "</b>", nf(r.iid, 0), pill(r.zone || zz.label, zz.tone), nf(r.N, 0), nf(r.nneg, 0), nf(rt.iid, 0), nf(r7.iid7, 0), nf(r7.N7, 0)] };
+      }), "pd-tight-tbl"));
+    H.push('<h3 class="pd-h3">3.4. Сферы и ячейки «страна × сфера»</h3>');
+    H.push(tblCap("Таблица 3.3. Сферы за расчётные сутки"));
+    H.push(tbl2([{ t: "Сфера" }, { t: "ИИД", cls: "num" }, { t: "Зона" }, { t: "Материалов", cls: "num" }, { t: "Негативных", cls: "num" }],
+      cols.map(function (c) { var zz = iidZone(c.iid); return [esc(c.sphere), nf(c.iid, 0), pill(c.zone || zz.label, zz.tone), nf(c.N, 0), nf(c.nneg, 0)]; })));
+    H.push(tblCap("Таблица 3.4. Ячейки «страна источника × сфера» по убыванию вклада" + (filtered ? " (с учётом фильтров)" : "") + " — первые 15"));
+    H.push(tbl2([{ t: "№", cls: "num" }, { t: "Страна источника" }, { t: "Сфера" }, { t: "Материалов", cls: "num" }, { t: "Негативных", cls: "num" }, { t: "ИИД ячейки", cls: "num" }, { t: "Вклад, п.", cls: "num" }],
+      cells.slice(0, 15).map(function (c, i) { return [i + 1, esc(c.country), esc(c.sphere), nf(c.N, 0), nf(c.nneg, 0), c.iid == null ? "—" : nf(c.iid, 0), nf(c.contrib, 1)]; }), "pd-tight-tbl"));
+    H.push('<p class="pd-sub-note">Ячейка с числом материалов меньше 3 не показывает ИИД («—»): выборка мала, но материалы входят в итоги. Итоги считаются по объединённым суммам, а не как среднее ячеек.</p>');
+
+    /* ---------- 4 ---------- */
+    H.push(secHd("4", "Диагностика, тренды и эффективность ответов", "сравнение периодов"));
+    var s7 = avg((I.iid7days || []).map(Number)), p7 = avg((I.iid7prevdays || []).map(Number));
+    H.push('<div class="pd-fig-pair">' +
+      fig("Рис. 4.1", "Средний ИИД: последние и предыдущие 7 дней", "среднее суточных значений",
+        svgHBars([{ label: "последние 7 дней", value: s7 || 0, color: iidZone(s7).color }, { label: "предыдущие 7 дней", value: p7 || 0, color: iidZone(p7).color }, { label: "среднее за 30 суток", value: avg30 || 0, color: iidZone(avg30).color }], { w: 340, max: 100, labelW: 120, rightW: 36, dec: 0 }), "") +
+      fig("Рис. 4.2", "Негативные материалы о Беларуси по суткам", "последние 30 суток",
+        svgCols(ser30.map(function (s) { return { label: dm(s.date), value: s.nneg || 0, color: (s.nneg || 0) > 1.5 * (avg(ser30.map(function (q) { return q.nneg; })) || 0) ? C_RED : C_AMB }; }), { w: 340, maxLabels: 8 }), "") +
+      "</div>");
+    H.push('<h3 class="pd-h3">4.1. Эффективность ответов официальных ресурсов</h3>');
+    H.push(tblCap("Таблица 4.1. Ответы на сюжеты давления"));
+    H.push(tbl2([{ t: "Показатель" }, { t: "Значение", cls: "num" }, { t: "Пояснение" }], [
+      ["Сюжетов давления всего", nf(EF.stories_total, 0), "за окно хранения сюжетов"],
+      ["Сюжетов с закрытым окном ответа", nf(EF.closed, 0), "прошло 72 часа от начала сюжета"],
+      ["Сюжетов с ответом", nf(EF.with_response, 0) + " (" + nf(EF.share_with_response, 1) + " %)", "ответ официального ресурса РБ на тот же инфоповод"],
+      ["Средняя задержка ответа, ч", nf(EF.mean_delay_h, 1), "от начала сюжета до ответа"],
+      ["Своевременных ответов (≤ 12 ч)", nf(EF.timely, 0), ""],
+      ["Доля сюжетов со снижением после ответа", nf(EF.decrease_share, 0) + " %", "снижение — изменение ИИД сюжета на 5 пунктов и более вниз"],
+      ["ИИД сюжетов с ответом: до → после", nf(EF.with_resp_before, 1) + " → " + nf(EF.with_resp_after, 1), "среднее"],
+      ["ИИД сюжетов без ответа: до → после", nf(EF.without_before, 1) + " → " + nf(EF.without_after, 1), "среднее"]
+    ]));
+    H.push('<p class="pd-sub-note">' + esc(EF.note || "") + "</p>");
+    H.push('<h3 class="pd-h3">4.2. Выводы и рекомендации</h3>');
+    var concl = [];
+    concl.push("<b>Уровень:</b> ИИД за сутки " + nf(Dd.iid, 0) + " («" + esc(Dd.zone || z.label) + "»), за 7 дней " + nf(I.iid7, 0) + " (" + signed(I.delta7, 0) + " к предыдущим 7 дням).");
+    concl.push("<b>Фактор:</b> основной вклад — составляющая «" + compSorted[0][1] + "» (" + nf(pts[compSorted[0][0]], 1) + " п.)" + (I.top ? "; главный источник вклада — " + esc(I.top.country) : "") + ".");
+    concl.push("<b>Ответы:</b> без ответа остаются " + nf(NR.without, 0) + " из " + nf(NR.recent_7d, 0) + " сюжетов давления за 7 дней.");
+    concl.push("<b>Рекомендация:</b> в первую очередь готовить ответы по сюжетам с наибольшим вкладом, у которых окно 72 ч ещё открыто; оценивать эффект по совокупности сюжетов, а не по одному.");
+    H.push(ulList(concl));
+
+    /* ---------- 5 ---------- */
+    H.push(secHd("5", "Приложение: сюжеты давления", "по убыванию вклада"));
+    H.push('<p class="pd-p">' + (dayStories.length ? "Сюжеты давления расчётных суток " + asOf : "Сюжеты давления последних дней (за расчётные сутки сюжетов по фильтру нет)") + (filtered ? ", с учётом фильтров" : "") + ", по убыванию вклада в ИИД суток. Источники «только для расчёта» обозначены «‹источник скрыт›», ссылки на них не приводятся.</p>");
+    var ar = appStories.slice(0, 40).map(function (s, i) {
+      var hidden = iidHidden(s);
+      var srcs = (s.sources || []).map(function (x) { return x === "‹источник скрыт›" ? "‹источник скрыт›" : x; });
+      var title = iidTitle(s.title);
+      var u = hidden ? "" : safeUrl(s.url);
+      var resp = s.response ? "есть" + (isNum(s.response.delay_h) ? " · через " + nf(s.response.delay_h, 1) + " ч" : "") : (s.window_open ? "нет · окно открыто" : "нет");
+      return { cls: (s.contrib_day || 0) >= 3 ? "pd-row-risk-hi" : "", cells: [i + 1, dtm(s.t0).slice(0, 16),
+        (u ? '<a class="pd-src-link" href="' + esc(u) + '">' + esc(title) + "</a>" : '<span class="pd-ev-title">' + esc(title) + "</span>") + '<div class="pd-ev-sum">' + esc(srcs.join(", ")) + (hidden ? " · только для расчёта" : "") + "</div>",
+        esc((s.countries || []).join(", ")) + '<div class="pd-ev-sum">' + esc(s.sphere || "") + "</div>", nf(s.n, 0) + " / " + nf(s.nneg, 0), nf(s.contrib_day, 1), esc(resp) + (s.effect ? '<div class="pd-ev-sum">' + esc(s.effect) + "</div>" : "")] };
+    });
+    if (ar.length) H.push(tbl2([{ t: "№", cls: "num" }, { t: "Начало (Минск)", cls: "pd-nowrap" }, { t: "Сюжет и источники" }, { t: "Страна источника / сфера" }, { t: "Матер. / негат.", cls: "num" }, { t: "Вклад, п.", cls: "num" }, { t: "Ответ" }], ar, "pd-ev-tbl pd-tight-tbl"));
+    else H.push('<p class="pd-p"><b>Сюжетов по выбранным фильтрам не найдено.</b></p>');
+    H.push(endNote2("ИИД-100", genAt, true));
+    return H.join("\n");
+  }
+
+
+  /* ======================= ГЕНЕРАТОР: ТАЙМЛАЙН СЮЖЕТОВ ======================= */
+  var TL_H = 36e5, TL_D = 864e5;
+  function tlInfo(s, now) {
+    var mats = (s.events || []).filter(function (e) { return e.kind !== "oi_change"; });
+    var ts = mats.map(function (e) { return Date.parse(e.t); }).filter(function (x) { return !isNaN(x); });
+    var first = ts.length ? Math.min.apply(null, ts) : NaN, last = ts.length ? Math.max.apply(null, ts) : NaN;
+    var tr = Infinity;
+    (s.events || []).forEach(function (e) {
+      var t = Date.parse(e.t);
+      var c0 = e.kind === "oi_change" ? "" : (e.oi0 || e.oi || "");
+      if (c0.length === 2 && "45".indexOf(c0[1]) >= 0 && !isNaN(t) && t < tr) tr = t;
+      if (e.oi1 && e.oi1.length === 2 && "45".indexOf(e.oi1[1]) >= 0) { var t1 = e.kind === "oi_change" ? t : Date.parse(e.oi1at || ""); if (!isNaN(t1) && t1 < tr) tr = t1; }
+    });
+    var quiet = isNaN(last) ? Infinity : last + 7 * TL_D, close = Math.min(tr, quiet);
+    var st = "fading";
+    if (close <= now) st = "closed";
+    else if (!isNaN(last) && now - last <= 48 * TL_H) st = "active";
+    var rs = (s.events || []).filter(function (e) { return e.kind === "response"; })[0], t0 = Date.parse(s.t0);
+    var base = isNaN(t0) ? first : t0;
+    var ttr = rs && !isNaN(Date.parse(rs.t)) && !isNaN(base) ? Math.max(0, Date.parse(rs.t) - base) : null;
+    var nch = (s.events || []).filter(function (e) { return e.kind === "oi_change"; }).length + (s.kind === "iid" ? (s.events || []).filter(function (e) { return e.oi1; }).length : 0);
+    return { st: st, first: first, last: last, ttr: ttr, nch: nch, nm: mats.length, hasResp: !!rs };
+  }
+  var TL_ST = { active: ["активен", "green"], fading: ["затухает", "amber"], closed: ["закрыт", "slate"] };
+  function tlDur(ms) { if (ms == null || isNaN(ms)) return "—"; var h = ms / TL_H; return h < 48 ? nf(h, 1) + " ч" : nf(h / 24, 1) + " сут"; }
+  function tlOiTone(oi) { var d = String(oi || "").slice(1, 2); if (d === "4" || d === "5") return "red"; if (d === "3") return "amber"; return "green"; }
+
+  function buildTimelineReport(sec, info) {
+    var T = window.CBR_TIMELINE;
+    if (!T || (!T.news && !T.iid)) return null;
+    var newsBtn = document.getElementById("t-news");
+    var tab = newsBtn && newsBtn.classList.contains("on") ? "news" : "iid";
+    var iidLocked = !!window.CBR_TL327_LOCKED || (document.body.classList.contains("tl-iid-locked"));
+    if (tab === "iid" && (iidLocked || !(T.iid || []).length)) tab = (T.news || []).length ? "news" : "iid";
+    var isIid = tab === "iid";
+    var list = ((isIid ? T.iid : T.news) || []).slice();
+    var M = T.meta || {}, CN = M.counts || {};
+    var now = Date.now();
+    var q = elVal("q").toLowerCase(), onlych = elChk("onlych"), per = elVal("per"), stf = elVal("stf"), rsp = elVal("rsp"), sph = elVal("sph"), cty = elVal("cty");
+    var filtered = !!(q || onlych || per || stf || (isIid && rsp) || sph || (isIid && cty));
+    var rows = list.map(function (s) { return { s: s, i: tlInfo(s, now) }; }).filter(function (r) {
+      var s = r.s;
+      if (per) { var lim = now - parseInt(per, 10) * TL_D; if (!(r.i.last >= lim || Date.parse(s.t0) >= lim)) return false; }
+      if (onlych && !(r.i.nch > 0 || s.changed)) return false;
+      if (stf && r.i.st !== stf) return false;
+      if (isIid && rsp === "1" && !r.i.hasResp) return false;
+      if (isIid && rsp === "0" && r.i.hasResp) return false;
+      if (sph) { var sp = isIid ? [s.sphere] : (s.sp || []); if (sp.indexOf(sph) < 0) return false; }
+      if (isIid && cty && (s.countries || []).indexOf(cty) < 0) return false;
+      if (q) {
+        var hay = [s.title, (s.countries || []).join(" "), s.sphere || "", (s.sp || []).join(" "), (s.key_names || []).join(" ")].concat((s.events || []).map(function (e) { return (e.title || "") + " " + (e.src === "‹источник скрыт›" ? "" : (e.src || "")); })).join(" ").toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+    var filterText = "вкладка: " + (isIid ? "сюжеты ИИД-100" : "сюжеты Новостной карты") + (filtered ? "; " + [
+      q ? "поиск: «" + elVal("q") + "»" : "", onlych ? "только со сменой кода ОИ 5×5" : "", per ? "период: " + per + " суток" : "",
+      stf ? "статус: " + (TL_ST[stf] || [stf])[0] : "", isIid && rsp ? "отклик: " + (rsp === "1" ? "есть" : "нет") : "", sph ? "сфера: " + sph : "", isIid && cty ? "страна: " + cty : ""
+    ].filter(Boolean).join("; ") : "; прочие фильтры не заданы");
+
+    var genAt = dtm(M.built_at || info.asof);
+    var asOf = dmy(M.built_at || info.ymd);
+    var cnt = { active: 0, fading: 0, closed: 0 };
+    rows.forEach(function (r) { cnt[r.i.st]++; });
+    var withCh = rows.filter(function (r) { return r.i.nch > 0 || r.s.changed; }).length;
+    var withResp = rows.filter(function (r) { return r.i.hasResp; }).length;
+    var ttrs = rows.map(function (r) { return r.i.ttr; }).filter(isNum);
+    var multi = rows.filter(function (r) { return (r.s.n || 0) >= 2; }).length;
+    /* динамика: сюжеты по дню начала, последние 30 суток */
+    var days = [];
+    for (var d = 29; d >= 0; d--) days.push(new Date(now + 3 * TL_H - d * TL_D).toISOString().slice(0, 10));
+    var byDay = {}; days.forEach(function (x) { byDay[x] = { n: 0, ch: 0 }; });
+    rows.forEach(function (r) { var k = String(r.s.t0 || "").slice(0, 10); if (byDay[k]) { byDay[k].n++; if (r.i.nch > 0 || r.s.changed) byDay[k].ch++; } });
+    var last7 = sum(days.slice(-7).map(function (x) { return byDay[x].n; })), prev7 = sum(days.slice(-14, -7).map(function (x) { return byDay[x].n; }));
+    var avgDay = avg(days.map(function (x) { return byDay[x].n; })) || 0;
+    /* сферы */
+    var sphCnt = {};
+    rows.forEach(function (r) { var sp = isIid ? [r.s.sphere || "—"] : ((r.s.sp || []).length ? r.s.sp : ["без сферы"]); sp.forEach(function (x) { sphCnt[x] = (sphCnt[x] || 0) + 1; }); });
+    var sphRows = Object.keys(sphCnt).map(function (k) { return { k: k, n: sphCnt[k] }; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 10);
+    var ctyCnt = {};
+    if (isIid) rows.forEach(function (r) { (r.s.countries || []).forEach(function (x) { ctyCnt[x] = (ctyCnt[x] || 0) + 1; }); });
+    var ctyRows = Object.keys(ctyCnt).map(function (k) { return { k: k, n: ctyCnt[k] }; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 10);
+    var eff = {};
+    if (isIid) rows.forEach(function (r) { var e = r.s.effect || (r.s.closed ? "эффект не определён" : "окно ответа открыто"); eff[e] = (eff[e] || 0) + 1; });
+    /* важность: активные раньше, затем число материалов, затем свежесть */
+    var stRank = { active: 0, fading: 1, closed: 2 };
+    var ranked = rows.slice().sort(function (a, b) {
+      return (stRank[a.i.st] - stRank[b.i.st]) || ((b.s.n || 0) - (a.s.n || 0)) || ((b.i.nch || 0) - (a.i.nch || 0)) || ((b.i.last || 0) - (a.i.last || 0));
+    });
+    var okrNeg = rows.filter(function (r) { var o = r.s.okr_range; return o && o.length && o[0] < 0; }).length;
+
+    var H = [];
+    H.push(coverBlock({
+      short: "Таймлайн сюжетов", asOf: asOf, genAt: genAt + " (Минск)", asOfLabel: "Данные ИИД / Новостной карты",
+      asOf2: (M.iid_computed_at ? dtm(M.iid_computed_at) : "—") + " / " + (M.news_as_of || "—"),
+      badge: isIid ? "Сюжеты ИИД-100 · сформировано после открытия ключом" : "Открытая вкладка «Сюжеты Новостной карты»",
+      title: "Аналитический отчёт: Таймлайн эволюции сюжетов — " + (isIid ? "сюжеты ИИД-100" : "сюжеты Новостной карты"),
+      sub: "Раздел «Таймлайн сюжетов»: как развиваются сюжеты во времени — появление материалов, смена кода достоверности ОИ 5×5, изменение окраса и ответы официальных ресурсов. Документ отвечает на три вопроса: что произошло, почему это произошло и что делать дальше." + (isIid ? " Источники «только для расчёта» в отчёте не раскрываются." : ""),
+      period: dmy(days[0]) + " – " + dmy(days[days.length - 1]) + " (динамика за 30 суток)" + (per ? "; фильтр периода: " + per + " суток" : ""),
+      filters: filterText,
+      toc: [
+        ["1", "Управленческое резюме", "что произошло, почему, что делать дальше; ключевые показатели"],
+        ["2", "Методология и охват данных", "как объединяются сюжеты, статусы, смена кода ОИ 5×5, отклик"],
+        ["3", "Основная часть", "статусы, динамика начала сюжетов, сферы, страны источников"],
+        ["4", "Диагностика, тренды и риски", "изменения достоверности, отклики, выводы и рекомендации"],
+        ["5", "Приложение: ключевые сюжеты", "сюжеты по убыванию важности со ссылками"]
+      ]
+    }));
+
+    /* ---------- 1 ---------- */
+    H.push(secHd("1", "Управленческое резюме", "для принятия решений"));
+    H.push('<div class="pd-kpi-row pd-kpi-row-4">' +
+      kpiCell("Сюжетов в выборке", nf(rows.length, 0), "из " + nf(list.length, 0) + " на вкладке" + (filtered ? " · с учётом фильтров" : ""), "slate") +
+      kpiCell("Активных сюжетов", nf(cnt.active, 0), "последний материал не старше 48 ч · " + pct(cnt.active, rows.length), cnt.active ? "red" : "green") +
+      kpiCell("Затухающих / закрытых", nf(cnt.fading, 0) + " / " + nf(cnt.closed, 0), "затухает — от 48 ч до 7 суток без новых материалов", "amber") +
+      kpiCell(isIid ? "Сюжетов с откликом" : "Сюжетов со сменой кода ОИ", isIid ? nf(withResp, 0) : nf(withCh, 0), isIid ? pct(withResp, rows.length) + " выборки · со сменой кода ОИ: " + nf(withCh, 0) : pct(withCh, rows.length) + " выборки", "slate") +
+      "</div>");
+    H.push('<div class="pd-kpi-row pd-kpi-row-3">' +
+      kpiCell("Новых сюжетов за 7 суток", nf(last7, 0), "предыдущие 7 суток: " + nf(prev7, 0) + (prev7 ? " · " + signed(100 * (last7 - prev7) / prev7, 0) + " %" : ""), last7 > prev7 * 1.2 ? "amber" : "slate") +
+      kpiCell("Сюжетов из 2 и более материалов", nf(multi, 0), pct(multi, rows.length) + " выборки", "slate") +
+      kpiCell(isIid ? "Среднее время до отклика" : "Сюжетов с негативным окрасом", isIid ? tlDur(avg(ttrs)) : nf(okrNeg, 0), isIid ? "по " + ttrs.length + " " + plural(ttrs.length, "сюжету", "сюжетам", "сюжетам") + " с откликом" : "минимальный окрас материалов сюжета ниже 0 · " + pct(okrNeg, rows.length), "slate") +
+      "</div>");
+    var what = [];
+    what.push("На вкладке «" + (isIid ? "Сюжеты ИИД-100" : "Сюжеты Новостной карты") + "»" + (filtered ? " с учётом фильтров" : "") + " — <b>" + nf(rows.length, 0) + "</b> " + plural(rows.length, "сюжет", "сюжета", "сюжетов") + ": активных " + cnt.active + ", затухающих " + cnt.fading + ", закрытых " + cnt.closed + ".");
+    what.push("За последние 7 суток началось " + nf(last7, 0) + " сюжетов, за предыдущие 7 суток — " + nf(prev7, 0) + ".");
+    if (ranked.length) what.push("Наиболее значимые активные сюжеты: " + ranked.filter(function (r) { return r.i.st === "active"; }).slice(0, 3).map(function (r) { return "«" + esc(iidTitle(r.s.title)) + "» (" + nf(r.s.n, 0) + " " + plural(r.s.n, "материал", "материала", "материалов") + ")"; }).join("; ") + (cnt.active ? "" : "активных сюжетов нет") + ".");
+    var why = [];
+    if (sphRows.length) why.push("Больше всего сюжетов по сферам: " + sphRows.slice(0, 3).map(function (x) { return "«" + esc(x.k) + "» — " + x.n; }).join(", ") + ".");
+    if (isIid && ctyRows.length) why.push("По странам источников: " + ctyRows.slice(0, 3).map(function (x) { return esc(x.k) + " — " + x.n; }).join(", ") + ".");
+    why.push("Смена кода ОИ 5×5 отмечена у " + nf(withCh, 0) + " сюжетов (" + pct(withCh, rows.length) + "): это изменение оценки надёжности источника или достоверности сведений по мере появления новых материалов.");
+    if (isIid) why.push("Отклик официальных ресурсов есть у " + nf(withResp, 0) + " сюжетов (" + pct(withResp, rows.length) + ")" + (ttrs.length ? "; среднее время до отклика — " + tlDur(avg(ttrs)) : "") + ".");
+    var act = [];
+    act.push("В первую очередь следить за активными сюжетами (" + cnt.active + "): у них последний материал не старше 48 часов, развитие продолжается.");
+    if (isIid) act.push("Сюжеты ИИД-100 без отклика, у которых окно ответа ещё открыто, — кандидаты для ответа официальных ресурсов.");
+    act.push("Сюжет, в котором появился материал с кодом ОИ 5×5 …4 или …5 (слух / недостоверно), закрывается; такие сюжеты не следует использовать как подтверждённые сведения.");
+    H.push(execStack(what, why, act));
+
+    /* ---------- 2 ---------- */
+    H.push(secHd("2", "Методология и охват данных", "как получены цифры"));
+    H.push(tblCap("Таблица 2.1. Охват данных"));
+    H.push(tbl2([{ t: "Показатель охвата" }, { t: "Значение", cls: "num" }], [
+      ["Сюжетов ИИД-100 в данных раздела", nf(CN.iid_stories, 0) + (iidLocked ? " (закрытая часть не открыта)" : "")],
+      ["Из них сюжетов только из материалов «только для расчёта»", nf(CN.iid_only_stories, 0)],
+      ["Сюжетов Новостной карты", nf(CN.news_stories, 0)],
+      ["Сюжетов Новостной карты со сменой оценок", nf(CN.news_changed, 0)],
+      ["Версия таймлайна / расчёт ИИД", esc(M.version || "—") + " / " + esc(M.iid_computed_at ? dtm(M.iid_computed_at) : "—")]
+    ]));
+    H.push(tblCap("Таблица 2.2. Определения показателей"));
+    H.push(defsTable([
+      ["Сюжет", "Группа материалов об одном инфоповоде. " + esc(((M.rules || {}).keys) || "Общие фоновые слова сами по себе не объединяют новости; проверяется совпадение редких смысловых слов, окно до 5 суток.")],
+      ["Статус сюжета", "«Закрыт» — появился материал с кодом ОИ 5×5 …4 или …5 (слух / недостоверно) или 7 суток нет новых материалов (что наступит раньше); «активен» — последний материал не старше 48 часов; «затухает» — от 48 часов до 7 суток. Статус рассчитан на момент формирования отчёта (Минск)."],
+      ["ОИ 5×5", "Оценка сообщения по двум признакам: надёжность источника (буква А–Д) и достоверность сведений (цифра 1–5). Коды …4 и …5 означают «слух / недостоверно»."],
+      ["Смена кода ОИ 5×5", "Изменение кода оценки материала или появление в сюжете материала с другим кодом."],
+      ["Окрас", "Оценка тональности материала от −1 (негатив) до +1 (позитив). Диапазон окраса — наименьший и наибольший окрас материалов сюжета."],
+      ["Отклик", "Ответ официального ресурса РБ на сюжет ИИД-100. Время до отклика — от начала сюжета до отклика."],
+      ["Важность сюжета в приложении", "Сначала активные сюжеты, затем затухающие и закрытые; внутри статуса — по убыванию числа материалов, затем числа смен кода ОИ и свежести."],
+      ["Источники «только для расчёта»", "Имена таких источников и ссылки на их материалы не раскрываются; используется обозначение «‹источник скрыт›»."]
+    ]));
+
+    /* ---------- 3 ---------- */
+    H.push(secHd("3", "Основная часть: сюжеты в цифрах", "диаграммы и таблицы"));
+    H.push('<h3 class="pd-h3">3.1. Статусы сюжетов</h3>');
+    H.push('<div class="pd-fig-pair">' +
+      fig("Рис. 3.1", "Распределение сюжетов по статусу", "число сюжетов",
+        svgHBars([{ label: "активен", value: cnt.active, color: C_RED }, { label: "затухает", value: cnt.fading, color: C_AMB }, { label: "закрыт", value: cnt.closed, color: C_SLATE }], { w: 340, labelW: 80, rightW: 40 }),
+        "Красный — активные сюжеты (требуют внимания), янтарный — затухающие, серый — закрытые.") +
+      fig("Рис. 3.2", "Структура выборки по статусу", "доля сюжетов",
+        svgShare([{ value: cnt.active, color: C_RED }, { value: cnt.fading, color: C_AMB }, { value: cnt.closed, color: C_SLATE }], { w: 340 }), "",
+        legend([{ color: C_RED, label: "активен " + pct(cnt.active, rows.length) }, { color: C_AMB, label: "затухает " + pct(cnt.fading, rows.length) }, { color: C_SLATE, label: "закрыт " + pct(cnt.closed, rows.length) }])) +
+      "</div>");
+    H.push('<h3 class="pd-h3">3.2. Динамика начала сюжетов</h3>');
+    H.push(fig("Рис. 3.3", "Число сюжетов по дню начала, последние 30 суток", "цвет — относительно среднего за 30 суток",
+      svgCols(days.map(function (x) { var v = byDay[x].n; return { label: dm(x), value: v, color: v > 1.5 * avgDay ? C_RED : (v >= avgDay ? C_AMB : C_GRN) }; }), { xLabel: "День начала сюжета (день.месяц)" }),
+      "Среднее за 30 суток: " + nf(avgDay, 1) + " сюжета в день. Красный — более чем в 1,5 раза выше среднего, янтарный — не ниже среднего, зелёный — ниже среднего."));
+    H.push('<h3 class="pd-h3">3.3. Сферы' + (isIid ? " и страны источников" : "") + "</h3>");
+    if (isIid && ctyRows.length) {
+      H.push('<div class="pd-fig-pair">' +
+        fig("Рис. 3.4", "Сюжеты по сферам", "число сюжетов", svgHBars(sphRows.map(function (x) { return { label: x.k, value: x.n, color: C_AMB }; }), { w: 340, labelW: 130, rightW: 36 }), "") +
+        fig("Рис. 3.5", "Сюжеты по странам источников", "число сюжетов", svgHBars(ctyRows.map(function (x) { return { label: x.k, value: x.n, color: C_AMB_D }; }), { w: 340, labelW: 130, rightW: 36 }), "") +
+        "</div>");
+    } else {
+      H.push(fig("Рис. 3.4", "Сюжеты по сферам", "число сюжетов; сюжет может относиться к нескольким сферам", svgHBars(sphRows.map(function (x) { return { label: x.k, value: x.n, color: C_AMB }; }), { labelW: 190, rightW: 50 }), ""));
+    }
+    H.push(tblCap("Таблица 3.1. Сводка по статусам"));
+    H.push(tbl2([{ t: "Статус" }, { t: "Сюжетов", cls: "num" }, { t: "Доля", cls: "num" }, { t: "Среднее число материалов", cls: "num" }, { t: "Со сменой кода ОИ", cls: "num" }].concat(isIid ? [{ t: "С откликом", cls: "num" }] : []),
+      ["active", "fading", "closed"].map(function (k) {
+        var rr = rows.filter(function (r) { return r.i.st === k; });
+        var cells = [pill(TL_ST[k][0], TL_ST[k][1]), nf(rr.length, 0), pct(rr.length, rows.length), nf(avg(rr.map(function (r) { return r.s.n || 0; })), 1), nf(rr.filter(function (r) { return r.i.nch > 0 || r.s.changed; }).length, 0)];
+        if (isIid) cells.push(nf(rr.filter(function (r) { return r.i.hasResp; }).length, 0));
+        return cells;
+      })));
+
+    /* ---------- 4 ---------- */
+    H.push(secHd("4", "Диагностика, тренды и риски", "развитие сюжетов"));
+    if (isIid) {
+      var ek = Object.keys(eff).sort(function (a, b) { return eff[b] - eff[a]; });
+      H.push('<h3 class="pd-h3">4.1. Изменение давления после начала сюжета</h3>');
+      H.push(tblCap("Таблица 4.1. Эффект по сюжетам ИИД-100"));
+      H.push(tbl2([{ t: "Эффект" }, { t: "Сюжетов", cls: "num" }, { t: "Доля", cls: "num" }], ek.map(function (k) {
+        var tone = k === "усиление" ? "pd-row-risk-hi" : (k === "снижение" ? "pd-row-risk-lo" : "");
+        return { cls: tone, cells: [esc(k), nf(eff[k], 0), pct(eff[k], rows.length)] };
+      })));
+      H.push('<p class="pd-sub-note">Эффект — изменение ИИД сюжета между окнами «до» и «после» ответа (или 72 часов без ответа): снижение — на 5 пунктов и более вниз, усиление — на 5 пунктов и более вверх. Пока окно «после» не закрыто, эффект не ставится.</p>');
+    } else {
+      var chDays = days.map(function (x) { return { label: dm(x), value: byDay[x].ch, color: C_AMB_D }; });
+      H.push('<h3 class="pd-h3">4.1. Сюжеты со сменой оценок</h3>');
+      H.push(fig("Рис. 4.1", "Сюжеты со сменой оценок по дню начала", "последние 30 суток", svgCols(chDays, { h: 170 }), "Учтены сюжеты, у которых менялся код ОИ 5×5 или другие оценки."));
+    }
+    H.push('<h3 class="pd-h3">4.2. Выводы и рекомендации</h3>');
+    var concl = [];
+    concl.push("<b>Состояние:</b> активны " + cnt.active + " из " + rows.length + " сюжетов (" + pct(cnt.active, rows.length) + "); закрыто " + cnt.closed + ".");
+    concl.push("<b>Темп:</b> новых сюжетов за 7 суток — " + last7 + " против " + prev7 + " за предыдущие 7 суток" + (prev7 ? " (" + signed(100 * (last7 - prev7) / prev7, 0) + " %)" : "") + ".");
+    concl.push("<b>Достоверность:</b> смена кода ОИ 5×5 — у " + withCh + " сюжетов; закрытие по коду «слух / недостоверно» означает, что сведения сюжета не подтверждены.");
+    concl.push("<b>Рекомендация:</b> проверять активные сюжеты ежедневно; для сюжетов с несколькими материалами сверять оценки разных источников; закрытые сюжеты использовать только как справочные.");
+    H.push(ulList(concl));
+
+    /* ---------- 5 ---------- */
+    H.push('<div class="pd-page-break"></div>');
+    H.push(secHd("5", "Приложение: ключевые сюжеты", "по убыванию важности"));
+    H.push('<p class="pd-p">Сюжеты' + (filtered ? " с учётом фильтров" : "") + " упорядочены по важности: активные, затем затухающие и закрытые; внутри статуса — по числу материалов. Показаны первые 40.</p>");
+    var cols = [{ t: "№", cls: "num" }, { t: "Начало (Минск)", cls: "pd-nowrap" }, { t: "Сюжет и источник" }, { t: isIid ? "Страна источника / сфера" : "Сферы" }, { t: "Матер.", cls: "num" }, { t: "Смен ОИ", cls: "num" }, { t: "Статус" }];
+    if (isIid) cols.push({ t: "Отклик" });
+    var ar = ranked.slice(0, 40).map(function (r, i) {
+      var s = r.s, hidden = isIid && iidHidden(s);
+      var u = hidden ? "" : safeUrl(s.url);
+      var title = iidTitle(s.title);
+      var src = "";
+      if (!hidden) { var m0 = (s.events || []).filter(function (e) { return e.kind === "material"; })[0]; src = m0 ? (m0.src || "") : hostOf(u); }
+      else src = "‹источник скрыт› · только для расчёта";
+      var cells = [i + 1, dtm(s.t0), (u ? '<a class="pd-src-link" href="' + esc(u) + '">' + esc(title) + "</a>" : '<span class="pd-ev-title">' + esc(title) + "</span>") + (src ? '<div class="pd-ev-sum">' + esc(src) + "</div>" : ""),
+        isIid ? esc((s.countries || []).join(", ")) + '<div class="pd-ev-sum">' + esc(s.sphere || "") + "</div>" : esc((s.sp || []).join(", ") || "—"),
+        nf(s.n, 0), nf(r.i.nch, 0), pill(TL_ST[r.i.st][0], TL_ST[r.i.st][1])];
+      if (isIid) cells.push(r.i.hasResp ? "есть · " + tlDur(r.i.ttr) : "нет");
+      return { cls: r.i.st === "active" ? "pd-row-risk-hi" : "", cells: cells };
+    });
+    if (ar.length) H.push(tbl2(cols, ar, "pd-ev-tbl pd-tight-tbl"));
+    else H.push('<p class="pd-p"><b>По выбранным фильтрам сюжетов не найдено.</b></p>');
+    H.push(endNote2("Таймлайн сюжетов", genAt, isIid));
+    return H.join("\n");
+  }
+
+
+  /* ======================= ГЕНЕРАТОР: ПРОГНОЗ НА 15 СУТОК ======================= */
+  var FC_WIN = { W1: "1–3 суток", W2: "4–7 суток", W3: "8–15 суток" };
+  var FC_FAM = { news: "Негативная повестка Контура", gdelt: "Конфликтные события GDELT", market: "Резкое движение рынков", planned: "Календарь" };
+  var FC_BLOCKS = [
+    ["риск", "Риск", "опубликованные риски: частота выше обычной, данные свежие, навык окна подтверждён"],
+    ["пониженный", "Пониженный", "вероятность ниже обычной частоты"],
+    ["фон", "Фон", "вероятность близка к обычной частоте"],
+    ["навык не подтверждён", "Навык не подтверждён", "на истории модель для этого окна не показала преимущества перед простым базовым прогнозом"],
+    ["устарело", "Устарело", "исходные данные отстают от даты расчёта"]
+  ];
+  function fcProbTone(p) {
+    if (!isNum(p)) return { tone: "slate", color: C_SLATE_D, label: "нет данных" };
+    if (p >= 60) return { tone: "red", color: C_RED, label: "высокая" };
+    if (p >= 40) return { tone: "amber", color: C_AMB, label: "повышенная" };
+    if (p >= 20) return { tone: "amber", color: C_AMB_L, label: "умеренная" };
+    return { tone: "green", color: C_GRN, label: "низкая" };
+  }
+  function fcBlockName(b) { for (var i = 0; i < FC_BLOCKS.length; i++) if (FC_BLOCKS[i][0] === b) return FC_BLOCKS[i][1]; return b || "—"; }
+
+  function buildForecastReport(sec, info) {
+    var D = window.KONTUR_FORECAST_15D || loadJsonSync("forecast_15d.json");
+    if (!D || !D.rows) return null;
+    var LV = window.KONTUR_FORECAST_LIVE || loadJsonSync("live.json") || D.live || {};
+    var chip = document.querySelector("#filters .chip.on");
+    var fam = chip ? chip.getAttribute("data-f") : "all";
+    var famName = { all: "все типы", news: "Контур", gdelt: "GDELT", market: "рынки", planned: "календарь" }[fam] || fam;
+    var rows = D.rows.filter(function (r) { return fam === "all" || !fam || r.family === fam || (fam === "planned" && r.kind === "календарь"); });
+    var filterText = fam && fam !== "all" ? "тип прогноза: " + famName : "фильтры не заданы (все типы: Контур, GDELT, рынки, календарь)";
+    var genAt = dtm(D.computed_at);
+    var asOf = dmy(D.today || info.ymd);
+    var P = D.period || {};
+    var risks = rows.filter(function (r) { return r.publish_block === "риск"; }).sort(function (a, b) { return (b.lift || 0) - (a.lift || 0) || (b.probability || 0) - (a.probability || 0); });
+    var byProb = risks.slice().sort(function (a, b) { return (b.probability || 0) - (a.probability || 0); });
+    var low = rows.filter(function (r) { return r.publish_block === "пониженный"; }).sort(function (a, b) { return (a.lift || 0) - (b.lift || 0); });
+    var blockCnt = {}; FC_BLOCKS.forEach(function (b) { blockCnt[b[0]] = rows.filter(function (r) { return r.publish_block === b[0]; }).length; });
+    var winCnt = {}; ["W1", "W2", "W3"].forEach(function (w) { winCnt[w] = risks.filter(function (r) { return r.window === w; }).length; });
+    var A = LV.all || {}, BF = LV.by_family || {};
+    var hiP = risks.filter(function (r) { return (r.probability || 0) >= 40; });
+    var topLift = risks[0] || null, topP = byProb[0] || null;
+    var planned = rows.filter(function (r) { return r.kind === "календарь"; });
+    var stale = rows.filter(function (r) { return r.publish_block === "устарело"; });
+
+    var H = [];
+    H.push(coverBlock({
+      short: "Прогноз 15 суток", asOf: asOf, genAt: genAt + " (Минск)", asOfLabel: "Данные по", asOf2: dmy(D.data_to),
+      badge: "Открытый раздел · выпуск " + (D.release_id || asOf),
+      title: "Аналитический отчёт: Прогноз на 15 суток",
+      sub: "Раздел «Прогноз на 15 суток»: вероятности всплесков негативной повестки, конфликтных событий и резких движений рынков на горизонтах 1–3, 4–7 и 8–15 суток. Прогнозируются всплески негативной повестки, а не сами события. Документ отвечает на три вопроса: что прогнозируется, почему и что делать дальше.",
+      period: dmy(D.today) + " – " + (rows.length ? dmy(rows.map(function (r) { return r.date_to; }).sort().slice(-1)[0]) : "—") + " (горизонт " + (D.horizon_days || 15) + " суток); история для проверки: " + dmy(P.from || D.data_from) + " – " + dmy(P.to || D.data_to),
+      filters: filterText,
+      toc: [
+        ["1", "Управленческое резюме", "что прогнозируется, почему, что делать дальше; ключевые показатели"],
+        ["2", "Методология и охват данных", "история, источники, определения вероятности, обычной частоты, превышения и точности"],
+        ["3", "Основная часть", "риски по вероятности и превышению, окна, группы прогнозов, точность модели"],
+        ["4", "Диагностика, тренды и ограничения", "факторы рисков, пониженные риски, свежесть данных, выводы"],
+        ["5", "Приложение: опубликованные риски", "риски по убыванию превышения обычной частоты, с пояснениями и действиями"]
+      ]
+    }));
+
+    /* ---------- 1 ---------- */
+    H.push(secHd("1", "Управленческое резюме", "для принятия решений"));
+    H.push('<div class="pd-kpi-row pd-kpi-row-4">' +
+      kpiCell("Опубликованных рисков", nf(risks.length, 0), "из " + nf(rows.length, 0) + " строк прогноза" + (fam && fam !== "all" ? " (фильтр)" : ""), risks.length ? "red" : "green") +
+      kpiCell("Наибольшая вероятность среди рисков", topP ? nf(topP.probability, 0) + " %" : "—", topP ? esc(topP.event) + " · " + dm(topP.date_from) + "–" + dm(topP.date_to) : "", topP ? fcProbTone(topP.probability).tone : "slate") +
+      kpiCell("Наибольшее превышение обычной частоты", topLift ? "×" + nf(topLift.lift, 2) : "—", topLift ? esc(topLift.event) + " · " + nf(topLift.probability, 0) + " % против обычных " + nf(topLift.baseline, 0) + " %" : "", "amber") +
+      kpiCell("Рисков с вероятностью 40 % и выше", nf(hiP.length, 0), "повышенная и высокая вероятность", hiP.length ? "red" : "green") +
+      "</div>");
+    H.push('<div class="pd-kpi-row pd-kpi-row-3">' +
+      kpiCell("Оценка ошибки прогноза (Брайер)", nf(A.brier, 4), "проверено окон: " + nf(A.n != null ? A.n : LV.n_all, 0) + " · базовый прогноз: " + nf(A.brier_clim, 4) + " · чем меньше, тем точнее", "slate") +
+      kpiCell("Выигрыш к базовому прогнозу (BSS)", isNum(A.bss) ? signed(100 * A.bss, 1) + " %" : "—", "насколько модель точнее прогноза по частоте прошлого года", A.bss > 0 ? "green" : "red") +
+      kpiCell("Пониженных рисков", nf(low.length, 0), "вероятность ниже обычной частоты", "green") +
+      "</div>");
+    var what = [];
+    what.push("В выпуске от " + esc(genAt) + " опубликовано <b>" + risks.length + "</b> " + plural(risks.length, "риск", "риска", "рисков") + " из " + rows.length + " строк прогноза: окна 1–3 суток — " + winCnt.W1 + ", 4–7 суток — " + winCnt.W2 + ", 8–15 суток — " + winCnt.W3 + ".");
+    if (risks.length) what.push("Риски с наибольшим превышением обычной частоты: " + risks.slice(0, 4).map(function (r) { return "<b>" + esc(r.event) + "</b> (" + dm(r.date_from) + "–" + dm(r.date_to) + ") — " + nf(r.probability, 0) + " % при обычных " + nf(r.baseline, 0) + " %, ×" + nf(r.lift, 2); }).join("; ") + ".");
+    if (topP) what.push("Самая высокая вероятность среди опубликованных рисков — " + nf(topP.probability, 0) + " %: " + esc(topP.event) + " (" + dmy(topP.date_from) + " – " + dmy(topP.date_to) + ").");
+    if (!risks.length) what.push("Опубликованных рисков по выбранному фильтру нет.");
+    var why = [];
+    risks.slice(0, 3).forEach(function (r) { why.push("<b>" + esc(r.event) + "</b>: " + esc(plainExplain(r.explain || r.signals || ""))); });
+    if (stale.length) why.push("Не опубликованы из-за устаревших исходных данных: " + stale.length + " " + plural(stale.length, "строка", "строки", "строк") + " (в основном конфликтные события GDELT и рынки).");
+    var act = [];
+    var acts = [];
+    risks.forEach(function (r) { (r.actions || []).forEach(function (a) { if (acts.indexOf(a) < 0) acts.push(a); }); });
+    acts.slice(0, 5).forEach(function (a) { act.push(esc(a)); });
+    if (hiP.length) act.push("Приоритет подготовки — риски с вероятностью 40 % и выше: " + hiP.map(function (r) { return esc(r.event) + " (" + dm(r.date_from) + "–" + dm(r.date_to) + ")"; }).join(", ") + ".");
+    act.push("Вероятности — оценка модели, проверенная на истории, а не гарантия; решения принимать с учётом точности модели (раздел 3) и свежести данных.");
+    H.push(execStack(what, why, act));
+
+    /* ---------- 2 ---------- */
+    H.push(secHd("2", "Методология и охват данных", "как получены цифры"));
+    H.push(tblCap("Таблица 2.1. Охват данных"));
+    H.push(tbl2([{ t: "Показатель охвата" }, { t: "Значение", cls: "num" }], [
+      ["Период истории Контура", dmy(P.from || D.data_from) + " – " + dmy(P.to || D.data_to) + " (" + nf(P.days, 0) + " суток)"],
+      ["Материалов в истории", nf(P.materials, 0) + " (медиана " + nf(P.median_per_day, 0) + " в сутки)"],
+      ["Строк прогноза в выпуске / после фильтра", nf(D.rows.length, 0) + " / " + nf(rows.length, 0)],
+      ["Проверенных окон ранее опубликованных выпусков", nf(LV.n_all, 0)],
+      ["Версия прогноза / выпуск", esc(D.version || "—") + " / " + esc(D.release_id || "—")]
+    ]));
+    H.push(tblCap("Таблица 2.2. Определения показателей"));
+    H.push(defsTable([
+      ["Что прогнозируется", "Всплеск негативной повестки: хотя бы в одни сутки окна доля негативных материалов (окрас ≤ −0,2) по теме выше 90-го процентиля своих прошлых 180 суток и таких материалов не меньше 3 за сутки. Для GDELT — всплеск конфликтных событий, для рынков — резкое движение котировки."],
+      ["Вероятность", "Оценка модели, что событие (всплеск) произойдёт в указанном окне, в процентах. Вероятности выше 60 % при малом числе наблюдений публикуются как 60 %."],
+      ["Обычная частота", "Как часто такой всплеск происходил в этом окне в прошлом (базовая частота)."],
+      ["Превышение обычной частоты (lift)", "Отношение вероятности к обычной частоте с поправками: знаменатель сглажен, база не ниже 2 п. п., рост ограничен. Значение 1,2 и выше означает, что вероятность заметно выше обычной."],
+      ["Окна", "W1 — 1–3 суток, W2 — 4–7 суток, W3 — 8–15 суток от даты расчёта. Окно 8–15 суток для GDELT и рынков не публикуется."],
+      ["Блоки публикации", FC_BLOCKS.map(function (b) { return "«" + b[1] + "» — " + b[2]; }).join("; ") + ". Правило риска: превышение ≥ 1,2, свежие данные и подтверждённый навык окна."],
+      ["Оценка ошибки прогноза (Брайер)", "Средний квадрат разницы между заявленной вероятностью и исходом (1 — сбылось, 0 — нет); от 0 до 1, чем меньше, тем точнее."],
+      ["Выигрыш к базовому прогнозу (BSS)", "Насколько оценка ошибки модели меньше, чем у прогноза по частоте прошлого года, в процентах; больше 0 — модель точнее базового прогноза."],
+      ["Навык окна", "Подтверждён, если на истории модель точнее сильнейшего из простых базовых прогнозов."]
+    ]));
+
+    /* ---------- 3 ---------- */
+    H.push(secHd("3", "Основная часть: прогноз в цифрах", "диаграммы и таблицы"));
+    H.push('<h3 class="pd-h3">3.1. Опубликованные риски</h3>');
+    if (byProb.length) {
+      H.push(fig("Рис. 3.1", "Вероятность опубликованных рисков и обычная частота", "риски по убыванию вероятности; цвет — уровень вероятности",
+        svgGroupBars(byProb.map(function (r) { return { label: r.event + " · " + dm(r.date_from) + "–" + dm(r.date_to), a: r.probability || 0, b: r.baseline || 0, colorA: fcProbTone(r.probability).color, colorB: C_SLATE, right: nf(r.probability, 0) + " / " + nf(r.baseline, 0) + " %" }; }), { max: 100, labelW: 250, rightW: 80, rowH: 24 }),
+        "Справа — вероятность / обычная частота. Цвет верхнего столбца: зелёный — ниже 20 %, светло-янтарный — 20–39 %, янтарный — 40–59 %, красный — 60 % и выше.",
+        legend([{ color: C_GRN, label: "< 20 % низкая" }, { color: C_AMB_L, label: "20–39 % умеренная" }, { color: C_AMB, label: "40–59 % повышенная" }, { color: C_RED, label: "≥ 60 % высокая" }, { color: C_SLATE, label: "обычная частота" }])));
+      H.push(fig("Рис. 3.2", "Превышение обычной частоты у опубликованных рисков", "во сколько раз вероятность выше обычной; порог публикации риска — 1,2",
+        svgHBars(risks.map(function (r) { return { label: r.event + " · " + dm(r.date_from) + "–" + dm(r.date_to), value: r.lift || 0, color: (r.lift || 0) >= 2 ? C_RED : C_AMB, right: "×" + nf(r.lift, 2) }; }), { labelW: 250, rightW: 50, dec: 1 }),
+        "Красный — превышение в 2 раза и более, янтарный — от 1 до 2 раз."));
+    }
+    H.push('<div class="pd-fig-pair">' +
+      fig("Рис. 3.3", "Строки прогноза по блокам публикации", "число строк" + (fam && fam !== "all" ? " (фильтр)" : ""),
+        svgHBars(FC_BLOCKS.map(function (b) { return { label: b[1], value: blockCnt[b[0]] || 0, color: b[0] === "риск" ? C_RED : (b[0] === "пониженный" ? C_GRN : (b[0] === "фон" ? C_AMB_L : C_SLATE)) }; }), { w: 340, labelW: 130, rightW: 30 }), "") +
+      fig("Рис. 3.4", "Опубликованные риски по окнам", "число рисков",
+        svgHBars(["W1", "W2", "W3"].map(function (w) { return { label: FC_WIN[w], value: winCnt[w], color: w === "W1" ? C_RED : C_AMB }; }), { w: 340, labelW: 90, rightW: 30 }), "Красный — ближайшее окно 1–3 суток.") +
+      "</div>");
+    H.push(tblCap("Таблица 3.1. Опубликованные риски по убыванию превышения обычной частоты"));
+    if (risks.length) {
+      H.push(tbl2([{ t: "№", cls: "num" }, { t: "Риск" }, { t: "Группа" }, { t: "Окно" }, { t: "Даты", cls: "pd-nowrap" }, { t: "Вероятность", cls: "num" }, { t: "Обычно", cls: "num" }, { t: "Превышение", cls: "num" }],
+        risks.map(function (r, i) { var t = fcProbTone(r.probability); return { cls: (r.probability || 0) >= 40 ? "pd-row-risk-hi" : "", cells: [i + 1, "<b>" + esc(r.event) + "</b>", esc(FC_FAM[r.family] || r.family), FC_WIN[r.window] || esc(r.window), dm(r.date_from) + "–" + dm(r.date_to), '<span class="tc-' + t.tone + '">' + nf(r.probability, 0) + " %</span>", nf(r.baseline, 0) + " %", "×" + nf(r.lift, 2)] }; }), "pd-tight-tbl"));
+    } else H.push('<p class="pd-p">Опубликованных рисков нет.</p>');
+
+    H.push('<h3 class="pd-h3">3.2. Точность модели на проверенных окнах</h3>');
+    var fams = [["news", "Негативная повестка Контура"], ["gdelt", "Конфликтные события GDELT"], ["market", "Резкое движение рынков"]];
+    H.push(tblCap("Таблица 3.2. Точность по группам прогнозов"));
+    H.push(tbl2([{ t: "Группа" }, { t: "Проверено окон", cls: "num" }, { t: "Оценка ошибки (Брайер)", cls: "num" }, { t: "Базовый прогноз", cls: "num" }, { t: "Выигрыш BSS", cls: "num" }, { t: "Доля сбывшихся при p ≥ 50 %", cls: "num" }],
+      [["Все группы", A]].concat(fams.map(function (f) { return [f[1], BF[f[0]] || {}]; })).map(function (x) {
+        var a = x[1] || {};
+        return [esc(x[0]), nf(a.n, 0), nf(a.brier, 4), nf(a.brier_clim, 4), isNum(a.bss) ? '<span class="' + (a.bss > 0 ? "tc-green" : "tc-red") + '">' + signed(100 * a.bss, 1) + " %</span>" : "—", isNum(a.hit_p50) ? nf(100 * a.hit_p50, 1) + " % (" + nf(a.n_p50, 0) + ")" : "—"];
+      })));
+    H.push('<p class="pd-sub-note">' + esc(LV.note || "Сверяются только истекшие окна ранее опубликованных выпусков.") + " В скобках — число прогнозов с вероятностью 50 % и выше.</p>");
+
+    /* ---------- 4 ---------- */
+    H.push('<div class="pd-page-break"></div>');
+    H.push(secHd("4", "Диагностика, тренды и ограничения", "факторы и свежесть"));
+    if (risks.length) {
+      H.push('<h3 class="pd-h3">4.1. На чём держатся основные риски</h3>');
+      H.push(tblCap("Таблица 4.1. Сигналы и главные признаки рисков"));
+      H.push(tbl2([{ t: "Риск / окно" , w: "24%" }, { t: "Сигналы" }, { t: "Главные признаки" }],
+        risks.slice(0, 8).map(function (r) {
+          var top = ((r.contrib || {}).top || []).slice(0, 3).map(function (x) { return esc(x.f) + (isNum(x.share) ? " (" + nf(100 * x.share, 0) + " % вклада)" : ""); }).join("; ");
+          return ["<b>" + esc(r.event) + "</b><div class=\"pd-ev-sum\">" + dm(r.date_from) + "–" + dm(r.date_to) + " · " + (FC_WIN[r.window] || "") + "</div>", esc(plainExplain(r.signals || r.explain || "")), top || "—"];
+        }), "pd-tight-tbl"));
+    }
+    if (low.length) {
+      H.push('<h3 class="pd-h3">4.2. Пониженные риски</h3>');
+      H.push(fig("Рис. 4.1", "Пониженные риски: вероятность и обычная частота", "вероятность ниже обычной частоты",
+        svgGroupBars(low.slice(0, 12).map(function (r) { return { label: r.event + " · " + dm(r.date_from) + "–" + dm(r.date_to), a: r.probability || 0, b: r.baseline || 0, colorA: C_GRN, colorB: C_SLATE, right: nf(r.probability, 0) + " / " + nf(r.baseline, 0) + " %" }; }), { max: 100, labelW: 250, rightW: 80 }),
+        "Зелёный — вероятность, серый — обычная частота.", legend([{ color: C_GRN, label: "вероятность" }, { color: C_SLATE, label: "обычная частота" }])));
+    }
+    H.push('<h3 class="pd-h3">4.3. Ограничения</h3>');
+    H.push(ulList([
+      "Регионы и темы определяются словарным поиском по заголовку и тезисам материалов.",
+      "GDELT (открытая база мировых новостей; коды конфликтных событий 14–20) и рыночные ряды — отдельные строки только на 1–7 суток." ,
+      "Строки с устаревшими исходными данными и окна с неподтверждённым навыком не публикуются как риски.",
+      "Вероятности — оценка модели, проверенная на истории; не гарантия и не инвестиционная рекомендация."
+    ]));
+    H.push('<h3 class="pd-h3">4.4. Выводы и рекомендации</h3>');
+    var concl = [];
+    concl.push("<b>Итог:</b> опубликовано " + risks.length + " " + plural(risks.length, "риск", "риска", "рисков") + (topLift ? "; наибольшее превышение обычной частоты — " + esc(topLift.event) + " (×" + nf(topLift.lift, 2) + ")" : "") + ".");
+    if (isNum(A.bss)) concl.push("<b>Точность:</b> выигрыш модели к базовому прогнозу " + signed(100 * A.bss, 1) + " % по " + nf(A.n, 0) + " проверенным окнам.");
+    concl.push("<b>Пониженные риски:</b> " + low.length + " " + plural(low.length, "строка", "строки", "строк") + " с вероятностью ниже обычной.");
+    concl.push("<b>Рекомендация:</b> готовиться прежде всего к рискам ближайшего окна и рискам с вероятностью 40 % и выше; перепроверять прогноз после каждого нового выпуска.");
+    H.push(ulList(concl));
+
+    /* ---------- 5 ---------- */
+    H.push(secHd("5", "Приложение: опубликованные риски", "по убыванию превышения"));
+    H.push('<p class="pd-p">Опубликованные риски' + (fam && fam !== "all" ? " с учётом фильтра (" + esc(filterText) + ")" : "") + " по убыванию превышения обычной частоты, как в разделе. Пояснения приведены понятными формулировками.</p>");
+    if (risks.length) {
+      H.push(tbl2([{ t: "№", cls: "num" }, { t: "Риск и окно", w: "22%" }, { t: "Пояснение" }, { t: "Вероятность", cls: "num" }, { t: "Превышение", cls: "num" }, { t: "Рекомендуемые действия" }],
+        risks.map(function (r, i) {
+          var t = fcProbTone(r.probability);
+          return { cls: (r.probability || 0) >= 40 ? "pd-row-risk-hi" : "", cells: [i + 1, "<b>" + esc(r.event) + "</b><div class=\"pd-ev-sum\">" + dmy(r.date_from) + " – " + dmy(r.date_to) + " · " + (FC_WIN[r.window] || "") + "</div><div class=\"pd-ev-sum\">" + esc(r.source || "") + "</div>",
+            esc(plainExplain(r.explain || "")), '<span class="tc-' + t.tone + '">' + nf(r.probability, 0) + " %</span><div class=\"pd-ev-sum\">обычно " + nf(r.baseline, 0) + " %</div>", "×" + nf(r.lift, 2), esc((r.actions || []).join(" ")) || "—"] };
+        }), "pd-ev-tbl pd-tight-tbl"));
+    } else H.push('<p class="pd-p"><b>Опубликованных рисков по выбранному фильтру нет.</b></p>');
+    if (planned.length) {
+      H.push(tblCap("Таблица 5.1. Плановые события календаря"));
+      H.push(tbl2([{ t: "Дата" }, { t: "Событие" }, { t: "Пояснение" }], planned.map(function (r) { return [dmy(r.date_from), esc(r.event), esc(r.explain || "")]; })));
+    }
+    H.push(endNote2("Прогноз на 15 суток", genAt, false));
+    return H.join("\n");
+  }
+
+  REPORT_BUILDERS.tension_karta = { build: buildTensionReport, title: "Аналитический отчёт: Карта напряжённости" };
+  REPORT_BUILDERS.bpla_analitika = { build: buildBplaReport, title: "Аналитический отчёт: Аналитика транзита БПЛА" };
+  REPORT_BUILDERS.iid_100 = { build: buildIidReport, title: "Аналитический отчёт: ИИД-100" };
+  REPORT_BUILDERS.timeline = { build: buildTimelineReport, title: "Аналитический отчёт: Таймлайн сюжетов" };
+  REPORT_BUILDERS.prognoz_15d = { build: buildForecastReport, title: "Аналитический отчёт: Прогноз на 15 суток" };
 
   REPORT_BUILDERS.vpo_mir = { build: buildVpoReport, title: "Аналитический отчёт: ВПО (мир)" };
 
