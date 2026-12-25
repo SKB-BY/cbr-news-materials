@@ -5,8 +5,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 1258,
+"evidence_count": 1259,
 "evidence": [
+{
+"url": "https://rg.ru/2026/12/25/ukrainskij-robopes-vrezalsia-v-zabor-i-byl-unichtozhen-dronom-vs-rf.html",
+"published_at": "2026-12-25T11:34:04Z",
+"quote": "Российские военные уничтожили боевого робопса ВСУ."
+},
 {
 "url": "https://tass.ru/proisshestviya/28452833",
 "published_at": "2026-12-25T06:29:37Z",
@@ -26,11 +31,6 @@
 "url": "https://focus.ua/voennye-novosti/779384-nastuplenie-rf-na-zaporozhe-byl-mehanizirovannyy-shturm-maloy-tokmachki",
 "published_at": "2026-12-24T13:22:05Z",
 "quote": "ВСУ местами создали зону контроля шириной до 50 км, в которой сразу обнаруживают движение вражеской пехоты и наносят поражение, и \"фактически к нашим боевым порядкам никто не доезжает\"."
-},
-{
-"url": "https://tvzvezda.ru/news/202612241135-lHMxK.html",
-"published_at": "2026-12-24T10:54:01Z",
-"quote": "Морпехи «Центра» отработали противодействие ударам беспилотников ВСУ"
 }
 ],
 "sentiment": {
@@ -85,8 +85,13 @@
 "to": "ent_28fea1c77915c37a",
 "type": "применение",
 "event_date": null,
-"evidence_count": 256,
+"evidence_count": 257,
 "evidence": [
+{
+"url": "https://rg.ru/2026/12/25/ukrainskij-robopes-vrezalsia-v-zabor-i-byl-unichtozhen-dronom-vs-rf.html",
+"published_at": "2026-12-25T11:34:04Z",
+"quote": "Украинский робопес врезался в забор и был уничтожен дроном ВС РФ."
+},
 {
 "url": "https://vpk.name/news/1182474_zamministra_oborony_rossii_perechislil_luchshie_otechestvennye_bespilotniki.html",
 "published_at": "2026-12-23T21:00:01Z",
@@ -106,11 +111,6 @@
 "url": "https://focus.ua/voennye-novosti/779255-raketnye-udary-po-kievu-sovetnik-zelenskogo-nameknul-chto-rf-mogla-popytatsya-atakovat-kievskuyu-ges",
 "published_at": "2026-12-23T11:51:58Z",
 "quote": "ВОЕННЫЙ ФОКУС РОССИЙСКО-УКРАИНСКАЯ ВОЙНА ОБСТРЕЛЫ ГОРОДОВ УКРАИНЫ УДАРЫ ВС РФ ПО ЭНЕРГООБЪЕКТАМ УКРАИНЫ"
-},
-{
-"url": "https://t.me/mod_russia/70223",
-"published_at": "2026-12-23T09:42:15Z",
-"quote": "✈️ Оперативно-тактической авиацией, ударными БПЛА, ракетными войсками и артиллерией группировок войск ВС РФ нанесено поражение объектам энергетической, транспортной инфраструктуры, используемым в и..."
 }
 ],
 "sentiment": {
@@ -485,7 +485,7 @@
 "to": "ent_ff878af017a8077e",
 "type": "поставка",
 "event_date": null,
-"evidence_count": 36,
+"evidence_count": 37,
 "evidence": [
 {
 "url": "https://t.me/newsby_btrc/212728",
@@ -525,8 +525,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 32,
+"evidence_count": 33,
 "evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use",
+"published_at": "2026-12-25T10:31:00Z",
+"quote": "com/updates#ukraine\">statement, “Starshield and Starlink in Ukraine”</a>, says SpaceX learned in mid-October that the lines could be being used for drone warfare."
+},
 {
 "url": "https://aerotime.aero/articles/elon-musk-spacex-ukraine-starlink-access-constrained",
 "published_at": "2026-12-24T09:42:37Z",
@@ -546,11 +551,6 @@
 "url": "https://t.me/milinfolive/184867",
 "published_at": "2026-12-16T16:32:58Z",
 "quote": "Уничтожение аэростата ВСУ, несущего FPV-дрон с терминалом Starlink зенитным дроном 50-й ОБрБпС \"Варяг\"."
-},
-{
-"url": "https://t.me/nm_dnr/16338",
-"published_at": "2026-12-16T08:01:19Z",
-"quote": "📹 150 мсд уничтожила ПУ БЛА, антенны связи и три Starlink ВСУ"
 }
 ],
 "sentiment": {
@@ -800,6 +800,46 @@
 }
 },
 {
+"id": "rel_bea22910e53be5ce",
+"from": "ent_88b9583e076cfd82",
+"to": "ent_3fbad649a9f64883",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 24,
+"evidence": [
+{
+"url": "https://onalert.gr/kosmos/tourkia/s-400-se-ekseliksi-i-metafora-tou-rosikou-systimatos-apo-tin-tourkia-pros-tin-indonisia/842316",
+"published_at": "2026-12-25T07:58:43Z",
+"quote": "S-400’LER ENDONEZYA’YA GİDİYOR Milli Savunma Bakanlığının S-400’lerin sahipliğinden çıkma sürecini başlattığını duyurmasının ardından Reuters, Türkiye’nin Rus yapımı hava savunma sistemlerinin Endonezya’ya transfer sürecinin başladığını bil"
+},
+{
+"url": "https://haberkibris.com/reuters-turkiye-s-400leri-endonezyaya-transfer-ediyor-0926-2026-12-25.html",
+"published_at": "2026-12-25T07:26:00Z",
+"quote": "Reuters: “Türkiye S-400'leri Endonezya'ya transfer ediyor”"
+},
+{
+"url": "https://onalert.gr/kosmos/tourkia/s-400-thema-oron-i-metafora-tous-apo-tin-tourkia-stin-indonisia-metadidei-to-reuters/842299",
+"published_at": "2026-12-25T05:07:45Z",
+"quote": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say https://t."
+},
+{
+"url": "https://tvzvezda.ru/news/20261225123-r8IUF.html",
+"published_at": "2026-12-24T22:31:44Z",
+"quote": "Турция приступила к упаковке компонентов российских зенитных ракетных комплексов С-400 для последующей передачи Индонезии."
+},
+{
+"url": "https://rg.ru/2026/12/24/reuters-turciia-otdast-indonezii-rossijskie-s-400-ot-kotoryh-otkazalas-sama.html",
+"published_at": "2026-12-24T20:52:06Z",
+"quote": "Турция передаст Индонезии российские зенитно-ракетные комплексы С-400, от которых ранее отказалась сама."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_a7c54e65ef7435a3",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_61cfa3db2af82321",
@@ -840,41 +880,41 @@
 }
 },
 {
-"id": "rel_bea22910e53be5ce",
-"from": "ent_88b9583e076cfd82",
-"to": "ent_3fbad649a9f64883",
+"id": "rel_2ec954c0ab6a224a",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_76aae9f116d88191",
 "type": "поставка",
 "event_date": null,
-"evidence_count": 23,
+"evidence_count": 22,
 "evidence": [
 {
-"url": "https://onalert.gr/kosmos/tourkia/s-400-se-ekseliksi-i-metafora-tou-rosikou-systimatos-apo-tin-tourkia-pros-tin-indonisia/842316",
-"published_at": "2026-12-25T07:58:43Z",
-"quote": "S-400’LER ENDONEZYA’YA GİDİYOR Milli Savunma Bakanlığının S-400’lerin sahipliğinden çıkma sürecini başlattığını duyurmasının ardından Reuters, Türkiye’nin Rus yapımı hava savunma sistemlerinin Endonezya’ya transfer sürecinin başladığını bil"
+"url": "https://news.by/news/v_mire/ssha-postavyat-stranam-nato-rakety-dlya-patriot-s-posleduyuschey-peredachey-ukraine",
+"published_at": "2026-12-25T14:43:07Z",
+"quote": "США поставят странам НАТО ракеты для Patriot с последующей передачей Украине"
 },
 {
-"url": "https://onalert.gr/kosmos/tourkia/s-400-thema-oron-i-metafora-tous-apo-tin-tourkia-stin-indonisia-metadidei-to-reuters/842299",
-"published_at": "2026-12-25T05:07:45Z",
-"quote": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say https://t."
+"url": "https://t.me/newsby_btrc/212749",
+"published_at": "2026-12-25T06:41:01Z",
+"quote": "Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине"
 },
 {
-"url": "https://tvzvezda.ru/news/20261225123-r8IUF.html",
-"published_at": "2026-12-24T22:31:44Z",
-"quote": "Турция приступила к упаковке компонентов российских зенитных ракетных комплексов С-400 для последующей передачи Индонезии."
+"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
+"published_at": "2026-12-25T01:09:23Z",
+"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
 },
 {
-"url": "https://rg.ru/2026/12/24/reuters-turciia-otdast-indonezii-rossijskie-s-400-ot-kotoryh-otkazalas-sama.html",
-"published_at": "2026-12-24T20:52:06Z",
-"quote": "Турция передаст Индонезии российские зенитно-ракетные комплексы С-400, от которых ранее отказалась сама."
+"url": "https://rg.ru/2026/12/25/tramp-otvetil-na-vopros-o-peredache-ukraine-raket-dlia-patriot.html",
+"published_at": "2026-12-25T00:41:02Z",
+"quote": "Соединенные Штаты передадут Украине через европейских союзников по НАТО ракеты для систем ПВО Patriot."
 },
 {
-"url": "https://ria.ru/20261224/turtsija-2141142638.html",
-"published_at": "2026-12-24T20:44:35Z",
-"quote": "Турция готовится к передаче Индонезии российских С-400, сообщили СМИ"
+"url": "https://theaviationist.com/2026/12/23/us-lawmakers-call-for-sale-100-f-16s-to-ukraine",
+"published_at": "2026-12-23T19:04:08Z",
+"quote": "” The lawmakers are proposing a sale either directly to Ukraine or to NATO allies that would subsequently transfer the fighters to Kyiv."
 }
 ],
 "sentiment": {
-"score_pm1": 0.0,
+"score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -911,6 +951,46 @@
 "url": "https://focus.ua/voennye-novosti/777751-dron-geran-6-budet-razvivat-skorost-do-700-km-ch-podrobnosti",
 "published_at": "2026-12-10T08:15:22Z",
 "quote": "2026 в 10:15 7 Вооруженные силы РФ в скором времени получат реактивные дроны \"Герань-6\" (иллюстративное фото) | Фото: Фокус 1-2 декабря реактивные \"Герани\" РФ пробили систему ПВО Киева и нанесли удары по зданию университета им."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_94a004dd432484e5",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 21,
+"evidence": [
+{
+"url": "https://t.me/newsby_btrc/212772",
+"published_at": "2026-12-25T13:42:02Z",
+"quote": "Генеральный секретарь НАТО Марк Рютте заявил, что финские военные сбили в воздушном пространстве страны объект, который с высокой долей вероятности был российской крылатой ракетой"
+},
+{
+"url": "https://defence-blog.com/finland-says-it-shot-down-a-russian-kh-101-cruise-missile",
+"published_at": "2026-12-25T11:56:54Z",
+"quote": "The object that a Finnish fighter jet shot down over central Finland on Wednesday was “highly likely” a Russian Kh-101 cruise missile carrying explosives, Finnish President Alexander Stubb said Friday, two days after it crossed the border f"
+},
+{
+"url": "https://cyprus-mail.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-a-russian-cruise-missile",
+"published_at": "2026-12-25T11:01:58Z",
+"quote": "Finland’s air force said on Wednesday that one of its fighter jets shot down over a forest an object that crossed the NATO alliance member’s border from Russia."
+},
+{
+"url": "https://ukdefencejournal.org.uk/nato-jets-identify-russian-fighters-over-the-baltic",
+"published_at": "2026-12-23T17:00:26Z",
+"quote": "Italian jets flying from Šiauliai shot down a drone that violated Lithuanian airspace in September, which NATO Secretary General Mark Rutte called collective defence in action, and the alliance has stepped up its presence over the region un"
+},
+{
+"url": "https://irishnews.com/news/world/fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace-UW2ZTOQYRJOBDA2MFNHMV4XS3Q",
+"published_at": "2026-12-23T14:32:16Z",
+"quote": "Poland has urged its Nato partners to consider shooting down missiles and drones threatening the alliance’s territory after three Russian missiles struck Polish territory last month just as European troops were holding military exercises."
 }
 ],
 "sentiment": {
@@ -1031,46 +1111,6 @@
 "url": "https://aviation21.ru/minoborony-rf-poluchilo-vtoruyu-v-2026-godu-partiyu-istrebitelej-su-30sm2",
 "published_at": "2026-12-18T09:28:45Z",
 "quote": "Минобороны РФ получило вторую в 2026 году партию истребителей Су-30СМ2"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_2ec954c0ab6a224a",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_76aae9f116d88191",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 20,
-"evidence": [
-{
-"url": "https://t.me/newsby_btrc/212749",
-"published_at": "2026-12-25T06:41:01Z",
-"quote": "Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине"
-},
-{
-"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
-"published_at": "2026-12-25T01:09:23Z",
-"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
-},
-{
-"url": "https://rg.ru/2026/12/25/tramp-otvetil-na-vopros-o-peredache-ukraine-raket-dlia-patriot.html",
-"published_at": "2026-12-25T00:41:02Z",
-"quote": "Соединенные Штаты передадут Украине через европейских союзников по НАТО ракеты для систем ПВО Patriot."
-},
-{
-"url": "https://twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
-"published_at": "2026-12-22T22:34:51Z",
-"quote": "The United Kingdom, which has retired nearly all of its Tranche 1 Typhoons, ruled out giving the jets to Ukraine and decided that supporting the F-16 transfer from various NATO countries was the better play."
-},
-{
-"url": "https://focus.ua/voennye-novosti/779093-istrebiteli-f-16-dlya-ukrainy-v-kongresse-ssha-prizvali-prodat-vvs-vsu-100-samoletov",
-"published_at": "2026-12-22T09:31:11Z",
-"quote": "Самолеты, по мнению конгрессменов, можно продать напрямую Украине или какой-либо из стран НАТО, чтобы затем их передали ВВС ВСУ в рамках программы PURL или других механизмов помощи."
 }
 ],
 "sentiment": {
@@ -1315,46 +1355,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_94a004dd432484e5",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_28fea1c77915c37a",
-"type": "применение",
-"event_date": null,
-"evidence_count": 18,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/nato-jets-identify-russian-fighters-over-the-baltic",
-"published_at": "2026-12-23T17:00:26Z",
-"quote": "Italian jets flying from Šiauliai shot down a drone that violated Lithuanian airspace in September, which NATO Secretary General Mark Rutte called collective defence in action, and the alliance has stepped up its presence over the region un"
-},
-{
-"url": "https://irishnews.com/news/world/fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace-UW2ZTOQYRJOBDA2MFNHMV4XS3Q",
-"published_at": "2026-12-23T14:32:16Z",
-"quote": "Poland has urged its Nato partners to consider shooting down missiles and drones threatening the alliance’s territory after three Russian missiles struck Polish territory last month just as European troops were holding military exercises."
-},
-{
-"url": "https://tvzvezda.ru/news/20261222814-9Jrw9.html",
-"published_at": "2026-12-22T05:19:11Z",
-"quote": "На удары противника российская армия отвечает атаками на центры принятия решений, предприятия и склады, которые ВСУ используют вместе со специалистами НАТО."
-},
-{
-"url": "https://cyprus-mail.com/2026/12/21/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
-"published_at": "2026-12-21T18:36:00Z",
-"quote": "Three ships were struck on Friday by air drones launched by Russia from the Crimean peninsula, Romanian President Nicusor Dan said, the latest in a series of strikes off the coasts of NATO members Romania and Bulgaria that have left dozens "
-},
-{
-"url": "https://foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
-"published_at": "2026-12-19T17:54:06Z",
-"quote": "com/world/drone-strikes-apartment-building-nato-member-romania-russia-attacks-neighboring-ukraine\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>DRONE STRIKES APARTMENT BUILDING IN NATO MEMBER ROMANIA AS RUSSIA ATTACKS NEIGHBORING UKRAI"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -1640,6 +1640,46 @@
 }
 },
 {
+"id": "rel_8ce93377b6096661",
+"from": "ent_14d1757585b55c53",
+"to": "ent_ea737724a72411d4",
+"type": "применение",
+"event_date": null,
+"evidence_count": 16,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use",
+"published_at": "2026-12-25T10:31:00Z",
+"quote": "com/updates#ukraine\">statement, “Starshield and Starlink in Ukraine”</a>, says SpaceX learned in mid-October that the lines could be being used for drone warfare."
+},
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
+"published_at": "2026-12-23T19:12:10Z",
+"quote": "At the heart of the confusion is the distinction between Starlink, SpaceX’s commercial internet service, which Musk says cannot be used for offensive military attacks, and Starshield , a military service provided to the U."
+},
+{
+"url": "https://defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
+"published_at": "2026-12-23T19:12:10Z",
+"quote": "At the heart of the confusion is the distinction between Starlink, SpaceX’s commercial internet service, which Musk says cannot be used for offensive military attacks, and Starshield , a military service provided to the U."
+},
+{
+"url": "https://c4isrnet.com/battlefield-tech/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
+"published_at": "2026-12-23T19:12:10Z",
+"quote": "At the heart of the confusion is the distinction between Starlink, SpaceX’s commercial internet service, which Musk says cannot be used for offensive military attacks, and Starshield , a military service provided to the U."
+},
+{
+"url": "https://ukdefencejournal.org.uk/streeting-raised-starlink-disruption-in-ukraine-with-hegseth",
+"published_at": "2026-12-11T18:00:25Z",
+"quote": "Defence Secretary Wes Streeting has raised concerns about disruption to Starlink and Starshield satellite services used by Ukrainian forces directly with his US counterpart, Pete Hegseth, according to Hansard ."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_b45bf2e248ac02cd",
 "from": "ent_76aae9f116d88191",
 "to": "ent_f1c6d57cb1dda813",
@@ -1717,6 +1757,46 @@
 "score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_0adaa5890cc9097b",
+"from": "ent_76aae9f116d88191",
+"to": "ent_86a408b5b14fa5a6",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 15,
+"evidence": [
+{
+"url": "https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery",
+"published_at": "2026-12-25T12:52:25Z",
+"quote": "Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery"
+},
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/18/8068420",
+"published_at": "2026-12-18T16:20:00Z",
+"quote": "Zelenskyy previously addressed the United States, stressing that supplies of interceptor missiles for Patriot systems, which help shoot down Russian ballistic missiles, are critical for Ukraine."
+},
+{
+"url": "https://twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
+"published_at": "2026-12-18T01:06:00Z",
+"quote": "Ukrainian forces have struggled this year to get new deliveries of interceptors for their Patriot systems , severely limiting their ability to respond to continued ballistic barrages from Russia, as well as other aerial threats."
+},
+{
+"url": "https://belvpo.com/polskaya-dilemma",
+"published_at": "2026-12-08T14:44:29Z",
+"quote": "При этом из купленных 208 ракет PAC-3, некоторое количество было передано Украине."
+},
+{
+"url": "https://kyivpost.com/post/92158",
+"published_at": "2026-12-05T12:38:00Z",
+"quote": "Hegseth Holding Up Transfer of 60 Ally-Funded Patriot Missiles to Ukraine"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -1831,46 +1911,6 @@
 "url": "https://ukdefencejournal.org.uk/ukraine-says-it-hit-five-russian-jets-at-major-air-base",
 "published_at": "2026-11-27T06:00:18Z",
 "quote": "Ukrainian forces struck Savasleyka air base in Russia’s Nizhny Novgorod region, hitting three MiG-31 fighters and two Su-34 fighter-bombers that will be unable to fly for some time, according to Ukraine’s General Staff ."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_8ce93377b6096661",
-"from": "ent_14d1757585b55c53",
-"to": "ent_ea737724a72411d4",
-"type": "применение",
-"event_date": null,
-"evidence_count": 15,
-"evidence": [
-{
-"url": "https://militarytimes.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
-"published_at": "2026-12-23T19:12:10Z",
-"quote": "At the heart of the confusion is the distinction between Starlink, SpaceX’s commercial internet service, which Musk says cannot be used for offensive military attacks, and Starshield , a military service provided to the U."
-},
-{
-"url": "https://defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
-"published_at": "2026-12-23T19:12:10Z",
-"quote": "At the heart of the confusion is the distinction between Starlink, SpaceX’s commercial internet service, which Musk says cannot be used for offensive military attacks, and Starshield , a military service provided to the U."
-},
-{
-"url": "https://c4isrnet.com/battlefield-tech/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
-"published_at": "2026-12-23T19:12:10Z",
-"quote": "At the heart of the confusion is the distinction between Starlink, SpaceX’s commercial internet service, which Musk says cannot be used for offensive military attacks, and Starshield , a military service provided to the U."
-},
-{
-"url": "https://ukdefencejournal.org.uk/streeting-raised-starlink-disruption-in-ukraine-with-hegseth",
-"published_at": "2026-12-11T18:00:25Z",
-"quote": "Defence Secretary Wes Streeting has raised concerns about disruption to Starlink and Starshield satellite services used by Ukrainian forces directly with his US counterpart, Pete Hegseth, according to Hansard ."
-},
-{
-"url": "https://unian.net/war/ogranicheniya-starlink-v-ukraine-ukraina-i-strany-nato-ishchut-alternativu-13577730.html",
-"published_at": "2026-12-02T00:29:00Z",
-"quote": "Издание отмечает, что на данный момент Starlink и Starshield остаются чрезвычайно важными для возможности Украины управлять дронами за пределами досягаемости оптоволоконных кабелей – как для нанесения ударов, так и для противовоздушной обор"
 }
 ],
 "sentiment": {
@@ -1997,46 +2037,6 @@
 "score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_0adaa5890cc9097b",
-"from": "ent_76aae9f116d88191",
-"to": "ent_86a408b5b14fa5a6",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 14,
-"evidence": [
-{
-"url": "https://pravda.com.ua/eng/news/2026/12/18/8068420",
-"published_at": "2026-12-18T16:20:00Z",
-"quote": "Zelenskyy previously addressed the United States, stressing that supplies of interceptor missiles for Patriot systems, which help shoot down Russian ballistic missiles, are critical for Ukraine."
-},
-{
-"url": "https://twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
-"published_at": "2026-12-18T01:06:00Z",
-"quote": "Ukrainian forces have struggled this year to get new deliveries of interceptors for their Patriot systems , severely limiting their ability to respond to continued ballistic barrages from Russia, as well as other aerial threats."
-},
-{
-"url": "https://belvpo.com/polskaya-dilemma",
-"published_at": "2026-12-08T14:44:29Z",
-"quote": "При этом из купленных 208 ракет PAC-3, некоторое количество было передано Украине."
-},
-{
-"url": "https://kyivpost.com/post/92158",
-"published_at": "2026-12-05T12:38:00Z",
-"quote": "Hegseth Holding Up Transfer of 60 Ally-Funded Patriot Missiles to Ukraine"
-},
-{
-"url": "https://overtdefense.com/2026/12/04/european-union-releases-e1-8-billion-in-ukrainian-air-defense-funding",
-"published_at": "2026-12-04T19:00:12Z",
-"quote": "” While no further information was provided on when it might be delivered alongside its interceptor missiles, the SAMP/T NG would provide a complement to the Patriot missiles that currently are the mainstay of Ukrainian efforts to intercept"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -3960,6 +3960,46 @@
 }
 },
 {
+"id": "rel_05fbf29fdc58ad89",
+"from": "ent_ea737724a72411d4",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 9,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use",
+"published_at": "2026-12-25T10:31:00Z",
+"quote": "com/updates#ukraine\">statement, “Starshield and Starlink in Ukraine”</a>, says SpaceX learned in mid-October that the lines could be being used for drone warfare."
+},
+{
+"url": "https://eadaily.com/ru/news/2026/11/27/vsu-teryayut-udarnye-drony-i-otmenyayut-ataki-the-kyiv-independent",
+"published_at": "2026-11-27T23:28:00Z",
+"quote": "Иллюстрация: Александр Коц / Telegram ВСУ несут серьезные потери ударных беспилотников средней дальности и вынуждены отменять часть запланированных атак из-за американских ограничений на работу спутниковой системы связи Starshield."
+},
+{
+"url": "https://kyivindependent.com/starshield-speed-restrictions-apply-only-to-russian-occupied-territories-hamper-ukraines-middle-strike-campaign-military-sources-say",
+"published_at": "2026-11-27T18:12:22Z",
+"quote": "Starshield speed restrictions apply only to Russian-occupied territories, hamper Ukraine's middle strike campaign, military sources say"
+},
+{
+"url": "https://unian.net/war/ogranichenie-skorosti-starlink-mask-oproverg-svoyu-prichastnost-13565382.html",
+"published_at": "2026-11-19T20:35:00Z",
+"quote": "Ранее УНИАН сообщал, что один из офицеров, участвовавший в операции, рассказал The Times, что удары по Крымскому мосту доказали, что Украина больше не нуждается в сетях Starlink и Starshield Илона Маска для проведения ударных миссий."
+},
+{
+"url": "https://focus.ua/voennye-novosti/775227-udar-po-krymskomu-mostu-letayushchie-modemy-vsu-zamenili-starlink-podrobnosti",
+"published_at": "2026-11-18T20:46:47Z",
+"quote": "Украина смогла обойтись без американских Starlink/Starshield во время удара по Крымскому мосту."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_1001a1c03e5746b5",
 "from": "ent_78f1ace85264a541",
 "to": "ent_76aae9f116d88191",
@@ -4640,46 +4680,6 @@
 }
 },
 {
-"id": "rel_05fbf29fdc58ad89",
-"from": "ent_ea737724a72411d4",
-"to": "ent_76aae9f116d88191",
-"type": "применение",
-"event_date": null,
-"evidence_count": 8,
-"evidence": [
-{
-"url": "https://eadaily.com/ru/news/2026/11/27/vsu-teryayut-udarnye-drony-i-otmenyayut-ataki-the-kyiv-independent",
-"published_at": "2026-11-27T23:28:00Z",
-"quote": "Иллюстрация: Александр Коц / Telegram ВСУ несут серьезные потери ударных беспилотников средней дальности и вынуждены отменять часть запланированных атак из-за американских ограничений на работу спутниковой системы связи Starshield."
-},
-{
-"url": "https://kyivindependent.com/starshield-speed-restrictions-apply-only-to-russian-occupied-territories-hamper-ukraines-middle-strike-campaign-military-sources-say",
-"published_at": "2026-11-27T18:12:22Z",
-"quote": "Starshield speed restrictions apply only to Russian-occupied territories, hamper Ukraine's middle strike campaign, military sources say"
-},
-{
-"url": "https://unian.net/war/ogranichenie-skorosti-starlink-mask-oproverg-svoyu-prichastnost-13565382.html",
-"published_at": "2026-11-19T20:35:00Z",
-"quote": "Ранее УНИАН сообщал, что один из офицеров, участвовавший в операции, рассказал The Times, что удары по Крымскому мосту доказали, что Украина больше не нуждается в сетях Starlink и Starshield Илона Маска для проведения ударных миссий."
-},
-{
-"url": "https://focus.ua/voennye-novosti/775227-udar-po-krymskomu-mostu-letayushchie-modemy-vsu-zamenili-starlink-podrobnosti",
-"published_at": "2026-11-18T20:46:47Z",
-"quote": "Украина смогла обойтись без американских Starlink/Starshield во время удара по Крымскому мосту."
-},
-{
-"url": "https://belvpo.com/ekzistenczialnyj-vopros",
-"published_at": "2026-11-18T10:14:52Z",
-"quote": "Островитяне инсайдят, что ВСУ провели недавние удары по Крымскому мосту без использования американской системы Starlink/Starshield."
-}
-],
-"sentiment": {
-"score_pm1": -0.4,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_ff09bd6c59617ad9",
 "from": "ent_461f895cd3ecdc32",
 "to": "ent_2ea283e971c4fe16",
@@ -5237,6 +5237,46 @@
 "score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_ff714d058751cb54",
+"from": "ent_c4d02534cbe847ba",
+"to": "ent_ea737724a72411d4",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 7,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use",
+"published_at": "2026-12-25T10:31:00Z",
+"quote": "</p> <h2 id=\"spacex-says-the-air-force-contract-bars-drone-use-on-ukraines-lines\">SpaceX Says the Air Force Contract Bars Drone Use on Ukraine’s Lines</h2> <p>SpaceX says the Air Force Commercial Satellite Communications Office contracted a"
+},
+{
+"url": "https://aerotime.aero/articles/elon-musk-spacex-ukraine-starlink-access-constrained",
+"published_at": "2026-12-24T09:42:37Z",
+"quote": "Until SDN is fully up and running, SpaceX said the Air Force Commercial Satellite Communications Office (CSCO) contracted with SpaceX for about 3,500 Starshield Roaming lines for Ukraine."
+},
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
+"published_at": "2026-12-23T19:12:10Z",
+"quote": "Air Force contracted for about 3,500 Starshield Roaming connections for Ukraine under the Ukraine Group Service Plan, which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said."
+},
+{
+"url": "https://defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
+"published_at": "2026-12-23T19:12:10Z",
+"quote": "Air Force contracted for about 3,500 Starshield Roaming connections for Ukraine under the Ukraine Group Service Plan, which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said."
+},
+{
+"url": "https://c4isrnet.com/battlefield-tech/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
+"published_at": "2026-12-23T19:12:10Z",
+"quote": "Air Force contracted for about 3,500 Starshield Roaming connections for Ukraine under the Ukraine Group Service Plan, which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -6400,6 +6440,46 @@
 }
 },
 {
+"id": "rel_a9470c9a4c908969",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://news.by/news/v_mire/ssha-postavyat-stranam-nato-rakety-dlya-patriot-s-posleduyuschey-peredachey-ukraine",
+"published_at": "2026-12-25T14:43:07Z",
+"quote": "США поставят странам НАТО ракеты для Patriot с последующей передачей Украине"
+},
+{
+"url": "https://t.me/newsby_btrc/212749",
+"published_at": "2026-12-25T06:41:01Z",
+"quote": "Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине"
+},
+{
+"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
+"published_at": "2026-12-25T01:09:23Z",
+"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
+},
+{
+"url": "https://belvpo.com/v-nato-otvetili-na-zhalobu-zelenskogo",
+"published_at": "2026-12-04T12:47:57Z",
+"quote": "США задерживают поставки перехватчиков для систем ПВО Patriot Украине из-за острого дефицита, а не умышленно, утверждает глава кабинета генсека НАТО Джеффри ван Леувен «Америка ничего не блокирует."
+},
+{
+"url": "https://t.me/voentv_by/11842",
+"published_at": "2026-11-25T11:00:52Z",
+"quote": "🌐МЕЖДУНАРОДНЫЙ ОБЗОР ⚡️Генеральный секретарь НАТО Марк Рютте поставил под сомнение чрезмерную зависимость Европы от США в вопросах обороны и вместе с тем назвал ее неустойчивой."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_cd3730673a98320a",
 "from": "ent_28fea1c77915c37a",
 "to": "ent_0cd95a38dd7f8f40",
@@ -6431,46 +6511,6 @@
 "url": "https://armadainternational.com/2026/11/sukhois-over-africa-foc",
 "published_at": "2026-11-11T05:08:45Z",
 "quote": "In October, Russia delivered the first of 12 Su-35Ss, the latest generation of the Flanker, to the Ethiopian Air Force."
-}
-],
-"sentiment": {
-"score_pm1": 0.2,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_ff714d058751cb54",
-"from": "ent_c4d02534cbe847ba",
-"to": "ent_ea737724a72411d4",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 6,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/elon-musk-spacex-ukraine-starlink-access-constrained",
-"published_at": "2026-12-24T09:42:37Z",
-"quote": "Until SDN is fully up and running, SpaceX said the Air Force Commercial Satellite Communications Office (CSCO) contracted with SpaceX for about 3,500 Starshield Roaming lines for Ukraine."
-},
-{
-"url": "https://militarytimes.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
-"published_at": "2026-12-23T19:12:10Z",
-"quote": "Air Force contracted for about 3,500 Starshield Roaming connections for Ukraine under the Ukraine Group Service Plan, which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said."
-},
-{
-"url": "https://defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
-"published_at": "2026-12-23T19:12:10Z",
-"quote": "Air Force contracted for about 3,500 Starshield Roaming connections for Ukraine under the Ukraine Group Service Plan, which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said."
-},
-{
-"url": "https://c4isrnet.com/battlefield-tech/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
-"published_at": "2026-12-23T19:12:10Z",
-"quote": "Air Force contracted for about 3,500 Starshield Roaming connections for Ukraine under the Ukraine Group Service Plan, which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said."
-},
-{
-"url": "https://insidegnss.com/eutelsat-network-solutions-adds-alternative-pnt-to-60-million-plus-space-force-leo-award",
-"published_at": "2026-11-18T17:23:11Z",
-"quote": "An earlier Warrior Plans task order went to SpaceX for Starshield services."
 }
 ],
 "sentiment": {
@@ -6797,6 +6837,46 @@
 "score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_fe1099fb25eefdd2",
+"from": "ent_76aae9f116d88191",
+"to": "ent_340314be7304a427",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://rg.ru/2026/12/25/polsha-peredast-ukraine-dva-istrebitelia-mig-29.html",
+"published_at": "2026-12-25T12:54:07Z",
+"quote": "Польша передаст Украине два истребителя МиГ-29"
+},
+{
+"url": "https://kyivpost.com/post/93930",
+"published_at": "2026-12-25T10:13:00Z",
+"quote": "Poland to Transfer 2 MiG-29 Jets to Ukraine in Early 2027"
+},
+{
+"url": "https://militarnyi.com/uk/news/dlia-posylennia-ppo-polshcha-hotuye-51-y-paket-viyskovoyi-dopomohy-ukrayini",
+"published_at": "2026-12-25T08:30:36Z",
+"quote": "Раніше «Мілітарний» повідомляв, що у жовтні 2026 року Польща оголосила про намір передати Україні два винищувачі МиГ-29 у межах пакета військової допомоги вартістю близько 50 млн євро."
+},
+{
+"url": "https://dronexl.co/2026/12/24/poland-mig-29-ukraine-early-2027-drone-defense",
+"published_at": "2026-12-24T15:14:00Z",
+"quote": "com/2026/06/16/polish-mig-29-transfer-to-ukraine-on-hold/\">reciprocal drone technology deal</a>."
+},
+{
+"url": "https://defence-ua.com/army_and_war/malajzija_za_palmovu_oliju_u_1995_rotsi_kupila_18_mig_29_teper_hoche_viddati_devjat_po_barteru_ale_chi_dozvolit_tse_rf-25044.html",
+"published_at": "2026-12-15T17:38:47Z",
+"quote": "В якому стані можуть бути малайзійські МиГ-29, які не літали вже дев’ять років, що за них хочуть отримати та чи взагалі є варіант поставки цих винищувачів для України"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -7480,6 +7560,46 @@
 }
 },
 {
+"id": "rel_f427d57fe226921e",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_f0b2f8109fce6ff2",
+"type": "применение",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://nypost.com/2026/12/25/us-news/finland-says-highly-likely-it-shot-down-russian-cruise-missile-in-vladimir-putins-latest-test-of-nato",
+"published_at": "2026-12-25T14:56:32Z",
+"quote": "Finland says ‘highly likely’ it shot down Russian cruise missile in Putin’s latest test of NATO"
+},
+{
+"url": "https://defence-blog.com/finland-says-it-shot-down-a-russian-kh-101-cruise-missile",
+"published_at": "2026-12-25T11:56:54Z",
+"quote": "The object that a Finnish fighter jet shot down over central Finland on Wednesday was “highly likely” a Russian Kh-101 cruise missile carrying explosives, Finnish President Alexander Stubb said Friday, two days after it crossed the border f"
+},
+{
+"url": "https://cyprus-mail.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-a-russian-cruise-missile",
+"published_at": "2026-12-25T11:01:58Z",
+"quote": "Finland’s air force said on Wednesday that one of its fighter jets shot down over a forest an object that crossed the NATO alliance member’s border from Russia."
+},
+{
+"url": "https://belfastlive.co.uk/news/uk-world-news/drone-shot-down-nato-airspace-35097877",
+"published_at": "2026-12-23T15:52:39Z",
+"quote": "Drone shot down in NATO airspace by Finnish fighter jets as public urged to stay away"
+},
+{
+"url": "https://ukdefencejournal.org.uk/british-troops-fire-air-defence-missiles-in-finland",
+"published_at": "2026-11-24T15:00:23Z",
+"quote": "British Army reservists from 106 (Yeomanry) Regiment Royal Artillery have fired Starstreak High Velocity Missiles from coastal ranges in Finland during Exercise Mallet Strike 26-2, according to imagery released by NATO’s Allied Rapid Reacti"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_437c2dabb6d5e6ae",
 "from": "ent_9b9d73d336834786",
 "to": "ent_82e7db2d9eb367cd",
@@ -8155,46 +8275,6 @@
 ],
 "sentiment": {
 "score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_a9470c9a4c908969",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_b677547c4bb180c5",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 5,
-"evidence": [
-{
-"url": "https://t.me/newsby_btrc/212749",
-"published_at": "2026-12-25T06:41:01Z",
-"quote": "Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине"
-},
-{
-"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
-"published_at": "2026-12-25T01:09:23Z",
-"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
-},
-{
-"url": "https://belvpo.com/v-nato-otvetili-na-zhalobu-zelenskogo",
-"published_at": "2026-12-04T12:47:57Z",
-"quote": "США задерживают поставки перехватчиков для систем ПВО Patriot Украине из-за острого дефицита, а не умышленно, утверждает глава кабинета генсека НАТО Джеффри ван Леувен «Америка ничего не блокирует."
-},
-{
-"url": "https://t.me/voentv_by/11842",
-"published_at": "2026-11-25T11:00:52Z",
-"quote": "🌐МЕЖДУНАРОДНЫЙ ОБЗОР ⚡️Генеральный секретарь НАТО Марк Рютте поставил под сомнение чрезмерную зависимость Европы от США в вопросах обороны и вместе с тем назвал ее неустойчивой."
-},
-{
-"url": "https://c4isrnet.com/battlefield-tech/c2-comms-battlefield-tech/2026/09/25/thales-in-quite-advanced-talks-with-nato-countries-on-ai-powered-command-software",
-"published_at": "2026-09-25T15:34:42Z",
-"quote": "NATO is increasingly turning to AI to harness growing amounts of data in command and control, and already operates a C2 system supplied by United States-based Palantir Technologies."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -9077,6 +9157,86 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_8fd3c8081fab7736",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_c32678e4a0ae4599",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://theaviationist.com/2026/12/23/us-lawmakers-call-for-sale-100-f-16s-to-ukraine",
+"published_at": "2026-12-23T19:04:08Z",
+"quote": "” The lawmakers are proposing a sale either directly to Ukraine or to NATO allies that would subsequently transfer the fighters to Kyiv."
+},
+{
+"url": "https://tvzvezda.ru/news/20261222430-LbSTC.html",
+"published_at": "2026-12-22T01:30:28Z",
+"quote": "В документе рассматриваются два возможных варианта передачи самолетов: их непосредственная продажа Украине либо реализация сделки с участием союзников по НАТО, которые впоследствии могли бы передать истребители Киеву."
+},
+{
+"url": "https://topwar.ru/295470-kiev-prosit-u-nato-novuju-partiju-f-16-po-prichine-neboesposobnosti-peredannyh.html",
+"published_at": "2026-12-18T15:45:10Z",
+"quote": "Киев просит у НАТО новую партию F-16 по причине небоеспособности переданных"
+},
+{
+"url": "https://militarytimes.com/news/pentagon-congress/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says",
+"published_at": "2026-12-01T12:00:00Z",
+"quote": "22 that “it is very important that America allows the transfer of missiles to the ‘Patriots’, which are already paid for by partners under the PURL,” the NATO-coordinated program through which allies buy American weapons for Kyiv and which "
+},
+{
+"url": "https://kyivpost.com/post/90844",
+"published_at": "2026-11-22T09:39:00Z",
+"quote": "He urged the US to authorize the transfer of Patriot interceptor missiles already funded by allies through NATO’s PURL program, while reporting that 14 residents remain unaccounted for following an overnight Russian drone strike on a five-s"
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_9e8aad0eabc9e450",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_8fb86f78250fd022",
+"type": "санкции",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://belvpo.com/genkonsul-oczenil-rezultaty-referenduma-o-reeksporte-oruzhiya-v-shvejczarii",
+"published_at": "2026-12-25T10:56:08Z",
+"quote": "Швейцария не входит в Евросоюз и НАТО, однако Берн присоединился почти ко всем европейским санкциям против России с 2022 года."
+},
+{
+"url": "https://belvpo.com/genkonsul-rasskazal-o-posledstviyah-postavok-oruzhiya-ukraine-iz-shvejczarii",
+"published_at": "2026-12-25T00:47:29Z",
+"quote": "Швейцария не входит в Евросоюз и НАТО, однако Берн присоединился почти ко всем европейским санкциям против России с 2022 года."
+},
+{
+"url": "https://tvzvezda.ru/news/20261225344-GZN67.html",
+"published_at": "2026-12-25T00:44:43Z",
+"quote": "Несмотря на то что страна не входит в Евросоюз и НАТО, с 2022 года Берн присоединился к большинству европейских санкций против России."
+},
+{
+"url": "https://belvpo.com/veroyatnost-popadaniya-shvejczarskogo-oruzhiya-na-ukrainu-est-zayavil-genkonsul",
+"published_at": "2026-12-24T23:12:13Z",
+"quote": "Швейцария не входит в Евросоюз и НАТО, однако Берн присоединился почти ко всем европейским санкциям против России с 2022 года."
+},
+{
+"url": "https://delo.ua/ru/news/rossiya-potratit-576-mln-na-dva-paroma-dlya-kaliningrada-posle-ataki-dronov-v-baltiiskom-more-476944",
+"published_at": "2026-11-23T16:09:29Z",
+"quote": "Калининградская область, расположенная между членами ЕС и НАТО Польшей и Литвой, стала критически зависимой от морских маршрутов с 2022 года, когда Литва запретила транзит многих категорий товаров, включая строительные материалы, через свою"
+}
+],
+"sentiment": {
+"score_pm1": -0.6,
+"score_pm2": -2,
+"label": "резко негативный"
 }
 },
 {
@@ -10320,6 +10480,46 @@
 }
 },
 {
+"id": "rel_4357e6835c00ed59",
+"from": "ent_395da347ba39d821",
+"to": "ent_8cddfe870b27d7c7",
+"type": "должность",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://t.me/GKB_Luch/5610",
+"published_at": "2026-12-25T12:13:52Z",
+"quote": "💬 На уходящей неделе первый заместитель Председателя Госкомвоенпрома🇧🇾 Олег Мищенко посетил Территориальный центр социального обслуживания населения Первомайского района г. Минска."
+},
+{
+"url": "https://t.me/alevkurp/1822",
+"published_at": "2026-12-25T10:34:21Z",
+"quote": "💬 На уходящей неделе первый заместитель Председателя Госкомвоенпрома🇧🇾 Олег Мищенко посетил Территориальный центр социального обслуживания населения Первомайского района г. Минска."
+},
+{
+"url": "https://t.me/VOLATAVTO/2221",
+"published_at": "2026-12-25T09:23:12Z",
+"quote": "💬 На уходящей неделе первый заместитель Председателя Госкомвоенпрома🇧🇾 Олег Мищенко посетил Территориальный центр социального обслуживания населения Первомайского района г. Минска."
+},
+{
+"url": "https://t.me/agatby/2662",
+"published_at": "2026-12-25T09:19:44Z",
+"quote": "💬 На уходящей неделе первый заместитель Председателя Госкомвоенпрома🇧🇾 Олег Мищенко посетил Территориальный центр социального обслуживания населения Первомайского района г. Минска."
+},
+{
+"url": "https://t.me/vpkgovby/6263",
+"published_at": "2026-12-25T09:12:01Z",
+"quote": "💬 На уходящей неделе первый заместитель Председателя Госкомвоенпрома🇧🇾 Олег Мищенко посетил Территориальный центр социального обслуживания населения Первомайского района г. Минска."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_2c6cfd6630ff9d94",
 "from": "ent_c91088d26303c660",
 "to": "ent_28fea1c77915c37a",
@@ -10772,41 +10972,6 @@
 "score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_fe1099fb25eefdd2",
-"from": "ent_76aae9f116d88191",
-"to": "ent_340314be7304a427",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://militarnyi.com/uk/news/dlia-posylennia-ppo-polshcha-hotuye-51-y-paket-viyskovoyi-dopomohy-ukrayini",
-"published_at": "2026-12-25T08:30:36Z",
-"quote": "Раніше «Мілітарний» повідомляв, що у жовтні 2026 року Польща оголосила про намір передати Україні два винищувачі МиГ-29 у межах пакета військової допомоги вартістю близько 50 млн євро."
-},
-{
-"url": "https://dronexl.co/2026/12/24/poland-mig-29-ukraine-early-2027-drone-defense",
-"published_at": "2026-12-24T15:14:00Z",
-"quote": "com/2026/06/16/polish-mig-29-transfer-to-ukraine-on-hold/\">reciprocal drone technology deal</a>."
-},
-{
-"url": "https://defence-ua.com/army_and_war/malajzija_za_palmovu_oliju_u_1995_rotsi_kupila_18_mig_29_teper_hoche_viddati_devjat_po_barteru_ale_chi_dozvolit_tse_rf-25044.html",
-"published_at": "2026-12-15T17:38:47Z",
-"quote": "В якому стані можуть бути малайзійські МиГ-29, які не літали вже дев’ять років, що за них хочуть отримати та чи взагалі є варіант поставки цих винищувачів для України"
-},
-{
-"url": "https://t.me/uav_tech/36679",
-"published_at": "2026-07-15T12:55:33Z",
-"quote": "В отличие от куда более совершенных истребителей Су-27 и Су-24М, количество которых у Киева сокращалось очень уж быстро, парк МиГ-29 Украины удалось пополнить за счет поставок из стран Восточной Европы, где эти самолеты вывели из эксплуатац"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -11860,41 +12025,6 @@
 }
 },
 {
-"id": "rel_8fd3c8081fab7736",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_c32678e4a0ae4599",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/20261222430-LbSTC.html",
-"published_at": "2026-12-22T01:30:28Z",
-"quote": "В документе рассматриваются два возможных варианта передачи самолетов: их непосредственная продажа Украине либо реализация сделки с участием союзников по НАТО, которые впоследствии могли бы передать истребители Киеву."
-},
-{
-"url": "https://topwar.ru/295470-kiev-prosit-u-nato-novuju-partiju-f-16-po-prichine-neboesposobnosti-peredannyh.html",
-"published_at": "2026-12-18T15:45:10Z",
-"quote": "Киев просит у НАТО новую партию F-16 по причине небоеспособности переданных"
-},
-{
-"url": "https://militarytimes.com/news/pentagon-congress/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says",
-"published_at": "2026-12-01T12:00:00Z",
-"quote": "22 that “it is very important that America allows the transfer of missiles to the ‘Patriots’, which are already paid for by partners under the PURL,” the NATO-coordinated program through which allies buy American weapons for Kyiv and which "
-},
-{
-"url": "https://kyivpost.com/post/90844",
-"published_at": "2026-11-22T09:39:00Z",
-"quote": "He urged the US to authorize the transfer of Patriot interceptor missiles already funded by allies through NATO’s PURL program, while reporting that 14 residents remain unaccounted for following an overnight Russian drone strike on a five-s"
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_171c7fb1361a5c14",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_61cfa3db2af82321",
@@ -11962,41 +12092,6 @@
 "score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_9e8aad0eabc9e450",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_8fb86f78250fd022",
-"type": "санкции",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://belvpo.com/genkonsul-rasskazal-o-posledstviyah-postavok-oruzhiya-ukraine-iz-shvejczarii",
-"published_at": "2026-12-25T00:47:29Z",
-"quote": "Швейцария не входит в Евросоюз и НАТО, однако Берн присоединился почти ко всем европейским санкциям против России с 2022 года."
-},
-{
-"url": "https://tvzvezda.ru/news/20261225344-GZN67.html",
-"published_at": "2026-12-25T00:44:43Z",
-"quote": "Несмотря на то что страна не входит в Евросоюз и НАТО, с 2022 года Берн присоединился к большинству европейских санкций против России."
-},
-{
-"url": "https://belvpo.com/veroyatnost-popadaniya-shvejczarskogo-oruzhiya-na-ukrainu-est-zayavil-genkonsul",
-"published_at": "2026-12-24T23:12:13Z",
-"quote": "Швейцария не входит в Евросоюз и НАТО, однако Берн присоединился почти ко всем европейским санкциям против России с 2022 года."
-},
-{
-"url": "https://delo.ua/ru/news/rossiya-potratit-576-mln-na-dva-paroma-dlya-kaliningrada-posle-ataki-dronov-v-baltiiskom-more-476944",
-"published_at": "2026-11-23T16:09:29Z",
-"quote": "Калининградская область, расположенная между членами ЕС и НАТО Польшей и Литвой, стала критически зависимой от морских маршрутов с 2022 года, когда Литва запретила транзит многих категорий товаров, включая строительные материалы, через свою"
-}
-],
-"sentiment": {
-"score_pm1": -0.6,
-"score_pm2": -2,
-"label": "резко негативный"
 }
 },
 {
@@ -15140,6 +15235,36 @@
 }
 },
 {
+"id": "rel_dac2665caa8ab53c",
+"from": "ent_c4d02534cbe847ba",
+"to": "ent_ea737724a72411d4",
+"type": "опровержение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use",
+"published_at": "2026-12-25T10:31:00Z",
+"quote": "co/2026/11/12/zelensky-starshield-100-mph-cap-returns-spacex-denies/\">Axios the report was false and there had been no change</a>."
+},
+{
+"url": "https://dronexl.co/2026/11/16/starshield-cap-occupied-ukraine-spacex-technical-zelensky-substations",
+"published_at": "2026-11-16T21:33:00Z",
+"quote": "co/2026/11/12/zelensky-starshield-100-mph-cap-returns-spacex-denies/\">Zelensky said it was back and SpaceX called his account false</a>."
+},
+{
+"url": "https://defence-blog.com/ukraines-envoy-disputes-pentagon-on-starshield-speed-limits",
+"published_at": "2026-11-16T18:36:24Z",
+"quote": "Ukraine’s top diplomat in Washington says SpaceX’s Starshield satellite service is still being throttled in Russian-occupied parts of Ukraine for a seventh straight day, and he flatly disputed reports that the Pentagon has denied any restri"
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_be181dc7e34feec6",
 "from": "ent_b677547c4bb180c5",
 "to": "ent_86a408b5b14fa5a6",
@@ -16155,36 +16280,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_f427d57fe226921e",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_f0b2f8109fce6ff2",
-"type": "применение",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://belfastlive.co.uk/news/uk-world-news/drone-shot-down-nato-airspace-35097877",
-"published_at": "2026-12-23T15:52:39Z",
-"quote": "Drone shot down in NATO airspace by Finnish fighter jets as public urged to stay away"
-},
-{
-"url": "https://ukdefencejournal.org.uk/british-troops-fire-air-defence-missiles-in-finland",
-"published_at": "2026-11-24T15:00:23Z",
-"quote": "British Army reservists from 106 (Yeomanry) Regiment Royal Artillery have fired Starstreak High Velocity Missiles from coastal ranges in Finland during Exercise Mallet Strike 26-2, according to imagery released by NATO’s Allied Rapid Reacti"
-},
-{
-"url": "https://theguardian.com/world/2026/nov/22/ukraine-war-briefing-russian-cargo-ship-hit-by-drone-in-baltic-sea-as-finland-pm-says-conflict-spilling-over",
-"published_at": "2026-11-22T02:19:48Z",
-"quote": "<p>Vessel erupts in flames after strike in Gulf of Finland; Nato vows to defend ‘every inch’ of Polish territory."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -17357,6 +17452,36 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_489e2062beef7888",
+"from": "ent_c4d02534cbe847ba",
+"to": "ent_14d1757585b55c53",
+"type": "разработка",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://defence-blog.com/russia-plans-to-finish-rassvet-its-starlink-rival-by-2028",
+"published_at": "2026-12-25T12:04:31Z",
+"quote": "Russia hopes to finish building Rassvet, its homegrown rival to SpaceX’s Starlink, by 2028 and already has 46 of the satellites in orbit, the country’s digital development minister said Friday."
+},
+{
+"url": "https://focus.ua/voennye-novosti/779455-ogranicheniya-starlink-ilon-mask-obvinil-ukrainu-v-umyshlennom-narushenii-pravil-ispolzovaniya-sistemy",
+"published_at": "2026-12-24T23:15:53Z",
+"quote": "Кроме того, бизнесмен упомянул об оборонной и правительственной спутниковой программе SpaceX Starshield, разработанной на базе Starlink."
+},
+{
+"url": "https://tvzvezda.ru/news/20261129413-WOKYa.html",
+"published_at": "2026-11-29T01:22:00Z",
+"quote": "Система спутниковой связи Starlink, созданная американской компанией SpaceX, могла быть использована Ираном для ударов по военным США на Ближнем Востоке."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -21495,6 +21620,31 @@
 }
 },
 {
+"id": "rel_a2185512c308ef5b",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_340314be7304a427",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://rg.ru/2026/12/25/polsha-peredast-ukraine-dva-istrebitelia-mig-29.html",
+"published_at": "2026-12-25T12:54:07Z",
+"quote": "Польша передаст ВСУ два истребителя МиГ-29 в начале 2027 года."
+},
+{
+"url": "https://vpk.name/news/1171190_nositelyami_rzhavyh_kinzhalov_vsu_stali_f-16_i_mig-29.html",
+"published_at": "2026-11-11T21:00:01Z",
+"quote": "Эксперт Степанов: Носителями украинских «Ржавых кинжалов» стали F-16 и МиГ-29 Носителями ракет Rusty Dagger («Ржавые кинжалы»), которые США поставили Вооруженным силам Украины (ВСУ), стали истребители F-16 и МиГ-29."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_d00f30e2bea61202",
 "from": "ent_e50e9b8e1c289c1d",
 "to": "ent_cd3c86a3a1af0b40",
@@ -23606,31 +23756,6 @@
 "url": "https://militarytimes.com/news/pentagon-congress/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says",
 "published_at": "2026-12-01T12:00:00Z",
 "quote": "The Pentagon has so far denied any change in course, telling the newspaper there has been “no change” in its policy on support for Ukraine, and declined to comment further."
-},
-{
-"url": "https://defence-blog.com/ukraines-envoy-disputes-pentagon-on-starshield-speed-limits",
-"published_at": "2026-11-16T18:36:24Z",
-"quote": "Ukraine’s top diplomat in Washington says SpaceX’s Starshield satellite service is still being throttled in Russian-occupied parts of Ukraine for a seventh straight day, and he flatly disputed reports that the Pentagon has denied any restri"
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_dac2665caa8ab53c",
-"from": "ent_c4d02534cbe847ba",
-"to": "ent_ea737724a72411d4",
-"type": "опровержение",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://dronexl.co/2026/11/16/starshield-cap-occupied-ukraine-spacex-technical-zelensky-substations",
-"published_at": "2026-11-16T21:33:00Z",
-"quote": "co/2026/11/12/zelensky-starshield-100-mph-cap-returns-spacex-denies/\">Zelensky said it was back and SpaceX called his account false</a>."
 },
 {
 "url": "https://defence-blog.com/ukraines-envoy-disputes-pentagon-on-starshield-speed-limits",
@@ -26945,31 +27070,6 @@
 }
 },
 {
-"id": "rel_489e2062beef7888",
-"from": "ent_c4d02534cbe847ba",
-"to": "ent_14d1757585b55c53",
-"type": "разработка",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://focus.ua/voennye-novosti/779455-ogranicheniya-starlink-ilon-mask-obvinil-ukrainu-v-umyshlennom-narushenii-pravil-ispolzovaniya-sistemy",
-"published_at": "2026-12-24T23:15:53Z",
-"quote": "Кроме того, бизнесмен упомянул об оборонной и правительственной спутниковой программе SpaceX Starshield, разработанной на базе Starlink."
-},
-{
-"url": "https://tvzvezda.ru/news/20261129413-WOKYa.html",
-"published_at": "2026-11-29T01:22:00Z",
-"quote": "Система спутниковой связи Starlink, созданная американской компанией SpaceX, могла быть использована Ираном для ударов по военным США на Ближнем Востоке."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_993e68684751eac7",
 "from": "ent_78f1ace85264a541",
 "to": "ent_ed88ced226e6c399",
@@ -27367,6 +27467,31 @@
 "score_pm1": 0.4,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_e5a7148f1f4dd54c",
+"from": "ent_15f8eb5484169610",
+"to": "ent_c4d02534cbe847ba",
+"type": "должность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/musk-calls-panetta-traitor-starlink-ukraine-investigation",
+"published_at": "2026-12-25T15:13:00Z",
+"quote": "pdf\">The letter</a> wants the name of every federal official, SpaceX executive or other person who authorized the restriction or was consulted on it, including any involvement by Musk or President Donald Trump."
+},
+{
+"url": "https://foxnews.com/world/iran-unveils-new-troop-killer-drones-including-one-resembling-us-weapon-expert-warns",
+"published_at": "2026-11-30T22:56:20Z",
+"quote": "SpaceX rejected the report, while President Donald Trump said Sunday that Iranian access to the technology was \"possible."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -35020,6 +35145,31 @@
 }
 },
 {
+"id": "rel_be97b64524bbc56a",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_43252652072753d2",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://rg.ru/2026/12/25/polsha-peredast-ukraine-dva-istrebitelia-mig-29.html",
+"published_at": "2026-12-25T12:54:07Z",
+"quote": "Польша передаст ВСУ два истребителя МиГ-29 в начале 2027 года."
+},
+{
+"url": "https://vpk.name/news/1181959_s-200_vsu_polsha_postavlyala_rakety_dlya_udarov_po_nazemnym_celyam.html",
+"published_at": "2026-12-22T21:00:01Z",
+"quote": "С-200 ВСУ: Польша поставляла ракеты для ударов по наземным целям"
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_13727bf25f35254a",
 "from": "ent_503b5bb2fa38e881",
 "to": "ent_df912e0929fe5a8d",
@@ -35261,6 +35411,56 @@
 "url": "https://rg.ru/2026/12/25/tramp-otvetil-na-vopros-o-peredache-ukraine-raket-dlia-patriot.html",
 "published_at": "2026-12-25T00:41:02Z",
 "quote": "Соединенные Штаты передадут Украине через европейских союзников по НАТО ракеты для систем ПВО Patriot."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_d75d25d1f3f34c81",
+"from": "ent_15f8eb5484169610",
+"to": "ent_cd3c86a3a1af0b40",
+"type": "должность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile",
+"published_at": "2026-12-25T12:33:28Z",
+"quote": "Stubb has since briefed NATO Secretary General Mark Rutte and contacted US President Donald Trump, and he said Finland would assess over the coming days whether direct contact with Russian President Vladimir Putin was necessary."
+},
+{
+"url": "https://kyivpost.com/post/93904",
+"published_at": "2026-12-25T06:37:00Z",
+"quote": "US President Donald Trump has announced at Mar-a-Lago that Washington will help Ukraine obtain Patriot air defense missiles through European NATO allies, with NATO paying for the shipment."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_ad1b73401859c18f",
+"from": "ent_43252652072753d2",
+"to": "ent_340314be7304a427",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://rg.ru/2026/12/25/polsha-peredast-ukraine-dva-istrebitelia-mig-29.html",
+"published_at": "2026-12-25T12:54:07Z",
+"quote": "Польша передаст Украине два истребителя МиГ-29"
+},
+{
+"url": "https://kyivpost.com/post/93930",
+"published_at": "2026-12-25T10:13:00Z",
+"quote": "Poland to Transfer 2 MiG-29 Jets to Ukraine in Early 2027"
 }
 ],
 "sentiment": {
@@ -38547,26 +38747,6 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_a2185512c308ef5b",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_340314be7304a427",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://vpk.name/news/1171190_nositelyami_rzhavyh_kinzhalov_vsu_stali_f-16_i_mig-29.html",
-"published_at": "2026-11-11T21:00:01Z",
-"quote": "Эксперт Степанов: Носителями украинских «Ржавых кинжалов» стали F-16 и МиГ-29 Носителями ракет Rusty Dagger («Ржавые кинжалы»), которые США поставили Вооруженным силам Украины (ВСУ), стали истребители F-16 и МиГ-29."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -64887,26 +65067,6 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_e5a7148f1f4dd54c",
-"from": "ent_15f8eb5484169610",
-"to": "ent_c4d02534cbe847ba",
-"type": "должность",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://foxnews.com/world/iran-unveils-new-troop-killer-drones-including-one-resembling-us-weapon-expert-warns",
-"published_at": "2026-11-30T22:56:20Z",
-"quote": "SpaceX rejected the report, while President Donald Trump said Sunday that Iranian access to the technology was \"possible."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -103950,26 +104110,6 @@
 }
 },
 {
-"id": "rel_be97b64524bbc56a",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_43252652072753d2",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://vpk.name/news/1181959_s-200_vsu_polsha_postavlyala_rakety_dlya_udarov_po_nazemnym_celyam.html",
-"published_at": "2026-12-22T21:00:01Z",
-"quote": "С-200 ВСУ: Польша поставляла ракеты для ударов по наземным целям"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_1cc69f7e4febca6a",
 "from": "ent_1e8f7d06b8320922",
 "to": "ent_7af60e51312772aa",
@@ -107870,26 +108010,6 @@
 }
 },
 {
-"id": "rel_d75d25d1f3f34c81",
-"from": "ent_15f8eb5484169610",
-"to": "ent_cd3c86a3a1af0b40",
-"type": "должность",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://kyivpost.com/post/93904",
-"published_at": "2026-12-25T06:37:00Z",
-"quote": "US President Donald Trump has announced at Mar-a-Lago that Washington will help Ukraine obtain Patriot air defense missiles through European NATO allies, with NATO paying for the shipment."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_4913754c3f094d13",
 "from": "ent_88b9583e076cfd82",
 "to": "ent_0d52cb681ae0e540",
@@ -107921,6 +108041,486 @@
 "url": "https://lenta.ru/news/2026/12/25/dlya-obucheniya-operatorov-bpla-rossii-primenili-nebo-22",
 "published_at": "2026-12-25T07:32:53Z",
 "quote": "Для обучения операторов БПЛА России применили «Небо-22»"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_5752a02014801f1c",
+"from": "ent_2f9094f4953c7367",
+"to": "ent_f0b2f8109fce6ff2",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://theaviationist.com/2026/12/23/finnish-f-a-18-hornets-shoot-down-threat",
+"published_at": "2026-12-23T21:28:06Z",
+"quote": "According to Finnish aviation website Lentoposti , the weapon used by the Hornets was an AIM-120C-7 AMRAAM ( Advanced Medium-Range Air-to-Air Missile)."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_5b5b8009cbd23175",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_d9a8389643477bb7",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://theaviationist.com/2026/12/23/finnish-f-a-18-hornets-shoot-down-threat",
+"published_at": "2026-12-23T21:28:06Z",
+"quote": "In August and September 2026, Italian fighter jets deployed under NATO command intercepted and shot down drones over Latvia and Lithuania."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_5e56c76b677d5347",
+"from": "ent_76aae9f116d88191",
+"to": "ent_6ae45d63c9497f81",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://theaviationist.com/2026/12/23/us-lawmakers-call-for-sale-100-f-16s-to-ukraine",
+"published_at": "2026-12-23T19:04:08Z",
+"quote": "The letter also calls for at least 17 aircraft to be delivered in 2027, with the longer-term objective of providing Ukraine with at least 100 F-16s by 2030."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_927919bb42a511d7",
+"from": "ent_036cf08b9244d90b",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://theaviationist.com/2026/12/23/us-lawmakers-call-for-sale-100-f-16s-to-ukraine",
+"published_at": "2026-12-23T19:04:08Z",
+"quote": "«Ukrainian F-16 fighter jets destroy roughly 40% of all Russian jet-powered Shahed drones launched at Ukraine, while overall air defense intercepts at least 80% of them."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_605de209c4e30adc",
+"from": "ent_28fea1c77915c37a",
+"to": "ent_800a92f4d8c294e4",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://aviation21.ru/gtlk-poluchila-dlya-regionov-pervye-15-vertolyotov-mi-8mtv-1-po-kontraktu-na-72-mashiny",
+"published_at": "2026-12-25T09:37:28Z",
+"quote": "] <p>The post ГТЛК получила для регионов первые 15 вертолётов Ми-8МТВ-1 по контракту на 72 машины first appeared on Авиация России ."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_ff00c3eb50db4cab",
+"from": "ent_76aae9f116d88191",
+"to": "ent_eb0ce5fbdd4d8200",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://kyivpost.com/post/93930",
+"published_at": "2026-12-25T10:13:00Z",
+"quote": "Poland to Transfer 2 MiG-29 Jets to Ukraine in Early 2027"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_0d3222015458f76a",
+"from": "ent_43252652072753d2",
+"to": "ent_eb0ce5fbdd4d8200",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://kyivpost.com/post/93930",
+"published_at": "2026-12-25T10:13:00Z",
+"quote": "Poland to Transfer 2 MiG-29 Jets to Ukraine in Early 2027"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_952391daa49e0009",
+"from": "ent_607784fc3fc5df45",
+"to": "ent_12aa0cb5814b3504",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/dji-mini-4-pro-amazon-christmas-eve-used-only-mini-5-pro-759",
+"published_at": "2026-12-25T10:45:00Z",
+"quote": "to/49Rr5OX\" title=\"DJI Mini 5 Pro\" rel=\"sponsored nofollow noopener\" target=\"_blank\">DJI Mini 5 Pro</a></strong> is $759 with no discount, at least $284 less than either used Mini 4 Pro kit."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_f735ff05d06a0d18",
+"from": "ent_607784fc3fc5df45",
+"to": "ent_e64fc102fc360199",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/dji-mini-4-pro-amazon-christmas-eve-used-only-mini-5-pro-759",
+"published_at": "2026-12-25T10:45:00Z",
+"quote": "to/49Rr5OX\" title=\"DJI Mini 5 Pro\" rel=\"sponsored nofollow noopener\" target=\"_blank\">DJI Mini 5 Pro</a></strong> is $759 with no discount, at least $284 less than either used Mini 4 Pro kit."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_10eeec9b80e73378",
+"from": "ent_12aa0cb5814b3504",
+"to": "ent_e64fc102fc360199",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/dji-mini-4-pro-amazon-christmas-eve-used-only-mini-5-pro-759",
+"published_at": "2026-12-25T10:45:00Z",
+"quote": "to/49Rr5OX\" title=\"DJI Mini 5 Pro\" rel=\"sponsored nofollow noopener\" target=\"_blank\">DJI Mini 5 Pro</a></strong> is $759 with no discount, at least $284 less than either used Mini 4 Pro kit."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_a1283a69fe730a47",
+"from": "ent_7bc34647511f8698",
+"to": "ent_e64fc102fc360199",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/dji-mini-4-pro-amazon-christmas-eve-used-only-mini-5-pro-759",
+"published_at": "2026-12-25T10:45:00Z",
+"quote": "webp\" alt=\"Gray DJI Mini 5 Pro hovering in front of blurred trees, its gimbal camera and forward sensors facing the lens\" loading=\"lazy\" decoding=\"async\" style=\"border-radius:5px\"></a><div class=\"cap\">The DJI Mini 5 Pro is still sold new at"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_dd3359220de7b51d",
+"from": "ent_469176f41ccdf1a1",
+"to": "ent_c4d02534cbe847ba",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/spacex-starshield-ukraine-80-mph-limit-drone-use",
+"published_at": "2026-12-25T10:31:00Z",
+"quote": "com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia\">obtained Air Force Secretary Troy Meink’s letter</a> to Sen."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_c236b7e78213cfee",
+"from": "ent_a2e7e58dbbdae1c6",
+"to": "ent_88b9583e076cfd82",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://armyrecognition.com/news/army-news/2026/tuerkiye-prepares-russian-made-s-400-missile-transfer-to-give-indonesia-first-long-range-air-defense-shield",
+"published_at": "2026-12-25T10:47:48Z",
+"quote": "Türkiye Prepares Russian-Made S-400 Missile Transfer to Give Indonesia First Long-Range Air Defense Shield"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_3a8ab98ffb8ae58e",
+"from": "ent_a2e7e58dbbdae1c6",
+"to": "ent_3fbad649a9f64883",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://armyrecognition.com/news/army-news/2026/tuerkiye-prepares-russian-made-s-400-missile-transfer-to-give-indonesia-first-long-range-air-defense-shield",
+"published_at": "2026-12-25T10:47:48Z",
+"quote": "Türkiye Prepares Russian-Made S-400 Missile Transfer to Give Indonesia First Long-Range Air Defense Shield"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_320829ec03cca5c4",
+"from": "ent_a2e7e58dbbdae1c6",
+"to": "ent_a12df003cc752d0b",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://armyrecognition.com/news/army-news/2026/tuerkiye-prepares-russian-made-s-400-missile-transfer-to-give-indonesia-first-long-range-air-defense-shield",
+"published_at": "2026-12-25T10:47:48Z",
+"quote": "Türkiye Prepares Russian-Made S-400 Missile Transfer to Give Indonesia First Long-Range Air Defense Shield"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_c9da9320eb580cd9",
+"from": "ent_8e2fd692b8836877",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile",
+"published_at": "2026-12-25T12:33:28Z",
+"quote": "Finnish President Alexander Stubb has said that the object shot down by the Finnish Air Force over central Finland on Wednesday was very likely a Russian Kh-101 air-launched cruise missile carrying explosives, although he added that there i"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_60a9c9810b6b0026",
+"from": "ent_8e2fd692b8836877",
+"to": "ent_382bc265ebab3a18",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile",
+"published_at": "2026-12-25T12:33:28Z",
+"quote": "Finnish President Alexander Stubb has said that the object shot down by the Finnish Air Force over central Finland on Wednesday was very likely a Russian Kh-101 air-launched cruise missile carrying explosives, although he added that there i"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_5d3ea751632564e1",
+"from": "ent_8e2fd692b8836877",
+"to": "ent_f0b2f8109fce6ff2",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile",
+"published_at": "2026-12-25T12:33:28Z",
+"quote": "Finnish President Alexander Stubb has said that the object shot down by the Finnish Air Force over central Finland on Wednesday was very likely a Russian Kh-101 air-launched cruise missile carrying explosives, although he added that there i"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_afa015fcb471ced7",
+"from": "ent_527a2ac401f21732",
+"to": "ent_f0b2f8109fce6ff2",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile",
+"published_at": "2026-12-25T12:33:28Z",
+"quote": "On Friday he confirmed that the proximity of a Finnish Defence Forces explosives depot at Haapajärvi had been among the factors behind the decision to destroy the missile."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_dcf221950a00be1e",
+"from": "ent_eb8141b1a25ae102",
+"to": "ent_cd3c86a3a1af0b40",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile",
+"published_at": "2026-12-25T12:33:28Z",
+"quote": "Stubb has since briefed NATO Secretary General Mark Rutte and contacted US President Donald Trump, and he said Finland would assess over the coming days whether direct contact with Russian President Vladimir Putin was necessary."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_ba5b80f433168b3e",
+"from": "ent_1a1191986447391d",
+"to": "ent_cd3c86a3a1af0b40",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://kyivpost.com/post/93947",
+"published_at": "2026-12-25T11:45:00Z",
+"quote": "He has contacted NATO Secretary-General Mark Rutte, while the Kremlin declined to comment pending an investigation."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_a209eceac28031a5",
+"from": "ent_f2dcf230404a0bff",
+"to": "ent_c91088d26303c660",
+"type": "разработка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/moldova-soroca-drone-90-kg-thermobaric-warhead",
+"published_at": "2026-12-25T14:46:00Z",
+"quote": "co/2026/11/09/russia-geran-5-k5k-52-us-parts-texas-instruments/\">a Russian Geran-5</a>, but the type was developed for a different Russian drone."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_5eec4c7dbc436ebc",
+"from": "ent_f2dcf230404a0bff",
+"to": "ent_735dc0c3d089b3ac",
+"type": "разработка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/moldova-soroca-drone-90-kg-thermobaric-warhead",
+"published_at": "2026-12-25T14:46:00Z",
+"quote": "Photo credit: Poliția Republicii Moldova</div></div> <h2 id=\"the-warhead-does-not-settle-which-drone-this-was\">The Warhead Does Not Settle Which Drone This Was</h2> <p>The TBBCh-90, a 90 kg-class thermobaric warhead, was developed for the <"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_c3833686fd19e462",
+"from": "ent_7b3782587c47e45c",
+"to": "ent_6322af290af12b64",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/25/musk-calls-panetta-traitor-starlink-ukraine-investigation",
+"published_at": "2026-12-25T15:13:00Z",
+"quote": "It asked then-White House Chief of Staff Susie Wiles for a government-wide investigation of the Starshield slowdown, and a first briefing within 14 days on who made the decision and how it was carried out.</p> <p><a href=\"https://liccardo.h"
 }
 ],
 "sentiment": {
