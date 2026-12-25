@@ -1,5 +1,6 @@
-/* КОНТУР - I-OSINT BY — единый модуль «Отчет PDF» (t360u, © 2026 GREEN-CBR) */
+/* КОНТУР - I-OSINT BY — единый модуль формирования аналитических PDF-отчётов A4 (t367u, © 2026 GREEN-CBR) */
 
+/* ======================== ЭКРАННАЯ КНОПКА И УВЕДОМЛЕНИЯ ======================== */
 .cbr-pdf-btn {
   display: inline-flex;
   align-items: center;
@@ -24,28 +25,15 @@
   color: #ffffff;
 }
 
-.cbr-pdf-btn:active {
-  transform: translateY(1px);
-}
-
-.cbr-pdf-btn:focus-visible {
-  outline: 2px solid #63a6ff;
-  outline-offset: 2px;
-}
-
-.cbr-pdf-btn svg {
-  width: 13px;
-  height: 13px;
-  flex: none;
-  display: block;
-}
+.cbr-pdf-btn:active { transform: translateY(1px); }
+.cbr-pdf-btn:focus-visible { outline: 2px solid #63a6ff; outline-offset: 2px; }
+.cbr-pdf-btn svg { width: 13px; height: 13px; flex: none; display: block; }
 
 .cbr-pdf-btn[data-locked="1"] {
   border-color: #c4a35a88;
   background: #232018;
   color: #e6d5a8;
 }
-
 .cbr-pdf-btn[data-locked="1"]:hover {
   border-color: #e0be6d;
   background: #2e291c;
@@ -56,7 +44,7 @@
   top: calc(var(--bar, 48px) + 8px);
   right: 12px;
   z-index: 2500;
-  max-width: min(360px, calc(100vw - 24px));
+  max-width: min(380px, calc(100vw - 24px));
   padding: 10px 13px;
   border-radius: 4px;
   border: 1px solid #c4a35a;
@@ -69,50 +57,820 @@
   pointer-events: none;
   transition: opacity 0.18s ease, transform 0.18s ease;
 }
-
-.cbr-pdf-toast.on {
-  opacity: 1;
-  transform: translateY(0);
-  pointer-events: auto;
-}
+.cbr-pdf-toast.on { opacity: 1; transform: translateY(0); pointer-events: auto; }
 
 @media (max-width: 900px) {
-  .cbr-bar .cbr-pdf-btn {
-    margin-left: auto;
-    padding: 5px 8px;
-    font-size: 11px;
-    gap: 4px;
-  }
+  .cbr-bar .cbr-pdf-btn { margin-left: auto; padding: 5px 8px; font-size: 11px; gap: 4px; }
 }
-
 @media (max-width: 420px) {
-  .cbr-bar .cbr-pdf-btn {
-    padding: 4px 7px;
-    font-size: 10.5px;
-    letter-spacing: 0.01em;
-  }
-  .cbr-bar .cbr-pdf-btn svg {
-    width: 12px;
-    height: 12px;
-  }
+  .cbr-bar .cbr-pdf-btn { padding: 4px 7px; font-size: 10.5px; letter-spacing: 0.01em; }
+  .cbr-bar .cbr-pdf-btn svg { width: 12px; height: 12px; }
 }
 
 #cbr-pdf-print-header,
 #cbr-pdf-print-footer,
-.cbr-pdf-canvas-img {
+.cbr-pdf-canvas-img,
+#cbr-pdf-doc {
   display: none;
 }
 
-/* ======================== ПЕЧАТЬ / PDF (A4, светлая контрастная тема) ======================== */
+/* ======================== ДИЗАЙН-СИСТЕМА ДОКУМЕНТА A4 (#cbr-pdf-doc) ======================== */
+#cbr-pdf-doc {
+  --pd-ink: #111827;
+  --pd-ink-2: #334155;
+  --pd-muted: #64748b;
+  --pd-line: #cbd5e1;
+  --pd-line-soft: #e2e8f0;
+  --pd-bg-soft: #f8fafc;
+  --pd-bg-tint: #f1f5f9;
+  --pd-brand: #0f172a;
+  --pd-brand-accent: #991b1b;
+  --pd-red: #b91c1c;
+  --pd-red-bright: #dc2626;
+  --pd-red-bg: #fef2f2;
+  --pd-red-br: #fecaca;
+  --pd-amber: #b45309;
+  --pd-amber-bright: #d97706;
+  --pd-amber-bg: #fffbeb;
+  --pd-amber-br: #fde68a;
+  --pd-green: #15803d;
+  --pd-green-bright: #16a34a;
+  --pd-green-bg: #f0fdf4;
+  --pd-green-br: #bbf7d0;
+  --pd-slate: #475569;
+  --pd-slate-bg: #f8fafc;
+  --pd-sans: "IBM Plex Sans", "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+  --pd-serif: "IBM Plex Serif", "Liberation Serif", "DejaVu Serif", Georgia, serif;
+  --pd-mono: "IBM Plex Mono", "Liberation Mono", "DejaVu Sans Mono", monospace;
+
+  font-family: var(--pd-sans);
+  font-size: 9pt;
+  line-height: 1.42;
+  color: var(--pd-ink);
+  background: #ffffff;
+  width: 100%;
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+#cbr-pdf-doc *,
+#cbr-pdf-doc *::before,
+#cbr-pdf-doc *::after {
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+/* Явная разбивка на страницы */
+#cbr-pdf-doc .pd-page-break {
+  break-before: page;
+  page-break-before: always;
+}
+#cbr-pdf-doc .pd-avoid-break {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* Титульная шапка (первая страница) */
+#cbr-pdf-doc .pd-cover-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 7pt;
+  border-bottom: 2.2pt solid var(--pd-brand);
+  margin-bottom: 10pt;
+}
+#cbr-pdf-doc .pd-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 8pt;
+}
+#cbr-pdf-doc .pd-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24pt;
+  height: 24pt;
+  border-radius: 3pt;
+  background: var(--pd-brand);
+  color: #ffffff;
+  font: 700 11pt/1 var(--pd-mono);
+  letter-spacing: -0.02em;
+}
+#cbr-pdf-doc .pd-brand-name {
+  font: 700 10.5pt/1.15 var(--pd-mono);
+  letter-spacing: 0.08em;
+  color: var(--pd-brand);
+  text-transform: uppercase;
+}
+#cbr-pdf-doc .pd-brand-sub {
+  font: 500 7.2pt/1.2 var(--pd-sans);
+  color: var(--pd-muted);
+  letter-spacing: 0.03em;
+}
+#cbr-pdf-doc .pd-cover-badges {
+  text-align: right;
+  font-family: var(--pd-mono);
+  font-size: 7pt;
+  color: var(--pd-ink-2);
+}
+#cbr-pdf-doc .pd-class-pill {
+  display: inline-block;
+  padding: 2pt 6pt;
+  border: 0.8pt solid var(--pd-brand-accent);
+  color: var(--pd-brand-accent);
+  background: var(--pd-red-bg);
+  border-radius: 2pt;
+  font: 700 6.8pt/1.2 var(--pd-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 2pt;
+}
+
+#cbr-pdf-doc .pd-hero-title {
+  margin: 0 0 3pt;
+  font: 700 17.5pt/1.18 var(--pd-serif);
+  color: var(--pd-brand);
+  letter-spacing: -0.015em;
+}
+#cbr-pdf-doc .pd-hero-sub {
+  margin: 0 0 9pt;
+  font: 400 9.5pt/1.35 var(--pd-sans);
+  color: var(--pd-ink-2);
+}
+
+/* Таблица метаданных отчёта */
+#cbr-pdf-doc .pd-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border: 0.7pt solid var(--pd-line);
+  border-top: 1.5pt solid var(--pd-brand-accent);
+  border-radius: 2pt;
+  background: var(--pd-bg-soft);
+  margin-bottom: 9pt;
+}
+#cbr-pdf-doc .pd-meta-cell {
+  padding: 5.5pt 7pt;
+  border-right: 0.6pt solid var(--pd-line-soft);
+}
+#cbr-pdf-doc .pd-meta-cell:last-child { border-right: none; }
+#cbr-pdf-doc .pd-meta-k {
+  font: 600 6.4pt/1.2 var(--pd-mono);
+  color: var(--pd-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1.5pt;
+}
+#cbr-pdf-doc .pd-meta-v {
+  font: 600 7.9pt/1.28 var(--pd-sans);
+  color: var(--pd-ink);
+}
+
+/* Оглавление */
+#cbr-pdf-doc .pd-toc {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4.5pt;
+  margin-bottom: 10pt;
+}
+#cbr-pdf-doc .pd-toc-item {
+  border: 0.6pt solid var(--pd-line-soft);
+  border-left: 2.2pt solid var(--pd-slate);
+  border-radius: 1.5pt;
+  padding: 4pt 5.5pt;
+  background: #ffffff;
+}
+#cbr-pdf-doc .pd-toc-n {
+  font: 700 6.6pt/1.2 var(--pd-mono);
+  color: var(--pd-brand-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+#cbr-pdf-doc .pd-toc-t {
+  font: 600 7.4pt/1.22 var(--pd-sans);
+  color: var(--pd-ink);
+  margin-top: 1pt;
+}
+#cbr-pdf-doc .pd-toc-d {
+  font: 400 6.5pt/1.22 var(--pd-sans);
+  color: var(--pd-muted);
+  margin-top: 1pt;
+}
+
+/* KPI-карточки */
+#cbr-pdf-doc .pd-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6pt;
+  margin-bottom: 10pt;
+}
+#cbr-pdf-doc .pd-kpi-row-4 { grid-template-columns: repeat(4, 1fr); }
+#cbr-pdf-doc .pd-kpi {
+  border: 0.7pt solid var(--pd-line);
+  border-top: 2.8pt solid var(--pd-slate);
+  border-radius: 2pt;
+  padding: 6.5pt 7pt 6pt;
+  background: #ffffff;
+}
+#cbr-pdf-doc .pd-kpi.tone-red { border-top-color: var(--pd-red-bright); background: #fffafa; }
+#cbr-pdf-doc .pd-kpi.tone-amber { border-top-color: var(--pd-amber-bright); background: #fffdf5; }
+#cbr-pdf-doc .pd-kpi.tone-green { border-top-color: var(--pd-green-bright); background: #f8fef9; }
+#cbr-pdf-doc .pd-kpi.tone-slate { border-top-color: var(--pd-slate); background: #f8fafc; }
+#cbr-pdf-doc .pd-kpi-lbl {
+  font: 600 6.5pt/1.2 var(--pd-sans);
+  color: var(--pd-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  min-height: 16pt;
+}
+#cbr-pdf-doc .pd-kpi-val {
+  font: 700 15.5pt/1.12 var(--pd-mono);
+  color: var(--pd-ink);
+  margin: 2pt 0 2pt;
+}
+#cbr-pdf-doc .pd-kpi.tone-red .pd-kpi-val { color: var(--pd-red); }
+#cbr-pdf-doc .pd-kpi.tone-amber .pd-kpi-val { color: var(--pd-amber); }
+#cbr-pdf-doc .pd-kpi.tone-green .pd-kpi-val { color: var(--pd-green); }
+#cbr-pdf-doc .pd-kpi-sub {
+  font: 500 6.9pt/1.24 var(--pd-sans);
+  color: var(--pd-ink-2);
+}
+
+/* Заголовки разделов и подразделов */
+#cbr-pdf-doc .pd-sec-hd {
+  display: flex;
+  align-items: baseline;
+  gap: 7pt;
+  border-bottom: 1.6pt solid var(--pd-brand);
+  padding-bottom: 3.5pt;
+  margin: 0 0 8pt;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+#cbr-pdf-doc .pd-sec-num {
+  font: 700 9pt/1 var(--pd-mono);
+  color: #ffffff;
+  background: var(--pd-brand-accent);
+  padding: 2.5pt 5.5pt;
+  border-radius: 1.5pt;
+  letter-spacing: 0.04em;
+  flex: none;
+}
+#cbr-pdf-doc .pd-sec-title {
+  margin: 0;
+  font: 700 12.2pt/1.2 var(--pd-serif);
+  color: var(--pd-brand);
+  flex: 1;
+}
+#cbr-pdf-doc .pd-sec-tag {
+  font: 500 7pt/1.2 var(--pd-mono);
+  color: var(--pd-muted);
+  white-space: nowrap;
+}
+#cbr-pdf-doc .pd-h3 {
+  margin: 9pt 0 4pt;
+  font: 700 9.4pt/1.25 var(--pd-sans);
+  color: var(--pd-brand);
+  border-left: 2.6pt solid var(--pd-brand-accent);
+  padding-left: 6pt;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+#cbr-pdf-doc .pd-h3-green { border-left-color: var(--pd-green); }
+#cbr-pdf-doc .pd-h3-amber { border-left-color: var(--pd-amber); }
+#cbr-pdf-doc .pd-h3-slate { border-left-color: var(--pd-slate); }
+
+#cbr-pdf-doc p.pd-p {
+  margin: 0 0 5pt;
+  font-size: 8.5pt;
+  line-height: 1.42;
+  color: var(--pd-ink-2);
+}
+
+/* Карточки управленческого резюме (Что произошло / Почему / Что делать) */
+#cbr-pdf-doc .pd-exec-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6.5pt;
+  margin-bottom: 8pt;
+}
+#cbr-pdf-doc .pd-exec-card {
+  border: 0.7pt solid var(--pd-line);
+  border-left: 3.5pt solid var(--pd-brand);
+  border-radius: 2pt;
+  padding: 7pt 9pt;
+  background: #ffffff;
+  break-inside: avoid;
+}
+#cbr-pdf-doc .pd-exec-card.ec-what { border-left-color: var(--pd-red-bright); background: #fffcfc; }
+#cbr-pdf-doc .pd-exec-card.ec-why { border-left-color: var(--pd-amber-bright); background: #fffef9; }
+#cbr-pdf-doc .pd-exec-card.ec-act { border-left-color: var(--pd-green-bright); background: #f9fefb; }
+#cbr-pdf-doc .pd-exec-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 3pt;
+}
+#cbr-pdf-doc .pd-exec-lbl {
+  font: 700 8.5pt/1.2 var(--pd-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--pd-brand);
+}
+#cbr-pdf-doc .ec-what .pd-exec-lbl { color: var(--pd-red); }
+#cbr-pdf-doc .ec-why .pd-exec-lbl { color: var(--pd-amber); }
+#cbr-pdf-doc .ec-act .pd-exec-lbl { color: var(--pd-green); }
+#cbr-pdf-doc .pd-exec-func {
+  font: 500 6.7pt/1.2 var(--pd-mono);
+  color: var(--pd-muted);
+}
+#cbr-pdf-doc .pd-exec-list {
+  margin: 0;
+  padding-left: 13pt;
+  font-size: 8.2pt;
+  line-height: 1.42;
+  color: var(--pd-ink);
+}
+#cbr-pdf-doc .pd-exec-list li { margin-bottom: 2.2pt; }
+#cbr-pdf-doc .pd-exec-list li:last-child { margin-bottom: 0; }
+
+/* Двухколоночная сетка */
+#cbr-pdf-doc .pd-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8pt;
+  margin-bottom: 7pt;
+}
+#cbr-pdf-doc .pd-grid-60-40 {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 9pt;
+  align-items: start;
+  margin-bottom: 7pt;
+}
+#cbr-pdf-doc .pd-grid-55-45 {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 9pt;
+  align-items: start;
+  margin-bottom: 7pt;
+}
+
+/* Информационные блоки (методология, пояснения, выводы) */
+#cbr-pdf-doc .pd-box {
+  border: 0.65pt solid var(--pd-line);
+  border-radius: 2pt;
+  padding: 6.5pt 8pt;
+  background: var(--pd-bg-soft);
+  margin-bottom: 7pt;
+  break-inside: avoid;
+}
+#cbr-pdf-doc .pd-box-accent {
+  border-left: 3pt solid var(--pd-amber-bright);
+  background: var(--pd-amber-bg);
+  border-color: var(--pd-amber-br);
+}
+#cbr-pdf-doc .pd-box-red {
+  border-left: 3pt solid var(--pd-red-bright);
+  background: var(--pd-red-bg);
+  border-color: var(--pd-red-br);
+}
+#cbr-pdf-doc .pd-box-green {
+  border-left: 3pt solid var(--pd-green-bright);
+  background: var(--pd-green-bg);
+  border-color: var(--pd-green-br);
+}
+#cbr-pdf-doc .pd-box-title {
+  font: 700 7.9pt/1.25 var(--pd-sans);
+  color: var(--pd-brand);
+  margin: 0 0 3pt;
+}
+#cbr-pdf-doc .pd-def-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6pt;
+  margin-bottom: 7pt;
+}
+#cbr-pdf-doc .pd-def {
+  border: 0.6pt solid var(--pd-line);
+  border-top: 2pt solid var(--pd-slate);
+  border-radius: 2pt;
+  padding: 5.5pt 7pt;
+  background: #ffffff;
+  break-inside: avoid;
+}
+#cbr-pdf-doc .pd-def-t {
+  font: 700 7.8pt/1.25 var(--pd-sans);
+  color: var(--pd-brand);
+  margin-bottom: 2pt;
+}
+#cbr-pdf-doc .pd-def-b {
+  font: 400 7.45pt/1.38 var(--pd-sans);
+  color: var(--pd-ink-2);
+}
+#cbr-pdf-doc .pd-formula {
+  display: inline-block;
+  margin-top: 2.5pt;
+  padding: 1.5pt 4pt;
+  border-radius: 1.5pt;
+  background: var(--pd-bg-tint);
+  border: 0.5pt solid var(--pd-line);
+  font: 500 6.8pt/1.3 var(--pd-mono);
+  color: var(--pd-ink);
+}
+
+/* Контейнер векторной диаграммы */
+#cbr-pdf-doc .pd-fig {
+  border: 0.7pt solid var(--pd-line);
+  border-radius: 2pt;
+  padding: 6.5pt 8pt 5.5pt;
+  background: #ffffff;
+  margin-bottom: 7pt;
+  break-inside: avoid;
+}
+#cbr-pdf-doc .pd-fig-hd {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 4pt;
+  gap: 8pt;
+}
+#cbr-pdf-doc .pd-fig-title {
+  font: 700 8.3pt/1.22 var(--pd-sans);
+  color: var(--pd-brand);
+}
+#cbr-pdf-doc .pd-fig-sub {
+  font: 500 6.9pt/1.2 var(--pd-mono);
+  color: var(--pd-muted);
+  white-space: nowrap;
+}
+#cbr-pdf-doc .pd-fig svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+#cbr-pdf-doc .pd-fig-cap {
+  margin-top: 4pt;
+  padding-top: 3pt;
+  border-top: 0.5pt solid var(--pd-line-soft);
+  font: 400 7.05pt/1.34 var(--pd-sans);
+  color: var(--pd-muted);
+}
+
+/* Легенда */
+#cbr-pdf-doc .pd-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8pt;
+  margin-top: 3.5pt;
+  font: 500 6.9pt/1.2 var(--pd-sans);
+  color: var(--pd-ink-2);
+}
+#cbr-pdf-doc .pd-leg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 3.5pt;
+}
+#cbr-pdf-doc .pd-sw {
+  display: inline-block;
+  width: 8pt;
+  height: 6pt;
+  border-radius: 1pt;
+}
+#cbr-pdf-doc .pd-sw-line {
+  display: inline-block;
+  width: 11pt;
+  height: 2pt;
+  border-radius: 1pt;
+}
+
+/* Печатные таблицы */
+#cbr-pdf-doc table.pd-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  border: 0.7pt solid var(--pd-line);
+  margin: 0 0 7pt;
+  font-size: 7.5pt;
+  line-height: 1.3;
+  table-layout: auto;
+}
+#cbr-pdf-doc table.pd-tbl.compact {
+  font-size: 6.95pt;
+  line-height: 1.24;
+}
+#cbr-pdf-doc table.pd-tbl thead {
+  display: table-header-group;
+}
+#cbr-pdf-doc table.pd-tbl tr {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+#cbr-pdf-doc table.pd-tbl th {
+  background: var(--pd-brand) !important;
+  color: #ffffff !important;
+  font: 600 6.7pt/1.25 var(--pd-sans);
+  text-align: left;
+  padding: 4pt 4.5pt;
+  border: 0.45pt solid #334155;
+  vertical-align: bottom;
+}
+#cbr-pdf-doc table.pd-tbl th.num,
+#cbr-pdf-doc table.pd-tbl td.num {
+  text-align: right;
+  font-family: var(--pd-mono);
+  white-space: nowrap;
+}
+#cbr-pdf-doc table.pd-tbl th.ctr,
+#cbr-pdf-doc table.pd-tbl td.ctr {
+  text-align: center;
+}
+#cbr-pdf-doc table.pd-tbl td {
+  padding: 3.3pt 4.5pt;
+  border: 0.45pt solid var(--pd-line-soft);
+  color: var(--pd-ink);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+#cbr-pdf-doc table.pd-tbl tbody tr:nth-child(even) td {
+  background: #f8fafc;
+}
+#cbr-pdf-doc table.pd-tbl tr.pd-row-hl td {
+  background: #fffbeb !important;
+  font-weight: 600;
+}
+#cbr-pdf-doc table.pd-tbl tr.pd-row-world td {
+  background: #f1f5f9 !important;
+  border-top: 0.9pt solid #94a3b8;
+  border-bottom: 0.9pt solid #94a3b8;
+  font-weight: 600;
+}
+#cbr-pdf-doc table.pd-tbl tfoot td {
+  background: var(--pd-bg-tint) !important;
+  font-weight: 700;
+  border-top: 1pt solid var(--pd-slate);
+}
+#cbr-pdf-doc table.pd-tbl.compact th { padding: 3.2pt 3.6pt; font-size: 6.4pt; }
+#cbr-pdf-doc table.pd-tbl.compact td { padding: 2.6pt 3.6pt; }
+
+/* Тепловая матрица 7×6 */
+#cbr-pdf-doc table.pd-heat td.hm-cell {
+  text-align: center;
+  font-family: var(--pd-mono);
+  font-weight: 600;
+  font-size: 7.3pt;
+  padding: 4pt 3pt;
+  border: 0.5pt solid #e2e8f0;
+  white-space: nowrap;
+}
+
+/* Бейджи */
+#cbr-pdf-doc .pd-pill {
+  display: inline-block;
+  padding: 1.2pt 4.2pt;
+  border-radius: 1.5pt;
+  font: 700 6.3pt/1.25 var(--pd-mono);
+  white-space: nowrap;
+  border: 0.5pt solid transparent;
+  letter-spacing: 0.02em;
+}
+#cbr-pdf-doc .pd-pill-red { background: var(--pd-red-bg); color: var(--pd-red); border-color: var(--pd-red-br); }
+#cbr-pdf-doc .pd-pill-amber { background: var(--pd-amber-bg); color: var(--pd-amber); border-color: var(--pd-amber-br); }
+#cbr-pdf-doc .pd-pill-green { background: var(--pd-green-bg); color: var(--pd-green); border-color: var(--pd-green-br); }
+#cbr-pdf-doc .pd-pill-slate { background: var(--pd-bg-tint); color: var(--pd-slate); border-color: var(--pd-line); }
+
+/* Мини-шкала вероятности в ячейке */
+#cbr-pdf-doc .pd-bar-cell {
+  display: flex;
+  align-items: center;
+  gap: 4pt;
+  justify-content: flex-end;
+}
+#cbr-pdf-doc .pd-bar-track {
+  width: 38pt;
+  height: 5.5pt;
+  background: #e2e8f0;
+  border-radius: 1pt;
+  overflow: hidden;
+  flex: none;
+}
+#cbr-pdf-doc .pd-bar-fill {
+  height: 100%;
+  border-radius: 1pt;
+}
+
+/* Цвета текста */
+#cbr-pdf-doc .tc-red { color: var(--pd-red) !important; font-weight: 700; }
+#cbr-pdf-doc .tc-amber { color: var(--pd-amber) !important; font-weight: 700; }
+#cbr-pdf-doc .tc-green { color: var(--pd-green) !important; font-weight: 700; }
+#cbr-pdf-doc .tc-muted { color: var(--pd-muted) !important; }
+#cbr-pdf-doc .pd-mono { font-family: var(--pd-mono); }
+
+/* События в приложении */
+#cbr-pdf-doc .pd-ev-title {
+  font-weight: 700;
+  color: var(--pd-ink);
+  font-size: 7.45pt;
+  line-height: 1.28;
+  margin-bottom: 1.5pt;
+}
+#cbr-pdf-doc .pd-ev-sum {
+  font-size: 6.75pt;
+  line-height: 1.28;
+  color: var(--pd-ink-2);
+  margin-bottom: 1.5pt;
+}
+#cbr-pdf-doc .pd-ev-by {
+  font-size: 6.45pt;
+  line-height: 1.25;
+  color: var(--pd-amber);
+  font-weight: 600;
+}
+#cbr-pdf-doc .pd-src-link {
+  color: #1e40af;
+  text-decoration: none;
+  font-family: var(--pd-mono);
+  font-size: 6.1pt;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+/* Заключительная плашка документа */
+#cbr-pdf-doc .pd-endnote {
+  margin-top: 8pt;
+  padding-top: 6pt;
+  border-top: 1.2pt solid var(--pd-brand);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10pt;
+  font-size: 6.8pt;
+  line-height: 1.35;
+  color: var(--pd-muted);
+  break-inside: avoid;
+}
+#cbr-pdf-doc .pd-endnote b { color: var(--pd-ink); }
+
+/* Компактные карточки для санкционных режимов / метрик */
+#cbr-pdf-doc .pd-mini-stats {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 4.5pt;
+  margin-bottom: 6pt;
+}
+#cbr-pdf-doc .pd-mini-stat {
+  border: 0.6pt solid var(--pd-line);
+  border-radius: 2pt;
+  padding: 4pt 5pt;
+  background: var(--pd-bg-soft);
+  text-align: center;
+}
+#cbr-pdf-doc .pd-mini-stat .v {
+  font: 700 10.5pt/1.15 var(--pd-mono);
+  color: var(--pd-brand);
+}
+#cbr-pdf-doc .pd-mini-stat .k {
+  font: 500 6pt/1.2 var(--pd-sans);
+  color: var(--pd-muted);
+  text-transform: uppercase;
+  margin-top: 1pt;
+}
+
+/* Дополнительные служебные стили для компактных блоков ВПО и ВЭС */
+#cbr-pdf-doc .pd-kpi-row-3 { grid-template-columns: repeat(3, 1fr); gap: 6pt; }
+#cbr-pdf-doc .pd-kpi-row-4 { grid-template-columns: repeat(4, 1fr); gap: 6pt; }
+#cbr-pdf-doc .pd-kpi-val.sm { font-size: 12.5pt; }
+#cbr-pdf-doc .pd-sub-note { font-size: 6.7pt; color: var(--pd-muted); line-height: 1.32; margin: 2pt 0 5pt; }
+#cbr-pdf-doc .pd-tight-tbl td, #cbr-pdf-doc .pd-tight-tbl th { padding: 2.2pt 3.4pt !important; font-size: 6.75pt !important; }
+#cbr-pdf-doc .pd-tight-tbl th { font-size: 6.2pt !important; }
+#cbr-pdf-doc .pd-row-risk-hi td { background: #fef2f2 !important; }
+#cbr-pdf-doc .pd-row-risk-hi td:first-child { border-left: 3pt solid #dc2626 !important; }
+#cbr-pdf-doc .pd-row-risk-mid td { background: #fffbeb !important; }
+#cbr-pdf-doc .pd-row-risk-mid td:first-child { border-left: 3pt solid #d97706 !important; }
+#cbr-pdf-doc .pd-row-risk-lo td { background: #f0fdf4 !important; }
+#cbr-pdf-doc .pd-row-risk-lo td:first-child { border-left: 3pt solid #16a34a !important; }
+#cbr-pdf-doc .pd-chip-row { display: flex; flex-wrap: wrap; gap: 4pt; margin: 3pt 0 6pt; }
+#cbr-pdf-doc .pd-tbl-cap { font: 700 7.6pt/1.25 var(--pd-sans); color: var(--pd-brand); margin: 5pt 0 2.5pt; break-after: avoid; page-break-after: avoid; }
+#cbr-pdf-doc .pd-ev-tbl td { vertical-align: top; }
+#cbr-pdf-doc .pd-nowrap { white-space: nowrap; }
+#cbr-pdf-doc .pd-fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 7pt; margin-bottom: 6pt; break-inside: avoid; page-break-inside: avoid; }
+#cbr-pdf-doc .pd-fig-pair .pd-fig { margin-bottom: 0; }
+#cbr-pdf-doc .pd-svg-lbl { font-family: var(--pd-sans); }
+#cbr-pdf-doc .pd-svg-mono { font-family: var(--pd-mono); }
+
+/* Режим локального предпросмотра (удобно для визуальной проверки) */
+body.cbr-pdf-preview-only {
+  background: #e2e8f0 !important;
+  margin: 0 !important;
+  padding: 16px !important;
+}
+body.cbr-pdf-preview-only > *:not(#cbr-pdf-doc) {
+  display: none !important;
+}
+body.cbr-pdf-preview-only #cbr-pdf-doc {
+  display: block !important;
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 14mm 12mm;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.22);
+}
+
+/* ======================== ПЕЧАТЬ / PDF (A4 portrait) ======================== */
 @page {
   size: A4 portrait;
-  margin: 18mm 10mm 12mm 20mm;
+  margin: 14mm 10mm 13mm 10mm;
+  @top-left {
+    content: "КОНТУР — I-OSINT BY · © 2026 GREEN-CBR · Аналитический отчёт";
+    font-family: "IBM Plex Mono", "Liberation Mono", "DejaVu Sans Mono", monospace;
+    font-size: 6.5pt;
+    color: #64748b;
+    border-bottom: 0.5pt solid #cbd5e1;
+    padding-bottom: 2.5pt;
+    margin-bottom: 4pt;
+  }
+  @top-right {
+    content: "© 2026 GREEN-CBR";
+    font-family: "IBM Plex Mono", "Liberation Mono", "DejaVu Sans Mono", monospace;
+    font-size: 6.5pt;
+    color: #64748b;
+    border-bottom: 0.5pt solid #cbd5e1;
+    padding-bottom: 2.5pt;
+    margin-bottom: 4pt;
+    white-space: nowrap;
+  }
+  @bottom-left {
+    content: "© 2026 GREEN-CBR · Новости и данные — собственность их источников";
+    font-family: "IBM Plex Sans", "Liberation Sans", "DejaVu Sans", sans-serif;
+    font-size: 6.4pt;
+    color: #64748b;
+    border-top: 0.5pt solid #cbd5e1;
+    padding-top: 2.5pt;
+  }
+  @bottom-right {
+    content: "Стр. " counter(page) " из " counter(pages);
+    font-family: "IBM Plex Mono", "Liberation Mono", "DejaVu Sans Mono", monospace;
+    font-size: 6.6pt;
+    font-weight: 600;
+    color: #334155;
+    border-top: 0.5pt solid #cbd5e1;
+    padding-top: 2.5pt;
+    white-space: nowrap;
+  }
+}
+
+@page :first {
+  margin-top: 11mm;
+  @top-left { content: none; border: none; }
+  @top-right { content: none; border: none; }
 }
 
 @media print {
-  *,
-  *::before,
-  *::after {
+  /* === РЕЖИМ 1: ПОЛНОЦЕННЫЙ АНАЛИТИЧЕСКИЙ ДОКУМЕНТ (#cbr-pdf-doc) === */
+  html.cbr-pdf-doc-html,
+  body.cbr-pdf-doc-mode {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #111827 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  body.cbr-pdf-doc-mode > *:not(#cbr-pdf-doc) {
+    display: none !important;
+  }
+  body.cbr-pdf-doc-mode #cbr-pdf-doc {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+  }
+  body.cbr-pdf-doc-mode #cbr-pdf-doc .pd-running-meta {
+    string-set: doc-section-meta attr(data-meta);
+    height: 0;
+    overflow: hidden;
+    font-size: 0;
+    line-height: 0;
+    margin: 0;
+    padding: 0;
+  }
+  body.cbr-pdf-doc-mode #cbr-pdf-doc a {
+    color: #1e40af !important;
+    text-decoration: none !important;
+  }
+
+  /* === РЕЖИМ 2: ОБРАТНАЯ СОВМЕСТИМОСТЬ ДЛЯ РАЗДЕЛОВ, ЖДУЩИХ СВОЕЙ ОЧЕРЕДИ === */
+  body:not(.cbr-pdf-doc-mode),
+  body:not(.cbr-pdf-doc-mode) *,
+  body:not(.cbr-pdf-doc-mode) *::before,
+  body:not(.cbr-pdf-doc-mode) *::after {
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
     box-shadow: none !important;
@@ -121,12 +879,9 @@
     background-image: none !important;
     color: #111827 !important;
   }
-
-  html,
-  body {
+  html:not(.cbr-pdf-doc-html),
+  body:not(.cbr-pdf-doc-mode) {
     background: #ffffff !important;
-    background-color: #ffffff !important;
-    color: #111827 !important;
     margin: 0 !important;
     padding: 0 !important;
     padding-left: 0 !important;
@@ -136,275 +891,113 @@
     font-size: 10pt !important;
     line-height: 1.42 !important;
   }
-
-  /* Скрыть навигацию, боковое меню, кнопку PDF, формы ключа, всплывашки и служебные панели */
-  header.cbr-bar,
-  .cbr-side,
-  .cbr-side-bg,
-  .cbr-burger,
-  .cbr-pdf-btn,
-  .cbr-pdf-toast,
-  .cbr-help-btn,
-  #kgate,
-  #gate,
-  #dimbar,
-  #g3d-ctl,
-  #vpo-tip,
-  #g3d-tip,
-  .leaflet-control-zoom,
-  .leaflet-control-attribution,
-  .no-print,
-  footer.cbr-foot {
+  body:not(.cbr-pdf-doc-mode) header.cbr-bar,
+  body:not(.cbr-pdf-doc-mode) aside.cbr-side,
+  body:not(.cbr-pdf-doc-mode) .cbr-side,
+  body:not(.cbr-pdf-doc-mode) .cbr-bg,
+  body:not(.cbr-pdf-doc-mode) .cbr-pdf-btn,
+  body:not(.cbr-pdf-doc-mode) .cbr-pdf-toast,
+  body:not(.cbr-pdf-doc-mode) #kgate,
+  body:not(.cbr-pdf-doc-mode) #gate,
+  body:not(.cbr-pdf-doc-mode) .vpo-tabs,
+  body:not(.cbr-pdf-doc-mode) .vpo-filters,
+  body:not(.cbr-pdf-doc-mode) #vpo-tip,
+  body:not(.cbr-pdf-doc-mode) .cbr-copy,
+  body:not(.cbr-pdf-doc-mode) .cbr-exp-btn,
+  body:not(.cbr-pdf-doc-mode) .exp-pop,
+  body:not(.cbr-pdf-doc-mode) .cbr-explain,
+  body:not(.cbr-pdf-doc-mode) .skip-link {
     display: none !important;
   }
-
-  /* Печатная шапка отчёта */
-  #cbr-pdf-print-header {
+  body:not(.cbr-pdf-doc-mode) #cbr-pdf-print-header {
     display: block !important;
-    margin: 0 0 14px 0 !important;
-    padding: 0 0 10px 0 !important;
-    border-bottom: 2px solid #1e3a5f !important;
-    background-color: #ffffff !important;
+    margin: 0 0 10pt 0 !important;
+    padding: 0 0 8pt 0 !important;
+    border-bottom: 1.5pt solid #111827 !important;
+    break-inside: avoid !important;
     break-after: avoid !important;
-    page-break-after: avoid !important;
   }
-
-  #cbr-pdf-print-header .cbr-pdf-brand-row {
+  body:not(.cbr-pdf-doc-mode) #cbr-pdf-print-header .cbr-pdf-brand-row {
     display: flex !important;
     justify-content: space-between !important;
     align-items: baseline !important;
-    gap: 12px !important;
-    font: 600 8.5pt/1.3 "IBM Plex Mono", monospace !important;
-    letter-spacing: 0.08em !important;
-    color: #1e3a5f !important;
-    text-transform: uppercase !important;
-    margin-bottom: 4px !important;
-  }
-
-  #cbr-pdf-print-header .cbr-pdf-brand-row span {
-    color: #1e3a5f !important;
-  }
-
-  #cbr-pdf-print-header .cbr-pdf-sec-title {
-    font: 700 15.5pt/1.2 "IBM Plex Sans", sans-serif !important;
-    color: #0f172a !important;
-    margin: 2px 0 6px 0 !important;
-  }
-
-  #cbr-pdf-print-header .cbr-pdf-meta {
-    font: 400 8.2pt/1.4 "IBM Plex Mono", monospace !important;
-    color: #334155 !important;
-    word-break: break-word !important;
-  }
-
-  #cbr-pdf-print-footer {
-    display: block !important;
-    margin-top: 16px !important;
-    padding-top: 8px !important;
-    border-top: 1px solid #cbd5e1 !important;
-    font: 400 8pt/1.35 "IBM Plex Mono", monospace !important;
-    color: #475569 !important;
-    background-color: #ffffff !important;
-  }
-
-  /* Основные контейнеры без обрезки скролла */
-  main,
-  .cbr-doc,
-  .vpo-wrap,
-  #wrap,
-  #main,
-  #app,
-  #panel,
-  #list,
-  .tbl-wrap,
-  .table-wrap,
-  .vpo-tbl-wrap,
-  .scroll-x {
-    position: static !important;
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    max-height: none !important;
-    overflow: visible !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-    padding-left: 0 !important;
-    padding-right: 0 !important;
-    background-color: #ffffff !important;
-  }
-
-  /* Чёткие светлые границы для карточек и блоков */
-  section,
-  article,
-  .hm-card,
-  .hm-note,
-  .card,
-  .kpi,
-  .vpo-kpi,
-  .vpo-card,
-  .vpo-panel,
-  .panel,
-  .box,
-  details,
-  blockquote,
-  aside {
-    border-color: #cbd5e1 !important;
-  }
-
-  .hm-note,
-  blockquote {
-    background-color: #f8fafc !important;
-    border-left: 3px solid #1e3a5f !important;
-    padding: 8px 10px !important;
-  }
-
-  .hm-card,
-  .kpi,
-  .vpo-kpi {
-    background-color: #ffffff !important;
-    border: 1px solid #cbd5e1 !important;
-    break-inside: avoid;
-    page-break-inside: avoid;
-  }
-
-  /* Заголовки и текст */
-  h1, h2, h3, h4, h5, h6 {
-    color: #0f172a !important;
-    break-after: avoid !important;
-    page-break-after: avoid !important;
-  }
-
-  .muted, .hm-muted, .m, small, .sub {
-    color: #475569 !important;
-  }
-
-  a {
-    color: #1d4ed8 !important;
-    text-decoration: underline !important;
-  }
-
-  code, pre {
-    background-color: #f8fafc !important;
-    color: #0f172a !important;
-    border: 1px solid #cbd5e1 !important;
-  }
-
-  /* Таблицы: чёткие рамки, светлая шапка */
-  table {
-    width: 100% !important;
-    border-collapse: collapse !important;
-    background-color: #ffffff !important;
     font-size: 8.5pt !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #334155 !important;
+    margin-bottom: 3pt !important;
   }
-
-  thead {
-    display: table-header-group !important;
-  }
-
-  tr {
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
-  }
-
-  th {
-    background-color: #f1f5f9 !important;
+  body:not(.cbr-pdf-doc-mode) #cbr-pdf-print-header .cbr-pdf-sec-title {
+    font-size: 16pt !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
     color: #0f172a !important;
-    border: 1px solid #94a3b8 !important;
-    font-weight: 600 !important;
+    margin: 0 0 3pt 0 !important;
   }
-
-  td {
-    background-color: #ffffff !important;
-    color: #111827 !important;
-    border: 1px solid #cbd5e1 !important;
-    word-break: break-word !important;
+  body:not(.cbr-pdf-doc-mode) #cbr-pdf-print-header .cbr-pdf-meta {
+    font-size: 8.5pt !important;
+    color: #475569 !important;
   }
-
-  /* Конвертированные canvas -> img */
-  canvas.cbr-pdf-canvas-hidden {
-    display: none !important;
+  body:not(.cbr-pdf-doc-mode) #cbr-pdf-print-footer {
+    display: block !important;
+    margin-top: 12pt !important;
+    padding-top: 6pt !important;
+    border-top: 0.75pt solid #94a3b8 !important;
+    font-size: 8pt !important;
+    color: #475569 !important;
+    break-inside: avoid !important;
   }
-
-  img.cbr-pdf-canvas-img {
+  body:not(.cbr-pdf-doc-mode) .cbr-pdf-canvas-hidden { display: none !important; }
+  body:not(.cbr-pdf-doc-mode) .cbr-pdf-canvas-img {
     display: block !important;
     max-width: 100% !important;
     height: auto !important;
-    margin: 6px auto !important;
-    border: 1px solid #cbd5e1 !important;
-    background-color: #ffffff !important;
+    margin: 6pt auto !important;
+    border: 0.5pt solid #cbd5e1 !important;
     break-inside: avoid !important;
-    page-break-inside: avoid !important;
   }
-
-  /* SVG-графики: читаемые подписи на белом фоне */
-  svg {
-    max-width: 100% !important;
-    height: auto !important;
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
+  body:not(.cbr-pdf-doc-mode) table { width: 100% !important; border-collapse: collapse !important; margin: 6pt 0 10pt !important; font-size: 8.5pt !important; }
+  body:not(.cbr-pdf-doc-mode) thead { display: table-header-group !important; }
+  body:not(.cbr-pdf-doc-mode) tr { break-inside: avoid !important; }
+  body:not(.cbr-pdf-doc-mode) th, body:not(.cbr-pdf-doc-mode) td { border: 0.5pt solid #cbd5e1 !important; padding: 3.5pt 5pt !important; }
+  body:not(.cbr-pdf-doc-mode) th { background-color: #f1f5f9 !important; font-weight: 700 !important; }
+  body:not(.cbr-pdf-doc-mode) .wrap, body:not(.cbr-pdf-doc-mode) main, body:not(.cbr-pdf-doc-mode) .container, body:not(.cbr-pdf-doc-mode) .page-content {
+    max-width: 100% !important; width: 100% !important; margin: 0 !important; padding: 0 !important;
   }
-
-  svg text {
-    fill: #1e293b !important;
-  }
-
-  /* Карты Leaflet и граф Cytoscape: сохранить рабочую высоту и фон тайлов */
-  #map,
-  .leaflet-container,
-  #cy {
-    height: 440px !important;
-    min-height: 440px !important;
-    width: 100% !important;
-    border: 1px solid #94a3b8 !important;
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
-  }
-
-  .leaflet-container img,
-  .leaflet-tile {
-    background-color: transparent !important;
-  }
-
-  .oi, .tag, .badge {
-    border: 1px solid #64748b !important;
-    background-color: #f1f5f9 !important;
-    color: #0f172a !important;
-  }
-
-  /* Цветовая шкала графиков, уровней вероятности и зон ИИД-100 для светлого PDF (t361u) */
-  .dbar .db,
-  .fc-legend .sw,
-  .fc-legend .sw-ln,
-  .iid-bar-fill {
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-  }
-
-  .dbar .db.pz-g, .fc-legend .sw.pz-g, .iid-bar-fill.iz-g { background-color: #15803d !important; }
-  .dbar .db.pz-y, .fc-legend .sw.pz-y, .iid-bar-fill.iz-y { background-color: #ca8a04 !important; }
-  .dbar .db.pz-o, .fc-legend .sw.pz-o, .iid-bar-fill.iz-o { background-color: #ea580c !important; }
-  .dbar .db.pz-r, .fc-legend .sw.pz-r, .iid-bar-fill.iz-r { background-color: #dc2626 !important; }
-
-  .fc-legend .sw-ln.neg { background-color: #dc2626 !important; }
-  .fc-legend .sw-ln.pos { background-color: #15803d !important; }
-  .fc-legend .sw-ln.neu { background-color: #475569 !important; }
-
-  .spark.neg polyline, .ch.neg .ch-l { stroke: #dc2626 !important; }
-  .spark.pos polyline, .ch.pos .ch-l { stroke: #15803d !important; }
-  .spark.neu polyline, .ch.neu .ch-l { stroke: #475569 !important; }
-  .ch.neg .ch-c { fill: #dc2626 !important; }
-  .ch.pos .ch-c { fill: #15803d !important; }
-  .ch.neu .ch-c { fill: #475569 !important; }
-
-  tr.l-low td { background-color: #ecfdf5 !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-  tr.l-low td:first-child { border-left: 4px solid #15803d !important; }
-  tr.l-base td { background-color: #f8fafc !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-  tr.l-base td:first-child { border-left: 4px solid #64748b !important; }
-  tr.l-y td { background-color: #fefce8 !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-  tr.l-y td:first-child { border-left: 4px solid #ca8a04 !important; }
-  tr.l-o td { background-color: #fff7ed !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-  tr.l-o td:first-child { border-left: 4px solid #ea580c !important; }
-  tr.l-r td { background-color: #fef2f2 !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-  tr.l-r td:first-child { border-left: 4px solid #dc2626 !important; }
+  /* Сохранение цветных зон матриц/прогнозов в legacy-режиме */
+  body:not(.cbr-pdf-doc-mode) .dbar .db.pz-g, body:not(.cbr-pdf-doc-mode) .fc-legend .sw.pz-g, body:not(.cbr-pdf-doc-mode) .iid-bar-fill.iz-g,
+  body:not(.cbr-pdf-doc-mode) .dbar .db.pz-low, body:not(.cbr-pdf-doc-mode) .fc-legend .sw.pz-low, body:not(.cbr-pdf-doc-mode) .iid-bar-fill.iz-low { background-color: #15803d !important; }
+  body:not(.cbr-pdf-doc-mode) .fc-legend .sw-ln.neg { background-color: #dc2626 !important; }
+  body:not(.cbr-pdf-doc-mode) .fc-legend .sw-ln.pos { background-color: #15803d !important; }
+  body:not(.cbr-pdf-doc-mode) .fc-legend .sw-ln.neu { background-color: #475569 !important; }
+  body:not(.cbr-pdf-doc-mode) .spark.neg polyline, body:not(.cbr-pdf-doc-mode) .ch.neg .ch-l { stroke: #dc2626 !important; }
+  body:not(.cbr-pdf-doc-mode) .spark.pos polyline, body:not(.cbr-pdf-doc-mode) .ch.pos .ch-l { stroke: #15803d !important; }
+  body:not(.cbr-pdf-doc-mode) .spark.neu polyline, body:not(.cbr-pdf-doc-mode) .ch.neu .ch-l { stroke: #475569 !important; }
+  body:not(.cbr-pdf-doc-mode) .ch.neg .ch-c { fill: #dc2626 !important; }
+  body:not(.cbr-pdf-doc-mode) .ch.pos .ch-c { fill: #15803d !important; }
+  body:not(.cbr-pdf-doc-mode) .ch.neu .ch-c { fill: #475569 !important; }
+  body:not(.cbr-pdf-doc-mode) .dbar .db.pz-base, body:not(.cbr-pdf-doc-mode) .fc-legend .sw.pz-base, body:not(.cbr-pdf-doc-mode) .iid-bar-fill.iz-base { background-color: #64748b !important; }
+  body:not(.cbr-pdf-doc-mode) .dbar .db.pz-y, body:not(.cbr-pdf-doc-mode) .fc-legend .sw.pz-y, body:not(.cbr-pdf-doc-mode) .iid-bar-fill.iz-y { background-color: #ca8a04 !important; }
+  body:not(.cbr-pdf-doc-mode) .dbar .db.pz-o, body:not(.cbr-pdf-doc-mode) .fc-legend .sw.pz-o, body:not(.cbr-pdf-doc-mode) .iid-bar-fill.iz-o { background-color: #ea580c !important; }
+  body:not(.cbr-pdf-doc-mode) .dbar .db.pz-r, body:not(.cbr-pdf-doc-mode) .fc-legend .sw.pz-r, body:not(.cbr-pdf-doc-mode) .iid-bar-fill.iz-r { background-color: #dc2626 !important; }
+  body:not(.cbr-pdf-doc-mode) tr.l-low td { background-color: #ecfdf5 !important; }
+  body:not(.cbr-pdf-doc-mode) tr.l-low td:first-child { border-left: 4px solid #15803d !important; }
+  body:not(.cbr-pdf-doc-mode) tr.l-base td { background-color: #f8fafc !important; }
+  body:not(.cbr-pdf-doc-mode) tr.l-base td:first-child { border-left: 4px solid #64748b !important; }
+  body:not(.cbr-pdf-doc-mode) tr.l-y td { background-color: #fefce8 !important; }
+  body:not(.cbr-pdf-doc-mode) tr.l-y td:first-child { border-left: 4px solid #ca8a04 !important; }
+  body:not(.cbr-pdf-doc-mode) tr.l-o td { background-color: #fff7ed !important; }
+  body:not(.cbr-pdf-doc-mode) tr.l-o td:first-child { border-left: 4px solid #ea580c !important; }
+  body:not(.cbr-pdf-doc-mode) tr.l-r td { background-color: #fef2f2 !important; }
+  body:not(.cbr-pdf-doc-mode) tr.l-r td:first-child { border-left: 4px solid #dc2626 !important; }
 }
+
+/* t367u: правки вёрстки после визуальной проверки */
+#cbr-pdf-doc .pd-toc-n,
+#cbr-pdf-doc .pd-toc-t,
+#cbr-pdf-doc .pd-toc-d { display: block; }
+#cbr-pdf-doc .pd-toc { margin-bottom: 7pt; }
+#cbr-pdf-doc .pd-endnote > div:last-child { white-space: nowrap; flex: none; }
+#cbr-pdf-doc .pd-kpi-row { break-inside: avoid; page-break-inside: avoid; }
+#cbr-pdf-doc .pd-hero-title { margin-top: 6pt; }
