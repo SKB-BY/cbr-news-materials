@@ -1,4 +1,4 @@
-/* КОНТУР - I-OSINT BY — единый модуль формирования PDF-отчёта раздела (t360u; t367u — аналитические документы A4; t367u2 — Карта напряжённости, Аналитика БПЛА, ИИД-100, Таймлайн, Прогноз, © 2026 GREEN-CBR) */
+/* КОНТУР - I-OSINT BY — единый модуль формирования PDF-отчёта раздела (t360u; t367u — аналитические документы A4; t367u2 — Карта напряжённости, Аналитика БПЛА, ИИД-100, Таймлайн, Прогноз; t367u3 — Новостная карта, Карта реестра, Граф связей, ОИ 5×5, общие страницы, © 2026 GREEN-CBR) */
 (function () {
   "use strict";
   if (window.__KONTUR_PDF_REPORT_INIT) return;
@@ -2335,6 +2335,1114 @@
 
   REPORT_BUILDERS.vpo_mir = { build: buildVpoReport, title: "Аналитический отчёт: ВПО (мир)" };
 
+
+  /* ======================= t367u3: ЭТАП 3 — НОВОСТНАЯ КАРТА, КАРТА РЕЕСТРА, ГРАФ СВЯЗЕЙ, ОИ 5×5, ОБЩИЕ СТРАНИЦЫ ======================= */
+  var B3_SRC = "АБВГД", B3_INF = "12345";
+  function b3Status(code) { if (!code) return ""; var d = String(code).slice(1, 2), s = String(code).slice(0, 1); if (d === "1") return "новость"; if (d === "2" && "АБВ".indexOf(s) >= 0) return "утверждение"; return "слух"; }
+  function b3StatusTone(st) { return st === "новость" ? "green" : st === "утверждение" ? "amber" : st === "слух" ? "red" : "slate"; }
+  function b3StatusColor(st) { return st === "новость" ? C_GRN : st === "утверждение" ? C_AMB : C_RED; }
+  function b3OiPill(code) { if (!code) return "—"; var st = b3Status(code); return pill(code + " · " + st, b3StatusTone(st)); }
+  /* t319u: источники, скрытые на страницах (размытие), в PDF не раскрываются */
+  function b3Ext(src, url) { try { return !!(window.CBR_EXT && window.CBR_EXT.isExt && window.CBR_EXT.isExt(src || "", url || "")); } catch (e) { return false; } }
+  function b3SrcName(src, url) { return b3Ext(src, url) ? "‹источник скрыт›" : esc(src || hostOf(url) || "—"); }
+  function b3Link(title, url, src) {
+    if (b3Ext(src, url)) return '<span class="pd-ev-title">' + esc(cleanTitle(title)) + '</span><div class="pd-ev-sum">‹источник скрыт›</div>';
+    return linkHtml(title, url, src);
+  }
+  function b3Day(s) { return String(s || "").slice(0, 10); }
+  function b3Shift(day, n) { var d = new Date(day + "T00:00:00Z"); if (isNaN(d)) return ""; d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+  function b3DaysBetween(a, b) { var x = new Date(a + "T00:00:00Z"), y = new Date(b + "T00:00:00Z"); return Math.round((y - x) / 864e5); }
+  function b3Count(arr, fn) { var m = {}; arr.forEach(function (x) { var k = fn(x); if (k == null || k === "") k = "—"; m[k] = (m[k] || 0) + 1; }); return m; }
+  function b3Sorted(m, limit) { var a = Object.keys(m).map(function (k) { return { key: k, value: m[k] }; }).sort(function (x, y) { return y.value - x.value || (x.key < y.key ? -1 : 1); }); return limit ? a.slice(0, limit) : a; }
+  function b3Short(s, n) { s = String(s == null ? "" : s).replace(/\s+/g, " ").trim(); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s; }
+  function b3SentTone(v) { if (v == null || v === "") return "slate"; v = +v; return v < 0 ? "red" : v > 0 ? "green" : "amber"; }
+  function b3SentColor(v) { if (v == null || v === "") return C_SLATE; v = +v; return v <= -2 ? C_RED_D : v < 0 ? C_RED : v > 0 ? C_GRN : C_AMB; }
+  var B3_SENT = { "-2": "резко негативный", "-1": "умеренно негативный", "0": "нейтральный", "1": "умеренно позитивный", "2": "резко позитивный" };
+  function b3SentLabel(v) { if (v == null || v === "") return "нет данных"; var k = String(v); return (v > 0 ? "+" : v < 0 ? "−" + (-v) : "0") + " " + (B3_SENT[k] || ""); }
+  function b3Checked(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
+  function b3SelText(id) { var e = document.getElementById(id); if (!e) return ""; if (e.options && e.selectedIndex >= 0) return String(e.options[e.selectedIndex].textContent || "").trim(); return String(e.value || "").trim(); }
+  function b3OiDefs() {
+    return [
+      ["Код ОИ 5×5", "Буквенно-цифровой код из двух независимых шкал: буква — надёжность источника (А — официальный первоисточник, Б — обычно надёжен, В — иногда надёжен, Г — обычно ненадёжен, Д — оценить нельзя); цифра — достоверность сведений (1 — подтверждено, 2 — вероятно, 3 — возможно, 4 — оценить нельзя, 5 — сомнительно или противоречит подтверждённому)."],
+      ["Первоначальная ОИ и ОИ со временем", "Первоначальная ОИ — код на момент первой публикации. ОИ со временем — код после пересмотра, если более поздние материалы подтвердили содержание; если пересмотра не было, поле пустое. Рабочий код записи — ОИ со временем, если он есть, иначе Первоначальная ОИ."],
+      ["Статус по коду", "«новость» — сведения 1 (подтверждено); «утверждение» — сведения 2 при источнике А, Б или В; «слух» — сведения 3, 4, 5, а также Г2 и Д2. Официальный источник сам по себе не делает сведения подтверждёнными."],
+      ["Окрас (−2…+2)", "Оценка тона упоминания по правилам контура: −2 резко негативный, −1 умеренно негативный, 0 нейтральный, +1 умеренно позитивный, +2 резко позитивный; «нет данных» — окрас не размечен."],
+      ["Источники, скрытые на страницах", "Названия и ссылки источников, которые на страницах Контура показываются скрытыми, в отчёте не раскрываются и обозначаются «‹источник скрыт›»; сами материалы учитываются в подсчётах."]
+    ];
+  }
+  function b3OiMatrix(counts, title) {
+    var rows = [];
+    B3_SRC.split("").forEach(function (s) {
+      var cells = ["<b>" + s + "</b>"];
+      B3_INF.split("").forEach(function (d) { var c = s + d, n = counts ? (counts[c] || 0) : null; cells.push(counts ? (n ? "<b>" + nf(n, 0) + "</b>" : "0") + '<div class="pd-ev-sum">' + b3Status(c) + "</div>" : b3Status(c)); });
+      rows.push(cells);
+    });
+    return tbl2([{ t: "Источник / сведения" }, { t: "1 — подтверждено", cls: "num" }, { t: "2 — вероятно", cls: "num" }, { t: "3 — возможно", cls: "num" }, { t: "4 — оценить нельзя", cls: "num" }, { t: "5 — сомнительно", cls: "num" }], rows);
+  }
+
+  /* ---------- НОВОСТНАЯ КАРТА ---------- */
+  function b3NewsStories() {
+    var D = window.NEWS_MAP_DATA; if (!D || !D.items || !D.clusters) return null;
+    var F = D.fields || [], C = window.NEWS_CONTOUR || null, cx = C && C.items ? C.items : {};
+    var items = D.items.map(function (a) {
+      var o = {}; F.forEach(function (k, i) { o[k] = a[i]; });
+      o.code = o.oi1 || o.oi0 || ""; o.st = b3Status(o.code); o.cx = cx[o.id] || null;
+      o.lo = o.ev ? (o.ev.length === 7 ? o.ev + "-01" : o.ev) : b3Day(o.pub);
+      o.hi = o.ev ? (o.ev.length === 7 ? o.ev + "-31" : o.ev) : b3Day(o.pub);
+      o.day = o.ev ? (o.ev.length === 7 ? o.ev + "-01" : o.ev) : b3Day(o.pub);
+      return o;
+    });
+    var areas = (D.areas && D.areas.features) || [];
+    var stories = D.clusters.map(function (c, i) {
+      var s = { i: i, items: (c[0] || []).map(function (k) { return items[k]; }).filter(Boolean), places: c[1] || [], current: !!c[3] };
+      s.head = s.items[0]; s.lift = s.items.some(function (x) { return x.lift; });
+      s.txt = s.items.map(function (x) { return (x.t + " " + x.src).toLowerCase(); }).join(" ");
+      return s;
+    }).filter(function (s) { return s.head; });
+    return { D: D, C: C, items: items, areas: areas, stories: stories };
+  }
+  function b3NewsFilters(M) {
+    var f = { q: elVal("q").toLowerCase(), d1: elVal("d1"), d2: elVal("d2"), topic: elVal("topic"), cat: elVal("cat"), sec: elVal("sec"),
+      onlylift: elChk("onlylift"), onlycur: elChk("onlycur"), subj: elVal("subj"), rtype: elVal("rtype"), rmin: parseInt(elVal("rmin") || "1", 10) || 1,
+      sph: b3Checked("#sphf input:checked").map(function (i) { return i.getAttribute("data-k"); }),
+      sentOff: b3Checked("#sentf .s.off").map(function (i) { return i.getAttribute("data-v"); }),
+      risk: b3Checked("#riskf input:checked").map(function (i) { return i.getAttribute("data-k") || txtOf(i.parentNode); }),
+      statOff: b3Checked("#stat input").filter(function (i) { return !i.checked; }).map(function (i) { return txtOf(i.parentNode); }),
+      codesOff: b3Checked("#mx td.c.off").map(function (i) { return i.getAttribute("data-c"); }),
+      place: null, ent: null, entName: "" };
+    var pl = document.querySelector("#places li.sel"); if (pl && pl.dataset && pl.dataset.i != null) f.place = +pl.dataset.i;
+    var en = document.querySelector('#ents li[style*="background"]'); if (en && en.dataset && en.dataset.i != null) { f.ent = +en.dataset.i; f.entName = txtOf(en); }
+    var days = M.items.map(function (x) { return x.lo; }).concat(M.items.map(function (x) { return x.hi; })).filter(Boolean).sort();
+    var d1e = document.getElementById("d1"), d2e = document.getElementById("d2");
+    f.minD = (d1e && d1e.min) || days[0] || ""; f.maxD = (d2e && d2e.max) || days[days.length - 1] || "";
+    if (!f.d1) f.d1 = f.minD; if (!f.d2) f.d2 = f.maxD;
+    return f;
+  }
+  function b3NewsVisible(s, f, M) {
+    var x = s.head;
+    if (!(x.hi >= f.d1 && x.lo <= f.d2)) return false;
+    if (f.statOff.indexOf(x.st) >= 0) return false;
+    if (f.codesOff.indexOf(x.code) >= 0) return false;
+    if (f.topic && x.topic !== f.topic) return false;
+    if (f.cat && x.cat !== f.cat) return false;
+    if (f.sec && x.sec !== f.sec) return false;
+    if (f.onlylift && !s.lift) return false;
+    if (f.onlycur && !s.current) return false;
+    if (f.q.length > 1 && s.txt.indexOf(f.q) < 0) return false;
+    var c = x.cx;
+    var active = f.sph.length || f.ent != null || f.rtype || f.rmin > 1 || f.sentOff.length || f.subj || f.risk.length;
+    if (!active) return true;
+    var C = M.C;
+    if (f.ent != null && C && C.entities && C.entities[f.ent]) {
+      var eid = C.entities[f.ent][0];
+      if (!s.items.some(function (it) { return it.cx && (it.cx[5] || []).indexOf(eid) >= 0; })) return false;
+    }
+    if (f.rtype || f.rmin > 1) {
+      if (!C || !C.relations) return false;
+      var urls = {}; s.items.forEach(function (it) { urls[it.url] = 1; });
+      var ok = C.relations.some(function (r) { return (!f.rtype || r[2] === f.rtype) && (r[3] || 0) >= f.rmin && (r[6] || []).some(function (e) { return urls[e[0]]; }); });
+      if (!ok) return false;
+    }
+    if (f.sph.length) { if (!c || !(c[0] || []).some(function (p) { return f.sph.indexOf(p[0]) >= 0 || f.sph.indexOf(p[0] + "|" + p[1]) >= 0; })) return false; }
+    if (f.sentOff.length) { var v = c ? c[2] : null; var key = v == null ? "nd" : String(v); if (f.sentOff.indexOf(key) >= 0) return false; }
+    if (f.subj) { var sv = c ? c[3] : null; if (sv == null) return false; if (f.subj === "lt0.5") { if (!(sv < 0.5)) return false; } else if (!(sv >= parseFloat(f.subj.slice(2)))) return false; }
+    if (f.risk.length) { if (!c || !(c[4] || []).some(function (r) { return f.risk.indexOf(r) >= 0; })) return false; }
+    return true;
+  }
+  function b3NewsFilterText(f, M) {
+    var t = [];
+    if (f.d1 !== f.minD || f.d2 !== f.maxD) t.push("период " + dmy(f.d1) + " — " + dmy(f.d2));
+    if (f.q.length > 1) t.push("поиск «" + f.q + "»");
+    if (f.topic) t.push("тема: " + f.topic); if (f.cat) t.push("категория: " + f.cat); if (f.sec) t.push("раздел: " + f.sec);
+    if (f.sph.length) t.push("сферы: " + f.sph.map(function (s) { return s.replace("|", " · "); }).join(", "));
+    if (f.statOff.length) t.push("скрыты статусы: " + f.statOff.join(", "));
+    if (f.codesOff.length) t.push("скрыты коды ОИ: " + f.codesOff.join(", "));
+    if (f.sentOff.length) t.push("скрыт окрас: " + f.sentOff.map(function (v) { return v === "nd" ? "нет данных" : v; }).join(", "));
+    if (f.subj) t.push("субъективность: " + b3SelText("subj"));
+    if (f.risk.length) t.push("маркеры рисков: " + f.risk.join(", "));
+    if (f.rtype) t.push("тип связи: " + b3SelText("rtype"));
+    if (f.rmin > 1) t.push("доказательств связи: " + f.rmin + " и более");
+    if (f.ent != null) t.push("сущность: " + f.entName);
+    if (f.onlylift) t.push("только сюжеты с поднятыми записями до 2026 г.");
+    if (f.onlycur) t.push("только актуальные записи");
+    if (f.place != null && M.areas[f.place]) t.push("выбрано место: " + M.areas[f.place].properties.name);
+    return t.length ? t.join("; ") : "фильтры не заданы (все сведения карты за весь период)";
+  }
+  function buildNewsMapReport(sec, info) {
+    var M = b3NewsStories(); if (!M) return null;
+    var D = M.D, areas = M.areas;
+    var f = b3NewsFilters(M);
+    var periodChanged = f.d1 !== f.minD || f.d2 !== f.maxD;
+    var vis = M.stories.filter(function (s) { return b3NewsVisible(s, f, M); });
+    if (f.place != null) vis = vis.filter(function (s) { return s.places.indexOf(f.place) >= 0; });
+    var filterText = b3NewsFilterText(f, M);
+    var genAt = dtm(D.as_of || info.asof || "");
+    var asOf = dmy(D.as_of || info.ymd);
+    var nItems = sum(vis.map(function (s) { return s.items.length; }));
+    var bySt = b3Count(vis, function (s) { return s.head.st; });
+    var heads = vis.map(function (s) { return s.head; });
+    var byCode = b3Count(heads, function (x) { return x.code; });
+    var revised = heads.filter(function (x) { return !!x.oi1; }).length;
+    /* места */
+    var perPlace = {};
+    vis.forEach(function (s) { s.places.forEach(function (p) { (perPlace[p] = perPlace[p] || []).push(s); }); });
+    var placeRows = Object.keys(perPlace).map(function (p) {
+      var ss = perPlace[p], a = areas[p] || { properties: {} };
+      var st = b3Count(ss, function (s) { return s.head.st; });
+      var neg = ss.filter(function (s) { var c = s.head.cx; return c && c[2] != null && c[2] < 0; }).length;
+      return { i: +p, name: a.properties.name || ("место " + p), prec: a.properties.precision || "", n: ss.length, news: st["новость"] || 0, claim: st["утверждение"] || 0, rumor: st["слух"] || 0, neg: neg, items: sum(ss.map(function (s) { return s.items.length; })) };
+    }).sort(function (a, b) { return b.n - a.n; });
+    var PREC = { country: "страна", region: "регион", city: "город", sea: "акватория" };
+    var byPrec = b3Count(placeRows, function (r) { return PREC[r.prec] || r.prec; });
+    /* динамика по суткам публикации головной записи */
+    var lastDay = b3Day(D.as_of) || info.ymd;
+    var dayCnt = b3Count(vis, function (s) { return b3Day(s.head.pub); });
+    var series = [];
+    for (var k = 29; k >= 0; k--) { var dd = b3Shift(lastDay, -k); series.push({ label: dm(dd), value: dayCnt[dd] || 0, day: dd }); }
+    var last7 = sum(series.slice(23).map(function (s) { return s.value; })), prev7 = sum(series.slice(16, 23).map(function (s) { return s.value; }));
+    var chg7 = prev7 ? 100 * (last7 - prev7) / prev7 : null;
+    var peak = series.slice().sort(function (a, b) { return b.value - a.value; })[0];
+    /* сферы, разделы, окрас */
+    var sphCnt = {};
+    vis.forEach(function (s) { var c = s.head.cx; ((c && c[0]) || []).forEach(function (p) { sphCnt[p[0]] = (sphCnt[p[0]] || 0) + 1; }); });
+    var sphRows = b3Sorted(sphCnt, 10);
+    var secCnt = b3Count(vis, function (s) { return s.head.sec || "не указан"; });
+    var sentCnt = b3Count(vis, function (s) { var c = s.head.cx; return c && c[2] != null ? String(c[2]) : "nd"; });
+    var negN = (sentCnt["-2"] || 0) + (sentCnt["-1"] || 0), posN = (sentCnt["1"] || 0) + (sentCnt["2"] || 0);
+    var srcCnt = b3Count(vis, function (s) { return b3Ext(s.head.src, s.head.url) ? "‹источник скрыт›" : s.head.src; });
+    var srcRows = b3Sorted(srcCnt, 10);
+    var rumorShare = vis.length ? (bySt["слух"] || 0) / vis.length : 0;
+    /* важность: достоверность сведений (1 выше 5), затем надёжность источника (А выше Д), затем свежесть */
+    function impKey(s) { var c = s.head.code || "Д5"; return [B3_INF.indexOf(c.slice(1, 2)), B3_SRC.indexOf(c.slice(0, 1)), s.head.pub || ""]; }
+    var ranked = vis.slice().sort(function (a, b) {
+      var x = impKey(a), y = impKey(b);
+      if (x[0] !== y[0]) return x[0] - y[0];
+      if (x[1] !== y[1]) return x[1] - y[1];
+      return x[2] < y[2] ? 1 : x[2] > y[2] ? -1 : 0;
+    });
+    var topPlace = placeRows[0] || null;
+    var top3share = vis.length ? sum(placeRows.slice(0, 3).map(function (r) { return r.n; })) : 0;
+    var multi = vis.filter(function (s) { return s.places.length >= 3; }).length;
+
+    var H = [];
+    H.push(coverBlock({
+      short: "Новостная карта", asOf: asOf, genAt: genAt + " (Минск)", asOfLabel: "Проход ОИ 5×5", asOf2: dtm(D.oi_as_of),
+      badge: "Открытый раздел · открытый срез Контура",
+      title: "Аналитический отчёт: Новостная карта — сведения по местам",
+      sub: "Распределение новостных сведений по местам (страны, регионы, города, акватории), их достоверность по коду ОИ 5×5, окрас и динамика. Период данных: с " + dmy(D.from) + " по " + asOf + ".",
+      period: periodChanged ? "с " + dmy(f.d1) + " по " + dmy(f.d2) : "весь период карты: публикации с " + dmy(D.from) + " по " + dmy(D.as_of) + (f.minD < String(D.from) ? "; ранние записи, поднятые из базы, датированы с " + dmy(f.minD) : ""), filters: filterText,
+      toc: [["1", "Управленческое резюме", "ключевые цифры и выводы"], ["2", "Методология и охват", "определения показателей"], ["3", "Основная часть", "места, динамика, достоверность"], ["4", "Диагностика и рекомендации", "концентрации, тренды, аномалии"], ["5", "Приложение", "важнейшие сведения"]]
+    }));
+    H.push(secHd("1", "Управленческое резюме", "для принятия решений"));
+    H.push('<div class="pd-kpi-row pd-kpi-row-4">' +
+      kpiCell("Сведений в выборке", nf(vis.length, 0), "материалов в них: " + nf(nItems, 0) + " · всего сведений на карте: " + nf(M.stories.length, 0), "slate") +
+      kpiCell("Мест со сведениями", nf(placeRows.length, 0), "из " + areas.length + " областей карты", "slate") +
+      kpiCell("Подтверждённые сведения (новости)", pct(bySt["новость"] || 0, vis.length), nf(bySt["новость"] || 0, 0) + " сведений со сведениями «1»", "green") +
+      kpiCell("Слухи и недостоверное", pct(bySt["слух"] || 0, vis.length), nf(bySt["слух"] || 0, 0) + " сведений · утверждений: " + nf(bySt["утверждение"] || 0, 0), rumorShare >= 0.5 ? "red" : "amber") +
+      "</div>");
+    H.push('<div class="pd-kpi-row pd-kpi-row-3">' +
+      kpiCell("Место с наибольшим числом сведений", topPlace ? esc(topPlace.name) : "—", topPlace ? nf(topPlace.n, 0) + " сведений · " + pct(topPlace.n, vis.length) + " выборки" : "", "amber") +
+      kpiCell("Сведения за последние 7 суток", nf(last7, 0), "предыдущие 7 суток: " + nf(prev7, 0) + (chg7 != null ? " · изменение " + signed(chg7, 0) + " %" : ""), chg7 != null && chg7 > 25 ? "red" : chg7 != null && chg7 < -25 ? "green" : "slate") +
+      kpiCell("Негативный окрас", pct(negN, vis.length), "негативных: " + nf(negN, 0) + " · позитивных: " + nf(posN, 0), negN > posN ? "red" : "slate") +
+      "</div>");
+    var what = [], why = [], act = [];
+    what.push("На Новостной карте в выборке <b>" + nf(vis.length, 0) + "</b> " + plural(vis.length, "сведение", "сведения", "сведений") + " (" + nf(nItems, 0) + " " + plural(nItems, "материал", "материала", "материалов") + "), привязанных к <b>" + placeRows.length + "</b> местам." + (filterText.indexOf("не заданы") < 0 ? " Учтены фильтры страницы: " + esc(filterText) + "." : ""));
+    what.push("По статусу кода ОИ 5×5: новости (подтверждено) — " + nf(bySt["новость"] || 0, 0) + " (" + pct(bySt["новость"] || 0, vis.length) + "), утверждения — " + nf(bySt["утверждение"] || 0, 0) + " (" + pct(bySt["утверждение"] || 0, vis.length) + "), слухи — " + nf(bySt["слух"] || 0, 0) + " (" + pct(bySt["слух"] || 0, vis.length) + "). Пересмотр кода со временем был у " + nf(revised, 0) + " сведений.");
+    if (topPlace) what.push("Больше всего сведений относится к месту «<b>" + esc(topPlace.name) + "</b>» — " + nf(topPlace.n, 0) + ". Три первых места вместе дают " + nf(top3share, 0) + " привязок.");
+    if (placeRows.length) why.push("Концентрация по местам: " + placeRows.slice(0, 5).map(function (r) { return esc(r.name) + " — " + nf(r.n, 0); }).join(", ") + ". Одно сведение может относиться к нескольким местам, поэтому сумма по местам больше числа сведений.");
+    if (sphRows.length) why.push("Основные сферы сведений: " + sphRows.slice(0, 4).map(function (r) { return "«" + esc(r.key) + "» — " + nf(r.value, 0); }).join(", ") + ".");
+    why.push("За последние 7 суток опубликовано " + nf(last7, 0) + " сведений выборки, за предыдущие 7 суток — " + nf(prev7, 0) + (chg7 != null ? " (изменение " + signed(chg7, 0) + " %)" : "") + "." + (peak && peak.value ? " Пик за 30 суток — " + dmy(peak.day) + " (" + nf(peak.value, 0) + ")." : ""));
+    var rumorPlaces = placeRows.filter(function (r) { return r.n >= 20; }).sort(function (a, b) { return b.rumor / b.n - a.rumor / a.n; }).slice(0, 3);
+    if (rumorPlaces.length) act.push("Проверять в первую очередь места с высокой долей слухов (от 20 сведений): " + rumorPlaces.map(function (r) { return esc(r.name) + " — " + pct(r.rumor, r.n); }).join(", ") + ".");
+    if (topPlace) act.push("Держать под наблюдением «" + esc(topPlace.name) + "» и другие места из верхней части таблицы 3.1; решения опирать на сведения со статусом «новость» (подтверждено).");
+    act.push("Сравнивать срезы по долям статусов и динамике за 7 суток, а не только по общему числу сведений: число зависит от активности источников.");
+    H.push(execStack(what, why, act));
+
+    H.push(secHd("2", "Методология и охват данных", "как получены цифры"));
+    H.push(tblCap("Таблица 2.1. Охват данных среза"));
+    H.push(tbl2([{ t: "Показатель охвата" }, { t: "Значение", cls: "num" }, { t: "Пояснение" }], [
+      ["Материалов на Новостной карте", nf(M.items.length, 0), "записи карты с датой публикации с " + dmy(D.from)],
+      ["Сведений (сюжетов) на карте", nf(M.stories.length, 0), "сюжет — группа материалов об одном факте; сведение на карте — один сюжет"],
+      ["Сведений в выборке отчёта", nf(vis.length, 0), "после применения фильтров страницы"],
+      ["Областей (мест) на карте", nf(areas.length, 0), "страны, регионы, города и акватории словаря мест"],
+      ["Проход ОИ 5×5", esc(dtm(D.oi_as_of)), "время расчёта кодов достоверности"]
+    ]));
+    H.push(tblCap("Таблица 2.2. Определения показателей"));
+    H.push(defsTable([
+      ["Сведение (сюжет)", "Группа материалов об одном и том же факте. Головная запись сюжета — первая запись списка; её код, статус, дата и окрас используются в подсчётах отчёта."],
+      ["Место", "Область словаря мест: страна, регион, город или акватория. Место рисуется областью целиком: в новости названо место, а не адрес события. Сведение учитывается у каждого места, к которому оно привязано."],
+      ["Дата сведения", "Дата события, если она названа в тексте; иначе дата публикации. По ней работает фильтр периода."],
+      ["Доля", "Число сведений с признаком / число сведений в выборке × 100 %."],
+      ["Изменение за 7 суток", "(сведения, опубликованные за последние 7 суток − сведения за предыдущие 7 суток) / сведения за предыдущие 7 суток × 100 %."]
+    ].concat(b3OiDefs())));
+
+    H.push(secHd("3", "Основная часть: места, динамика и достоверность", "диаграммы и таблицы"));
+    var figN = 0;
+    if (placeRows.length) {
+      figN++;
+      H.push('<h3 class="pd-h3">3.1. Места с наибольшим числом сведений</h3>');
+      H.push(fig("Рис. " + figN, "Места по числу сведений", "до 15 мест; цвет — преобладающий статус сведений места", svgHBars(placeRows.slice(0, 15).map(function (r) {
+        var dom = r.rumor >= r.news && r.rumor >= r.claim ? "слух" : r.news >= r.claim ? "новость" : "утверждение";
+        return { label: b3Short(r.name, 34), value: r.n, color: b3StatusColor(dom), right: nf(r.n, 0) + " · " + pct(r.n, vis.length) };
+      }), { labelW: 180 }), "Цвет столбца: зелёный — среди сведений места больше всего подтверждённых новостей; янтарный — больше всего утверждений; красный — больше всего слухов.",
+        legend([{ color: C_GRN, label: "преобладают новости" }, { color: C_AMB, label: "преобладают утверждения" }, { color: C_RED, label: "преобладают слухи" }])));
+      H.push(tblCap("Таблица 3.1. Места по числу сведений (до 20)" ));
+      H.push(tbl2([{ t: "№", cls: "num" }, { t: "Место" }, { t: "Тип места" }, { t: "Сведений", cls: "num" }, { t: "Доля", cls: "num" }, { t: "Новости", cls: "num" }, { t: "Утверждения", cls: "num" }, { t: "Слухи", cls: "num" }, { t: "Негативный окрас", cls: "num" }],
+        placeRows.slice(0, 20).map(function (r, i) { return [i + 1, "<b>" + esc(r.name) + "</b>", esc(PREC[r.prec] || r.prec || "—"), nf(r.n, 0), pct(r.n, vis.length), nf(r.news, 0), nf(r.claim, 0), nf(r.rumor, 0), nf(r.neg, 0) + " (" + pct(r.neg, r.n) + ")"]; })));
+      H.push('<p class="pd-p">По типам мест: ' + Object.keys(byPrec).map(function (k) { return esc(k) + " — " + byPrec[k]; }).join(", ") + ". Сведений, привязанных к трём и более местам: " + nf(multi, 0) + ".</p>");
+    }
+    figN++;
+    H.push('<h3 class="pd-h3">3.2. Динамика публикаций за 30 суток</h3>');
+    H.push(fig("Рис. " + figN, "Сведения выборки по дате публикации головной записи", "последние 30 суток до " + dmy(lastDay), svgCols(series.map(function (s, i) { return { label: s.label, value: s.value, color: i >= 23 ? C_AMB_D : "#fcd34d" }; }), { h: 180 }),
+      "Янтарным выделены последние 7 суток, светло-янтарным — предыдущие дни. Последние сутки могут быть неполными."));
+    figN++;
+    H.push('<h3 class="pd-h3">3.3. Достоверность сведений (ОИ 5×5)</h3>');
+    H.push(fig("Рис. " + figN, "Статусы сведений выборки", "по рабочему коду ОИ 5×5 головной записи", svgShare([
+      { value: bySt["новость"] || 0, color: C_GRN }, { value: bySt["утверждение"] || 0, color: C_AMB }, { value: bySt["слух"] || 0, color: C_RED }], {}),
+      "Доля сведений каждого статуса.", legend([{ color: C_GRN, label: "новость (подтверждено): " + nf(bySt["новость"] || 0, 0) }, { color: C_AMB, label: "утверждение: " + nf(bySt["утверждение"] || 0, 0) }, { color: C_RED, label: "слух: " + nf(bySt["слух"] || 0, 0) }])));
+    H.push(tblCap("Таблица 3.2. Матрица ОИ 5×5: число сведений выборки по коду"));
+    H.push(b3OiMatrix(byCode));
+    figN++;
+    H.push('<h3 class="pd-h3">3.4. Сферы, разделы и окрас</h3>');
+    if (sphRows.length) H.push(fig("Рис. " + figN, "Сферы сведений", "сведение может относиться к нескольким сферам", svgHBars(sphRows.map(function (r) { return { label: b3Short(r.key, 34), value: r.value, color: C_AMB }; }), { labelW: 190 }), "Число сведений выборки, отнесённых к сфере."));
+    var sentRows = ["-2", "-1", "0", "1", "2", "nd"].map(function (k) { return { label: k === "nd" ? "нет данных" : b3SentLabel(+k), value: sentCnt[k] || 0, color: k === "nd" ? C_SLATE : b3SentColor(+k) }; });
+    H.push(tblCap("Таблица 3.3. Окрас сведений выборки"));
+    H.push(tbl2([{ t: "Окрас" }, { t: "Сведений", cls: "num" }, { t: "Доля", cls: "num" }], sentRows.map(function (r) { return [esc(r.label), nf(r.value, 0), pct(r.value, vis.length)]; })));
+    H.push(tblCap("Таблица 3.4. Разделы классификации"));
+    H.push(tbl2([{ t: "Раздел" }, { t: "Сведений", cls: "num" }, { t: "Доля", cls: "num" }], b3Sorted(secCnt).map(function (r) { return [esc(r.key), nf(r.value, 0), pct(r.value, vis.length)]; })));
+
+    H.push(secHd("4", "Диагностика причин, трендов и аномалий", "концентрации и изменения"));
+    var diag = [];
+    if (topPlace) diag.push("<b>Концентрация.</b> На «" + esc(topPlace.name) + "» приходится " + pct(topPlace.n, vis.length) + " сведений выборки" + (placeRows.length > 2 ? "; три первых места — " + placeRows.slice(0, 3).map(function (r) { return esc(r.name); }).join(", ") : "") + ". Такая концентрация отражает и интенсивность событий, и состав отслеживаемых источников.");
+    if (chg7 != null) diag.push("<b>Тренд.</b> Поток сведений за последние 7 суток " + (chg7 > 10 ? "вырос" : chg7 < -10 ? "снизился" : "остался примерно на прежнем уровне") + " относительно предыдущих 7 суток (" + signed(chg7, 0) + " %)." + (peak && peak.value ? " Наибольшее число публикаций за 30 суток — " + dmy(peak.day) + "." : ""));
+    diag.push("<b>Достоверность.</b> " + (rumorShare >= 0.5 ? "Более половины сведений выборки имеют статус «слух» — выводы по ним требуют независимого подтверждения." : "Доля слухов — " + pct(bySt["слух"] || 0, vis.length) + "; подтверждённые сведения составляют " + pct(bySt["новость"] || 0, vis.length) + "."));
+    var negPlaces = placeRows.filter(function (r) { return r.n >= 20; }).sort(function (a, b) { return b.neg / b.n - a.neg / a.n; }).slice(0, 3);
+    if (negPlaces.length) diag.push("<b>Окрас.</b> Наибольшая доля негативного окраса среди мест от 20 сведений: " + negPlaces.map(function (r) { return esc(r.name) + " — " + pct(r.neg, r.n); }).join(", ") + ".");
+    var avgDay = avg(series.slice(0, 29).map(function (s) { return s.value; }));
+    var anom = series.filter(function (s) { return avgDay && s.value >= 2 * avgDay && s.value >= 5; });
+    diag.push("<b>Аномалии.</b> " + (anom.length ? "Дни с числом сведений не менее чем вдвое выше среднего за 30 суток (" + nf(avgDay, 1) + "): " + anom.map(function (s) { return dmy(s.day) + " (" + s.value + ")"; }).join(", ") + "." : "Дней с числом сведений вдвое выше среднего за 30 суток не выявлено."));
+    H.push(ulList(diag));
+    H.push('<h3 class="pd-h3">4.1. Выводы, прогноз и рекомендации</h3>');
+    var concl = [];
+    concl.push("<b>Вывод.</b> Информационный фон выборки сосредоточен на " + (topPlace ? "месте «" + esc(topPlace.name) + "»" : "нескольких местах") + "; подтверждённая часть составляет " + pct(bySt["новость"] || 0, vis.length) + ".");
+    concl.push("<b>Прогноз.</b> " + (chg7 != null && chg7 > 25 ? "При сохранении роста потока в ближайшие дни вероятно дальнейшее увеличение числа сведений по ведущим местам." : chg7 != null && chg7 < -25 ? "При сохранении снижения поток сведений в ближайшие дни, вероятно, останется ниже уровня предыдущей недели." : "При отсутствии новых крупных событий поток сведений в ближайшие дни, вероятно, останется около текущего уровня.") + " Это оценка тенденции по открытым данным, а не расчёт вероятности события.");
+    concl.push("<b>Рекомендации.</b> Для решений использовать прежде всего подтверждённые сведения; по местам с высокой долей слухов запрашивать независимое подтверждение; отслеживать места с ростом негативного окраса.");
+    H.push(ulList(concl));
+
+    H.push(tblCap("Таблица 4.1. Источники головных записей сведений выборки (до 10)"));
+    H.push(tbl2([{ t: "Источник" }, { t: "Сведений", cls: "num" }, { t: "Доля", cls: "num" }], srcRows.map(function (r) { return [esc(r.key), nf(r.value, 0), pct(r.value, vis.length)]; })));
+
+    H.push(secHd("5", "Приложение: важнейшие сведения", "по убыванию важности"));
+    H.push('<p class="pd-p">Порядок важности: сначала достоверность сведений (1 → 5), затем надёжность источника (А → Д), затем свежесть (новее выше). Приведены до 36 сведений' + (filterText.indexOf("не заданы") < 0 ? " с учётом фильтров" : "") + ".</p>");
+    if (ranked.length) H.push(tbl2([{ t: "№", cls: "num" }, { t: "Дата", cls: "pd-nowrap" }, { t: "ОИ 5×5" }, { t: "Сведение и источник" }, { t: "Места" }, { t: "Матер.", cls: "num" }],
+      ranked.slice(0, 36).map(function (s, i) {
+        var x = s.head;
+        return [i + 1, dmy(x.day), b3OiPill(x.code), b3Link(x.tf && x.t ? x.t : x.t, x.url, x.src) + (s.items.length > 1 ? '<div class="pd-ev-sum">материалов в сюжете: ' + s.items.length + "</div>" : ""),
+          esc(s.places.map(function (p) { return areas[p] ? areas[p].properties.name : ""; }).filter(Boolean).join("; ")), nf(s.items.length, 0)];
+      }), "pd-ev-tbl"));
+    else H.push('<p class="pd-p"><b>По выбранным фильтрам сведений не найдено.</b></p>');
+    H.push(endNote2("Новостная карта", genAt, false));
+    return H.join("\n");
+  }
+
+  /* ---------- КАРТА РЕЕСТРА (закрытый раздел: данные доступны только после открытия ключом) ---------- */
+  var B3_KIND = { agency: "агентство / ведомство", company: "компания", research: "исследовательская организация", program: "программа", external: "внешний узел", person: "персона", "darpa-program": "программа DARPA", vessel: "судно" };
+  function b3Kind(k) { return B3_KIND[k] || k || "—"; }
+  function b3MapFilters() {
+    var p = elVal("fper"), d1 = elVal("fd1"), d2 = elVal("fd2");
+    function dshift(d) { var t = new Date(Date.now() + 3 * 3600e3 - d * 864e5); return t.toISOString().slice(0, 10); }
+    if (p.charAt(0) === "d") d1 = d1 || dshift(+p.slice(1));
+    if (p.charAt(0) === "y") { d1 = d1 || p.slice(1) + "-01-01"; d2 = d2 || p.slice(1) + "-12-31"; }
+    return { sp: elVal("fsph"), d1: d1, d2: d2, sq: elVal("fsq").toLowerCase(), rel: elVal("frel"), imp: elVal("fimp"), okr: elVal("fokr"), typ: elVal("ftyp"), how: elVal("fhow"),
+      block: elVal("fblock"), country: elVal("fcountry"), nodes: elVal("fsrc"), q: elVal("q"), per: p, eu: elChk("eu-sanc-on") };
+  }
+  function b3MapPass(f, it, how) {
+    var code = it[6] || it[5] || "";
+    if (f.sp && !(it[7] || []).some(function (s) { return s[0] === f.sp; })) return false;
+    if (f.d1 && it[0] < f.d1) return false;
+    if (f.d2 && it[0] > f.d2) return false;
+    if (f.sq && !((it[1] || "").toLowerCase().indexOf(f.sq) >= 0 || (it[2] || "").toLowerCase().indexOf(f.sq) >= 0)) return false;
+    if (f.rel && f.rel.indexOf(code.slice(1, 2)) < 0) return false;
+    if (f.imp && f.imp.indexOf(code.slice(0, 1)) < 0) return false;
+    if (f.okr) { var v = it[8]; if (f.okr === "none") { if (v != null) return false; } else if (f.okr === "neg") { if (!(v < 0)) return false; } else if (f.okr === "pos") { if (!(v > 0)) return false; } else if (String(v) !== f.okr) return false; }
+    if (f.typ && b3Status(code) !== f.typ) return false;
+    if (f.how && how !== f.how) return false;
+    return true;
+  }
+  function b3MapFilterText(f) {
+    var t = [];
+    if (f.d1 || f.d2) t.push("период " + (f.d1 ? "с " + dmy(f.d1) : "") + (f.d2 ? " по " + dmy(f.d2) : ""));
+    if (f.sp) t.push("сфера: " + b3SelText("fsph"));
+    if (f.sq) t.push("поиск по источнику/ссылке «" + f.sq + "»");
+    if (f.rel) t.push("достоверность: " + b3SelText("frel"));
+    if (f.imp) t.push("значимость: " + b3SelText("fimp"));
+    if (f.okr) t.push("окрас: " + b3SelText("fokr"));
+    if (f.typ) t.push("тип: " + b3SelText("ftyp"));
+    if (f.how) t.push("основание связи: " + b3SelText("fhow"));
+    if (f.country) t.push("страна: " + b3SelText("fcountry"));
+    if (f.block) t.push("регион / блок: " + b3SelText("fblock"));
+    if (f.nodes) t.push("узлы: " + b3SelText("fsrc"));
+    if (f.q) t.push("поиск узла «" + f.q + "»");
+    if (f.eu) t.push("показан слой санкций ЕС");
+    return t.length ? t.join("; ") : "фильтры не заданы (все узлы и сведения карты)";
+  }
+  function buildRegistryMapReport(sec, info) {
+    var M = window.MAP_DATA, C = window.REG_CONTOUR;
+    if (!C || !C.nodes || !C.items) return null;
+    var f = b3MapFilters();
+    var filterText = b3MapFilterText(f);
+    var itemActive = !!(f.sp || f.d1 || f.d2 || f.sq || f.rel || f.imp || f.okr || f.typ || f.how);
+    var nodes = C.nodes, ids = Object.keys(nodes);
+    function nodeIt(n) {
+      if (!n.mg || !n.mg.length) return n.it || [];
+      var seen = {}; (n.it || []).forEach(function (x) { seen[x[0]] = 1; });
+      var out = (n.it || []).slice();
+      n.mg.forEach(function (m) { var d = nodes[m[0]]; if (d) (d.it || []).forEach(function (x) { if (!seen[x[0]]) { seen[x[0]] = 1; out.push(x); } }); });
+      return out;
+    }
+    var rows = ids.map(function (id) {
+      var n = nodes[id];
+      var its = nodeIt(n).map(function (x) { return { h: x[0], how: x[1], it: C.items[x[0]] }; }).filter(function (x) { return x.it && (!itemActive || b3MapPass(f, x.it, x.how)); });
+      return { id: id, n: n, its: its, cnt: its.length };
+    });
+    var shown = rows.filter(function (r) {
+      var n = r.n;
+      if (f.nodes === "реестр" && n.src !== "реестр") return false;
+      if (f.nodes === "контур" && n.src === "реестр") return false;
+      if (f.nodes === "nopt" && n.loc !== false) return false;
+      if (f.country && String(n.country || "").toLowerCase().indexOf(String(b3SelText("fcountry")).toLowerCase().replace(/^страна:\s*/, "")) < 0) return false;
+      if (f.q && String(n.name || "").toLowerCase().indexOf(f.q.toLowerCase()) < 0) return false;
+      if (itemActive && !r.cnt) return false;
+      return true;
+    });
+    var reg = M && M.nodes ? M.nodes : [];
+    var located = reg.filter(function (n) { return n.lat != null && n.lon != null; });
+    var live = C.live || {};
+    var genAt = String(info.asof || "").replace(/Europe\/Minsk/i, "").trim();
+    var asOf = dmy(info.ymd);
+    var bySrc = b3Count(shown, function (r) { return r.n.src === "реестр" ? "реестр" : "контур (нет в реестре)"; });
+    var byKind = b3Count(shown, function (r) { return b3Kind(r.n.kind); });
+    var byCountry = b3Count(shown, function (r) { return r.n.country || "страна не указана"; });
+    var countryRows = b3Sorted(byCountry, 15);
+    var topNodes = shown.slice().sort(function (a, b) { return b.cnt - a.cnt; });
+    /* сведения выборки — уникальные материалы, связанные с показанными узлами */
+    var seenIt = {}, its = [];
+    shown.forEach(function (r) { r.its.forEach(function (x) { if (!seenIt[x.h]) { seenIt[x.h] = 1; its.push(x.it); } }); });
+    var bySt = b3Count(its, function (it) { return b3Status(it[6] || it[5]); });
+    var byCode = b3Count(its, function (it) { return it[6] || it[5]; });
+    var sentCnt = b3Count(its, function (it) { return it[8] == null ? "nd" : String(it[8]); });
+    var negN = (sentCnt["-2"] || 0) + (sentCnt["-1"] || 0), posN = (sentCnt["1"] || 0) + (sentCnt["2"] || 0);
+    var sphCnt = {}; its.forEach(function (it) { (it[7] || []).forEach(function (s) { sphCnt[s[0]] = (sphCnt[s[0]] || 0) + 1; }); });
+    var sphRows = b3Sorted(sphCnt, 10);
+    var lastDay = String(C.last_item || info.ymd).slice(0, 10);
+    var dayCnt = b3Count(its, function (it) { return b3Day(it[0]); });
+    var series = [];
+    for (var k = 29; k >= 0; k--) { var dd = b3Shift(lastDay, -k); series.push({ label: dm(dd), value: dayCnt[dd] || 0, day: dd }); }
+    var last7 = sum(series.slice(23).map(function (s) { return s.value; })), prev7 = sum(series.slice(16, 23).map(function (s) { return s.value; }));
+    var chg7 = prev7 ? 100 * (last7 - prev7) / prev7 : null;
+    var rels = (C.rels || []).filter(function (r) { return !itemActive || !r.d || ((!f.d1 || r.d >= f.d1) && (!f.d2 || r.d <= f.d2)); });
+    var relTypes = b3Sorted(b3Count(rels, function (r) { return r.t; }), 12);
+    var links = M && M.links ? M.links : [];
+    var linkTypes = b3Sorted(b3Count(links, function (l) { return l.type; }));
+    var noPoint = shown.filter(function (r) { return r.n.loc === false; }).length;
+    var ls = C.links_stats || {};
+    function nodeName(id, lab) { if (id && nodes[id]) return nodes[id].name; if (id) { for (var i = 0; i < reg.length; i++) if (reg[i].id === id) return reg[i].name; } return lab ? lab[1] : "—"; }
+
+    var H = [];
+    H.push(coverBlock({
+      short: "Карта реестра", asOf: asOf, genAt: genAt + " (Минск)", asOfLabel: "Проход ОИ 5×5", asOf2: dtm(C.oi_as_of),
+      badge: "Закрытый раздел · формируется локально после открытия ключом",
+      title: "Аналитический отчёт: Карта реестра — организации, компании и связанные сведения",
+      sub: "Узлы реестра сил и компаний и узлы контура на карте, связанные с ними новости, связи между узлами, распределение по странам и типам, достоверность и окрас сведений. Сведения с " + dmy(C.from) + ", последняя запись " + dmy(C.last_item) + ".",
+      period: (f.d1 || f.d2) ? ((f.d1 ? "с " + dmy(f.d1) : "с " + dmy(C.from)) + (f.d2 ? " по " + dmy(f.d2) : " по " + dmy(C.last_item))) : "с " + dmy(C.from) + " по " + dmy(C.last_item),
+      filters: filterText,
+      toc: [["1", "Управленческое резюме", "ключевые цифры и выводы"], ["2", "Методология и охват", "определения показателей"], ["3", "Основная часть", "узлы, страны, сведения, связи"], ["4", "Диагностика и рекомендации", "концентрации, тренды"], ["5", "Приложение", "важнейшие сведения"]]
+    }));
+    H.push(secHd("1", "Управленческое резюме", "для принятия решений"));
+    H.push('<div class="pd-kpi-row pd-kpi-row-4">' +
+      kpiCell("Узлов в выборке", nf(shown.length, 0), "всего узлов карты: " + nf(ids.length, 0) + " · из реестра: " + nf(bySrc["реестр"] || 0, 0), "slate") +
+      kpiCell("Объектов реестра на карте", nf(located.length, 0), "из " + nf(reg.length, 0) + " записей реестра с координатами", "slate") +
+      kpiCell("Связанных сведений", nf(its.length, 0), "уникальные материалы, связанные с узлами выборки", "slate") +
+      kpiCell("Связей между узлами", nf(rels.length, 0), "связи контура с основанием" + (links.length ? " · связи реестра: " + links.length : ""), "slate") +
+      "</div>");
+    H.push('<div class="pd-kpi-row pd-kpi-row-3">' +
+      kpiCell("Подтверждённые сведения", pct(bySt["новость"] || 0, its.length), nf(bySt["новость"] || 0, 0) + " материалов со сведениями «1»", "green") +
+      kpiCell("Слухи и недостоверное", pct(bySt["слух"] || 0, its.length), nf(bySt["слух"] || 0, 0) + " материалов · утверждений: " + nf(bySt["утверждение"] || 0, 0), (bySt["слух"] || 0) > (bySt["новость"] || 0) ? "red" : "amber") +
+      kpiCell("Сведения за последние 7 суток", nf(last7, 0), "предыдущие 7 суток: " + nf(prev7, 0) + (chg7 != null ? " · изменение " + signed(chg7, 0) + " %" : ""), chg7 != null && chg7 > 25 ? "red" : "slate") +
+      "</div>");
+    var what = [], why = [], act = [];
+    what.push("В выборке <b>" + nf(shown.length, 0) + "</b> " + plural(shown.length, "узел", "узла", "узлов") + " Карты реестра: из реестра — " + nf(bySrc["реестр"] || 0, 0) + ", добавлено контуром — " + nf(bySrc["контур (нет в реестре)"] || 0, 0) + "." + (filterText.indexOf("не заданы") < 0 ? " Учтены фильтры страницы: " + esc(filterText) + "." : ""));
+    what.push("С узлами выборки связано <b>" + nf(its.length, 0) + "</b> уникальных материалов. По статусу ОИ 5×5: новости — " + pct(bySt["новость"] || 0, its.length) + ", утверждения — " + pct(bySt["утверждение"] || 0, its.length) + ", слухи — " + pct(bySt["слух"] || 0, its.length) + ".");
+    if (topNodes.length && topNodes[0].cnt) what.push("Больше всего связанных материалов у узла «<b>" + esc(topNodes[0].n.name) + "</b>» — " + nf(topNodes[0].cnt, 0) + ".");
+    if (live.orgs) why.push("Изменения среза: новых организаций — " + nf(live.orgs.new, 0) + ", обновлённых — " + nf(live.orgs.upd, 0) + (live.rels ? "; новых связей — " + nf(live.rels.new, 0) : "") + ".");
+    if (countryRows.length) why.push("Страны с наибольшим числом узлов: " + countryRows.slice(0, 5).map(function (r) { return esc(r.key) + " — " + nf(r.value, 0); }).join(", ") + ".");
+    if (relTypes.length) why.push("Основные типы связей между узлами: " + relTypes.slice(0, 4).map(function (r) { return "«" + esc(r.key) + "» — " + nf(r.value, 0); }).join(", ") + ".");
+    if (topNodes.length) act.push("В первую очередь просматривать узлы с наибольшим числом связанных материалов: " + topNodes.slice(0, 5).filter(function (r) { return r.cnt; }).map(function (r) { return esc(r.n.name); }).join(", ") + ".");
+    act.push("Оценивать упоминания узлов вместе с достоверностью материалов: доля слухов в выборке — " + pct(bySt["слух"] || 0, its.length) + ".");
+    if (noPoint) act.push("Узлов без точки на карте: " + nf(noPoint, 0) + " — они участвуют в списках и связях, но не показаны точкой; для них стоит уточнить местоположение по официальным источникам.");
+    H.push(execStack(what, why, act));
+
+    H.push(secHd("2", "Методология и охват данных", "как получены цифры"));
+    H.push(tblCap("Таблица 2.1. Охват данных среза"));
+    H.push(tbl2([{ t: "Показатель охвата" }, { t: "Значение", cls: "num" }, { t: "Пояснение" }], [
+      ["Узлов на Карте реестра", nf(ids.length, 0), "узлы реестра и узлы, найденные контуром"],
+      ["Записей реестра с координатами", nf(reg.length, 0) + " / " + nf(located.length, 0), "записи карты реестра / из них с координатами"],
+      ["Материалов, разобранных для связей", nf(ls.items_coded, 0), "из них связаны с узлами: " + nf(ls.items_linked, 0)],
+      ["Связей материал → узел", nf(ls.links, 0), "по основанию: " + Object.keys(ls.by_how || {}).map(function (k) { return esc(k) + " — " + ls.by_how[k]; }).join(", ")],
+      ["Связей между узлами (контур)", nf((C.rels || []).length, 0), "связь ставится только при реальном основании с источником"],
+      ["Связей реестра", nf(links.length, 0), "структура, контракты, партнёрство, бенефициары, заказчики"]
+    ]));
+    H.push(tblCap("Таблица 2.2. Определения показателей"));
+    H.push(defsTable([
+      ["Узел", "Организация, компания, ведомство, исследовательская организация или программа на Карте реестра. «Реестр» — узел из реестра сил и компаний; «контур» — узел, найденный при разборе новостей и отсутствующий в реестре."],
+      ["Связанные сведения", "Материалы, связанные с узлом по основанию: имя в заголовке, имя в тексте, сайт компании как источник или упоминание контура. В отчёте материал, связанный с несколькими узлами, считается один раз."],
+      ["Число материалов узла", "Число связанных с узлом материалов, прошедших фильтры сведений страницы."],
+      ["Связь между узлами", "Отношение между двумя узлами (поставка, контракт, должность, разработка и т. п.) с основанием и ссылкой на источник. Совместные упоминания без основания связью не считаются."],
+      ["Точка на карте", "Координаты узла по адресу из официального источника или на уровне города. Узел без координат на карту точкой не ставится."]
+    ].concat(b3OiDefs())));
+
+    H.push(secHd("3", "Основная часть: узлы, страны, сведения и связи", "диаграммы и таблицы"));
+    var figN = 1;
+    H.push('<h3 class="pd-h3">3.1. Узлы с наибольшим числом связанных материалов</h3>');
+    H.push(fig("Рис. " + figN, "Узлы по числу связанных материалов", "до 15 узлов выборки", svgHBars(topNodes.slice(0, 15).map(function (r) { return { label: b3Short(r.n.name, 36), value: r.cnt, color: r.n.src === "реестр" ? C_AMB_D : C_AMB, right: nf(r.cnt, 0) }; }), { labelW: 210 }),
+      "Тёмно-янтарный — узел реестра, янтарный — узел контура."),
+      legend([{ color: C_AMB_D, label: "узел реестра" }, { color: C_AMB, label: "узел контура" }]));
+    H.push(tblCap("Таблица 3.1. Узлы по числу связанных материалов (до 20)"));
+    H.push(tbl2([{ t: "№", cls: "num" }, { t: "Узел" }, { t: "Тип" }, { t: "Страна" }, { t: "Источник узла" }, { t: "Материалов", cls: "num" }, { t: "Точка на карте" }],
+      topNodes.slice(0, 20).map(function (r, i) { return [i + 1, "<b>" + esc(r.n.name) + "</b>", esc(b3Kind(r.n.kind)), esc(r.n.country || "—"), esc(r.n.src || "—"), nf(r.cnt, 0), r.n.loc === false ? pill("нет", "amber") : "есть"]; })));
+    figN++;
+    H.push('<h3 class="pd-h3">3.2. Страны и типы узлов</h3>');
+    H.push(fig("Рис. " + figN, "Страны по числу узлов", "до 15 стран", svgHBars(countryRows.map(function (r) { return { label: b3Short(r.key, 30), value: r.value, color: C_AMB }; }), { labelW: 170 }), "Число узлов выборки по стране узла."));
+    H.push(tblCap("Таблица 3.2. Типы узлов"));
+    H.push(tbl2([{ t: "Тип узла" }, { t: "Узлов", cls: "num" }, { t: "Доля", cls: "num" }], b3Sorted(byKind).map(function (r) { return [esc(r.key), nf(r.value, 0), pct(r.value, shown.length)]; })));
+    figN++;
+    H.push('<h3 class="pd-h3">3.3. Достоверность и окрас связанных сведений</h3>');
+    H.push(fig("Рис. " + figN, "Статусы связанных материалов", "по рабочему коду ОИ 5×5", svgShare([{ value: bySt["новость"] || 0, color: C_GRN }, { value: bySt["утверждение"] || 0, color: C_AMB }, { value: bySt["слух"] || 0, color: C_RED }], {}),
+      "Доля материалов каждого статуса.", legend([{ color: C_GRN, label: "новость: " + nf(bySt["новость"] || 0, 0) }, { color: C_AMB, label: "утверждение: " + nf(bySt["утверждение"] || 0, 0) }, { color: C_RED, label: "слух: " + nf(bySt["слух"] || 0, 0) }])));
+    H.push(tblCap("Таблица 3.3. Матрица ОИ 5×5: число связанных материалов по коду"));
+    H.push(b3OiMatrix(byCode));
+    H.push(tblCap("Таблица 3.4. Окрас связанных материалов"));
+    H.push(tbl2([{ t: "Окрас" }, { t: "Материалов", cls: "num" }, { t: "Доля", cls: "num" }], ["-2", "-1", "0", "1", "2", "nd"].map(function (kk) { var v = sentCnt[kk] || 0; return [kk === "nd" ? "нет данных" : esc(b3SentLabel(+kk)), nf(v, 0), pct(v, its.length)]; })));
+    figN++;
+    H.push('<h3 class="pd-h3">3.4. Динамика связанных материалов за 30 суток</h3>');
+    H.push(fig("Рис. " + figN, "Связанные материалы по дате", "последние 30 суток до " + dmy(lastDay), svgCols(series.map(function (s, i) { return { label: s.label, value: s.value, color: i >= 23 ? C_AMB_D : "#fcd34d" }; }), { h: 180 }), "Янтарным выделены последние 7 суток."));
+    if (relTypes.length || linkTypes.length) {
+      H.push('<h3 class="pd-h3">3.5. Связи между узлами</h3>');
+      H.push(tblCap("Таблица 3.5. Типы связей"));
+      H.push(tbl2([{ t: "Тип связи" }, { t: "Набор" }, { t: "Связей", cls: "num" }], relTypes.map(function (r) { return [esc(r.key), "контур", nf(r.value, 0)]; }).concat(linkTypes.map(function (r) { return [esc(r.key), "реестр", nf(r.value, 0)]; }))));
+      var topRels = rels.slice().sort(function (a, b) { return (b.n || 0) - (a.n || 0); }).slice(0, 15);
+      if (topRels.length) {
+        H.push(tblCap("Таблица 3.6. Связи с наибольшим числом подтверждений (до 15)"));
+        H.push(tbl2([{ t: "Узел А" }, { t: "Связь" }, { t: "Узел Б" }, { t: "Подтверждений", cls: "num" }, { t: "Дата", cls: "pd-nowrap" }], topRels.map(function (r) {
+          return [esc(b3Short(nodeName(r.a, r.al), 40)), esc(r.t), esc(b3Short(nodeName(r.b, r.bl), 40)), nf(r.n, 0), r.d ? dmy(r.d) : "—"];
+        })));
+      }
+    }
+    if (sphRows.length) {
+      H.push(tblCap("Таблица 3.7. Сферы связанных материалов"));
+      H.push(tbl2([{ t: "Сфера" }, { t: "Материалов", cls: "num" }, { t: "Доля", cls: "num" }], sphRows.map(function (r) { return [esc(r.key), nf(r.value, 0), pct(r.value, its.length)]; })));
+    }
+
+    H.push(secHd("4", "Диагностика причин, трендов и аномалий", "концентрации и изменения"));
+    var diag = [];
+    var top5 = sum(topNodes.slice(0, 5).map(function (r) { return r.cnt; })), allCnt = sum(topNodes.map(function (r) { return r.cnt; }));
+    if (allCnt) diag.push("<b>Концентрация.</b> Пять узлов с наибольшим числом материалов дают " + pct(top5, allCnt) + " связей «материал → узел» выборки (материал, связанный с несколькими узлами, учтён у каждого).");
+    if (countryRows.length) diag.push("<b>География.</b> Наибольшее число узлов — у страны «" + esc(countryRows[0].key) + "» (" + pct(countryRows[0].value, shown.length) + " узлов выборки).");
+    if (chg7 != null) diag.push("<b>Тренд.</b> Число связанных материалов за последние 7 суток " + (chg7 > 10 ? "выросло" : chg7 < -10 ? "снизилось" : "почти не изменилось") + " относительно предыдущих 7 суток (" + signed(chg7, 0) + " %).");
+    diag.push("<b>Достоверность.</b> Подтверждённые материалы — " + pct(bySt["новость"] || 0, its.length) + ", слухи — " + pct(bySt["слух"] || 0, its.length) + "; негативный окрас — " + pct(negN, its.length) + ", позитивный — " + pct(posN, its.length) + ".");
+    var silent = shown.filter(function (r) { return !r.cnt; }).length;
+    diag.push("<b>Узлы без сведений.</b> Узлов выборки без связанных материалов при текущих фильтрах: " + nf(silent, 0) + " из " + nf(shown.length, 0) + ".");
+    H.push(ulList(diag));
+    H.push('<h3 class="pd-h3">4.1. Выводы, прогноз и рекомендации</h3>');
+    H.push(ulList([
+      "<b>Вывод.</b> Активность вокруг узлов карты сосредоточена на небольшом числе организаций; состав узлов отражает как реестр, так и организации, найденные контуром в новостях.",
+      "<b>Прогноз.</b> " + (chg7 != null && chg7 > 25 ? "При сохранении роста числа материалов вероятно появление новых связей и обновлений у ведущих узлов." : "Существенных изменений состава ведущих узлов в ближайшие срезы не ожидается, если поток материалов останется на текущем уровне.") + " Оценка тенденции по открытым данным.",
+      "<b>Рекомендации.</b> Следить за узлами из верхней части таблицы 3.1 и за новыми узлами среза; проверять связи с малым числом подтверждений по источникам; учитывать достоверность материалов при оценке упоминаний."
+    ]));
+
+    H.push(secHd("5", "Приложение: важнейшие связанные сведения", "по убыванию важности"));
+    H.push('<p class="pd-p">Порядок важности: сначала достоверность сведений (1 → 5), затем надёжность источника (А → Д), затем свежесть (новее выше). До 40 материалов.</p>');
+    var ranked = its.slice().sort(function (a, b) {
+      var ca = a[6] || a[5] || "Д5", cb = b[6] || b[5] || "Д5";
+      var ia = B3_INF.indexOf(ca.slice(1, 2)), ib = B3_INF.indexOf(cb.slice(1, 2)); if (ia !== ib) return ia - ib;
+      var sa = B3_SRC.indexOf(ca.slice(0, 1)), sb = B3_SRC.indexOf(cb.slice(0, 1)); if (sa !== sb) return sa - sb;
+      return a[0] < b[0] ? 1 : a[0] > b[0] ? -1 : 0;
+    });
+    var nodeOf = {};
+    shown.forEach(function (r) { r.its.forEach(function (x) { (nodeOf[x.h] = nodeOf[x.h] || []).push(r.n.name); }); });
+    var hOf = {}; shown.forEach(function (r) { r.its.forEach(function (x) { hOf[x.it] = x.h; }); });
+    if (ranked.length) H.push(tbl2([{ t: "№", cls: "num" }, { t: "Дата", cls: "pd-nowrap" }, { t: "ОИ 5×5" }, { t: "Материал и источник" }, { t: "Узлы" }],
+      ranked.slice(0, 40).map(function (it, i) {
+        var title = it[4] || it[3];
+        return [i + 1, dmy(it[0]), b3OiPill(it[6] || it[5]), b3Link(title, it[2], it[1]), esc(b3Short((nodeOf[hOf[it]] || []).slice(0, 4).join("; "), 120))];
+      }), "pd-ev-tbl"));
+    else H.push('<p class="pd-p"><b>По выбранным фильтрам связанных материалов не найдено.</b></p>');
+    H.push(endNote2("Карта реестра", genAt, true));
+    return H.join("\n");
+  }
+
+  /* ---------- ГРАФ СВЯЗЕЙ (закрытый раздел) ---------- */
+  function b3GraphView() {
+    var G = window.CBR_GRAPH; if (!G || !G.nodes || !G.edges) return null;
+    var N = {}; G.nodes.forEach(function (n) { N[n.id] = n; });
+    var ids = null, eids = null, fromView = false;
+    try {
+      var V = window.CBR_GRAPH_VIEW;
+      if (V && V.cy && V.cy.nodes) {
+        ids = {}; eids = {};
+        V.cy.nodes().forEach(function (n) { ids[n.id()] = 1; });
+        V.cy.edges().forEach(function (e) { eids[String(e.id()).replace(/^e\|/, "")] = 1; });
+        fromView = Object.keys(ids).length > 0;
+      }
+    } catch (e) { fromView = false; }
+    var nodes, edges;
+    if (fromView) {
+      nodes = G.nodes.filter(function (n) { return ids[n.id]; });
+      edges = G.edges.filter(function (e) { return eids[e.id] && ids[e.s] && ids[e.t]; });
+    } else {
+      var arch = document.getElementById("garch"); var archOn = !arch || arch.checked;
+      nodes = G.nodes.filter(function (n) { return archOn || n.act !== false; });
+      var ok = {}; nodes.forEach(function (n) { ok[n.id] = 1; });
+      edges = G.edges.filter(function (e) { return ok[e.s] && ok[e.t] && (archOn || e.act !== false); });
+    }
+    return { G: G, N: N, nodes: nodes, edges: edges, fromView: fromView };
+  }
+  function b3GraphFilterText(V) {
+    var t = [];
+    var offK = b3Checked("#fkind input").filter(function (i) { return !i.checked; }).map(function (i) { return txtOf(i.parentNode).replace(/\s*\d[\d\s]*$/, ""); });
+    var offE = b3Checked("#fedge input").filter(function (i) { return !i.checked; }).map(function (i) { return txtOf(i.parentNode).replace(/\s*\d[\d\s]*$/, ""); });
+    if (offK.length) t.push("скрыты типы узлов: " + offK.join(", "));
+    if (offE.length) t.push("скрыты группы связей: " + offE.join(", "));
+    if (elVal("fcountry")) t.push("страна: " + b3SelText("fcountry"));
+    if (elVal("fblock")) t.push("регион / блок: " + b3SelText("fblock"));
+    var hop = elVal("hop"); if (hop && hop !== "0" && b3SelText("hop") !== "весь граф") t.push("окрестность: " + b3SelText("hop"));
+    if (elChk("iso")) t.push("показаны узлы без связей");
+    var ga = document.getElementById("garch"); if (ga && !ga.checked) t.push("архивные узлы скрыты");
+    if (elVal("q")) t.push("поиск «" + elVal("q") + "» (поиск не меняет состав графа)");
+    var base = V.fromView ? "текущий вид графа на экране" : "весь граф";
+    return t.length ? base + "; " + t.join("; ") : base + "; фильтры не заданы";
+  }
+  function buildGraphReport(sec, info) {
+    var V = b3GraphView(); if (!V) return null;
+    var G = V.G, M = G.meta || {}, N = V.N;
+    var nodes = V.nodes, edges = V.edges;
+    var filterText = b3GraphFilterText(V);
+    var genAt = String(M.slice || info.asof || "").replace(/Europe\/Minsk/i, "").trim();
+    var asOf = dmy(M.slice_iso || info.ymd);
+    var deg = {};
+    edges.forEach(function (e) { deg[e.s] = (deg[e.s] || 0) + 1; deg[e.t] = (deg[e.t] || 0) + 1; });
+    var iso = nodes.filter(function (n) { return !deg[n.id]; }).length;
+    var byKind = b3Count(nodes, function (n) { return b3Kind(n.kind); });
+    var bySrc = b3Count(nodes, function (n) { return n.src; });
+    var byCountry = b3Sorted(b3Count(nodes.filter(function (n) { return n.country; }), function (n) { return n.country; }), 15);
+    var noCountry = nodes.filter(function (n) { return !n.country; }).length;
+    var byGroup = b3Sorted(b3Count(edges, function (e) { return e.g; }));
+    var byType = b3Sorted(b3Count(edges, function (e) { return e.type; }), 15);
+    var hubs = nodes.slice().sort(function (a, b) { return (deg[b.id] || 0) - (deg[a.id] || 0) || (b.n || 0) - (a.n || 0); });
+    var newN = nodes.filter(function (n) { return n.nw; }), newE = edges.filter(function (e) { return e.nw; });
+    var archN = nodes.filter(function (n) { return n.act === false; }).length, archE = edges.filter(function (e) { return e.act === false; }).length;
+    var persons = nodes.filter(function (n) { return n.kind === "person"; }).length;
+    var hist = (M.history || []).slice();
+    if (!hist.some(function (h) { return h.slice === M.slice; })) hist.push({ slice: M.slice, iso: M.slice_iso, nodes: M.counts ? M.counts.nodes : G.nodes.length, edges: M.counts ? M.counts.edges : G.edges.length, active_nodes: M.active_nodes, active_edges: M.active_edges });
+    var prev = M.prev || null;
+    var dN = prev ? (M.counts ? M.counts.nodes : G.nodes.length) - prev.nodes : null;
+    var dE = prev ? (M.counts ? M.counts.edges : G.edges.length) - prev.edges : null;
+    var dens = nodes.length > 1 ? 2 * edges.length / nodes.length : 0;
+    var top10deg = sum(hubs.slice(0, 10).map(function (n) { return deg[n.id] || 0; }));
+    var oiCnt = b3Count(edges.filter(function (e) { return e.oi; }), function (e) { return b3Status(e.oi); });
+    var oiEdges = edges.filter(function (e) { return e.oi; }).length;
+
+    var H = [];
+    H.push(coverBlock({
+      short: "Граф связей", asOf: asOf, genAt: genAt + " (Минск)", asOfLabel: "Проход ОИ 5×5", asOf2: dtm(M.oi_as_of),
+      badge: "Закрытый раздел · формируется локально после открытия ключом",
+      title: "Аналитический отчёт: Граф связей — узлы, связи и структура сети",
+      sub: "Состав графа связей Контура: типы узлов и связей, ключевые узлы по числу связей, страны, изменения относительно прошлого среза и динамика размера графа. Учёт связей ведётся с " + esc(M.ledger_since || "—") + ".",
+      period: "учёт с " + (M.ledger_since || "—") + " по срез " + genAt, filters: filterText,
+      toc: [["1", "Управленческое резюме", "ключевые цифры и выводы"], ["2", "Методология и охват", "определения показателей"], ["3", "Основная часть", "узлы, связи, ключевые узлы"], ["4", "Диагностика и рекомендации", "структура, изменения"], ["5", "Приложение", "ключевые связи"]]
+    }));
+    H.push(secHd("1", "Управленческое резюме", "для принятия решений"));
+    H.push('<div class="pd-kpi-row pd-kpi-row-4">' +
+      kpiCell("Узлов в выборке", nf(nodes.length, 0), "всего в графе: " + nf(G.nodes.length, 0) + " · персон: " + nf(persons, 0), "slate") +
+      kpiCell("Связей в выборке", nf(edges.length, 0), "всего в графе: " + nf(G.edges.length, 0), "slate") +
+      kpiCell("Новых с прошлого среза", nf(newN.length, 0) + " / " + nf(newE.length, 0), "узлов / связей" + (prev ? " · прошлый срез " + esc(prev.slice) : ""), newN.length || newE.length ? "amber" : "slate") +
+      kpiCell("Изменение размера графа", (dN == null ? "—" : signed(dN, 0)) + " / " + (dE == null ? "—" : signed(dE, 0)), "узлов / связей относительно прошлого среза", "slate") +
+      "</div>");
+    H.push('<div class="pd-kpi-row pd-kpi-row-3">' +
+      kpiCell("Среднее число связей на узел", nf(dens, 2), "2 × связи / узлы выборки", "slate") +
+      kpiCell("Узлов без связей в выборке", nf(iso, 0), pct(iso, nodes.length) + " узлов выборки", iso ? "amber" : "green") +
+      kpiCell("Архивных в выборке", nf(archN, 0) + " / " + nf(archE, 0), "узлов / связей, не найденных в последнем срезе", archN ? "amber" : "slate") +
+      "</div>");
+    var what = [], why = [], act = [];
+    what.push("В выборке отчёта <b>" + nf(nodes.length, 0) + "</b> " + plural(nodes.length, "узел", "узла", "узлов") + " и <b>" + nf(edges.length, 0) + "</b> " + plural(edges.length, "связь", "связи", "связей") + " (" + esc(filterText) + ").");
+    if (hubs.length && deg[hubs[0].id]) what.push("Самый связанный узел — «<b>" + esc(hubs[0].label) + "</b>» (" + nf(deg[hubs[0].id], 0) + " " + plural(deg[hubs[0].id], "связь", "связи", "связей") + ").");
+    what.push("С прошлого среза добавлено узлов: " + nf(newN.length, 0) + ", связей: " + nf(newE.length, 0) + ".");
+    why.push("Состав узлов по типам: " + b3Sorted(byKind).slice(0, 5).map(function (r) { return esc(r.key) + " — " + nf(r.value, 0); }).join(", ") + ".");
+    if (byGroup.length) why.push("Связи по группам источников основания: " + byGroup.map(function (r) { return "«" + esc(r.key) + "» — " + nf(r.value, 0) + " (" + pct(r.value, edges.length) + ")"; }).join(", ") + ".");
+    if (byCountry.length) why.push("Страны с наибольшим числом узлов: " + byCountry.slice(0, 5).map(function (r) { return esc(r.key) + " — " + nf(r.value, 0); }).join(", ") + "; узлов без указанной страны: " + nf(noCountry, 0) + ".");
+    if (hubs.length) act.push("При анализе сети начинать с ключевых узлов: " + hubs.slice(0, 6).filter(function (n) { return deg[n.id]; }).map(function (n) { return esc(n.label); }).join(", ") + ".");
+    if (newN.length) act.push("Проверить новые узлы среза: " + newN.slice(0, 8).map(function (n) { return esc(n.label); }).join(", ") + (newN.length > 8 ? " и др." : "") + ".");
+    act.push("Связь в графе означает наличие основания с источником, а не оценку характера отношений; для оценки содержания открывать основание связи.");
+    H.push(execStack(what, why, act));
+
+    H.push(secHd("2", "Методология и охват данных", "как получены цифры"));
+    H.push(tblCap("Таблица 2.1. Охват данных среза"));
+    H.push(tbl2([{ t: "Показатель охвата" }, { t: "Значение", cls: "num" }, { t: "Пояснение" }], [
+      ["Узлов в графе / активных", nf(M.counts ? M.counts.nodes : G.nodes.length, 0) + " / " + nf(M.active_nodes, 0), "активные — найденные в последнем срезе"],
+      ["Связей в графе / активных", nf(M.counts ? M.counts.edges : G.edges.length, 0) + " / " + nf(M.active_edges, 0), "активные — найденные в последнем срезе"],
+      ["Персон / программ DARPA", nf(M.counts ? M.counts.persons : persons, 0) + " / " + nf(M.counts ? M.counts.darpa_programs : 0, 0), "по данным сборки графа"],
+      ["Архивных узлов / связей", nf(M.archived_nodes, 0) + " / " + nf(M.archived_edges, 0), "были в учёте, но не найдены в последнем срезе"],
+      ["Прошлый срез", prev ? esc(prev.slice) : "—", prev ? "узлов " + nf(prev.nodes, 0) + ", связей " + nf(prev.edges, 0) : ""]
+    ]));
+    H.push(tblCap("Таблица 2.2. Определения показателей"));
+    H.push(defsTable([
+      ["Узел", "Объект графа: организация, компания, персона, программа, ведомство или судно. Тип узла указан в данных графа."],
+      ["Связь", "Отношение между двумя узлами с основанием и ссылкой на источник (правило: связь только при реальной связи; совместные упоминания не включены)."],
+      ["Число связей узла", "Число связей выборки, в которых участвует узел (как начало или конец связи)."],
+      ["Среднее число связей на узел", "2 × число связей выборки / число узлов выборки: каждая связь соединяет два узла."],
+      ["Новый узел / связь", "Появился в текущем срезе и отсутствовал в прошлом."],
+      ["Архивный узел / связь", "Есть в учёте графа, но не найден в последнем срезе; на графе показан пунктиром."],
+      ["Группа связи", "Набор данных, из которого получено основание связи: реестр, контур, программы DARPA, санкции ЕС."],
+      ["Персональные данные", "Имена персон приводятся только так, как они указаны в открытых источниках оснований связей; контактные данные в отчёт не включаются."]
+    ]));
+
+    H.push(secHd("3", "Основная часть: узлы, связи и ключевые узлы", "диаграммы и таблицы"));
+    var figN = 1;
+    H.push('<h3 class="pd-h3">3.1. Ключевые узлы по числу связей</h3>');
+    H.push(fig("Рис. " + figN, "Узлы с наибольшим числом связей", "до 15 узлов выборки", svgHBars(hubs.slice(0, 15).map(function (n) {
+      var col = n.kind === "person" ? C_AMB_L : n.kind === "darpa-program" || n.kind === "program" ? C_SLATE_D : C_AMB;
+      return { label: b3Short(n.label, 36), value: deg[n.id] || 0, color: col, right: nf(deg[n.id] || 0, 0) };
+    }), { labelW: 210 }), "Цвет различает тип узла и не означает уровень риска.", legend([{ color: C_AMB, label: "организации и компании" }, { color: C_AMB_L, label: "персоны" }, { color: C_SLATE_D, label: "программы" }])));
+    H.push(tblCap("Таблица 3.1. Ключевые узлы (до 20)"));
+    H.push(tbl2([{ t: "№", cls: "num" }, { t: "Узел" }, { t: "Тип" }, { t: "Страна" }, { t: "Набор" }, { t: "Связей", cls: "num" }, { t: "Признак" }],
+      hubs.slice(0, 20).map(function (n, i) { return [i + 1, "<b>" + esc(n.label) + "</b>", esc(b3Kind(n.kind)), esc(n.country || "—"), esc(n.src || "—"), nf(deg[n.id] || 0, 0), n.nw ? pill("новый", "amber") : n.act === false ? pill("архивный", "slate") : "—"]; })));
+    figN++;
+    H.push('<h3 class="pd-h3">3.2. Типы узлов и группы связей</h3>');
+    H.push(tblCap("Таблица 3.2. Типы узлов выборки"));
+    H.push(tbl2([{ t: "Тип узла" }, { t: "Узлов", cls: "num" }, { t: "Доля", cls: "num" }], b3Sorted(byKind).map(function (r) { return [esc(r.key), nf(r.value, 0), pct(r.value, nodes.length)]; })));
+    if (byGroup.length) H.push(fig("Рис. " + figN, "Связи по группам оснований", "доля группы в связях выборки", svgHBars(byGroup.map(function (r, i) { return { label: r.key, value: r.value, color: [C_AMB_D, C_AMB, C_AMB_L, C_SLATE_D][i % 4], right: nf(r.value, 0) + " · " + pct(r.value, edges.length) }; }), { labelW: 170 }), "Число связей каждой группы."));
+    H.push(tblCap("Таблица 3.3. Типы связей (до 15)"));
+    H.push(tbl2([{ t: "Тип связи" }, { t: "Связей", cls: "num" }, { t: "Доля", cls: "num" }], byType.map(function (r) { return [esc(r.key), nf(r.value, 0), pct(r.value, edges.length)]; })));
+    if (byCountry.length) {
+      figN++;
+      H.push('<h3 class="pd-h3">3.3. Страны узлов</h3>');
+      H.push(fig("Рис. " + figN, "Страны по числу узлов", "до 15 стран; узлы без страны: " + nf(noCountry, 0), svgHBars(byCountry.map(function (r) { return { label: b3Short(r.key, 30), value: r.value, color: C_AMB }; }), { labelW: 170 }), "Число узлов выборки по указанной стране."));
+    }
+    if (hist.length > 1) {
+      figN++;
+      H.push('<h3 class="pd-h3">3.4. Размер графа по срезам</h3>');
+      H.push(fig("Рис. " + figN, "Число узлов по срезам", "последние " + hist.length + " срезов", svgCols(hist.map(function (h) { return { label: String(h.slice || "").slice(0, 5) + " " + String(h.slice || "").slice(11, 16), value: h.nodes || 0, color: C_AMB }; }), { h: 170, maxLabels: 10 }), "Число узлов графа (включая архивные) на момент среза."));
+      H.push(tblCap("Таблица 3.4. Срезы графа"));
+      H.push(tbl2([{ t: "Срез", cls: "pd-nowrap" }, { t: "Узлов", cls: "num" }, { t: "Связей", cls: "num" }, { t: "Активных узлов", cls: "num" }, { t: "Активных связей", cls: "num" }], hist.map(function (h) { return [esc(h.slice), nf(h.nodes, 0), nf(h.edges, 0), nf(h.active_nodes, 0), nf(h.active_edges, 0)]; })));
+    }
+
+    H.push(secHd("4", "Диагностика структуры, изменений и аномалий", "концентрация связей"));
+    var diag = [];
+    if (edges.length) diag.push("<b>Концентрация.</b> На 10 самых связанных узлов приходится " + nf(top10deg, 0) + " концов связей из " + nf(2 * edges.length, 0) + " (" + pct(top10deg, 2 * edges.length) + ").");
+    if (byGroup.length) diag.push("<b>Основания.</b> Наибольшая группа связей — «" + esc(byGroup[0].key) + "» (" + pct(byGroup[0].value, edges.length) + "); структура графа во многом определяется этим набором данных.");
+    diag.push("<b>Изменения.</b> " + (prev ? "Относительно среза " + esc(prev.slice) + " число узлов изменилось на " + signed(dN, 0) + ", связей — на " + signed(dE, 0) + "." : "Данных прошлого среза нет.") + " Новых узлов в выборке: " + nf(newN.length, 0) + ", новых связей: " + nf(newE.length, 0) + ".");
+    diag.push("<b>Связность.</b> Узлов без связей в выборке: " + nf(iso, 0) + " (" + pct(iso, nodes.length) + "); среднее число связей на узел — " + nf(dens, 2) + ".");
+    if (oiEdges) diag.push("<b>Достоверность оснований.</b> У " + nf(oiEdges, 0) + " связей контура указан код ОИ 5×5: подтверждённые — " + nf(oiCnt["новость"] || 0, 0) + ", утверждения — " + nf(oiCnt["утверждение"] || 0, 0) + ", слухи — " + nf(oiCnt["слух"] || 0, 0) + ".");
+    H.push(ulList(diag));
+    H.push('<h3 class="pd-h3">4.1. Выводы, прогноз и рекомендации</h3>');
+    H.push(ulList([
+      "<b>Вывод.</b> Сеть связей держится на ключевых узлах; основные группы оснований определяют, какие отношения видны в графе.",
+      "<b>Прогноз.</b> " + (newN.length + newE.length > 0 ? "Граф продолжает пополняться; в следующих срезах вероятно появление новых узлов и связей вокруг ключевых узлов." : "При отсутствии новых данных размер графа в ближайших срезах, вероятно, останется почти неизменным.") + " Оценка тенденции, а не вероятности события.",
+      "<b>Рекомендации.</b> Проверять новые узлы и связи по основаниям; для ключевых узлов просматривать окрестность (фильтр «шаги»); учитывать, что отсутствие связи в графе не означает отсутствия отношений."
+    ]));
+
+    H.push(secHd("5", "Приложение: ключевые связи", "новые и наиболее подтверждённые"));
+    var appE = edges.slice().sort(function (a, b) { return (b.nw ? 1 : 0) - (a.nw ? 1 : 0) || (b.n || 0) - (a.n || 0) || ((deg[b.s] || 0) + (deg[b.t] || 0)) - ((deg[a.s] || 0) + (deg[a.t] || 0)); }).slice(0, 34);
+    H.push('<p class="pd-p">Сначала новые связи среза, затем связи по числу подтверждений и связности узлов. До 34 связей.</p>');
+    if (appE.length) H.push(tbl2([{ t: "№", cls: "num" }, { t: "Узел А" }, { t: "Связь" }, { t: "Узел Б" }, { t: "Группа" }, { t: "Подтв.", cls: "num" }, { t: "Основание" }],
+      appE.map(function (e, i) {
+        var a = N[e.s] || {}, b = N[e.t] || {};
+        var basis = b3Ext("", e.url) ? esc(b3Short(e.basis || "", 140)) + '<div class="pd-ev-sum">‹источник скрыт›</div>' : (safeUrl(e.url) ? '<a class="pd-src-link" href="' + esc(e.url) + '">' + esc(b3Short(e.basis || e.url, 140)) + "</a>" : esc(b3Short(e.basis || "", 140)));
+        return [i + 1, esc(b3Short(a.label || e.s, 40)) + (e.nw ? " " + pill("новая", "amber") : ""), esc(e.type), esc(b3Short(b.label || e.t, 40)), esc(e.g), nf(e.n, 0), basis || "—"];
+      }), "pd-ev-tbl"));
+    H.push(endNote2("Граф связей", genAt, true));
+    return H.join("\n");
+  }
+
+  /* ---------- ОИ 5×5 (цветная матрица) ---------- */
+  var B3_PAL = { "А1": ["#0B5D2A", "#fff"], "Б1": ["#1B7A3D", "#fff"], "В1": ["#2E9A4F", "#fff"], "Г1": ["#5BB86A", "#000"], "Д1": ["#A8D5B0", "#000"], "А2": ["#B45309", "#fff"], "Б2": ["#D97706", "#fff"], "В2": ["#F59E0B", "#000"], "Г2": ["#FBBF24", "#000"], "Д2": ["#FDE68A", "#000"], "А3": ["#F9A825", "#000"], "Б3": ["#FBC02D", "#000"], "В3": ["#FDD835", "#000"], "Г3": ["#FFEE58", "#000"], "Д3": ["#FFF59D", "#000"], "А4": ["#EF6C00", "#fff"], "Б4": ["#FB8C00", "#000"], "В4": ["#FFA726", "#000"], "Г4": ["#FFCC80", "#000"], "Д4": ["#BDBDBD", "#000"], "А5": ["#B71C1C", "#fff"], "Б5": ["#C62828", "#fff"], "В5": ["#E53935", "#fff"], "Г5": ["#EF5350", "#000"], "Д5": ["#4A0000", "#fff"] };
+  var B3_SRC_DESC = { "А": "официальный первоисточник", "Б": "обычно надёжен", "В": "иногда надёжен", "Г": "обычно ненадёжен", "Д": "оценить нельзя" };
+  var B3_INF_DESC = { "1": "подтверждено", "2": "вероятно", "3": "возможно", "4": "оценить нельзя", "5": "сомнительно или противоречит подтверждённому" };
+  function b3OiSvgMatrix(c0, c1) {
+    var cw = 104, ch = 46, lw = 150, top = 40, W = lw + 5 * cw + 6, Hh = top + 5 * ch + 6;
+    var out = ['<svg viewBox="0 0 ' + W + " " + Hh + '" xmlns="http://www.w3.org/2000/svg" role="img">'];
+    B3_INF.split("").forEach(function (d, j) {
+      out.push('<text x="' + (lw + j * cw + cw / 2) + '" y="16" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">' + d + "</text>");
+      out.push('<text x="' + (lw + j * cw + cw / 2) + '" y="31" text-anchor="middle" font-size="8" fill="#475569">' + esc(b3Short(B3_INF_DESC[d], 26)) + "</text>");
+    });
+    B3_SRC.split("").forEach(function (s, i) {
+      var y = top + i * ch;
+      out.push('<text x="' + (lw - 70) + '" y="' + (y + ch / 2 + 5) + '" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">' + s + "</text>");
+      out.push('<text x="' + (lw - 56) + '" y="' + (y + ch / 2 + 4) + '" font-size="8" fill="#475569">' + esc(b3Short(B3_SRC_DESC[s], 22)) + "</text>");
+      B3_INF.split("").forEach(function (d, j) {
+        var c = s + d, p = B3_PAL[c], x = lw + j * cw;
+        out.push('<rect x="' + (x + 2) + '" y="' + (y + 2) + '" width="' + (cw - 4) + '" height="' + (ch - 4) + '" rx="2" fill="' + p[0] + '"/>');
+        out.push('<text x="' + (x + 8) + '" y="' + (y + 18) + '" font-size="10" font-weight="700" fill="' + p[1] + '">' + c + "</text>");
+        if (c0) {
+          out.push('<text x="' + (x + cw - 8) + '" y="' + (y + 19) + '" text-anchor="end" font-size="11" font-weight="700" fill="' + p[1] + '">' + nf(c0[c] || 0, 0) + "</text>");
+          out.push('<text x="' + (x + cw - 8) + '" y="' + (y + 34) + '" text-anchor="end" font-size="8" fill="' + p[1] + '">со временем: ' + nf((c1 && c1[c]) || 0, 0) + "</text>");
+        } else {
+          out.push('<text x="' + (x + cw - 8) + '" y="' + (y + 27) + '" text-anchor="end" font-size="8.5" fill="' + p[1] + '">' + esc(b3Status(c)) + "</text>");
+        }
+      });
+    });
+    out.push("</svg>");
+    return out.join("");
+  }
+  function buildOiReport(sec, info) {
+    var D = window.NEWS_MAP_DATA;
+    if (!D || !D.items) {
+      try {
+        var xr = new XMLHttpRequest(); xr.open("GET", "../news-map/data.js", false); xr.send(null);
+        if ((xr.status >= 200 && xr.status < 300) || (xr.status === 0 && xr.responseText)) { var tx = xr.responseText; D = JSON.parse(tx.slice(tx.indexOf("{")).replace(/;\s*$/, "")); }
+      } catch (eD) { D = null; }
+    }
+    var items = [];
+    if (D && D.items && D.fields) {
+      var F = D.fields;
+      items = D.items.map(function (a) { var o = {}; F.forEach(function (k, i) { o[k] = a[i]; }); return o; });
+    }
+    var genAt = String(info.asof || "").replace(/Europe\/Minsk/i, "").trim();
+    var asOf = dmy(info.ymd);
+    var oiAt = D && D.oi_as_of ? dtm(D.oi_as_of) : "";
+    var c0 = b3Count(items.filter(function (x) { return x.oi0; }), function (x) { return x.oi0; });
+    var c1 = b3Count(items.filter(function (x) { return x.oi1; }), function (x) { return x.oi1; });
+    var coded = items.filter(function (x) { return x.oi0; });
+    var work = coded.map(function (x) { return x.oi1 || x.oi0; });
+    var st0 = b3Count(coded, function (x) { return b3Status(x.oi0); });
+    var stW = b3Count(work, function (c) { return b3Status(c); });
+    var revised = coded.filter(function (x) { return !!x.oi1; });
+    var up = revised.filter(function (x) { return B3_INF.indexOf(x.oi1.slice(1, 2)) < B3_INF.indexOf(x.oi0.slice(1, 2)); }).length;
+    var bySrc0 = b3Count(coded, function (x) { return x.oi0.slice(0, 1); });
+    var byInf0 = b3Count(coded, function (x) { return x.oi0.slice(1, 2); });
+    var byInfW = b3Count(work, function (c) { return c.slice(1, 2); });
+    /* по годам публикации */
+    var years = {};
+    coded.forEach(function (x) { var y = String(x.pub || "").slice(0, 4); if (!y) return; var o = years[y] = years[y] || { n: 0, news: 0, claim: 0, rumor: 0, rev: 0 }; o.n++; var st = b3Status(x.oi1 || x.oi0); if (st === "новость") o.news++; else if (st === "утверждение") o.claim++; else o.rumor++; if (x.oi1) o.rev++; });
+    var yearKeys = Object.keys(years).sort();
+    /* по месяцам последних 12 месяцев: доля подтверждённых */
+    var lastDay = b3Day((D && D.as_of) || info.ymd);
+    var months = {};
+    coded.forEach(function (x) { var m = String(x.pub || "").slice(0, 7); if (!m) return; var o = months[m] = months[m] || { n: 0, news: 0, rumor: 0 }; o.n++; var st = b3Status(x.oi1 || x.oi0); if (st === "новость") o.news++; if (st === "слух") o.rumor++; });
+    var mKeys = Object.keys(months).sort().slice(-12);
+    var secCnt = {};
+    coded.forEach(function (x) { var k = x.sec || "не указан"; var o = secCnt[k] = secCnt[k] || { n: 0, news: 0, rumor: 0 }; o.n++; var st = b3Status(x.oi1 || x.oi0); if (st === "новость") o.news++; if (st === "слух") o.rumor++; });
+    var secRows = Object.keys(secCnt).map(function (k) { return { key: k, o: secCnt[k] }; }).sort(function (a, b) { return b.o.n - a.o.n; });
+    var topCodes = b3Sorted(b3Count(work, function (c) { return c; }), 8);
+    var rumorShare = coded.length ? (stW["слух"] || 0) / coded.length : 0;
+
+    var H = [];
+    H.push(coverBlock({
+      short: "ОИ 5×5", asOf: asOf, genAt: genAt + " (Минск)", asOfLabel: "Проход ОИ 5×5", asOf2: oiAt || "—",
+      badge: "Открытый раздел · методика и распределение кодов",
+      title: "Аналитический отчёт: Цветная матрица ОИ 5×5 — достоверность сведений",
+      sub: "Правила буквенно-цифрового кода ОИ 5×5 (надёжность источника × достоверность сведений) и распределение кодов по материалам открытого среза Новостной карты" + (D && D.from ? " с " + dmy(D.from) : "") + ".",
+      period: D && D.from ? "публикации с " + dmy(D.from) + " по " + dmy(D.as_of) : "текущий срез", filters: "фильтров на странице нет (матрица и пояснения показаны полностью)",
+      toc: [["1", "Управленческое резюме", "ключевые цифры и выводы"], ["2", "Методология", "правила кода и статуса"], ["3", "Основная часть", "матрица и распределение"], ["4", "Диагностика и рекомендации", "пересмотры, динамика"], ["5", "Приложение", "коды и статусы"]]
+    }));
+    H.push(secHd("1", "Управленческое резюме", "для принятия решений"));
+    if (coded.length) {
+      H.push('<div class="pd-kpi-row pd-kpi-row-4">' +
+        kpiCell("Материалов с кодом ОИ 5×5", nf(coded.length, 0), "открытый срез Новостной карты", "slate") +
+        kpiCell("Подтверждено (сведения 1)", pct(stW["новость"] || 0, coded.length), nf(stW["новость"] || 0, 0) + " материалов по рабочему коду", "green") +
+        kpiCell("Утверждения", pct(stW["утверждение"] || 0, coded.length), nf(stW["утверждение"] || 0, 0) + " материалов", "amber") +
+        kpiCell("Слухи и недостоверное", pct(stW["слух"] || 0, coded.length), nf(stW["слух"] || 0, 0) + " материалов", rumorShare >= 0.5 ? "red" : "amber") +
+        "</div>");
+      H.push('<div class="pd-kpi-row pd-kpi-row-3">' +
+        kpiCell("Пересмотрено со временем", nf(revised.length, 0), pct(revised.length, coded.length) + " материалов с кодом", "slate") +
+        kpiCell("Достоверность повышена при пересмотре", nf(up, 0), pct(up, revised.length) + " пересмотренных", "green") +
+        kpiCell("Самый частый рабочий код", topCodes.length ? esc(topCodes[0].key) : "—", topCodes.length ? nf(topCodes[0].value, 0) + " материалов · " + b3Status(topCodes[0].key) : "", topCodes.length ? b3StatusTone(b3Status(topCodes[0].key)) : "slate") +
+        "</div>");
+    }
+    var what = [], why = [], act = [];
+    if (coded.length) {
+      what.push("В открытом срезе Новостной карты код ОИ 5×5 есть у <b>" + nf(coded.length, 0) + "</b> материалов. По рабочему коду (ОИ со временем, если был пересмотр, иначе Первоначальная ОИ): подтверждено — " + pct(stW["новость"] || 0, coded.length) + ", утверждения — " + pct(stW["утверждение"] || 0, coded.length) + ", слухи — " + pct(stW["слух"] || 0, coded.length) + ".");
+      what.push("По Первоначальной ОИ подтверждённых было " + pct(st0["новость"] || 0, coded.length) + "; пересмотр со временем выполнен для " + nf(revised.length, 0) + " материалов, из них у " + nf(up, 0) + " достоверность повысилась.");
+      why.push("Распределение по достоверности сведений (Первоначальная ОИ): " + B3_INF.split("").map(function (d) { return d + " — " + pct(byInf0[d] || 0, coded.length); }).join(", ") + ".");
+      why.push("Распределение по надёжности источника: " + B3_SRC.split("").map(function (s) { return s + " — " + pct(bySrc0[s] || 0, coded.length); }).join(", ") + ". Надёжность источника и достоверность сведений оцениваются независимо.");
+      act.push(rumorShare >= 0.5 ? "Более половины материалов не подтверждены независимо: для решений использовать материалы со сведениями «1», остальные считать требующими проверки." : "Для решений опираться на подтверждённые материалы; утверждения и слухи проверять по независимым источникам.");
+      act.push("Следить за пересмотрами: материал со статусом «утверждение» или «слух» может стать «новостью» после независимого подтверждения.");
+    } else {
+      what.push("Данные распределения кодов недоступны в этом сеансе; отчёт содержит правила матрицы ОИ 5×5 со страницы.");
+      act.push("Распределение кодов смотреть в данных ОИ 5×5 и на Новостной карте.");
+    }
+    H.push(execStack(what, why, act));
+
+    H.push(secHd("2", "Методология и охват данных", "как получены цифры"));
+    H.push(tblCap("Таблица 2.1. Определения"));
+    H.push(defsTable(b3OiDefs().concat([
+      ["Цвет клетки матрицы", "Цвет — представление уже присвоенного кода и на расчёт кода не влияет. Основной цвет — по сведениям: 1 — зелёный, 2 — синий, 3 — жёлтый, 4 — серо-оранжевый, 5 — красный. Оттенок — по источнику: А темнее и насыщеннее, Д светлее; Д4 — серый, Д5 — тёмно-бордовый."],
+      ["Рабочий код", "ОИ со временем, если пересмотр был; иначе Первоначальная ОИ."],
+      ["Охват подсчёта", "Материалы открытого среза Новостной карты (записи с кодом Первоначальной ОИ). Материалы, поступившие после прохода ОИ, получают код при следующем проходе. Материалы источников «только для расчёта» в открытый срез не входят."]
+    ])));
+    H.push(tblCap("Таблица 2.2. Правило статуса по коду"));
+    H.push(tbl2([{ t: "Статус" }, { t: "Коды ОИ 5×5" }, { t: "Правило" }], [
+      [pill("новость", "green"), "сведения 1 (А1, Б1, В1, Г1, Д1)", "подтверждена хотя бы одним независимым источником либо закреплена официальным документом первоисточника"],
+      [pill("утверждение", "amber"), "А2, Б2, В2", "названа организация или официальное заявление, независимого подтверждения нет"],
+      [pill("слух", "red"), "сведения 3, 4, 5; также Г2 и Д2", "одна цепочка без организации или официального заявления, анонимные источники, достоверность оценить нельзя или сведения сомнительны"]
+    ]));
+
+    H.push(secHd("3", "Основная часть: матрица и распределение кодов", "диаграммы и таблицы"));
+    var figN = 1;
+    H.push('<h3 class="pd-h3">3.1. Матрица 5×5' + (coded.length ? " с числом материалов" : "") + "</h3>");
+    H.push(fig("Рис. " + figN, "Цветная матрица ОИ 5×5", coded.length ? "в клетке: число материалов по Первоначальной ОИ; ниже — число материалов, у которых этот код стал ОИ со временем" : "цвет клетки — представление кода", b3OiSvgMatrix(coded.length ? c0 : null, c1), "Строки — надёжность источника (А–Д), столбцы — достоверность сведений (1–5). Цвета соответствуют странице «ОИ 5×5»."));
+    if (coded.length) {
+      figN++;
+      H.push('<h3 class="pd-h3">3.2. Статусы: Первоначальная ОИ и рабочий код</h3>');
+      H.push(fig("Рис. " + figN, "Статусы материалов до и после пересмотра", "верхний столбец пары — Первоначальная ОИ, нижний — рабочий код", svgGroupBars(["новость", "утверждение", "слух"].map(function (st) {
+        return { label: st, a: st0[st] || 0, b: stW[st] || 0, colorA: C_SLATE, colorB: b3StatusColor(st), right: nf(st0[st] || 0, 0) + " → " + nf(stW[st] || 0, 0) };
+      }), { labelW: 120 }), "Сравнение статусов по Первоначальной ОИ и по рабочему коду.", legend([{ color: C_SLATE, label: "по Первоначальной ОИ" }, { color: C_GRN, label: "рабочий код: новость" }, { color: C_AMB, label: "рабочий код: утверждение" }, { color: C_RED, label: "рабочий код: слух" }])));
+      H.push(tblCap("Таблица 3.1. Достоверность сведений: Первоначальная ОИ и рабочий код"));
+      H.push(tbl2([{ t: "Сведения" }, { t: "Значение" }, { t: "Первоначальная ОИ", cls: "num" }, { t: "Доля", cls: "num" }, { t: "Рабочий код", cls: "num" }, { t: "Доля", cls: "num" }], B3_INF.split("").map(function (d) {
+        return [d, esc(B3_INF_DESC[d]), nf(byInf0[d] || 0, 0), pct(byInf0[d] || 0, coded.length), nf(byInfW[d] || 0, 0), pct(byInfW[d] || 0, coded.length)];
+      })));
+      if (yearKeys.length) {
+        H.push(tblCap("Таблица 3.2. Статусы по году публикации (рабочий код)"));
+        H.push(tbl2([{ t: "Год" }, { t: "Материалов", cls: "num" }, { t: "Новости", cls: "num" }, { t: "Утверждения", cls: "num" }, { t: "Слухи", cls: "num" }, { t: "Пересмотрено", cls: "num" }], yearKeys.map(function (y) { var o = years[y]; return [y, nf(o.n, 0), nf(o.news, 0) + " (" + pct(o.news, o.n) + ")", nf(o.claim, 0) + " (" + pct(o.claim, o.n) + ")", nf(o.rumor, 0) + " (" + pct(o.rumor, o.n) + ")", nf(o.rev, 0)]; })));
+      }
+      if (mKeys.length > 1) {
+        figN++;
+        H.push('<h3 class="pd-h3">3.3. Доля подтверждённых материалов по месяцам</h3>');
+        H.push(fig("Рис. " + figN, "Доля материалов со статусом «новость» по месяцам публикации", "последние " + mKeys.length + " месяцев, %", svgCols(mKeys.map(function (m) { var o = months[m]; var p = o.n ? 100 * o.news / o.n : 0; return { label: m.slice(5, 7) + "." + m.slice(2, 4), value: Math.round(p), color: p >= 40 ? C_GRN : p >= 20 ? C_AMB : C_RED }; }), { h: 170, max: 100 }),
+          "Зелёный — доля подтверждённых 40 % и выше, янтарный — 20–39 %, красный — ниже 20 %. Последний месяц может быть неполным."));
+      }
+      if (secRows.length) {
+        H.push(tblCap("Таблица 3.3. Статусы по разделам классификации"));
+        H.push(tbl2([{ t: "Раздел" }, { t: "Материалов", cls: "num" }, { t: "Подтверждено", cls: "num" }, { t: "Слухи", cls: "num" }], secRows.map(function (r) { return [esc(r.key), nf(r.o.n, 0), pct(r.o.news, r.o.n), pct(r.o.rumor, r.o.n)]; })));
+      }
+    }
+
+    H.push(secHd("4", "Диагностика, выводы и рекомендации", "пересмотры и динамика"));
+    var diag = [];
+    if (coded.length) {
+      diag.push("<b>Пересмотры.</b> ОИ со временем заполнена у " + pct(revised.length, coded.length) + " материалов; подтверждение со временем обычно повышает достоверность сведений, но не повышает надёжность издателя.");
+      if (mKeys.length > 1) {
+        var a = months[mKeys[mKeys.length - 1]], b = months[mKeys[mKeys.length - 2]];
+        diag.push("<b>Динамика.</b> Доля подтверждённых в месяце " + mKeys[mKeys.length - 1] + " — " + pct(a.news, a.n) + ", в предыдущем месяце — " + pct(b.news, b.n) + ".");
+      }
+      var weak = secRows.filter(function (r) { return r.o.n >= 50; }).sort(function (x, y) { return y.o.rumor / y.o.n - x.o.rumor / x.o.n; })[0];
+      if (weak) diag.push("<b>Разделы.</b> Наибольшая доля слухов среди разделов от 50 материалов — «" + esc(weak.key) + "» (" + pct(weak.o.rumor, weak.o.n) + ").");
+      diag.push("<b>Ограничение.</b> Код отражает открытые материалы отслеживаемых источников на момент прохода ОИ; отсутствие подтверждения не означает, что сведения ложны.");
+    } else diag.push("Распределение кодов не загружено.");
+    H.push(ulList(diag));
+    H.push(ulList([
+      "<b>Вывод.</b> " + (coded.length ? "Подтверждённая часть открытого среза — " + pct(stW["новость"] || 0, coded.length) + "; остальное — утверждения и слухи." : "Матрица задаёт единые правила оценки достоверности."),
+      "<b>Прогноз.</b> Доля подтверждённых материалов меняется по мере появления независимых подтверждений; заметных изменений без крупных событий не ожидается.",
+      "<b>Рекомендации.</b> В решениях разделять подтверждённые сведения и утверждения/слухи; при ссылке на материал указывать его код ОИ 5×5; перепроверять материалы со сведениями 3–5."
+    ]));
+
+    H.push(secHd("5", "Приложение: все коды матрицы", "справочник"));
+    var rows = [];
+    B3_SRC.split("").forEach(function (s) { B3_INF.split("").forEach(function (d) { var c = s + d, p = B3_PAL[c]; rows.push(['<span class="pd-pill" style="background:' + p[0] + ";color:" + p[1] + '">' + c + "</span>", esc(B3_SRC_DESC[s]), esc(B3_INF_DESC[d]), pill(b3Status(c), b3StatusTone(b3Status(c))), p[0], coded.length ? nf(c0[c] || 0, 0) : "—", coded.length ? nf(c1[c] || 0, 0) : "—"]); }); });
+    H.push(tbl2([{ t: "Код" }, { t: "Источник" }, { t: "Сведения" }, { t: "Статус" }, { t: "Цвет" }, { t: "Первонач. ОИ", cls: "num" }, { t: "ОИ со временем", cls: "num" }], rows));
+    H.push(endNote2("ОИ 5×5", genAt, false));
+    return H.join("\n");
+  }
+
+  /* ---------- ОБЩИЕ СТРАНИЦЫ: единый структурированный документ из содержимого текущей страницы ---------- */
+  function b3CleanClone(root) {
+    var c = root.cloneNode(true);
+    var kill = c.querySelectorAll("script,style,noscript,template,svg,canvas,iframe,video,audio,button,input,select,textarea,nav,header.cbr-bar,footer,.cbr-pdf-btn,.cbr-pdf-toast,#cbr-pdf-print-header,#cbr-pdf-print-footer,#cbr-pdf-doc,#kgate,#gate,.leaflet-container,.cbr-explain,.exp-pop,.cbr-copy,form");
+    for (var i = 0; i < kill.length; i++) if (kill[i].parentNode) kill[i].parentNode.removeChild(kill[i]);
+    var hidden = c.querySelectorAll("[hidden],[aria-hidden='true']");
+    for (var j = 0; j < hidden.length; j++) if (hidden[j].parentNode) hidden[j].parentNode.removeChild(hidden[j]);
+    return c;
+  }
+  function b3Inline(el) {
+    var out = "";
+    var kids = el.childNodes;
+    for (var i = 0; i < kids.length; i++) {
+      var n = kids[i];
+      if (n.nodeType === 3) out += esc(n.nodeValue);
+      else if (n.nodeType === 1) {
+        var tag = n.tagName.toLowerCase();
+        if (tag === "br") { out += " "; continue; }
+        var inner = b3Inline(n);
+        if (tag === "a") {
+          var href = n.getAttribute("href") || "";
+          var abs = href; try { abs = new URL(href, location.href).href; } catch (e) {}
+          if (b3Ext("", abs)) out += inner + " <span class=\"pd-ev-sum\">‹источник скрыт›</span>";
+          else if (/^https?:/i.test(abs) && abs.indexOf(location.origin) !== 0) out += '<a class="pd-src-link" href="' + esc(abs) + '">' + inner + "</a>";
+          else out += inner;
+        } else if (tag === "b" || tag === "strong") out += "<b>" + inner + "</b>";
+        else if (tag === "code") out += "<span class=\"pd-svg-mono\">" + inner + "</span>";
+        else if (tag === "img") out += "";
+        else out += inner + (/^(p|div|li|tr|h[1-6]|section|details|summary|blockquote|pre)$/.test(tag) ? " " : "");
+      }
+    }
+    return out.replace(/\s+/g, " ").trim();
+  }
+  function b3Plain(el) { return txtOf(el); }
+  function b3TableOf(tb, maxRows) {
+    var trs = Array.prototype.slice.call(tb.querySelectorAll("tr"));
+    if (!trs.length) return null;
+    var head = [], body = [];
+    trs.forEach(function (tr) {
+      var cells = Array.prototype.slice.call(tr.children).filter(function (c) { return /^(td|th)$/i.test(c.tagName); });
+      if (!cells.length) return;
+      if (!head.length && cells.every(function (c) { return c.tagName.toLowerCase() === "th"; })) head = cells.map(function (c) { return b3Short(b3Plain(c), 60); });
+      else body.push(cells.map(function (c) { return b3Inline(c); }));
+    });
+    var ncol = Math.max.apply(null, [head.length].concat(body.map(function (r) { return r.length; })));
+    if (!ncol) return null;
+    if (!head.length) { head = body.shift() || []; }
+    while (head.length < ncol) head.push("");
+    var nums = [];
+    for (var k = 0; k < ncol; k++) {
+      var vals = body.map(function (r) { return String(r[k] || "").replace(/<[^>]+>/g, "").trim(); }).filter(Boolean);
+      var nn = vals.filter(function (v) { return /^[-+−]?\d[\d\s.,]*%?$/.test(v); }).length;
+      nums.push(vals.length > 0 && nn / vals.length >= 0.7);
+    }
+    var cols = head.map(function (h, k) { return { t: esc(h), cls: nums[k] ? "num" : "" }; });
+    var rows = body.slice(0, maxRows).map(function (r) { var rr = r.slice(); while (rr.length < ncol) rr.push(""); return rr.map(function (v) { return v.length > 1200 ? v.slice(0, 1200) + "…" : v; }); });
+    return { cols: cols, rows: rows, total: body.length, nums: nums, head: head, body: body };
+  }
+  function b3PageModel() {
+    var root = document.querySelector("main.cbr-doc") || document.querySelector("main") || document.body;
+    var c = b3CleanClone(root);
+    var blocks = [], heads = [], tables = [], lists = [], paras = [];
+    var all = c.querySelectorAll("h1,h2,h3,h4,p,table,ul,ol,pre,blockquote,summary");
+    for (var i = 0; i < all.length; i++) {
+      var el = all[i], tag = el.tagName.toLowerCase();
+      if (tag !== "table" && el.closest && el.closest("table")) continue;
+      if ((tag === "p" || tag === "ul" || tag === "ol") && el.parentNode && el.parentNode.closest && el.parentNode.closest("li") && tag !== "p") { /* вложенные списки учитываются в родительском */ }
+      if ((tag === "ul" || tag === "ol") && el.parentElement && el.parentElement.closest("ul,ol")) continue;
+      if (tag === "summary" && el.parentNode && el.parentNode.querySelector("h2,h3")) continue;
+      var txt = b3Plain(el);
+      if (!txt && tag !== "table") continue;
+      if (/^h[1-4]$/.test(tag) || tag === "summary") { var h = { type: "h", level: tag === "summary" ? 3 : +tag.slice(1), text: txt }; heads.push(h); blocks.push(h); }
+      else if (tag === "table") { var t = b3TableOf(el, 30); if (t && t.total) { t.caption = ""; var cap = el.querySelector("caption"); if (cap) t.caption = b3Plain(cap); t.prevHead = heads.length ? heads[heads.length - 1].text : ""; tables.push(t); blocks.push({ type: "table", t: t }); } }
+      else if (tag === "ul" || tag === "ol") {
+        var lis = Array.prototype.slice.call(el.children).filter(function (x) { return x.tagName && x.tagName.toLowerCase() === "li"; });
+        var items = lis.map(function (li) { return b3Inline(li); }).filter(Boolean);
+        if (items.length) { var L = { type: "list", items: items, prevHead: heads.length ? heads[heads.length - 1].text : "" }; lists.push(L); blocks.push(L); }
+      } else { var p = b3Inline(el); if (p.length > 1) { paras.push(p); blocks.push({ type: "p", html: p }); } }
+    }
+    var h1 = heads.filter(function (h) { return h.level === 1; })[0];
+    return { blocks: blocks, heads: heads, tables: tables, lists: lists, paras: paras, title: h1 ? h1.text : "" };
+  }
+  function b3NumVal(s) { var v = numOf(String(s).replace(/<[^>]+>/g, "")); return v; }
+  function buildGenericReport(sec, info) {
+    var P = b3PageModel();
+    var name = sec.name || P.title || document.title;
+    var genAt = String(info.asof || "").replace(/Europe\/Minsk/i, "").trim();
+    var asOf = dmy(info.ymd);
+    var words = 0; P.paras.forEach(function (p) { words += p.replace(/<[^>]+>/g, "").split(/\s+/).length; });
+    var listItems = sum(P.lists.map(function (l) { return l.items.length; }));
+    var tableRows = sum(P.tables.map(function (t) { return t.total; }));
+    var links = 0; try { links = (document.querySelector("main.cbr-doc") || document.body).querySelectorAll("a[href^='http']").length; } catch (e) {}
+    var h2 = P.heads.filter(function (h) { return h.level === 2; });
+    /* диаграмма: первая таблица с текстовым первым столбцом и числовым столбцом, 2–15 строк */
+    var chart = null;
+    for (var ti = 0; ti < P.tables.length && !chart; ti++) {
+      var t = P.tables[ti];
+      if (t.total < 2 || t.cols.length < 2) continue;
+      for (var k = 1; k < t.cols.length; k++) {
+        if (!t.nums[k] || t.nums[0]) continue;
+        var rows = t.body.slice(0, 15).map(function (r) { return { label: b3Short(String(r[0] || "").replace(/<[^>]+>/g, ""), 36), value: b3NumVal(r[k]) || 0 }; }).filter(function (r) { return r.label; });
+        if (rows.length >= 2 && rows.some(function (r) { return r.value > 0; })) { chart = { rows: rows, title: t.caption || t.prevHead || "Таблица страницы", col: t.head[k] || "значение", total: t.total }; break; }
+      }
+    }
+    var H = [];
+    H.push(coverBlock({
+      short: name, asOf: asOf, genAt: genAt + " (Минск)", asOfLabel: "Проход ОИ 5×5", asOf2: info.oi ? dtm(info.oi) : "—",
+      badge: sec.closed ? "Закрытый раздел · формируется локально" : "Открытая страница Контура",
+      title: "Аналитический отчёт: " + (P.title || name),
+      sub: "Структурированный документ по содержимому страницы «" + esc(name) + "»: состав страницы, таблицы и списки в табличном виде, ключевые положения и рекомендации по использованию.",
+      period: "срез " + genAt, filters: "фильтры страницы не применяются к печатному документу; содержимое берётся в текущем состоянии страницы",
+      toc: [["1", "Управленческое резюме", "состав страницы"], ["2", "Методология", "как собран документ"], ["3", "Основная часть", "содержание, таблицы, списки"], ["4", "Диагностика и рекомендации", "выводы"], ["5", "Приложение", "разделы страницы"]]
+    }));
+    H.push(secHd("1", "Управленческое резюме", "для принятия решений"));
+    H.push('<div class="pd-kpi-row pd-kpi-row-4">' +
+      kpiCell("Разделов страницы (заголовки 2-го уровня)", nf(h2.length, 0), "всего заголовков: " + nf(P.heads.length, 0), "slate") +
+      kpiCell("Таблиц на странице", nf(P.tables.length, 0), "строк данных: " + nf(tableRows, 0), "slate") +
+      kpiCell("Списков / пунктов", nf(P.lists.length, 0) + " / " + nf(listItems, 0), "перечни и записи страницы", "slate") +
+      kpiCell("Абзацев текста", nf(P.paras.length, 0), "слов в абзацах: около " + nf(words, 0) + " · внешних ссылок: " + nf(links, 0), "slate") +
+      "</div>");
+    var what = [], why = [], act = [];
+    what.push("Страница «<b>" + esc(P.title || name) + "</b>» содержит " + nf(h2.length, 0) + " " + plural(h2.length, "раздел", "раздела", "разделов") + ", " + nf(P.tables.length, 0) + " " + plural(P.tables.length, "таблицу", "таблицы", "таблиц") + " и " + nf(listItems, 0) + " " + plural(listItems, "пункт", "пункта", "пунктов") + " списков.");
+    P.paras.slice(0, 2).forEach(function (p) { what.push(p.length > 600 ? p.slice(0, 600) + "…" : p); });
+    if (h2.length) why.push("Структура страницы: " + h2.slice(0, 12).map(function (h) { return "«" + esc(b3Short(h.text, 60)) + "»"; }).join(", ") + (h2.length > 12 ? " и др." : "") + ".");
+    if (P.tables.length) why.push("Таблицы страницы: " + P.tables.slice(0, 6).map(function (t) { return "«" + esc(b3Short(t.caption || t.prevHead || "без названия", 50)) + "» — " + t.total + " " + plural(t.total, "строка", "строки", "строк"); }).join("; ") + ".");
+    act.push("Использовать документ как сводку страницы на срез " + esc(genAt) + "; первоисточники проверять по ссылкам в таблицах и списках.");
+    act.push("Для количественных выводов по новостям использовать профильные разделы: «Актуальный отчёт», «Новостная карта», «ОИ 5×5».");
+    H.push(execStack(what, why, act));
+
+    H.push(secHd("2", "Методология и охват данных", "как собран документ"));
+    H.push(defsTable([
+      ["Источник документа", "Содержимое текущей страницы в браузере на момент формирования: заголовки, абзацы, таблицы и списки. Элементы управления, меню, карта и скрипты в документ не включаются; снимки экрана не используются."],
+      ["Раздел страницы", "Часть страницы под заголовком 2-го уровня."],
+      ["Строк данных таблицы", "Число строк таблицы без строки заголовков. В документ переносится до 30 строк каждой таблицы; если строк больше, это указано под таблицей."],
+      ["Числовой столбец", "Столбец, в котором не менее 70 % непустых значений — числа."],
+      ["Срез", "Дата и время последнего обновления данных Контура (Минск, UTC+3)."],
+      ["Источники, скрытые на страницах", "Ссылки на источники, которые на страницах Контура показываются скрытыми, в документе не раскрываются."]
+    ]));
+
+    H.push(secHd("3", "Основная часть: содержание страницы", "таблицы и списки"));
+    var figN = 0;
+    if (chart) {
+      figN++;
+      H.push(fig("Рис. " + figN, "«" + b3Short(chart.title, 70) + "»: " + chart.col, "до 15 строк таблицы" + (chart.total > 15 ? " из " + chart.total : ""), svgHBars(chart.rows.map(function (r) { return { label: r.label, value: r.value, color: C_AMB }; }), { labelW: 200 }), "Значения столбца «" + esc(chart.col) + "» по строкам таблицы страницы."));
+    }
+    var tno = 0, lno = 0, outCount = 0, MAXB = 420;
+    var curHead = "";
+    P.blocks.forEach(function (b) {
+      if (outCount > MAXB) return;
+      if (b.type === "h") {
+        if (b.level === 1) return;
+        curHead = b.text;
+        H.push('<h3 class="pd-h3">' + esc(b.text) + "</h3>"); outCount++;
+      } else if (b.type === "p") {
+        H.push('<p class="pd-p">' + (b.html.length > 2500 ? b.html.slice(0, 2500) + "…" : b.html) + "</p>"); outCount++;
+      } else if (b.type === "table") {
+        tno++;
+        H.push(tblCap("Таблица 3." + tno + ". " + (b.t.caption || b.t.prevHead || "Таблица страницы")));
+        H.push(tbl2(b.t.cols, b.t.rows));
+        if (b.t.total > b.t.rows.length) H.push('<p class="pd-p">Показаны первые ' + b.t.rows.length + " строк из " + b.t.total + ".</p>");
+        outCount += b.t.rows.length;
+      } else if (b.type === "list") {
+        lno++;
+        var lim = 40;
+        H.push(tblCap("Таблица-перечень 3." + lno + ". " + (b.prevHead || "Список страницы") + " (" + b.items.length + " " + plural(b.items.length, "пункт", "пункта", "пунктов") + ")"));
+        H.push(tbl2([{ t: "№", cls: "num", w: "6%" }, { t: "Пункт" }], b.items.slice(0, lim).map(function (x, i) { return [i + 1, x.length > 1500 ? x.slice(0, 1500) + "…" : x]; })));
+        if (b.items.length > lim) H.push('<p class="pd-p">Показаны первые ' + lim + " пунктов из " + b.items.length + ".</p>");
+        outCount += Math.min(lim, b.items.length);
+      }
+    });
+    if (outCount > MAXB) H.push('<p class="pd-p"><b>Дальнейшее содержимое страницы сокращено для печатного документа.</b></p>');
+
+    H.push(secHd("4", "Диагностика и рекомендации", "выводы по странице"));
+    var diag = [];
+    diag.push("<b>Состав.</b> " + (P.tables.length ? "Основная часть данных страницы представлена таблицами (" + P.tables.length + ")." : "Таблиц на странице нет; содержание представлено текстом и списками.") + (listItems ? " Списки содержат " + listItems + " " + plural(listItems, "пункт", "пункта", "пунктов") + "." : ""));
+    if (h2.length) {
+      var big = null;
+      diag.push("<b>Структура.</b> Разделы страницы: " + h2.length + ".");
+    }
+    diag.push("<b>Актуальность.</b> Документ отражает страницу на срез " + esc(genAt) + " (Минск).");
+    H.push(ulList(diag));
+    H.push(ulList([
+      "<b>Рекомендации.</b> При использовании сведений страницы учитывать дату среза и проверять первоисточники по ссылкам.",
+      "<b>Прогноз.</b> Содержание справочных и методических страниц меняется редко; страницы с данными обновляются при каждой выгрузке Контура."
+    ]));
+
+    H.push(secHd("5", "Приложение: разделы страницы", "по порядку следования"));
+    if (h2.length) H.push(tbl2([{ t: "№", cls: "num" }, { t: "Раздел страницы" }], h2.map(function (h, i) { return [i + 1, esc(h.text)]; })));
+    else H.push('<p class="pd-p">Разделов с заголовками 2-го уровня на странице нет.</p>');
+    H.push(endNote2(name, genAt, !!sec.closed));
+    return H.join("\n");
+  }
+
+  REPORT_BUILDERS.news_map = { build: buildNewsMapReport, title: "Аналитический отчёт: Новостная карта" };
+  REPORT_BUILDERS.news_map_text = { build: buildGenericReport, title: "Аналитический отчёт: Новостная карта (текстовая версия)" };
+  REPORT_BUILDERS.karta_reestra = { build: buildRegistryMapReport, title: "Аналитический отчёт: Карта реестра" };
+  REPORT_BUILDERS.graf_svyazej = { build: buildGraphReport, title: "Аналитический отчёт: Граф связей" };
+  REPORT_BUILDERS.oi_5x5_matrica = { build: buildOiReport, title: "Аналитический отчёт: ОИ 5×5" };
+
   function activeBuilder(sec) {
     var b = sec && REPORT_BUILDERS[sec.slug];
     return b && typeof b.build === "function" ? b : null;
@@ -2348,9 +3456,10 @@
   /* Возвращает true, если документ собран; false — генератора нет или данных нет (тогда прежняя схема). */
   function buildDocForPrint(sec, info) {
     var b = activeBuilder(sec);
-    if (!b) return false;
     var html = null;
-    try { html = b.build(sec, info); } catch (e) { html = null; }
+    if (b) { try { html = b.build(sec, info); } catch (e) { html = null; } }
+    /* t367u3: если генератора раздела нет или данных нет — единый структурированный документ по содержимому страницы (прежний режим «снимок интерфейса + текст» больше не используется) */
+    if (!html) { try { html = buildGenericReport(sec, info); } catch (e2) { html = null; } }
     if (!html) return false;
     removeDoc();
     var doc = document.createElement("article");
