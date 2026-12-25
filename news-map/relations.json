@@ -840,6 +840,46 @@
 }
 },
 {
+"id": "rel_bea22910e53be5ce",
+"from": "ent_88b9583e076cfd82",
+"to": "ent_3fbad649a9f64883",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 23,
+"evidence": [
+{
+"url": "https://onalert.gr/kosmos/tourkia/s-400-se-ekseliksi-i-metafora-tou-rosikou-systimatos-apo-tin-tourkia-pros-tin-indonisia/842316",
+"published_at": "2026-12-25T07:58:43Z",
+"quote": "S-400’LER ENDONEZYA’YA GİDİYOR Milli Savunma Bakanlığının S-400’lerin sahipliğinden çıkma sürecini başlattığını duyurmasının ardından Reuters, Türkiye’nin Rus yapımı hava savunma sistemlerinin Endonezya’ya transfer sürecinin başladığını bil"
+},
+{
+"url": "https://onalert.gr/kosmos/tourkia/s-400-thema-oron-i-metafora-tous-apo-tin-tourkia-stin-indonisia-metadidei-to-reuters/842299",
+"published_at": "2026-12-25T05:07:45Z",
+"quote": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say https://t."
+},
+{
+"url": "https://tvzvezda.ru/news/20261225123-r8IUF.html",
+"published_at": "2026-12-24T22:31:44Z",
+"quote": "Турция приступила к упаковке компонентов российских зенитных ракетных комплексов С-400 для последующей передачи Индонезии."
+},
+{
+"url": "https://rg.ru/2026/12/24/reuters-turciia-otdast-indonezii-rossijskie-s-400-ot-kotoryh-otkazalas-sama.html",
+"published_at": "2026-12-24T20:52:06Z",
+"quote": "Турция передаст Индонезии российские зенитно-ракетные комплексы С-400, от которых ранее отказалась сама."
+},
+{
+"url": "https://ria.ru/20261224/turtsija-2141142638.html",
+"published_at": "2026-12-24T20:44:35Z",
+"quote": "Турция готовится к передаче Индонезии российских С-400, сообщили СМИ"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_22188d712582301e",
 "from": "ent_e66a2be7fe38d473",
 "to": "ent_c32678e4a0ae4599",
@@ -1000,41 +1040,41 @@
 }
 },
 {
-"id": "rel_bea22910e53be5ce",
-"from": "ent_88b9583e076cfd82",
-"to": "ent_3fbad649a9f64883",
+"id": "rel_2ec954c0ab6a224a",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_76aae9f116d88191",
 "type": "поставка",
 "event_date": null,
-"evidence_count": 21,
+"evidence_count": 20,
 "evidence": [
 {
-"url": "https://tvzvezda.ru/news/20261225123-r8IUF.html",
-"published_at": "2026-12-24T22:31:44Z",
-"quote": "Турция приступила к упаковке компонентов российских зенитных ракетных комплексов С-400 для последующей передачи Индонезии."
+"url": "https://t.me/newsby_btrc/212749",
+"published_at": "2026-12-25T06:41:01Z",
+"quote": "Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине"
 },
 {
-"url": "https://rg.ru/2026/12/24/reuters-turciia-otdast-indonezii-rossijskie-s-400-ot-kotoryh-otkazalas-sama.html",
-"published_at": "2026-12-24T20:52:06Z",
-"quote": "Турция передаст Индонезии российские зенитно-ракетные комплексы С-400, от которых ранее отказалась сама."
+"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
+"published_at": "2026-12-25T01:09:23Z",
+"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
 },
 {
-"url": "https://ria.ru/20261224/turtsija-2141142638.html",
-"published_at": "2026-12-24T20:44:35Z",
-"quote": "Турция готовится к передаче Индонезии российских С-400, сообщили СМИ"
+"url": "https://rg.ru/2026/12/25/tramp-otvetil-na-vopros-o-peredache-ukraine-raket-dlia-patriot.html",
+"published_at": "2026-12-25T00:41:02Z",
+"quote": "Соединенные Штаты передадут Украине через европейских союзников по НАТО ракеты для систем ПВО Patriot."
 },
 {
-"url": "https://yenisafak.com/gundem/s-400un-turkiyeden-endonezyaya-transferi-basladi-4885845",
-"published_at": "2026-12-24T20:36:31Z",
-"quote": "S-400'ün Türkiye'den Endonezya'ya transferi başladı"
+"url": "https://twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
+"published_at": "2026-12-22T22:34:51Z",
+"quote": "The United Kingdom, which has retired nearly all of its Tranche 1 Typhoons, ruled out giving the jets to Ukraine and decided that supporting the F-16 transfer from various NATO countries was the better play."
 },
 {
-"url": "https://tvzvezda.ru/news/202612241557-5fwuu.html",
-"published_at": "2026-12-24T12:59:30Z",
-"quote": "В Турции заявили о начале передачи российских С-400"
+"url": "https://focus.ua/voennye-novosti/779093-istrebiteli-f-16-dlya-ukrainy-v-kongresse-ssha-prizvali-prodat-vvs-vsu-100-samoletov",
+"published_at": "2026-12-22T09:31:11Z",
+"quote": "Самолеты, по мнению конгрессменов, можно продать напрямую Украине или какой-либо из стран НАТО, чтобы затем их передали ВВС ВСУ в рамках программы PURL или других механизмов помощи."
 }
 ],
 "sentiment": {
-"score_pm1": 0.0,
+"score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -1120,41 +1160,41 @@
 }
 },
 {
-"id": "rel_2ec954c0ab6a224a",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_76aae9f116d88191",
-"type": "поставка",
+"id": "rel_bc45ee8ecad55f3a",
+"from": "ent_54db9f8932190fae",
+"to": "ent_c4d02534cbe847ba",
+"type": "должность",
 "event_date": null,
-"evidence_count": 19,
+"evidence_count": 20,
 "evidence": [
 {
-"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
-"published_at": "2026-12-25T01:09:23Z",
-"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
+"url": "https://kyivpost.com/post/93912",
+"published_at": "2026-12-25T07:58:00Z",
+"quote": "SpaceX founder Elon Musk claimed on Thursday, Dec."
 },
 {
-"url": "https://rg.ru/2026/12/25/tramp-otvetil-na-vopros-o-peredache-ukraine-raket-dlia-patriot.html",
-"published_at": "2026-12-25T00:41:02Z",
-"quote": "Соединенные Штаты передадут Украине через европейских союзников по НАТО ракеты для систем ПВО Patriot."
+"url": "https://tvzvezda.ru/news/20261225053-vQyOu.html",
+"published_at": "2026-12-24T21:53:59Z",
+"quote": "Американский предприниматель и глава корпорации SpaceX Илон Маск резко ответил представителю конгресса США Джимми Панетте на заявления, что сбои в Starlink повлияли на боеспособность киевского режима."
 },
 {
-"url": "https://twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
-"published_at": "2026-12-22T22:34:51Z",
-"quote": "The United Kingdom, which has retired nearly all of its Tranche 1 Typhoons, ruled out giving the jets to Ukraine and decided that supporting the F-16 transfer from various NATO countries was the better play."
+"url": "https://tvzvezda.ru/news/202612232352-MFwyb.html",
+"published_at": "2026-12-23T20:57:19Z",
+"quote": "Американский предприниматель и глава корпорации SpaceX Илон Маск назвал правду первой жертвой войны."
 },
 {
-"url": "https://focus.ua/voennye-novosti/779093-istrebiteli-f-16-dlya-ukrainy-v-kongresse-ssha-prizvali-prodat-vvs-vsu-100-samoletov",
-"published_at": "2026-12-22T09:31:11Z",
-"quote": "Самолеты, по мнению конгрессменов, можно продать напрямую Украине или какой-либо из стран НАТО, чтобы затем их передали ВВС ВСУ в рамках программы PURL или других механизмов помощи."
+"url": "https://focus.ua/voennye-novosti/779312-starlink-dlya-ukrainy-u-maska-podtverdili-ogranichenie-raboty-terminalov",
+"published_at": "2026-12-23T18:07:22Z",
+"quote": "Владелец SpaceX Илон Маск заявлял, что Украина якобы нарушила условия использования гражданских терминалов, и поэтому их автоматически отключили."
 },
 {
-"url": "https://tvzvezda.ru/news/20261222430-LbSTC.html",
-"published_at": "2026-12-22T01:30:28Z",
-"quote": "В документе рассматриваются два возможных варианта передачи самолетов: их непосредственная продажа Украине либо реализация сделки с участием союзников по НАТО, которые впоследствии могли бы передать истребители Киеву."
+"url": "https://tvzvezda.ru/news/202612232011-DbiA6.html",
+"published_at": "2026-12-23T17:01:46Z",
+"quote": "Американский предприниматель и основатель SpaceX Илон Маск в середине октября заявил, что спутниковая связь Starlink предназначена для гражданских и оборонительных задач ."
 }
 ],
 "sentiment": {
-"score_pm1": 0.1,
+"score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -1197,46 +1237,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_bc45ee8ecad55f3a",
-"from": "ent_54db9f8932190fae",
-"to": "ent_c4d02534cbe847ba",
-"type": "должность",
-"event_date": null,
-"evidence_count": 19,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/20261225053-vQyOu.html",
-"published_at": "2026-12-24T21:53:59Z",
-"quote": "Американский предприниматель и глава корпорации SpaceX Илон Маск резко ответил представителю конгресса США Джимми Панетте на заявления, что сбои в Starlink повлияли на боеспособность киевского режима."
-},
-{
-"url": "https://tvzvezda.ru/news/202612232352-MFwyb.html",
-"published_at": "2026-12-23T20:57:19Z",
-"quote": "Американский предприниматель и глава корпорации SpaceX Илон Маск назвал правду первой жертвой войны."
-},
-{
-"url": "https://focus.ua/voennye-novosti/779312-starlink-dlya-ukrainy-u-maska-podtverdili-ogranichenie-raboty-terminalov",
-"published_at": "2026-12-23T18:07:22Z",
-"quote": "Владелец SpaceX Илон Маск заявлял, что Украина якобы нарушила условия использования гражданских терминалов, и поэтому их автоматически отключили."
-},
-{
-"url": "https://tvzvezda.ru/news/202612232011-DbiA6.html",
-"published_at": "2026-12-23T17:01:46Z",
-"quote": "Американский предприниматель и основатель SpaceX Илон Маск в середине октября заявил, что спутниковая связь Starlink предназначена для гражданских и оборонительных задач ."
-},
-{
-"url": "https://focus.ua/voennye-novosti/779303-udary-po-krymu-ukraina-potopila-by-flot-rf-v-2022-esli-by-ne-starlink",
-"published_at": "2026-12-23T16:46:37Z",
-"quote": "Тогда же появился известный твит владельца SpaceX Илона Маска, который заявил, что \"Starlink не предназначен для поддержки войны\"."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -4080,6 +4080,46 @@
 }
 },
 {
+"id": "rel_2fbd29bd3b3876fa",
+"from": "ent_b677547c4bb180c5",
+"to": "ent_7c4278bb1c2365e3",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 9,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28453105",
+"published_at": "2026-12-25T07:55:30Z",
+"quote": "Обозреватель телеканала Haber Global также обратил внимание, что это не позволит автоматически урегулировать кризис вокруг поставок американских истребителей F-35"
+},
+{
+"url": "https://vpk.name/news/1180413_tramp_zayavil_o_gotovnosti_peredat_turcii_istrebiteli_f-35_i_f-16.html",
+"published_at": "2026-12-16T21:00:01Z",
+"quote": "Президент США Дональд Трамп заявил, что Штаты готовы к передаче Турции истребителей F-35 и F-16, их доставят быстро."
+},
+{
+"url": "https://t.me/newsby_btrc/211904",
+"published_at": "2026-12-15T08:11:01Z",
+"quote": "Саудовская Аравия договорилась о поставках США истребителей F-35, сообщает агентство Bloomberg со ссылкой на источники"
+},
+{
+"url": "https://vpk.name/news/1178303_turciya_poluchila_ot_ssha_pozitivnyi_otvet_po_zakupke_f-35.html",
+"published_at": "2026-12-08T21:00:01Z",
+"quote": "Турция получила от США позитивный ответ по закупке F-35"
+},
+{
+"url": "https://ria.ru/20261208/turtsija-2137084534.html",
+"published_at": "2026-12-08T18:21:59Z",
+"quote": "Турция получила позитивный ответ США на просьбу о покупке F-35"
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_00612a898738cc3c",
 "from": "ent_45d9dae4c70823d7",
 "to": "ent_fa323d4f8a738909",
@@ -4957,46 +4997,6 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_2fbd29bd3b3876fa",
-"from": "ent_b677547c4bb180c5",
-"to": "ent_7c4278bb1c2365e3",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 8,
-"evidence": [
-{
-"url": "https://vpk.name/news/1180413_tramp_zayavil_o_gotovnosti_peredat_turcii_istrebiteli_f-35_i_f-16.html",
-"published_at": "2026-12-16T21:00:01Z",
-"quote": "Президент США Дональд Трамп заявил, что Штаты готовы к передаче Турции истребителей F-35 и F-16, их доставят быстро."
-},
-{
-"url": "https://t.me/newsby_btrc/211904",
-"published_at": "2026-12-15T08:11:01Z",
-"quote": "Саудовская Аравия договорилась о поставках США истребителей F-35, сообщает агентство Bloomberg со ссылкой на источники"
-},
-{
-"url": "https://vpk.name/news/1178303_turciya_poluchila_ot_ssha_pozitivnyi_otvet_po_zakupke_f-35.html",
-"published_at": "2026-12-08T21:00:01Z",
-"quote": "Турция получила от США позитивный ответ по закупке F-35"
-},
-{
-"url": "https://ria.ru/20261208/turtsija-2137084534.html",
-"published_at": "2026-12-08T18:21:59Z",
-"quote": "Турция получила позитивный ответ США на просьбу о покупке F-35"
-},
-{
-"url": "https://tvzvezda.ru/news/20261281023-ra3FN.html",
-"published_at": "2026-12-08T07:30:08Z",
-"quote": "Ранее министр обороны Турции Яшар Гюлер заявил, что страна ведет переговоры с США о поставках истребителей F-16 и F-35."
-}
-],
-"sentiment": {
-"score_pm1": 0.2,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -8160,6 +8160,46 @@
 }
 },
 {
+"id": "rel_a9470c9a4c908969",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://t.me/newsby_btrc/212749",
+"published_at": "2026-12-25T06:41:01Z",
+"quote": "Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине"
+},
+{
+"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
+"published_at": "2026-12-25T01:09:23Z",
+"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
+},
+{
+"url": "https://belvpo.com/v-nato-otvetili-na-zhalobu-zelenskogo",
+"published_at": "2026-12-04T12:47:57Z",
+"quote": "США задерживают поставки перехватчиков для систем ПВО Patriot Украине из-за острого дефицита, а не умышленно, утверждает глава кабинета генсека НАТО Джеффри ван Леувен «Америка ничего не блокирует."
+},
+{
+"url": "https://t.me/voentv_by/11842",
+"published_at": "2026-11-25T11:00:52Z",
+"quote": "🌐МЕЖДУНАРОДНЫЙ ОБЗОР ⚡️Генеральный секретарь НАТО Марк Рютте поставил под сомнение чрезмерную зависимость Европы от США в вопросах обороны и вместе с тем назвал ее неустойчивой."
+},
+{
+"url": "https://c4isrnet.com/battlefield-tech/c2-comms-battlefield-tech/2026/09/25/thales-in-quite-advanced-talks-with-nato-countries-on-ai-powered-command-software",
+"published_at": "2026-09-25T15:34:42Z",
+"quote": "NATO is increasingly turning to AI to harness growing amounts of data in command and control, and already operates a C2 system supplied by United States-based Palantir Technologies."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_7e5934d7f8b518b6",
 "from": "ent_cc536968c15118bb",
 "to": "ent_b677547c4bb180c5",
@@ -10420,41 +10460,6 @@
 }
 },
 {
-"id": "rel_a9470c9a4c908969",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_b677547c4bb180c5",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
-"published_at": "2026-12-25T01:09:23Z",
-"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
-},
-{
-"url": "https://belvpo.com/v-nato-otvetili-na-zhalobu-zelenskogo",
-"published_at": "2026-12-04T12:47:57Z",
-"quote": "США задерживают поставки перехватчиков для систем ПВО Patriot Украине из-за острого дефицита, а не умышленно, утверждает глава кабинета генсека НАТО Джеффри ван Леувен «Америка ничего не блокирует."
-},
-{
-"url": "https://t.me/voentv_by/11842",
-"published_at": "2026-11-25T11:00:52Z",
-"quote": "🌐МЕЖДУНАРОДНЫЙ ОБЗОР ⚡️Генеральный секретарь НАТО Марк Рютте поставил под сомнение чрезмерную зависимость Европы от США в вопросах обороны и вместе с тем назвал ее неустойчивой."
-},
-{
-"url": "https://c4isrnet.com/battlefield-tech/c2-comms-battlefield-tech/2026/09/25/thales-in-quite-advanced-talks-with-nato-countries-on-ai-powered-command-software",
-"published_at": "2026-09-25T15:34:42Z",
-"quote": "NATO is increasingly turning to AI to harness growing amounts of data in command and control, and already operates a C2 system supplied by United States-based Palantir Technologies."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_3d12f6183620f8b4",
 "from": "ent_ebcab0b315957eba",
 "to": "ent_868a15ba4aeb446a",
@@ -10767,6 +10772,41 @@
 "score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_fe1099fb25eefdd2",
+"from": "ent_76aae9f116d88191",
+"to": "ent_340314be7304a427",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/dlia-posylennia-ppo-polshcha-hotuye-51-y-paket-viyskovoyi-dopomohy-ukrayini",
+"published_at": "2026-12-25T08:30:36Z",
+"quote": "Раніше «Мілітарний» повідомляв, що у жовтні 2026 року Польща оголосила про намір передати Україні два винищувачі МиГ-29 у межах пакета військової допомоги вартістю близько 50 млн євро."
+},
+{
+"url": "https://dronexl.co/2026/12/24/poland-mig-29-ukraine-early-2027-drone-defense",
+"published_at": "2026-12-24T15:14:00Z",
+"quote": "com/2026/06/16/polish-mig-29-transfer-to-ukraine-on-hold/\">reciprocal drone technology deal</a>."
+},
+{
+"url": "https://defence-ua.com/army_and_war/malajzija_za_palmovu_oliju_u_1995_rotsi_kupila_18_mig_29_teper_hoche_viddati_devjat_po_barteru_ale_chi_dozvolit_tse_rf-25044.html",
+"published_at": "2026-12-15T17:38:47Z",
+"quote": "В якому стані можуть бути малайзійські МиГ-29, які не літали вже дев’ять років, що за них хочуть отримати та чи взагалі є варіант поставки цих винищувачів для України"
+},
+{
+"url": "https://t.me/uav_tech/36679",
+"published_at": "2026-07-15T12:55:33Z",
+"quote": "В отличие от куда более совершенных истребителей Су-27 и Су-24М, количество которых у Киева сокращалось очень уж быстро, парк МиГ-29 Украины удалось пополнить за счет поставок из стран Восточной Европы, где эти самолеты вывели из эксплуатац"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -14647,36 +14687,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_fe1099fb25eefdd2",
-"from": "ent_76aae9f116d88191",
-"to": "ent_340314be7304a427",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://dronexl.co/2026/12/24/poland-mig-29-ukraine-early-2027-drone-defense",
-"published_at": "2026-12-24T15:14:00Z",
-"quote": "com/2026/06/16/polish-mig-29-transfer-to-ukraine-on-hold/\">reciprocal drone technology deal</a>."
-},
-{
-"url": "https://defence-ua.com/army_and_war/malajzija_za_palmovu_oliju_u_1995_rotsi_kupila_18_mig_29_teper_hoche_viddati_devjat_po_barteru_ale_chi_dozvolit_tse_rf-25044.html",
-"published_at": "2026-12-15T17:38:47Z",
-"quote": "В якому стані можуть бути малайзійські МиГ-29, які не літали вже дев’ять років, що за них хочуть отримати та чи взагалі є варіант поставки цих винищувачів для України"
-},
-{
-"url": "https://t.me/uav_tech/36679",
-"published_at": "2026-07-15T12:55:33Z",
-"quote": "В отличие от куда более совершенных истребителей Су-27 и Су-24М, количество которых у Киева сокращалось очень уж быстро, парк МиГ-29 Украины удалось пополнить за счет поставок из стран Восточной Европы, где эти самолеты вывели из эксплуатац"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -107851,6 +107861,66 @@
 "url": "https://twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
 "published_at": "2026-12-24T17:10:56Z",
 "quote": "“Upon Depot Modernization Period completion, USS Pinckney will rejoin the Fleet equipped with the most comprehensive multi-spectral integrated sensor suite designed to maintain maritime superiority for decades to come,” Navy Capt. Tim Moore"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_d75d25d1f3f34c81",
+"from": "ent_15f8eb5484169610",
+"to": "ent_cd3c86a3a1af0b40",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://kyivpost.com/post/93904",
+"published_at": "2026-12-25T06:37:00Z",
+"quote": "US President Donald Trump has announced at Mar-a-Lago that Washington will help Ukraine obtain Patriot air defense missiles through European NATO allies, with NATO paying for the shipment."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_4913754c3f094d13",
+"from": "ent_88b9583e076cfd82",
+"to": "ent_0d52cb681ae0e540",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://onalert.gr/kosmos/tourkia/s-400-thema-oron-i-metafora-tous-apo-tin-tourkia-stin-indonisia-metadidei-to-reuters/842299",
+"published_at": "2026-12-25T05:07:45Z",
+"quote": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say https://t."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_9b51ded55d18394e",
+"from": "ent_6a9b112e4a315fab",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://lenta.ru/news/2026/12/25/dlya-obucheniya-operatorov-bpla-rossii-primenili-nebo-22",
+"published_at": "2026-12-25T07:32:53Z",
+"quote": "Для обучения операторов БПЛА России применили «Небо-22»"
 }
 ],
 "sentiment": {
