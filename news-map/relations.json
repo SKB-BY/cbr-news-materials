@@ -5,32 +5,32 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 1259,
+"evidence_count": 1265,
 "evidence": [
 {
-"url": "https://rg.ru/2026/12/25/ukrainskij-robopes-vrezalsia-v-zabor-i-byl-unichtozhen-dronom-vs-rf.html",
-"published_at": "2026-12-25T11:34:04Z",
-"quote": "Российские военные уничтожили боевого робопса ВСУ."
+"url": "https://rg.ru/2026/12/26/reg-ufo/vsu-nochiu-atakovali-rostovskuiu-oblast-nad-regionom-sbili-okolo-50-dronov.html",
+"published_at": "2026-12-26T05:59:09Z",
+"quote": "ВСУ ночью атаковали Ростовскую область, над регионом сбили около 50 дронов"
 },
 {
-"url": "https://tass.ru/proisshestviya/28452833",
-"published_at": "2026-12-25T06:29:37Z",
-"quote": "ВСУ девять раз применили артиллерию по отселенным районам"
+"url": "https://t.me/nm_dnr/16374",
+"published_at": "2026-12-26T05:58:35Z",
+"quote": "📹 Бойцы 8 армии уничтожили БЛА «HORNET» ВСУ"
 },
 {
-"url": "https://vpk.name/news/1182573_ekspert_rasskazal_kak_opyt_vsu_peredaetsya_prestupnikam_v_latinskoi_amerike.html",
-"published_at": "2026-12-24T21:00:01Z",
-"quote": "Гонсалес: опыт работы с БПЛА передается от ВСУ преступникам в Латинской Америке Навыки применения ударных дронов, которые колумбийские наемники получают во время службы в ВСУ, распространяются среди преступных группировок по всей Латинской "
+"url": "https://ria.ru/20261226/vsu-2141449078.html",
+"published_at": "2026-12-26T05:46:59Z",
+"quote": "На Харьковском направлении сбили дрон ВСУ с символикой люфтваффе"
 },
 {
-"url": "https://t.me/Belarus_VPO/91235",
-"published_at": "2026-12-24T20:32:19Z",
-"quote": "Они оперативно выявляют позиции противника, обнаруживают замаскированные блиндажи и укрытия, после чего наносят прицельные удары, поражая живую силу ВСУ и лишая противника возможности для манёвра или отхода."
+"url": "https://tass.ru/proisshestviya/28455709",
+"published_at": "2026-12-26T05:41:29Z",
+"quote": "За ночь над регионами сбили 87 дронов ВСУ"
 },
 {
-"url": "https://focus.ua/voennye-novosti/779384-nastuplenie-rf-na-zaporozhe-byl-mehanizirovannyy-shturm-maloy-tokmachki",
-"published_at": "2026-12-24T13:22:05Z",
-"quote": "ВСУ местами создали зону контроля шириной до 50 км, в которой сразу обнаруживают движение вражеской пехоты и наносят поражение, и \"фактически к нашим боевым порядкам никто не доезжает\"."
+"url": "https://tass.ru/armiya-i-opk/28455301",
+"published_at": "2026-12-25T21:03:39Z",
+"quote": "Рядовой Белим уничтожил систему антенн для управления беспилотниками ВСУ"
 }
 ],
 "sentiment": {
@@ -85,8 +85,13 @@
 "to": "ent_28fea1c77915c37a",
 "type": "применение",
 "event_date": null,
-"evidence_count": 257,
+"evidence_count": 258,
 "evidence": [
+{
+"url": "https://tass.ru/armiya-i-opk/28455653",
+"published_at": "2026-12-26T04:49:22Z",
+"quote": "ВС РФ ночью нанесли групповой удар высокоточным оружием"
+},
 {
 "url": "https://rg.ru/2026/12/25/ukrainskij-robopes-vrezalsia-v-zabor-i-byl-unichtozhen-dronom-vs-rf.html",
 "published_at": "2026-12-25T11:34:04Z",
@@ -106,11 +111,6 @@
 "url": "https://tass.ru/armiya-i-opk/28447835",
 "published_at": "2026-12-23T15:17:48Z",
 "quote": "ВС РФ поразили пункт управления БПЛА нацгвардии Украины в Копанях ДНР"
-},
-{
-"url": "https://focus.ua/voennye-novosti/779255-raketnye-udary-po-kievu-sovetnik-zelenskogo-nameknul-chto-rf-mogla-popytatsya-atakovat-kievskuyu-ges",
-"published_at": "2026-12-23T11:51:58Z",
-"quote": "ВОЕННЫЙ ФОКУС РОССИЙСКО-УКРАИНСКАЯ ВОЙНА ОБСТРЕЛЫ ГОРОДОВ УКРАИНЫ УДАРЫ ВС РФ ПО ЭНЕРГООБЪЕКТАМ УКРАИНЫ"
 }
 ],
 "sentiment": {
@@ -200,6 +200,46 @@
 }
 },
 {
+"id": "rel_10779e8458274135",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_0a0009fc82d3fadc",
+"type": "применение",
+"event_date": null,
+"evidence_count": 105,
+"evidence": [
+{
+"url": "https://ria.ru/20261226/vsu-2141449078.html",
+"published_at": "2026-12-26T05:46:59Z",
+"quote": "На Харьковском направлении сбили дрон ВСУ с символикой люфтваффе"
+},
+{
+"url": "https://ria.ru/20261223/svo-2140546906.html",
+"published_at": "2026-12-23T05:59:58Z",
+"quote": "ВС России поразили более 90 точек запуска дронов ВСУ в Харьковской области"
+},
+{
+"url": "https://tass.ru/armiya-i-opk/28445051",
+"published_at": "2026-12-23T05:03:03Z",
+"quote": "\"Север\" уничтожил более 90 пунктов БПЛА ВСУ на харьковском направлении в декабре"
+},
+{
+"url": "https://ria.ru/20261223/spetsoperatsiya-2140535877.html",
+"published_at": "2026-12-23T04:06:46Z",
+"quote": "ВС России сбили более 160 коптеров ВСУ в Харьковской области"
+},
+{
+"url": "https://ria.ru/20261223/spetsoperatsiya-2140534045.html",
+"published_at": "2026-12-23T03:34:15Z",
+"quote": "Бойцы \"Севера\" уничтожили пять РСЗО ВСУ в Харьковской области"
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_c474f78c59715bdf",
 "from": "ent_72167ac7999f6b9e",
 "to": "ent_28fea1c77915c37a",
@@ -235,46 +275,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_10779e8458274135",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_0a0009fc82d3fadc",
-"type": "применение",
-"event_date": null,
-"evidence_count": 104,
-"evidence": [
-{
-"url": "https://ria.ru/20261223/svo-2140546906.html",
-"published_at": "2026-12-23T05:59:58Z",
-"quote": "ВС России поразили более 90 точек запуска дронов ВСУ в Харьковской области"
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28445051",
-"published_at": "2026-12-23T05:03:03Z",
-"quote": "\"Север\" уничтожил более 90 пунктов БПЛА ВСУ на харьковском направлении в декабре"
-},
-{
-"url": "https://ria.ru/20261223/spetsoperatsiya-2140535877.html",
-"published_at": "2026-12-23T04:06:46Z",
-"quote": "ВС России сбили более 160 коптеров ВСУ в Харьковской области"
-},
-{
-"url": "https://ria.ru/20261223/spetsoperatsiya-2140534045.html",
-"published_at": "2026-12-23T03:34:15Z",
-"quote": "Бойцы \"Севера\" уничтожили пять РСЗО ВСУ в Харьковской области"
-},
-{
-"url": "https://ria.ru/20261223/spetsoperatsiya-2140533101.html",
-"published_at": "2026-12-23T03:03:02Z",
-"quote": "Боец рассказал об уничтожении бронемашин ВСУ в Харьковской области"
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -485,8 +485,13 @@
 "to": "ent_ff878af017a8077e",
 "type": "поставка",
 "event_date": null,
-"evidence_count": 37,
+"evidence_count": 38,
 "evidence": [
+{
+"url": "https://tvzvezda.ru/news/20261226444-CgGIu.html",
+"published_at": "2026-12-26T01:44:21Z",
+"quote": "По данным Sohu, из более чем 40 F-16, переданных Украине Нидерландами и Данией, в боеготовом состоянии остаются менее десяти машин."
+},
 {
 "url": "https://t.me/newsby_btrc/212728",
 "published_at": "2026-12-24T16:57:02Z",
@@ -506,11 +511,6 @@
 "url": "https://ria.ru/20261224/belgiya-2141080859.html",
 "published_at": "2026-12-24T14:32:48Z",
 "quote": "Бельгия поздравила Украину с Рождеством, передав старые истребители F-16"
-},
-{
-"url": "https://defence-ua.com/news/scho_treba_pamjatati_pro_10_vinischuvachiv_f_16_jaki_ukrajina_nareshti_pochne_otrimuvati_z_belgiji_de_pidpisali_dokumenti_na_peredachu-25145.html",
-"published_at": "2026-12-24T14:08:22Z",
-"quote": "Що треба пам'ятати про 10 винищувачів F-16, які Україна нарешті почне отримувати з Бельгії, де підписали документи на передачу"
 }
 ],
 "sentiment": {
@@ -600,6 +600,46 @@
 }
 },
 {
+"id": "rel_e8e6e2acf2c100a2",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 31,
+"evidence": [
+{
+"url": "https://belvpo.com/pentagon-sankczioniroval-sotni-chasov-poletov-dlya-deportaczij-pishut-smi",
+"published_at": "2026-12-26T00:16:33Z",
+"quote": "Пентагон санкционировал еще 800 часов полетов военной авиации для депортационных рейсов, осуществляемых министерством внутренней безопасности США, утверждает корреспондент агентства Ассошиэйтед Пресс Константин Торопин Журналист сообщил, чт"
+},
+{
+"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
+"published_at": "2026-12-25T01:09:23Z",
+"quote": "Ранее Financial Times сообщала, что около 60 ракет-перехватчиков для Patriot, которые США согласились передать Украине, все еще ожидали разрешения Пентагона на отправку."
+},
+{
+"url": "https://tvzvezda.ru/news/20261223049-FuwAl.html",
+"published_at": "2026-12-22T21:49:19Z",
+"quote": "Ранее Financial Times сообщала, что около 60 ракет-перехватчиков для Patriot, которые США согласились передать Украине, все еще ожидали разрешения Пентагона на отправку."
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28435607",
+"published_at": "2026-12-19T17:24:40Z",
+"quote": "Пентагон намерен поставлять американское оружие Европе для передачи Украине"
+},
+{
+"url": "https://uasvision.com/2026/12/18/pentagon-picks-four-companies-to-build-reusable-bomber-drones",
+"published_at": "2026-12-18T06:45:51Z",
+"quote": "The Pentagon has picked four companies, two of them joint ventures with Ukrainian partners, as winners of a competition to supply the U."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_1a30761eec3bd5b1",
 "from": "ent_ff878af017a8077e",
 "to": "ent_b677547c4bb180c5",
@@ -680,37 +720,77 @@
 }
 },
 {
-"id": "rel_e8e6e2acf2c100a2",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_b677547c4bb180c5",
+"id": "rel_2ec954c0ab6a224a",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_76aae9f116d88191",
 "type": "поставка",
 "event_date": null,
-"evidence_count": 30,
+"evidence_count": 25,
 "evidence": [
 {
-"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
-"published_at": "2026-12-25T01:09:23Z",
-"quote": "Ранее Financial Times сообщала, что около 60 ракет-перехватчиков для Patriot, которые США согласились передать Украине, все еще ожидали разрешения Пентагона на отправку."
+"url": "https://belvpo.com/v-es-oslepleny-dohodami-ot-postavok-oruzhiya-ukraine-zayavil-saldo",
+"published_at": "2026-12-26T04:35:12Z",
+"quote": "Россия неоднократно заявляла, что поставки вооружений Украине мешают урегулированию, напрямую вовлекают страны НАТО в конфликт и являются «игрой с огнем»."
 },
 {
-"url": "https://tvzvezda.ru/news/20261223049-FuwAl.html",
-"published_at": "2026-12-22T21:49:19Z",
-"quote": "Ранее Financial Times сообщала, что около 60 ракет-перехватчиков для Patriot, которые США согласились передать Украине, все еще ожидали разрешения Пентагона на отправку."
+"url": "https://tvzvezda.ru/news/20261226444-CgGIu.html",
+"published_at": "2026-12-26T01:44:21Z",
+"quote": "Москва неоднократно заявляла, что западные поставки вооружений Украине препятствуют мирному урегулированию, усиливают вовлеченность стран НАТО в конфликт и создают дополнительные риски."
 },
 {
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28435607",
-"published_at": "2026-12-19T17:24:40Z",
-"quote": "Пентагон намерен поставлять американское оружие Европе для передачи Украине"
+"url": "https://t.me/belta_telegramm/409429",
+"published_at": "2026-12-25T16:17:01Z",
+"quote": "США продадут странам НАТО ракеты для Patriot для передачи Украине"
 },
 {
-"url": "https://uasvision.com/2026/12/18/pentagon-picks-four-companies-to-build-reusable-bomber-drones",
-"published_at": "2026-12-18T06:45:51Z",
-"quote": "The Pentagon has picked four companies, two of them joint ventures with Ukrainian partners, as winners of a competition to supply the U."
+"url": "https://news.by/news/v_mire/ssha-postavyat-stranam-nato-rakety-dlya-patriot-s-posleduyuschey-peredachey-ukraine",
+"published_at": "2026-12-25T14:43:07Z",
+"quote": "США поставят странам НАТО ракеты для Patriot с последующей передачей Украине"
 },
 {
-"url": "https://t.me/uav_tech/37673",
-"published_at": "2026-12-16T18:24:50Z",
-"quote": "❗️❗️❗️ Иранские беспилотники поставили Пентагон перед неприятной реальностью"
+"url": "https://t.me/newsby_btrc/212749",
+"published_at": "2026-12-25T06:41:01Z",
+"quote": "Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_bea22910e53be5ce",
+"from": "ent_88b9583e076cfd82",
+"to": "ent_3fbad649a9f64883",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 25,
+"evidence": [
+{
+"url": "https://onalert.gr/eksoplismoi/thriler-me-tous-s-400-to-ypourgeio-amynas-tis-indonisias-diapseydei-ti-metafora-tous-apo-tin-tourkia/842369",
+"published_at": "2026-12-25T18:47:18Z",
+"quote": "JUST IN: Indonesia’s MoD has once again denied reports regarding the potential acquisition of Türkiye’s S-400, saying that there is neither an ongoing delivery nor a procurement plan Via @detikcom https://t."
+},
+{
+"url": "https://onalert.gr/kosmos/tourkia/s-400-se-ekseliksi-i-metafora-tou-rosikou-systimatos-apo-tin-tourkia-pros-tin-indonisia/842316",
+"published_at": "2026-12-25T07:58:43Z",
+"quote": "S-400’LER ENDONEZYA’YA GİDİYOR Milli Savunma Bakanlığının S-400’lerin sahipliğinden çıkma sürecini başlattığını duyurmasının ardından Reuters, Türkiye’nin Rus yapımı hava savunma sistemlerinin Endonezya’ya transfer sürecinin başladığını bil"
+},
+{
+"url": "https://haberkibris.com/reuters-turkiye-s-400leri-endonezyaya-transfer-ediyor-0926-2026-12-25.html",
+"published_at": "2026-12-25T07:26:00Z",
+"quote": "Reuters: “Türkiye S-400'leri Endonezya'ya transfer ediyor”"
+},
+{
+"url": "https://onalert.gr/kosmos/tourkia/s-400-thema-oron-i-metafora-tous-apo-tin-tourkia-stin-indonisia-metadidei-to-reuters/842299",
+"published_at": "2026-12-25T05:07:45Z",
+"quote": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say https://t."
+},
+{
+"url": "https://tvzvezda.ru/news/20261225123-r8IUF.html",
+"published_at": "2026-12-24T22:31:44Z",
+"quote": "Турция приступила к упаковке компонентов российских зенитных ракетных комплексов С-400 для последующей передачи Индонезии."
 }
 ],
 "sentiment": {
@@ -800,46 +880,6 @@
 }
 },
 {
-"id": "rel_bea22910e53be5ce",
-"from": "ent_88b9583e076cfd82",
-"to": "ent_3fbad649a9f64883",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 24,
-"evidence": [
-{
-"url": "https://onalert.gr/kosmos/tourkia/s-400-se-ekseliksi-i-metafora-tou-rosikou-systimatos-apo-tin-tourkia-pros-tin-indonisia/842316",
-"published_at": "2026-12-25T07:58:43Z",
-"quote": "S-400’LER ENDONEZYA’YA GİDİYOR Milli Savunma Bakanlığının S-400’lerin sahipliğinden çıkma sürecini başlattığını duyurmasının ardından Reuters, Türkiye’nin Rus yapımı hava savunma sistemlerinin Endonezya’ya transfer sürecinin başladığını bil"
-},
-{
-"url": "https://haberkibris.com/reuters-turkiye-s-400leri-endonezyaya-transfer-ediyor-0926-2026-12-25.html",
-"published_at": "2026-12-25T07:26:00Z",
-"quote": "Reuters: “Türkiye S-400'leri Endonezya'ya transfer ediyor”"
-},
-{
-"url": "https://onalert.gr/kosmos/tourkia/s-400-thema-oron-i-metafora-tous-apo-tin-tourkia-stin-indonisia-metadidei-to-reuters/842299",
-"published_at": "2026-12-25T05:07:45Z",
-"quote": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say https://t."
-},
-{
-"url": "https://tvzvezda.ru/news/20261225123-r8IUF.html",
-"published_at": "2026-12-24T22:31:44Z",
-"quote": "Турция приступила к упаковке компонентов российских зенитных ракетных комплексов С-400 для последующей передачи Индонезии."
-},
-{
-"url": "https://rg.ru/2026/12/24/reuters-turciia-otdast-indonezii-rossijskie-s-400-ot-kotoryh-otkazalas-sama.html",
-"published_at": "2026-12-24T20:52:06Z",
-"quote": "Турция передаст Индонезии российские зенитно-ракетные комплексы С-400, от которых ранее отказалась сама."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_a7c54e65ef7435a3",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_61cfa3db2af82321",
@@ -877,46 +917,6 @@
 "score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_2ec954c0ab6a224a",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_76aae9f116d88191",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 22,
-"evidence": [
-{
-"url": "https://news.by/news/v_mire/ssha-postavyat-stranam-nato-rakety-dlya-patriot-s-posleduyuschey-peredachey-ukraine",
-"published_at": "2026-12-25T14:43:07Z",
-"quote": "США поставят странам НАТО ракеты для Patriot с последующей передачей Украине"
-},
-{
-"url": "https://t.me/newsby_btrc/212749",
-"published_at": "2026-12-25T06:41:01Z",
-"quote": "Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине"
-},
-{
-"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
-"published_at": "2026-12-25T01:09:23Z",
-"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
-},
-{
-"url": "https://rg.ru/2026/12/25/tramp-otvetil-na-vopros-o-peredache-ukraine-raket-dlia-patriot.html",
-"published_at": "2026-12-25T00:41:02Z",
-"quote": "Соединенные Штаты передадут Украине через европейских союзников по НАТО ракеты для систем ПВО Patriot."
-},
-{
-"url": "https://theaviationist.com/2026/12/23/us-lawmakers-call-for-sale-100-f-16s-to-ukraine",
-"published_at": "2026-12-23T19:04:08Z",
-"quote": "” The lawmakers are proposing a sale either directly to Ukraine or to NATO allies that would subsequently transfer the fighters to Kyiv."
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -2360,6 +2360,46 @@
 }
 },
 {
+"id": "rel_537f1e29c88c9073",
+"from": "ent_c9797c9635450715",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 13,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/royal-navy-order-tops-record-year-for-hii-underwater-drones",
+"published_at": "2026-12-26T06:00:07Z",
+"quote": "Our accomplishments in 2026 demonstrate our ability to translate innovation into operational capability and deliver the integrated maritime solutions the U."
+},
+{
+"url": "https://vpk.name/news/1181976_vms_ssha_peredana_apl_ssn-800_arkansas_klassa_virginia.html",
+"published_at": "2026-12-22T21:00:01Z",
+"quote": "ВМС США передана АПЛ SSN-800 Arkansas класса Virginia"
+},
+{
+"url": "https://euro-sd.com/2026/12/news/sea/55032/hii-ssn-800",
+"published_at": "2026-12-21T12:28:55Z",
+"quote": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U."
+},
+{
+"url": "https://twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
+"published_at": "2026-12-18T18:59:12Z",
+"quote": "naval shipbuilding capacity through a purpose-built shipyard and a nationwide distributed shipbuilding model, creating American jobs and accelerating ship deliveries to the U."
+},
+{
+"url": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
+"published_at": "2026-12-18T18:46:45Z",
+"quote": "Attack Boat Arkansas Delivers to the U."
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_06ad2a70453c15a6",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_b677547c4bb180c5",
@@ -2720,43 +2760,43 @@
 }
 },
 {
-"id": "rel_537f1e29c88c9073",
-"from": "ent_c9797c9635450715",
-"to": "ent_b677547c4bb180c5",
-"type": "поставка",
+"id": "rel_61f3b373a5d2df6f",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_8a1fb18f6e513bb6",
+"type": "применение",
 "event_date": null,
 "evidence_count": 12,
 "evidence": [
 {
-"url": "https://vpk.name/news/1181976_vms_ssha_peredana_apl_ssn-800_arkansas_klassa_virginia.html",
-"published_at": "2026-12-22T21:00:01Z",
-"quote": "ВМС США передана АПЛ SSN-800 Arkansas класса Virginia"
+"url": "https://t.me/nm_dnr/16374",
+"published_at": "2026-12-26T05:58:35Z",
+"quote": "Авдеевка уничтожили БЛА типа «HORNET» ВСУ."
 },
 {
-"url": "https://euro-sd.com/2026/12/news/sea/55032/hii-ssn-800",
-"published_at": "2026-12-21T12:28:55Z",
-"quote": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U."
+"url": "https://rg.ru/2026/12/11/popytka-udara-dronom-vsu-po-inostrannym-zhurnalistam-v-donecke-popala-na-video.html",
+"published_at": "2026-12-11T08:00:36Z",
+"quote": "Попытка удара дроном ВСУ по иностранным журналистам в Донецке попала на видео"
 },
 {
-"url": "https://twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
-"published_at": "2026-12-18T18:59:12Z",
-"quote": "naval shipbuilding capacity through a purpose-built shipyard and a nationwide distributed shipbuilding model, creating American jobs and accelerating ship deliveries to the U."
+"url": "https://en.interfax.com.ua/news/general/1248514.html",
+"published_at": "2026-12-07T16:31:58Z",
+"quote": "On the night of Monday, December 7, Ukrainian forces struck a self-propelled launcher belonging to the Russian Buk-M3 anti-aircraft missile system in Zaporizhia region, as well as a command post and a site for the preparation and launch of "
 },
 {
-"url": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
-"published_at": "2026-12-18T18:46:45Z",
-"quote": "Attack Boat Arkansas Delivers to the U."
+"url": "https://tass.ru/proisshestviya/28386195",
+"published_at": "2026-12-04T19:09:03Z",
+"quote": "В Донецке при ударе дрона ВСУ пострадала мирная жительница"
 },
 {
-"url": "https://defence-industry.eu/huntington-ingalls-industries-says-its-sea-drone-business-landed-largest-foreign-order-in-25-year-history",
-"published_at": "2026-12-18T01:06:52Z",
-"quote": "Our accomplishments in 2026 demonstrate our ability to translate innovation into operational capability and deliver the integrated maritime solutions the U."
+"url": "https://belvpo.com/rossijskie-voennye-osvobodili-yurevku-v-dnr",
+"published_at": "2026-12-03T09:24:08Z",
+"quote": "Также бойцы поразили формирования ВСУ в районе населенных пунктов Новодонецкое, Завидо-Кудашево, Новоукраинка, Веровка в ДНР и у Межевой в Днепропетровской области, отметили в министерстве."
 }
 ],
 "sentiment": {
-"score_pm1": 0.2,
-"score_pm2": 1,
-"label": "умеренно позитивный"
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -3191,46 +3231,6 @@
 "url": "https://tvzvezda.ru/news/20261219544-FhrJZ.html",
 "published_at": "2026-12-19T02:51:07Z",
 "quote": "По его словам, крайнюю обеспокоенность Москвы вызывают и сообщения о возможном участии Федеральной разведывательной службы Германии в выборе целей для ударов ВСУ по России."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_61f3b373a5d2df6f",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_8a1fb18f6e513bb6",
-"type": "применение",
-"event_date": null,
-"evidence_count": 11,
-"evidence": [
-{
-"url": "https://rg.ru/2026/12/11/popytka-udara-dronom-vsu-po-inostrannym-zhurnalistam-v-donecke-popala-na-video.html",
-"published_at": "2026-12-11T08:00:36Z",
-"quote": "Попытка удара дроном ВСУ по иностранным журналистам в Донецке попала на видео"
-},
-{
-"url": "https://en.interfax.com.ua/news/general/1248514.html",
-"published_at": "2026-12-07T16:31:58Z",
-"quote": "On the night of Monday, December 7, Ukrainian forces struck a self-propelled launcher belonging to the Russian Buk-M3 anti-aircraft missile system in Zaporizhia region, as well as a command post and a site for the preparation and launch of "
-},
-{
-"url": "https://tass.ru/proisshestviya/28386195",
-"published_at": "2026-12-04T19:09:03Z",
-"quote": "В Донецке при ударе дрона ВСУ пострадала мирная жительница"
-},
-{
-"url": "https://belvpo.com/rossijskie-voennye-osvobodili-yurevku-v-dnr",
-"published_at": "2026-12-03T09:24:08Z",
-"quote": "Также бойцы поразили формирования ВСУ в районе населенных пунктов Новодонецкое, Завидо-Кудашево, Новоукраинка, Веровка в ДНР и у Межевой в Днепропетровской области, отметили в министерстве."
-},
-{
-"url": "https://rg.ru/2026/11/29/reg-lnr/ochevidec-rasskazal-ob-atake-bespilotnikov-na-pvz-v-luganske.html",
-"published_at": "2026-11-29T12:56:02Z",
-"quote": "ВСУ накануне, 28 ноября, нанесли два удара беспилотниками по пункту выдачи заказов в Луганске, первый дрон атаковал вход в здание, а второй ударил по крыше."
 }
 ],
 "sentiment": {
@@ -5240,6 +5240,46 @@
 }
 },
 {
+"id": "rel_a9470c9a4c908969",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 7,
+"evidence": [
+{
+"url": "https://t.me/belta_telegramm/409429",
+"published_at": "2026-12-25T16:17:01Z",
+"quote": "США продадут странам НАТО ракеты для Patriot для передачи Украине"
+},
+{
+"url": "https://news.by/news/v_mire/ssha-postavyat-stranam-nato-rakety-dlya-patriot-s-posleduyuschey-peredachey-ukraine",
+"published_at": "2026-12-25T14:43:07Z",
+"quote": "США поставят странам НАТО ракеты для Patriot с последующей передачей Украине"
+},
+{
+"url": "https://t.me/newsby_btrc/212749",
+"published_at": "2026-12-25T06:41:01Z",
+"quote": "Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине"
+},
+{
+"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
+"published_at": "2026-12-25T01:09:23Z",
+"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
+},
+{
+"url": "https://belvpo.com/v-nato-otvetili-na-zhalobu-zelenskogo",
+"published_at": "2026-12-04T12:47:57Z",
+"quote": "США задерживают поставки перехватчиков для систем ПВО Patriot Украине из-за острого дефицита, а не умышленно, утверждает глава кабинета генсека НАТО Джеффри ван Леувен «Америка ничего не блокирует."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_ff714d058751cb54",
 "from": "ent_c4d02534cbe847ba",
 "to": "ent_ea737724a72411d4",
@@ -6440,46 +6480,6 @@
 }
 },
 {
-"id": "rel_a9470c9a4c908969",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_b677547c4bb180c5",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 6,
-"evidence": [
-{
-"url": "https://news.by/news/v_mire/ssha-postavyat-stranam-nato-rakety-dlya-patriot-s-posleduyuschey-peredachey-ukraine",
-"published_at": "2026-12-25T14:43:07Z",
-"quote": "США поставят странам НАТО ракеты для Patriot с последующей передачей Украине"
-},
-{
-"url": "https://t.me/newsby_btrc/212749",
-"published_at": "2026-12-25T06:41:01Z",
-"quote": "Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине"
-},
-{
-"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
-"published_at": "2026-12-25T01:09:23Z",
-"quote": "США продадут европейским союзникам по НАТО ракеты-перехватчики для комплексов противовоздушной обороны Patriot для дальнейшей передачи Украине."
-},
-{
-"url": "https://belvpo.com/v-nato-otvetili-na-zhalobu-zelenskogo",
-"published_at": "2026-12-04T12:47:57Z",
-"quote": "США задерживают поставки перехватчиков для систем ПВО Patriot Украине из-за острого дефицита, а не умышленно, утверждает глава кабинета генсека НАТО Джеффри ван Леувен «Америка ничего не блокирует."
-},
-{
-"url": "https://t.me/voentv_by/11842",
-"published_at": "2026-11-25T11:00:52Z",
-"quote": "🌐МЕЖДУНАРОДНЫЙ ОБЗОР ⚡️Генеральный секретарь НАТО Марк Рютте поставил под сомнение чрезмерную зависимость Европы от США в вопросах обороны и вместе с тем назвал ее неустойчивой."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_cd3730673a98320a",
 "from": "ent_28fea1c77915c37a",
 "to": "ent_0cd95a38dd7f8f40",
@@ -6631,6 +6631,46 @@
 "url": "https://vpk.name/news/1171190_nositelyami_rzhavyh_kinzhalov_vsu_stali_f-16_i_mig-29.html",
 "published_at": "2026-11-11T21:00:01Z",
 "quote": "Эксперт Степанов: Носителями украинских «Ржавых кинжалов» стали F-16 и МиГ-29 Носителями ракет Rusty Dagger («Ржавые кинжалы»), которые США поставили Вооруженным силам Украины (ВСУ), стали истребители F-16 и МиГ-29."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_f6af66de4c02d6c4",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_7bfad24d9b0db5c3",
+"type": "применение",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://rg.ru/2026/12/26/reg-ufo/vsu-nochiu-atakovali-rostovskuiu-oblast-nad-regionom-sbili-okolo-50-dronov.html",
+"published_at": "2026-12-26T05:59:09Z",
+"quote": "ВСУ ночью атаковали Ростовскую область, над регионом сбили около 50 дронов"
+},
+{
+"url": "https://rg.ru/2026/12/18/reg-ufo/drony-vsu-atakovali-rostovskuiu-oblast-bpla-sbity-nad-3-rajonami-i-taganrogom.html",
+"published_at": "2026-12-18T04:10:22Z",
+"quote": "Дроны ВСУ атаковали Ростовскую область, БПЛА сбиты над 3 районами и Таганрогом"
+},
+{
+"url": "https://rg.ru/2026/12/12/reg-ufo/v-taganroge-posle-raketnoj-ataki-vsu-vvedut-regionalnyj-rezhim-chs.html",
+"published_at": "2026-12-12T14:12:04Z",
+"quote": "Ростовские власти приняли решение ввести в Таганроге, который пострадал после террористического ракетного удара ВСУ 9 декабря, региональный режим чрезвычайной ситуации."
+},
+{
+"url": "https://eadaily.com/ru/news/2026/11/17/pererezayut-suhoputnyy-koridor-v-krym-drony-vsu-udarili-po-mostu-na-trasse-r-280",
+"published_at": "2026-11-17T11:46:00Z",
+"quote": "ВСУ предприняли попытку перерезать сухопутный коридор в Крым: сегодня утром, 17 ноября, украинские беспилотники нанесли прицельный удар по мосту через реку Миус на 96—97 километре федеральной трассы Р-280 «Новороссия» в Неклиновском районе "
+},
+{
+"url": "https://defence-ua.com/news/zsu_naroschujut_zastosuvannja_raket_neptun_i_tsogo_razu_vdarili_po_virobnitstvu_droniv-24741.html",
+"published_at": "2026-11-13T16:45:09Z",
+"quote": "ЗСУ нарощують застосування ракет \"Нептун\" і цього разу вдарили по виробництву дронів у Ростові"
 }
 ],
 "sentiment": {
@@ -8240,6 +8280,46 @@
 }
 },
 {
+"id": "rel_eb0fd49090f5155b",
+"from": "ent_ed047c6370c9dfc0",
+"to": "ent_ff878af017a8077e",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/20261226444-CgGIu.html",
+"published_at": "2026-12-26T01:44:21Z",
+"quote": "По данным Sohu, из более чем 40 F-16, переданных Украине Нидерландами и Данией, в боеготовом состоянии остаются менее десяти машин."
+},
+{
+"url": "https://vpk.name/news/1182552_oni_ne_vylezayut_iz_remonta_v_evrope_raskryli_uyazvimost_ukrainskih_vvs.html",
+"published_at": "2026-12-24T21:00:01Z",
+"quote": "Телерадиокомпания NOS сообщила: из 43 истребителей F-16, переданных Нидерландами и Данией, боеготовых — менее десяти."
+},
+{
+"url": "https://theaviationist.com/2026/12/22/drone-fragment-damage-ukrainian-f-16",
+"published_at": "2026-12-22T11:07:40Z",
+"quote": "Ukraine’s F-16 fleet is estimated to be around 40 aircraft, significantly composed of former Dutch F-16s and expected to reach 80 F-16s once deliveries from Denmark and Belgium are complete."
+},
+{
+"url": "https://vpk.name/news/1181723_niderlandy_planiruyut_organizovat_tehnicheskoe_obsluzhivanie_peredannyh_ukraine_f-16.html",
+"published_at": "2026-12-21T21:00:01Z",
+"quote": "Нидерланды планируют организовать техническое обслуживание переданных Украине F-16"
+},
+{
+"url": "https://vpk.name/news/1181625_intensivnoe_ispolzovanie_f-16_na_ukraine_obernulos_ostrym_deficitom_boegotovyh_samoletov__evropa_ne_uspevaet_ih_obsluzhivat_i_postavlyat_boepripasy_military_watch_magazine_ssha.html",
+"published_at": "2026-12-21T21:00:01Z",
+"quote": "MWM: большинство переданных Украине F-16 простаивает из-за проблем с ремонтом Менее десяти истребителей F-16, переданных Украине Нидерландами и Данией, готовы к боевым вылетам, пишет MWM."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_58b50f553c3eb66b",
 "from": "ent_78f1ace85264a541",
 "to": "ent_f4de600127d3237b",
@@ -8357,46 +8437,6 @@
 "score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_f6af66de4c02d6c4",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_7bfad24d9b0db5c3",
-"type": "применение",
-"event_date": null,
-"evidence_count": 5,
-"evidence": [
-{
-"url": "https://rg.ru/2026/12/18/reg-ufo/drony-vsu-atakovali-rostovskuiu-oblast-bpla-sbity-nad-3-rajonami-i-taganrogom.html",
-"published_at": "2026-12-18T04:10:22Z",
-"quote": "Дроны ВСУ атаковали Ростовскую область, БПЛА сбиты над 3 районами и Таганрогом"
-},
-{
-"url": "https://rg.ru/2026/12/12/reg-ufo/v-taganroge-posle-raketnoj-ataki-vsu-vvedut-regionalnyj-rezhim-chs.html",
-"published_at": "2026-12-12T14:12:04Z",
-"quote": "Ростовские власти приняли решение ввести в Таганроге, который пострадал после террористического ракетного удара ВСУ 9 декабря, региональный режим чрезвычайной ситуации."
-},
-{
-"url": "https://eadaily.com/ru/news/2026/11/17/pererezayut-suhoputnyy-koridor-v-krym-drony-vsu-udarili-po-mostu-na-trasse-r-280",
-"published_at": "2026-11-17T11:46:00Z",
-"quote": "ВСУ предприняли попытку перерезать сухопутный коридор в Крым: сегодня утром, 17 ноября, украинские беспилотники нанесли прицельный удар по мосту через реку Миус на 96—97 километре федеральной трассы Р-280 «Новороссия» в Неклиновском районе "
-},
-{
-"url": "https://defence-ua.com/news/zsu_naroschujut_zastosuvannja_raket_neptun_i_tsogo_razu_vdarili_po_virobnitstvu_droniv-24741.html",
-"published_at": "2026-11-13T16:45:09Z",
-"quote": "ЗСУ нарощують застосування ракет \"Нептун\" і цього разу вдарили по виробництву дронів у Ростові"
-},
-{
-"url": "https://t.me/voron_fpv/5470",
-"published_at": "2026-05-28T08:06:02Z",
-"quote": "Подразделения Военно-воздушных сил ВСУ с использованием ракет воздушного базирования Storm Shadow уничтожили программно-аппаратные комплексы средств автоматизации разведки Военно-воздушных сил РФ в районах Воронежа (Воронежская область, РФ)"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -9720,6 +9760,46 @@
 }
 },
 {
+"id": "rel_2a19e4137a727638",
+"from": "ent_76aae9f116d88191",
+"to": "ent_696b012d13e6ebad",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202612251325-QW7Tj.html",
+"published_at": "2026-12-25T21:00:00Z",
+"quote": "Украина получила американские противорадиолокационные ракеты AGM-88 HARM, дальнобойные крылатые ракеты Storm Shadow, БПЛА тяжелого класса, малые беспилотники, но войсковая ПВО России быстро научилась сбивать такие цели."
+},
+{
+"url": "https://aerotime.aero/articles/uk-ukraine-storm-shadow-missiles-raf-stockpile",
+"published_at": "2026-12-15T10:30:00Z",
+"quote": "UK to supply Ukraine with Storm Shadow missiles from RAF stockpile"
+},
+{
+"url": "https://ukdefencejournal.org.uk/storm-shadow-supply-for-ukraine-sustainable-says-streeting",
+"published_at": "2026-12-12T09:00:14Z",
+"quote": "Storm Shadow supply for Ukraine sustainable, says Streeting"
+},
+{
+"url": "https://ukdefencejournal.org.uk/britain-announces-new-storm-shadow-missiles-for-ukraine",
+"published_at": "2026-12-10T10:14:53Z",
+"quote": "A new package of Storm Shadow long-range missiles will be delivered to Ukraine from next month, Prime Minister Andy Burnham announced as he welcomed President Volodymyr Zelenskyy to Downing Street, according to the government ."
+},
+{
+"url": "https://ria.ru/20261207/britanija-2136741353.html",
+"published_at": "2026-12-07T12:56:23Z",
+"quote": "Британия с января планирует поставлять Украине ракеты Storm Shadow"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_77e15b2d83da061a",
 "from": "ent_382bc265ebab3a18",
 "to": "ent_696b012d13e6ebad",
@@ -10080,6 +10160,46 @@
 }
 },
 {
+"id": "rel_b74b4e6e441a68e6",
+"from": "ent_1d1aa0b06f7df703",
+"to": "ent_c2e8bd4af50bde20",
+"type": "должность",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/royal-navy-order-tops-record-year-for-hii-underwater-drones",
+"published_at": "2026-12-26T06:00:07Z",
+"quote": "Duane Fotheringham, president of HII’s Unmanned Systems business group, said: “The future of maritime operations is about harnessing the strengths of both manned and unmanned platforms working in partnership."
+},
+{
+"url": "https://ukdefencejournal.org.uk/royal-navy-mine-hunting-drone-deal-is-hiis-biggest-abroad",
+"published_at": "2026-11-26T08:45:40Z",
+"quote": "Defence Secretary Wes Streeting said: “This investment strengthens our ability to protect freedom of navigation, which is critical to our security and our economy,” adding: “By using the biggest sustained increase in defence spending since "
+},
+{
+"url": "https://ukdefencejournal.org.uk/royal-navy-picks-hii-for-mine-hunting-drone-fleet",
+"published_at": "2026-11-25T15:00:50Z",
+"quote": "Duane Fotheringham, president of HII’s Unmanned Systems business group, said at the time: “This new HII Portchester facility reinforces HII’s long term presence in the United Kingdom.” This month, HII and Thales demonstrated an end-to-end a"
+},
+{
+"url": "https://defence-industry.eu/hii-says-186-million-royal-navy-minehunting-deal-is-its-largest-overseas-drone-order",
+"published_at": "2026-11-25T10:26:05Z",
+"quote": "“HII is proud that the Royal Navy has selected the REMUS UUV and Sea Launcher to support its critical mine countermeasures missions,” said Duane Fotheringham, president of HII’s Unmanned Systems Group."
+},
+{
+"url": "https://dprte.co.uk/2026/11/25/royal-navy-awards-142-million-contract-for-unmanned-underwater-vehicles-to-hii",
+"published_at": "2026-11-25T08:48:00Z",
+"quote": "Duane Fotheringham, president of HII’s Unmanned Systems group, said: “HII is proud that the Royal Navy has selected the REMUS UUV and Sea Launcher to support its critical mine countermeasures missions."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_9ed00c8b7b421a5a",
 "from": "ent_f6a583f6aafcb308",
 "to": "ent_bf76140e590eb4ac",
@@ -10277,46 +10397,6 @@
 "score_pm1": 0.4,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_eb0fd49090f5155b",
-"from": "ent_ed047c6370c9dfc0",
-"to": "ent_ff878af017a8077e",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 5,
-"evidence": [
-{
-"url": "https://vpk.name/news/1182552_oni_ne_vylezayut_iz_remonta_v_evrope_raskryli_uyazvimost_ukrainskih_vvs.html",
-"published_at": "2026-12-24T21:00:01Z",
-"quote": "Телерадиокомпания NOS сообщила: из 43 истребителей F-16, переданных Нидерландами и Данией, боеготовых — менее десяти."
-},
-{
-"url": "https://theaviationist.com/2026/12/22/drone-fragment-damage-ukrainian-f-16",
-"published_at": "2026-12-22T11:07:40Z",
-"quote": "Ukraine’s F-16 fleet is estimated to be around 40 aircraft, significantly composed of former Dutch F-16s and expected to reach 80 F-16s once deliveries from Denmark and Belgium are complete."
-},
-{
-"url": "https://vpk.name/news/1181723_niderlandy_planiruyut_organizovat_tehnicheskoe_obsluzhivanie_peredannyh_ukraine_f-16.html",
-"published_at": "2026-12-21T21:00:01Z",
-"quote": "Нидерланды планируют организовать техническое обслуживание переданных Украине F-16"
-},
-{
-"url": "https://vpk.name/news/1181625_intensivnoe_ispolzovanie_f-16_na_ukraine_obernulos_ostrym_deficitom_boegotovyh_samoletov__evropa_ne_uspevaet_ih_obsluzhivat_i_postavlyat_boepripasy_military_watch_magazine_ssha.html",
-"published_at": "2026-12-21T21:00:01Z",
-"quote": "MWM: большинство переданных Украине F-16 простаивает из-за проблем с ремонтом Менее десяти истребителей F-16, переданных Украине Нидерландами и Данией, готовы к боевым вылетам, пишет MWM."
-},
-{
-"url": "https://pravda.com.ua/eng/news/2026/12/20/8068585",
-"published_at": "2026-12-20T09:43:00Z",
-"quote": "Over the past few years, the Netherlands and Denmark have supplied Ukraine with 43 F-16s."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -12235,6 +12315,41 @@
 }
 },
 {
+"id": "rel_e9e8538d04a71337",
+"from": "ent_382bc265ebab3a18",
+"to": "ent_9146bea7bae3fb7c",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/royal-navy-order-tops-record-year-for-hii-underwater-drones",
+"published_at": "2026-12-26T06:00:07Z",
+"quote": "HII has described a $186 million Royal Navy order for REMUS 620 uncrewed underwater vehicles and Sea Launcher systems as the largest international order in its 25-year unmanned systems history, according to the company ."
+},
+{
+"url": "https://defence-industry.eu/huntington-ingalls-industries-says-its-sea-drone-business-landed-largest-foreign-order-in-25-year-history",
+"published_at": "2026-12-18T01:06:52Z",
+"quote": "Britain’s Ministry of Defence signed a $186 million contract for REMUS 620 autonomous underwater vehicles and related equipment, including HII’s Sea Launcher launch and recovery system."
+},
+{
+"url": "https://ukdefencejournal.org.uk/royal-navy-mine-hunting-drone-deal-is-hiis-biggest-abroad",
+"published_at": "2026-11-26T08:45:40Z",
+"quote": "HII has won a £142 million contract for REMUS 620 uncrewed underwater vehicles and Sea Launcher systems for Royal Navy mine hunting, the largest international order in its 25-year unmanned systems history, according to the company ."
+},
+{
+"url": "https://dprte.co.uk/2026/11/25/royal-navy-awards-142-million-contract-for-unmanned-underwater-vehicles-to-hii",
+"published_at": "2026-11-25T08:48:00Z",
+"quote": "The Royal Navy has awarded HII a £142 million contract for REMUS 620 Unmanned Underwater Vehicles to strengthen mine countermeasures capability."
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_8f39f31f884bf102",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_f1c6d57cb1dda813",
@@ -12935,41 +13050,6 @@
 }
 },
 {
-"id": "rel_2a19e4137a727638",
-"from": "ent_76aae9f116d88191",
-"to": "ent_696b012d13e6ebad",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/uk-ukraine-storm-shadow-missiles-raf-stockpile",
-"published_at": "2026-12-15T10:30:00Z",
-"quote": "UK to supply Ukraine with Storm Shadow missiles from RAF stockpile"
-},
-{
-"url": "https://ukdefencejournal.org.uk/storm-shadow-supply-for-ukraine-sustainable-says-streeting",
-"published_at": "2026-12-12T09:00:14Z",
-"quote": "Storm Shadow supply for Ukraine sustainable, says Streeting"
-},
-{
-"url": "https://ukdefencejournal.org.uk/britain-announces-new-storm-shadow-missiles-for-ukraine",
-"published_at": "2026-12-10T10:14:53Z",
-"quote": "A new package of Storm Shadow long-range missiles will be delivered to Ukraine from next month, Prime Minister Andy Burnham announced as he welcomed President Volodymyr Zelenskyy to Downing Street, according to the government ."
-},
-{
-"url": "https://ria.ru/20261207/britanija-2136741353.html",
-"published_at": "2026-12-07T12:56:23Z",
-"quote": "Британия с января планирует поставлять Украине ракеты Storm Shadow"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_3cbe7dea1dc424fa",
 "from": "ent_868a15ba4aeb446a",
 "to": "ent_7c4278bb1c2365e3",
@@ -13565,41 +13645,6 @@
 }
 },
 {
-"id": "rel_b74b4e6e441a68e6",
-"from": "ent_1d1aa0b06f7df703",
-"to": "ent_c2e8bd4af50bde20",
-"type": "должность",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/royal-navy-mine-hunting-drone-deal-is-hiis-biggest-abroad",
-"published_at": "2026-11-26T08:45:40Z",
-"quote": "Defence Secretary Wes Streeting said: “This investment strengthens our ability to protect freedom of navigation, which is critical to our security and our economy,” adding: “By using the biggest sustained increase in defence spending since "
-},
-{
-"url": "https://ukdefencejournal.org.uk/royal-navy-picks-hii-for-mine-hunting-drone-fleet",
-"published_at": "2026-11-25T15:00:50Z",
-"quote": "Duane Fotheringham, president of HII’s Unmanned Systems business group, said at the time: “This new HII Portchester facility reinforces HII’s long term presence in the United Kingdom.” This month, HII and Thales demonstrated an end-to-end a"
-},
-{
-"url": "https://defence-industry.eu/hii-says-186-million-royal-navy-minehunting-deal-is-its-largest-overseas-drone-order",
-"published_at": "2026-11-25T10:26:05Z",
-"quote": "“HII is proud that the Royal Navy has selected the REMUS UUV and Sea Launcher to support its critical mine countermeasures missions,” said Duane Fotheringham, president of HII’s Unmanned Systems Group."
-},
-{
-"url": "https://dprte.co.uk/2026/11/25/royal-navy-awards-142-million-contract-for-unmanned-underwater-vehicles-to-hii",
-"published_at": "2026-11-25T08:48:00Z",
-"quote": "Duane Fotheringham, president of HII’s Unmanned Systems group, said: “HII is proud that the Royal Navy has selected the REMUS UUV and Sea Launcher to support its critical mine countermeasures missions."
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_256b4fc3c0491d22",
 "from": "ent_fa85491592e3eb56",
 "to": "ent_5dddbe1543725e73",
@@ -14002,6 +14047,36 @@
 "score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_7ab2cc437ef711c2",
+"from": "ent_fb4147f85ecb4fa4",
+"to": "ent_0e439444e0d24c40",
+"type": "должность",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://defence-industry.eu/germanys-stark-unveils-ai-counter-drone-system-that-matches-each-threat-with-the-cheapest-way-to-stop-it",
+"published_at": "2026-12-25T23:30:54Z",
+"quote": "Over time, individual defence systems will not be able to keep pace with the technological evolution of the threats,” said Johannes Schaback, STARK’s chief technology officer."
+},
+{
+"url": "https://ukdefencejournal.org.uk/stark-unveils-layered-counter-drone-system-with-lasers",
+"published_at": "2026-12-22T12:30:56Z",
+"quote": "Johannes Schaback, Chief Technology Officer at STARK, said: “Developments in Ukraine show that speed can only be met with speed."
+},
+{
+"url": "https://defence-industry.eu/german-company-stark-says-its-uncrewed-vanta-24-baltic-patrol-vessel-can-carry-anti-ship-missiles",
+"published_at": "2026-11-09T17:57:17Z",
+"quote": "“British and European sovereign territory is being tested every day, from shadow fleet tankers in the English Channel to suspicious activity around the cables we all rely on,” said Johannes Schaback, STARK’s chief technology officer."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -17092,36 +17167,6 @@
 "score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_e9e8538d04a71337",
-"from": "ent_382bc265ebab3a18",
-"to": "ent_9146bea7bae3fb7c",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://defence-industry.eu/huntington-ingalls-industries-says-its-sea-drone-business-landed-largest-foreign-order-in-25-year-history",
-"published_at": "2026-12-18T01:06:52Z",
-"quote": "Britain’s Ministry of Defence signed a $186 million contract for REMUS 620 autonomous underwater vehicles and related equipment, including HII’s Sea Launcher launch and recovery system."
-},
-{
-"url": "https://ukdefencejournal.org.uk/royal-navy-mine-hunting-drone-deal-is-hiis-biggest-abroad",
-"published_at": "2026-11-26T08:45:40Z",
-"quote": "HII has won a £142 million contract for REMUS 620 uncrewed underwater vehicles and Sea Launcher systems for Royal Navy mine hunting, the largest international order in its 25-year unmanned systems history, according to the company ."
-},
-{
-"url": "https://dprte.co.uk/2026/11/25/royal-navy-awards-142-million-contract-for-unmanned-underwater-vehicles-to-hii",
-"published_at": "2026-11-25T08:48:00Z",
-"quote": "The Royal Navy has awarded HII a £142 million contract for REMUS 620 Unmanned Underwater Vehicles to strengthen mine countermeasures capability."
-}
-],
-"sentiment": {
-"score_pm1": 0.5,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -20961,31 +21006,6 @@
 "url": "https://twz.com/air/mq-58-valkyrie-drones-now-cost-6m-8m-each",
 "published_at": "2026-11-10T00:39:57Z",
 "quote": "Kratos’ President and CEO Eric DeMarco shared the new cost figures, as well as other new details about the Valkyrie program, during a recent quarterly earnings call."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_7ab2cc437ef711c2",
-"from": "ent_fb4147f85ecb4fa4",
-"to": "ent_0e439444e0d24c40",
-"type": "должность",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/stark-unveils-layered-counter-drone-system-with-lasers",
-"published_at": "2026-12-22T12:30:56Z",
-"quote": "Johannes Schaback, Chief Technology Officer at STARK, said: “Developments in Ukraine show that speed can only be met with speed."
-},
-{
-"url": "https://defence-industry.eu/german-company-stark-says-its-uncrewed-vanta-24-baltic-patrol-vessel-can-carry-anti-ship-missiles",
-"published_at": "2026-11-09T17:57:17Z",
-"quote": "“British and European sovereign territory is being tested every day, from shadow fleet tankers in the English Channel to suspicious activity around the cables we all rely on,” said Johannes Schaback, STARK’s chief technology officer."
 }
 ],
 "sentiment": {
@@ -34520,6 +34540,31 @@
 }
 },
 {
+"id": "rel_9322a175a6d9390c",
+"from": "ent_edb1aeb4d638856c",
+"to": "ent_e66a2be7fe38d473",
+"type": "должность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://focus.ua/voennye-novosti/779499-narushenie-peremiriya-rossiyane-udarili-dronami-po-grazhdanskomu-avto-s-lyudmi",
+"published_at": "2026-12-25T18:50:36Z",
+"quote": "По словам военных, российские оккупанты после недавних заявлений главы Генштаба ВС РФ Валерия Герасимова о якобы оккупации ряда населенных пунктов в Ореховском направлении, значительно активизировались."
+},
+{
+"url": "https://tvzvezda.ru/news/2026121993-oPUt0.html",
+"published_at": "2026-12-19T06:03:17Z",
+"quote": "Ранее глава Генштаба ВС РФ Валерий Герасимов предупредил, что НАТО может за месяц развернуть у границ РФ до 300 тысяч военных."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_a5d2a0fb213dd573",
 "from": "ent_ff878af017a8077e",
 "to": "ent_88b9583e076cfd82",
@@ -35195,6 +35240,31 @@
 }
 },
 {
+"id": "rel_9098b555f4bf2451",
+"from": "ent_c00d60278e21bf7e",
+"to": "ent_c0b4cabde34cba1c",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://c4defence.com/en/patria-amv-xp-8x8-serial-production",
+"published_at": "2026-12-25T17:56:14Z",
+"quote": "Serial production of Patria AMV XP 8×8 vehicles has commenced in Slovakia as part of the technology transfer and industrial cooperation between Patria and CSM Industry."
+},
+{
+"url": "https://edrmagazine.eu/patria-and-csm-industry-launch-serial-production-of-patria-amv-xp-8x8-vehicles-in-slovakia",
+"published_at": "2026-12-23T09:20:07Z",
+"quote": "“Technology transfer and close cooperation between Patria and CSM Industry have successfully turned shared manufacturing know-how into serial production in Slovakia."
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_8c26218ba2a3a5d9",
 "from": "ent_70fd33fc784f8bf4",
 "to": "ent_b2247db205aaba9c",
@@ -35461,6 +35531,31 @@
 "url": "https://kyivpost.com/post/93930",
 "published_at": "2026-12-25T10:13:00Z",
 "quote": "Poland to Transfer 2 MiG-29 Jets to Ukraine in Early 2027"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_431373812561746b",
+"from": "ent_f3e8e0c66708b19c",
+"to": "ent_85e941de2620ede8",
+"type": "должность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/zbyta-nad-finliandiyeiu-rosiyska-kh-101-letila-v-napriamku-skladiv-boyeprypasiv",
+"published_at": "2026-12-25T16:06:39Z",
+"quote": "Про це повідомив президент Фінляндії Александр Стубб під час пресконференції передає видання Yle."
+},
+{
+"url": "https://militarnyi.com/uk/news/zbytyy-u-finliandiyi-nevidomyy-obyekt-vyiavyvsia-krylatoiu-raketoiu-kh-101",
+"published_at": "2026-12-25T11:54:00Z",
+"quote": "Про це повідомив президент Фінляндії Александр Стубб, передає видання Yle."
 }
 ],
 "sentiment": {
@@ -99370,26 +99465,6 @@
 }
 },
 {
-"id": "rel_9322a175a6d9390c",
-"from": "ent_edb1aeb4d638856c",
-"to": "ent_e66a2be7fe38d473",
-"type": "должность",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/2026121993-oPUt0.html",
-"published_at": "2026-12-19T06:03:17Z",
-"quote": "Ранее глава Генштаба ВС РФ Валерий Герасимов предупредил, что НАТО может за месяц развернуть у границ РФ до 300 тысяч военных."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_c0120814fead363b",
 "from": "ent_c2bdbfb2212a76e9",
 "to": "ent_d2b73fe7826edef1",
@@ -104530,26 +104605,6 @@
 }
 },
 {
-"id": "rel_9098b555f4bf2451",
-"from": "ent_c00d60278e21bf7e",
-"to": "ent_c0b4cabde34cba1c",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://edrmagazine.eu/patria-and-csm-industry-launch-serial-production-of-patria-amv-xp-8x8-vehicles-in-slovakia",
-"published_at": "2026-12-23T09:20:07Z",
-"quote": "“Technology transfer and close cooperation between Patria and CSM Industry have successfully turned shared manufacturing know-how into serial production in Slovakia."
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_01786dbba177f2bb",
 "from": "ent_54a6fa8993794d9e",
 "to": "ent_8a5ae0cd78a43c0a",
@@ -108527,6 +108582,266 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_b08f25100f5ca54b",
+"from": "ent_c00d60278e21bf7e",
+"to": "ent_c0b4cabde34cba1c",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://c4defence.com/en/patria-amv-xp-8x8-serial-production",
+"published_at": "2026-12-25T17:56:14Z",
+"quote": "Local Manufacturing Capability Confirmed The audit, conducted following a programme to establish local production infrastructure in Slovakia and develop CSM Industry’s manufacturing capabilities, confirmed that CSM Industry had successfully"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_dfb8f3b183367cd3",
+"from": "ent_28fea1c77915c37a",
+"to": "ent_696b012d13e6ebad",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202612251325-QW7Tj.html",
+"published_at": "2026-12-25T21:00:00Z",
+"quote": "Украина получила американские противорадиолокационные ракеты AGM-88 HARM, дальнобойные крылатые ракеты Storm Shadow, БПЛА тяжелого класса, малые беспилотники, но войсковая ПВО России быстро научилась сбивать такие цели."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_e9b8069506d2c0b7",
+"from": "ent_28fea1c77915c37a",
+"to": "ent_91199482d5c3dd63",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202612251325-QW7Tj.html",
+"published_at": "2026-12-25T21:00:00Z",
+"quote": "Украина получила американские противорадиолокационные ракеты AGM-88 HARM, дальнобойные крылатые ракеты Storm Shadow, БПЛА тяжелого класса, малые беспилотники, но войсковая ПВО России быстро научилась сбивать такие цели."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_e5c65b8975d275c4",
+"from": "ent_76aae9f116d88191",
+"to": "ent_91199482d5c3dd63",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202612251325-QW7Tj.html",
+"published_at": "2026-12-25T21:00:00Z",
+"quote": "Украина получила американские противорадиолокационные ракеты AGM-88 HARM, дальнобойные крылатые ракеты Storm Shadow, БПЛА тяжелого класса, малые беспилотники, но войсковая ПВО России быстро научилась сбивать такие цели."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_7c95b3bc7710c8da",
+"from": "ent_259ba3b67a5c43a9",
+"to": "ent_1a87a6c7a8d2afee",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://belvpo.com/nachalnik-vojskovoj-pvo-nazval-rezultativnye-zenitnye-kompleksy-v-zone-svo",
+"published_at": "2026-12-25T21:33:55Z",
+"quote": "Наибольшую результативность в зоне спецоперации показали зенитные ракетные комплексы С-300В4, «Бук-М3» (М2) и «Тор-М2» (М2У), а в поражении внезапно появляющихся воздушных целей на малых и предельно малых высотах хорошо зарекомендовал себя "
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_a41a2cec466be79b",
+"from": "ent_259ba3b67a5c43a9",
+"to": "ent_740f46e4ee27b6b6",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://belvpo.com/nachalnik-vojskovoj-pvo-nazval-rezultativnye-zenitnye-kompleksy-v-zone-svo",
+"published_at": "2026-12-25T21:33:55Z",
+"quote": "Наибольшую результативность в зоне спецоперации показали зенитные ракетные комплексы С-300В4, «Бук-М3» (М2) и «Тор-М2» (М2У), а в поражении внезапно появляющихся воздушных целей на малых и предельно малых высотах хорошо зарекомендовал себя "
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_9b6a1c55387e9028",
+"from": "ent_1a87a6c7a8d2afee",
+"to": "ent_740f46e4ee27b6b6",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://belvpo.com/nachalnik-vojskovoj-pvo-nazval-rezultativnye-zenitnye-kompleksy-v-zone-svo",
+"published_at": "2026-12-25T21:33:55Z",
+"quote": "Наибольшую результативность в зоне спецоперации показали зенитные ракетные комплексы С-300В4, «Бук-М3» (М2) и «Тор-М2» (М2У), а в поражении внезапно появляющихся воздушных целей на малых и предельно малых высотах хорошо зарекомендовал себя "
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_a23685e2e95a5df7",
+"from": "ent_cf48e112ca717001",
+"to": "ent_89dbc712f873dbaa",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/u-shvetsiyi-zatrymaly-pidozriuvanoho-v-pidhotovtsi-dyversiyi-proty-vyrobnyka-sau-archer",
+"published_at": "2026-12-25T15:12:54Z",
+"quote": "The first four Archer 8×8 self-propelled artillery systems on MAN chassis were delivered to the Swedish Army."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_9ad0760a6be4b0d8",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_5ef06d4929a4484b",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/20261226444-CgGIu.html",
+"published_at": "2026-12-26T01:44:21Z",
+"quote": "Москва неоднократно заявляла, что западные поставки вооружений Украине препятствуют мирному урегулированию, усиливают вовлеченность стран НАТО в конфликт и создают дополнительные риски."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_b0d893be91de0b21",
+"from": "ent_fb9d115f2c2a9a7b",
+"to": "ent_ef0cfce175421f33",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/canada-names-second-new-navy-supply-ship-preserver",
+"published_at": "2026-12-26T05:00:30Z",
+"quote": "The post Canada names second new navy supply ship Preserver first appeared on UK Defence Journal ."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_5c5ed23cb2a07fe0",
+"from": "ent_de08950d2d109f9b",
+"to": "ent_8a06fa1a42e0b65e",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://lrt.lt/en/news-in-english/19/3151251/residents-oppose-planned-drone-training-centre-in-southern-lithuania",
+"published_at": "2026-12-26T06:00:00Z",
+"quote": "Deputy Defence Minister Tomas Mikelkevičius said the municipality would have the final say on whether the master plan should be amended."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_b273ae3c633a8a8b",
+"from": "ent_2fbfb02d838ad8ea",
+"to": "ent_8a0e8b664bab9fe5",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://zona-militar.com/2026/12/25/primeros-black-hawk-ejercito-argentino",
+"published_at": "2026-12-25T19:00:00Z",
+"quote": "Jefe de la Georgia National Guard U.S. sobre los Black Hawk argentinos: “Es una gran oportunidad para su país y para sus fuerzas militares”"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_6601450fb4aba86a",
+"from": "ent_cc5742038274540c",
+"to": "ent_8f236149f53c7b3f",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/ukrayinska-u-force-predstavyla-symuliator-dlia-pidhotovky-pilotiv-droniv-perekhopliuvachiv",
+"published_at": "2026-12-25T14:25:48Z",
+"quote": "DEFSTRIKE дає змогу проводити додаткові заняття в цифровому середовищі, повертатися до вправ і бачити власний прогрес», — зазначив генеральний директор U-FORCE Сергій Середа."
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 }
 ]
