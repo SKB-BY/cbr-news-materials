@@ -406,6 +406,49 @@ details.fresh,details.low{margin:12px 0}
   .ha-tab{padding:6px 10px;font-size:12px}
 }
 
+
+.sc-wrap{border:1px solid var(--line);background:var(--panel);padding:12px 14px;margin:14px 0 18px}
+.sc-wrap h2{margin:0 0 6px;font:700 18px/1.3 var(--sans)}
+.sc-lead{font:13px/1.5 var(--sans);color:var(--muted);margin:0 0 10px}
+.sc-meta{display:flex;flex-wrap:wrap;gap:8px 14px;font:12px var(--mono);color:var(--muted);margin:0 0 12px;padding:6px 10px;background:rgba(127,127,127,.07);border-left:3px solid var(--accent,#5aa0ff)}
+.sc-card{border:1px solid var(--line);margin:0 0 10px;background:rgba(127,127,127,.03)}
+.sc-card > summary{cursor:pointer;list-style:none;padding:9px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font:600 14px var(--sans)}
+.sc-card > summary::-webkit-details-marker{display:none}
+.sc-card[open] > summary{border-bottom:1px solid var(--line);background:rgba(127,127,127,.06)}
+.sc-country{font:700 15px var(--sans)}
+.sc-badge{display:inline-block;padding:2px 7px;border-radius:3px;font:600 11px var(--mono);text-transform:uppercase}
+.sc-st-strike,.sc-st-escalation{background:rgba(224,72,72,.22);color:#ff8a8a;border:1px solid rgba(224,72,72,.45)}
+.sc-st-response{background:rgba(240,138,48,.22);color:#ffb36b;border:1px solid rgba(240,138,48,.45)}
+.sc-st-prep,.sc-st-threat{background:rgba(224,192,64,.20);color:#f0d878;border:1px solid rgba(224,192,64,.45)}
+.sc-pill{font:12px var(--mono);color:var(--muted)}
+.sc-body{padding:10px 12px}
+.sc-chain{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:0 0 12px}
+.sc-step{border:1px solid var(--line);padding:7px 9px;background:var(--panel);position:relative}
+.sc-step-h{font:700 12px/1.3 var(--sans);margin:0 0 4px;color:var(--accent,#7ab8ff)}
+.sc-step-d{font:11.5px/1.4 var(--sans);color:var(--muted);margin:0 0 5px}
+.sc-ev{margin:0;padding:0 0 0 14px;font:11.5px/1.4 var(--sans)}
+.sc-ev li{margin:0 0 3px}
+.sc-ev a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.sc-ev .sc-src{color:var(--muted);font:10.5px var(--mono)}
+.sc-hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:10px;margin:0 0 8px}
+.sc-hbox{border:1px solid var(--line);padding:8px 10px;background:var(--panel)}
+.sc-hbox h4{margin:0 0 6px;font:700 13px var(--sans);display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px}
+.sc-lown{display:inline-block;padding:1px 6px;border-radius:3px;background:rgba(224,192,64,.22);color:#e8c85a;font:600 11px var(--mono)}
+.sc-row{margin:0 0 8px}
+.sc-row-top{display:flex;justify-content:space-between;gap:8px;font:12.5px/1.35 var(--sans);margin:0 0 3px}
+.sc-pct{font:700 13px var(--mono);white-space:nowrap}
+.sc-bar{height:8px;background:rgba(127,127,127,.18);border-radius:4px;overflow:hidden;margin:0 0 3px}
+.sc-bar > i{display:block;height:100%;border-radius:4px}
+.sc-tone-escalation{background:#e04848}
+.sc-tone-deterrence{background:#3dcc8a}
+.sc-tone-pressure{background:#f08a30}
+.sc-sub{font:11px/1.4 var(--sans);color:var(--muted)}
+.sc-factors{margin:4px 0 0;font:11.5px/1.4 var(--sans)}
+.sc-factors summary{cursor:pointer;color:var(--accent,#5aa0ff)}
+.sc-up{color:#e06a6a}.sc-dn{color:#3dcc8a}
+.sc-method{margin:8px 0 0;font:12px/1.45 var(--sans);color:var(--muted)}
+.sc-method summary{cursor:pointer;color:var(--accent,#5aa0ff);font-weight:600}
+
 .about{border-left:2px solid var(--line);padding:2px 0 2px 8px;margin:0 0 6px}
 details.proof{margin:6px 0}
 details.proof summary{cursor:pointer;color:var(--accent,#5aa0ff);font:600 12px var(--sans)}
@@ -499,6 +542,1357 @@ figure.ch figcaption{font:11px var(--sans);color:var(--muted)}
 </section>
 </details>
 
+<section id="scenarios" class="sc-wrap">
+<h2>Прогноз развития и зависимости по странам (с % вероятности) <span class="small muted">(12 активных стран)</span></h2>
+<p class="sc-lead">Универсальный модуль отслеживает <b>любую страну мира</b>, в отношении которой за последние 14 суток зафиксированы угроза, подготовка или факт военной агрессии (удара/атаки). Каждое звено цепочки подтверждено ссылками на источники; проценты считаются от реальной исторической частоты похожих эпизодов в базе Контура с прозрачной поправкой на наблюдаемые признаки (сумма на каждой развилке = 100%).</p>
+<div class="sc-meta"><span>Расчёт: 2026-12-28 22:51:34 (Минск)</span><span>Окно: 14 сут</span><span>Архив Контура: 53 стран, 5059 кризисных материалов</span><span>Справка GDELT (2016–2026): 841 всплесков боевых событий, повтор за 7 сут — 79.0%, за 30 сут — 91.6%.</span></div>
+<details class="sc-card" open>
+<summary><span class="sc-country">Куба</span><span class="sc-badge sc-st-response">ответ</span><span class="sc-pill">сторона давления/удара: <b>США</b></span><span class="sc-pill">материалов за 14 сут: 193</span><span class="sc-pill">ведущий исход 7 сут: <b>53%</b> (В. Продолжение ударов атакующей стороны без военного ответа)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">1. Признаки подготовки (30)</div>
+<div class="sc-step-d">Переброска сил, авиации/заправщиков, развёртывание или требования об эвакуации</div>
+<ul class="sc-ev">
+<li><a href="https://ria.ru/20261228/kuba-2142027120.html" target="_blank" rel="noopener noreferrer">Американский самолет-заправщик заметили у Кубы</a> <span class="sc-src">[eu:ria.ru, 2026-12-28 17:28]</span></li>
+<li><a href="https://t.me/newsby_btrc/212996" target="_blank" rel="noopener noreferrer">❗️Сейчас к Кубе направляется в три раза больше самолетов-заправщиков ВВС США, в то время как еще два остаются в воздухе над Карибским бассей</a> <span class="sc-src">[tg:newsby_btrc, 2026-12-28 09:40]</span></li>
+<li><a href="https://dailymail.com/news/article-16396715/Trumps-force-Cuba-tensions-mount-Warship-place-US-invasion-looms.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490" target="_blank" rel="noopener noreferrer">Trump&#x27;s show of force off Cuba as tensions mount: Warship in place as US invasion looms</a> <span class="sc-src">[dailymail.co.uk, 2026-12-28 01:02]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (152)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://rg.ru/2026/12/28/kak-udary-ssha-izmenili-aviasoobshchenie-s-kuboj.html" target="_blank" rel="noopener noreferrer">Как удары США изменили авиасообщение с Кубой</a> <span class="sc-src">[rg.ru, 2026-12-28 18:57]</span></li>
+<li><a href="https://ansa.it/sito/notizie/economia/2026/12/28/lattacco-a-cuba-non-spaventa-i-mercati-sale-il-gas-con-il-rischio-droni_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html" target="_blank" rel="noopener noreferrer">L&#x27;attacco a Cuba non spaventa i mercati, sale il gas con il rischio droni</a> <span class="sc-src">[ansa.it, 2026-12-28 18:55]</span></li>
+<li><a href="https://standaard.be/buitenland/trump-bombardeerde-cuba-om-gesofisticeerde-drones-maar-zijn-eigen-beelden-vertellen-een-ander-verhaal/166797664.html" target="_blank" rel="noopener noreferrer">Trump bombardeerde Cuba om “gesofisticeerde” drones, maar zijn eigen beelden vertellen een ander verhaal</a> <span class="sc-src">[standaard.be, 2026-12-28 18:55]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">3. Ультиматум / сигнал (19)</div>
+<div class="sc-step-d">Прямое предупреждение, ультиматум или угроза усиления ударов</div>
+<ul class="sc-ev">
+<li><a href="https://ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">The Cuban drones that Trump claims threatened the US</a> <span class="sc-src">[ft.com, 2026-12-28 15:46]</span></li>
+<li><a href="https://news.by/news/v_mire/pentagon-prigrozil-kube-sokrushitelnoy-siloy-v-sluchae-otveta-na-udar-ssha" target="_blank" rel="noopener noreferrer">Пентагон пригрозил Кубе &quot;сокрушительной силой&quot; в случае ответа на удар США</a> <span class="sc-src">[news.by, 2026-12-28 07:49]</span></li>
+<li><a href="https://kyivindependent.com/trump-says-us-has-attacked-cuba-threatens-further-strikes" target="_blank" rel="noopener noreferrer">Trump threatens further strikes if Cuba responds to US attacks as Havana asserts &#x27;right to defend itself&#x27;</a> <span class="sc-src">[kyivindependent.com, 2026-12-28 07:34]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (17)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://tass.ru/mezhdunarodnaya-panorama/28462067" target="_blank" rel="noopener noreferrer">Лидер Кубы предостерег США от эскалации</a> <span class="sc-src">[tass.ru, 2026-12-28 18:45]</span></li>
+<li><a href="https://belta.by/world/view/glava-mid-kuby-zajavil-o-priostanovke-priema-deportatsionnyh-rejsov-iz-ssha-817561-2026" target="_blank" rel="noopener noreferrer">Глава МИД Кубы заявил о приостановке приема депортационных рейсов из США</a> <span class="sc-src">[belta.by-bpla, 2026-12-28 18:08]</span></li>
+<li><a href="https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine" target="_blank" rel="noopener noreferrer">Joint Chiefs chairman provides new details about Trump-ordered attack on alleged Cuban drone facility</a> <span class="sc-src">[defensescoop.com, 2026-12-28 18:22]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">5. Реакция третьих стран (18)</div>
+<div class="sc-step-d">Заявления и предупреждения внешних игроков (КНР, Иран, РФ, ЕС, ООН и др.)</div>
+<ul class="sc-ev">
+<li><a href="https://tass.ru/mezhdunarodnaya-panorama/28461911" target="_blank" rel="noopener noreferrer">Трамп: администрация США заранее уведомила Конгресс об ударе по Кубе</a> <span class="sc-src">[tass.ru, 2026-12-28 17:23]</span></li>
+<li><a href="https://belvpo.com/sovbez-oon-poka-ne-naznachil-zasedanie-po-situaczii-na-kube" target="_blank" rel="noopener noreferrer">Совбез ООН пока не назначил заседание по ситуации на Кубе</a> <span class="sc-src">[belvpo.com, 2026-12-28 16:34]</span></li>
+<li><a href="https://rg.ru/2026/12/28/v-kongresse-hotiat-nachat-proceduru-impichmenta-trampu-iz-za-udarov-po-kube.html" target="_blank" rel="noopener noreferrer">В конгрессе хотят начать процедуру импичмента Трампу из-за ударов по Кубе</a> <span class="sc-src">[rg.ru, 2026-12-28 16:10]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Куба»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов со стороны США.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Уже фиксируются ответные военные удары; Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН); Близость границ при резкой военной асимметрии сторон</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">46%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:46%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 42–49%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН); Близость границ при резкой военной асимметрии сторон</div>
+<div class="sc-dn"><b>Понижает:</b> Уже фиксируются ответные военные удары; Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Куба»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">53%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:53%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 49–56%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Уже фиксируются ответные военные удары; Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Близость границ при резкой военной асимметрии сторон; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Куба» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">3%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:3%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 2–5%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Уже фиксируются ответные военные удары; Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН); Близость границ при резкой военной асимметрии сторон</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">16%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:16%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 12–21%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН); Близость границ при резкой военной асимметрии сторон</div>
+<div class="sc-dn"><b>Понижает:</b> Уже фиксируются ответные военные удары; Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Куба»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">81%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:81%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 76–85%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Уже фиксируются ответные военные удары; Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Близость границ при резкой военной асимметрии сторон; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Куба» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card" open>
+<summary><span class="sc-country">Иран</span><span class="sc-badge sc-st-strike">удар / атака</span><span class="sc-pill">сторона давления/удара: <b>США</b></span><span class="sc-pill">материалов за 14 сут: 50</span><span class="sc-pill">ведущий исход 7 сут: <b>61%</b> (Б. Дипломатический / информационный ответ без военного удара)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">1. Признаки подготовки (15)</div>
+<div class="sc-step-d">Переброска сил, авиации/заправщиков, развёртывание или требования об эвакуации</div>
+<ul class="sc-ev">
+<li><a href="https://en.abna24.com/news/1906340/Iranian-Navy-reported-two-more-oil-tankers-hit-sea-mines-in-Strait" target="_blank" rel="noopener noreferrer">Iranian Navy reported two more oil tankers hit sea mines in Strait of Hormuz</a> <span class="sc-src">[en.abna24.com, 2026-12-27 09:58]</span></li>
+<li><a href="https://aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss" target="_blank" rel="noopener noreferrer">Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz</a> <span class="sc-src">[aljazeera, 2026-12-24 00:00]</span></li>
+<li><a href="https://tehrantimes.com/news/533410/Iran-rules-out-passage-of-warships-military-hardware-through" target="_blank" rel="noopener noreferrer">Iran rules out passage of warships, military hardware through Strait of Hormuz</a> <span class="sc-src">[tehrantimes.com, 2026-12-21 16:02]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (24)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://opex360.com/2026/12/28/des-chasseurs-bombardiers-americains-f-35-ont-vise-des-installations-militaires-a-la-havane" target="_blank" rel="noopener noreferrer">Des chasseurs-bombardiers américains F-35 ont visé des installations militaires à La Havane</a> <span class="sc-src">[opex360.com, 2026-12-28 11:52]</span></li>
+<li><a href="https://haber7.com/guncel/haber/3687940-burhanettin-duran-s-400-ve-f-35-onemli-bir-asamada" target="_blank" rel="noopener noreferrer">Burhanettin Duran: S-400 ve F-35 önemli bir aşamada!</a> <span class="sc-src">[haber7.com, 2026-12-25 13:01]</span></li>
+<li><a href="https://nypost.com/2026/12/22/world-news/iran-blames-us-for-rare-iraq-drone-strike-that-killed-3-iranians-and-an-iraqi" target="_blank" rel="noopener noreferrer">US blamed by Iran for rare drone strike in Iraq that killed 3 Iranians and Iraqi citizen</a> <span class="sc-src">[nypost.com, 2026-12-22 12:49]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">3. Ультиматум / сигнал (1)</div>
+<div class="sc-step-d">Прямое предупреждение, ультиматум или угроза усиления ударов</div>
+<ul class="sc-ev">
+<li><a href="https://topwar.ru/295778-jadernoj-programmy-malo-izrail-i-ssha-nashli-esche-odin-povod-dlja-udarov-po-iranu.html" target="_blank" rel="noopener noreferrer">Ядерной программы мало: Израиль и США нашли ещё один повод для ударов по Ирану</a> <span class="sc-src">[topwar.ru, 2026-12-24 07:23]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (5)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://news.by/news/v_mire/mid-irana-osudil-tochechnye-udary-ameriki-po-kube" target="_blank" rel="noopener noreferrer">МИД Ирана осудил точечные удары Америки по Кубе</a> <span class="sc-src">[news.by, 2026-12-28 07:39]</span></li>
+<li><a href="https://ru.irna.ir/news/86361329/%D0%A2%D0%B5%D0%B3%D0%B5%D1%80%D0%B0%D0%BD-%D1%80%D0%B5%D1%88%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BE%D1%81%D1%83%D0%B4%D0%B8%D0%BB-%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D1%83%D1%8E-%D0%B0%D0%B3%D1%80%D0%B5%D1%81%D1%81%D0%B8%D1%8E-%D0%A1%D0%A8%D0%90-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D0%9A%D1%83%D0%B1%D1%8B" target="_blank" rel="noopener noreferrer">Тегеран решительно осудил военную агрессию США против Кубы</a> <span class="sc-src">[ru.irna.ir, 2026-12-28 08:11]</span></li>
+<li><a href="https://tass.ru/mezhdunarodnaya-panorama/28454333" target="_blank" rel="noopener noreferrer">Иран объявил Военно-морские силы Австралии террористической организацией</a> <span class="sc-src">[tass.ru, 2026-12-25 12:22]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">5. Реакция третьих стран (7)</div>
+<div class="sc-step-d">Заявления и предупреждения внешних игроков (КНР, Иран, РФ, ЕС, ООН и др.)</div>
+<ul class="sc-ev">
+<li><a href="https://rg.ru/2026/12/28/iran-nazval-predlozhenie-ssha-o-peregovorah-podgotovkoj-pochvy-dlia-novoj-ataki.html" target="_blank" rel="noopener noreferrer">Иран назвал предложение США о переговорах &quot;подготовкой почвы для новой атаки&quot;</a> <span class="sc-src">[rg.ru, 2026-12-28 16:38]</span></li>
+<li><a href="https://tass.ru/mezhdunarodnaya-panorama/28440259" target="_blank" rel="noopener noreferrer">Иран заявил об уничтожении второго за день дрона США в районе Ормузского пролива</a> <span class="sc-src">[tass.ru, 2026-12-21 18:33]</span></li>
+<li><a href="https://en.abna24.com/news/1902032/Iran-called-for-legally-binding-verification-of-the-Biological" target="_blank" rel="noopener noreferrer">Iran called for legally binding verification of the Biological Weapons Convention</a> <span class="sc-src">[en.abna24.com, 2026-12-15 09:38]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Иран»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов со стороны США.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">61%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:61%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 57–64%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Иран»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">38%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:38%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 35–42%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Иран» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">2%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:2%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 1–3%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">26%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:26%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 22–31%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Иран»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">72%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:72%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 67–77%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Иран» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card">
+<summary><span class="sc-country">Россия</span><span class="sc-badge sc-st-strike">удар / атака</span><span class="sc-pill">сторона давления/удара: <b>Украина</b></span><span class="sc-pill">материалов за 14 сут: 388</span><span class="sc-pill">ведущий исход 7 сут: <b>61%</b> (Б. Дипломатический / информационный ответ без военного удара)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">1. Признаки подготовки (39)</div>
+<div class="sc-step-d">Переброска сил, авиации/заправщиков, развёртывание или требования об эвакуации</div>
+<ul class="sc-ev">
+<li><a href="https://vpk.name/news/1183152_pochemu_kitai_zaviduet_rossiiskim_samoletam-zapravshikam.html" target="_blank" rel="noopener noreferrer">Почему Китай завидует российским самолетам-заправщикам</a> <span class="sc-src">[vpk.name, 2026-12-27 21:00]</span></li>
+<li><a href="https://tvzvezda.ru/news/202612221033-x1Hmo.html" target="_blank" rel="noopener noreferrer">Мобильные огневые группы Каспийской флотилии отработали поиск морских целей</a> <span class="sc-src">[tvzvezda.ru, 2026-12-22 07:59]</span></li>
+<li><a href="https://kyivindependent.com/russias-hidden-draft-kremlin-already-conducting-forced-mobilization-monthly-losses-could-reach-100-000-in-2027-drone-chief-says" target="_blank" rel="noopener noreferrer">Russia&#x27;s &#x27;hidden&#x27; draft: Forced mobilization already underway, monthly losses could reach 100,000 in 2027, drone chief says</a> <span class="sc-src">[kyivindependent.com, 2026-12-19 18:08]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (340)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://rg.ru/2026/12/28/tyly-protivnika-koshmariat-nashi-drony.html" target="_blank" rel="noopener noreferrer">Новости СВО за 28 декабря: Российские дроны нанесли удары по тылам ВСУ</a> <span class="sc-src">[rg.ru, 2026-12-28 18:28]</span></li>
+<li><a href="https://topwar.ru/296020-gubernator-pri-raketnoj-atake-na-karachev-brjanskoj-oblasti-povrezhdeny-168-domov.html" target="_blank" rel="noopener noreferrer">Губернатор: при ракетной атаке на Карачев Брянской области повреждены 168 домов</a> <span class="sc-src">[topwar.ru, 2026-12-28 15:18]</span></li>
+<li><a href="https://focus.ua/voennye-novosti/779698-obstrel-hersona-povrezhden-greko-sofievskiy-hram" target="_blank" rel="noopener noreferrer">В Херсоне в результате российского обстрела пострадал Греко-Софиевский храм (фото)</a> <span class="sc-src">[focus.ua, 2026-12-28 14:52]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">3. Ультиматум / сигнал (5)</div>
+<div class="sc-step-d">Прямое предупреждение, ультиматум или угроза усиления ударов</div>
+<ul class="sc-ev">
+<li><a href="https://lenta.ru/news/2026/12/21/v-rossii-prigrozili-oreshnikom-za-ataki-vsu-na-krymskiy-most" target="_blank" rel="noopener noreferrer">В России пригрозили «Орешником» за атаки ВСУ на Крымский мост</a> <span class="sc-src">[lenta.ru, 2026-12-21 12:40]</span></li>
+<li><a href="https://tvzvezda.ru/news/20261219544-FhrJZ.html" target="_blank" rel="noopener noreferrer">Экс-глава ВМС ФРГ: Берлин не осознает, что уже пересек красную линию России</a> <span class="sc-src">[tvzvezda.ru, 2026-12-19 02:51]</span></li>
+<li><a href="https://foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit" target="_blank" rel="noopener noreferrer">Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys&#x27; Belarus exit</a> <span class="sc-src">[foxnews.com, 2026-12-18 00:57]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (17)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://t.me/SOF_news24/3100" target="_blank" rel="noopener noreferrer">📍 Ограничения использования воздушного пространства</a> <span class="sc-src">[tg:SOF_news24, 2026-12-28 18:34]</span></li>
+<li><a href="https://tvzvezda.ru/news/20261228209-P6u3F.html" target="_blank" rel="noopener noreferrer">Россия и Китай запросили экстренное заседание Совбеза ООН из-за Кубы</a> <span class="sc-src">[tvzvezda.ru, 2026-12-28 17:09]</span></li>
+<li><a href="https://t.me/newsby_btrc/212985" target="_blank" rel="noopener noreferrer">Польша и Румыния фактически уже втянулись в военные действия в Украине и должны осознавать неминуемые последствия такого шага, заявили в Слу</a> <span class="sc-src">[tg:newsby_btrc, 2026-12-28 08:50]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">5. Реакция третьих стран (7)</div>
+<div class="sc-step-d">Заявления и предупреждения внешних игроков (КНР, Иран, РФ, ЕС, ООН и др.)</div>
+<ul class="sc-ev">
+<li><a href="https://tvzvezda.ru/news/20261228209-P6u3F.html" target="_blank" rel="noopener noreferrer">Россия и Китай запросили экстренное заседание Совбеза ООН из-за Кубы</a> <span class="sc-src">[tvzvezda.ru, 2026-12-28 17:09]</span></li>
+<li><a href="https://vpk.name/news/1182324_mid_rossii_predupredil_ob_opasnosti_planov_es_po_militarizacii_arktiki.html" target="_blank" rel="noopener noreferrer">МИД России предупредил об опасности планов ЕС по милитаризации Арктики</a> <span class="sc-src">[vpk.name, 2026-12-23 21:00]</span></li>
+<li><a href="https://theaviationist.com/2026/12/20/france-orders-scalp-mk-ii-cruise-missile" target="_blank" rel="noopener noreferrer">France Orders SCALP Mk II Cruise Missile Development and Production</a> <span class="sc-src">[theaviationist.com, 2026-12-20 16:25]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Россия»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов со стороны Украина.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">61%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:61%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 57–64%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Россия»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">38%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:38%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 35–42%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Россия» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">2%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:2%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 1–3%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">26%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:26%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 22–31%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Россия»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">72%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:72%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 67–77%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Россия» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card">
+<summary><span class="sc-country">Украина</span><span class="sc-badge sc-st-strike">удар / атака</span><span class="sc-pill">сторона давления/удара: <b>Россия</b></span><span class="sc-pill">материалов за 14 сут: 215</span><span class="sc-pill">ведущий исход 7 сут: <b>61%</b> (Б. Дипломатический / информационный ответ без военного удара)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">1. Признаки подготовки (19)</div>
+<div class="sc-step-d">Переброска сил, авиации/заправщиков, развёртывание или требования об эвакуации</div>
+<ul class="sc-ev">
+<li><a href="https://t.me/texBPLA/4388" target="_blank" rel="noopener noreferrer">На Украине хотят создать &quot;москитные&quot; флотилии ПВО на основе морских дронов.</a> <span class="sc-src">[tg:texBPLA, 2026-12-23 10:16]</span></li>
+<li><a href="https://lenta.ru/news/2026/12/20/marochko-soobschil-o-perebroske-operatorov-bpla-vsu-v-zaporozhskoy-oblasti" target="_blank" rel="noopener noreferrer">Марочко сообщил о переброске операторов БПЛА ВСУ в Запорожской области</a> <span class="sc-src">[lenta.ru, 2026-12-19 22:38]</span></li>
+<li><a href="https://theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships" target="_blank" rel="noopener noreferrer">Russian attack on Ukrainian museum destroys three priceless 18th-century warships</a> <span class="sc-src">[theguardian.com, 2026-12-17 07:00]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (153)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://armyinform.com.ua/2026/12/28/blyzko-70-raket-vorog-gotuye-masovanyj-raketnyj-udar-u-najblyzhchi-48-godyn-genshtab-zsu" target="_blank" rel="noopener noreferrer">Близько 70 ракет: ворог готує масований ракетний удар у найближчі 48 годин — Генштаб ЗСУ</a> <span class="sc-src">[armyinform.com.ua, 2026-12-28 13:08]</span></li>
+<li><a href="https://tass.ru/proisshestviya/28460267" target="_blank" rel="noopener noreferrer">ВСУ атакуют дронами район промплощадки в Энергодаре и подъездную дорогу</a> <span class="sc-src">[tass.ru, 2026-12-28 10:49]</span></li>
+<li><a href="https://focus.ua/voennye-novosti/779601-obstrel-ukrainy-pod-udar-rf-popali-kiev-zaporozhe-nikolaev-odessa" target="_blank" rel="noopener noreferrer">Ночная атака дронов РФ: взрывы в Киеве, Запорожье и на юге, есть пострадавшие и пожары (фото)</a> <span class="sc-src">[focus.ua, 2026-12-28 07:02]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">3. Ультиматум / сигнал (3)</div>
+<div class="sc-step-d">Прямое предупреждение, ультиматум или угроза усиления ударов</div>
+<ul class="sc-ev">
+<li><a href="https://vpk.name/news/1182282_tolko_vozduh_sotryasaet_evropa_otvergla_ultimatum_kushnera_po_ukraine_politico_ssha.html" target="_blank" rel="noopener noreferrer">“Только воздух сотрясает”: Европа отвергла ультиматум Кушнера по Украине (Politico, США)</a> <span class="sc-src">[vpk.name, 2026-12-23 21:00]</span></li>
+<li><a href="https://focus.ua/voennye-novosti/779455-ogranicheniya-starlink-ilon-mask-obvinil-ukrainu-v-umyshlennom-narushenii-pravil-ispolzovaniya-sistemy" target="_blank" rel="noopener noreferrer">&quot;Не уважаю&quot;: Маск обвинил Украину в умышленном нарушении правил использования Starlink</a> <span class="sc-src">[focus.ua, 2026-12-24 23:15]</span></li>
+<li><a href="https://t.me/newsby_btrc/212131" target="_blank" rel="noopener noreferrer">❓ Почему украинские СМИ замалчивают роль Беларуси в обмене пленными и кто на самом деле не хочет видеть Минск за столом переговоров?</a> <span class="sc-src">[tg:newsby_btrc, 2026-12-17 02:23]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (7)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://rg.ru/2026/12/19/na-ukraine-prodolzhaiutsia-mobilizacionnye-oblavy-dorogi-perekryvaiut-bronetehnikoj.html" target="_blank" rel="noopener noreferrer">На Украине продолжаются мобилизационные облавы, дороги перекрывают бронетехникой</a> <span class="sc-src">[rg.ru, 2026-12-19 09:37]</span></li>
+<li><a href="https://t.me/newsby_btrc/212749" target="_blank" rel="noopener noreferrer">Трамп заявил, что США продадут странам НАТО перехватчики для Patriot с целью передачи Украине</a> <span class="sc-src">[tg:newsby_btrc, 2026-12-25 06:41]</span></li>
+<li><a href="https://ru.irna.ir/news/86356072/%D0%9B%D0%B5-%D0%9F%D0%B5%D0%BD-%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8-%D0%BE%D1%80%D1%83%D0%B6%D0%B8%D1%8F-%D0%BD%D0%B5-%D1%80%D0%B5%D1%88%D0%B0%D1%82-%D0%B8%D1%81%D1%85%D0%BE%D0%B4-%D0%BA%D0%BE%D0%BD%D1%84%D0%BB%D0%B8%D0%BA%D1%82%D0%B0-%D0%BD%D0%B0-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B5" target="_blank" rel="noopener noreferrer">Ле Пен: поставки оружия не решат исход конфликта на Украине</a> <span class="sc-src">[ru.irna.ir, 2026-12-21 10:16]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">5. Реакция третьих стран (39)</div>
+<div class="sc-step-d">Заявления и предупреждения внешних игроков (КНР, Иран, РФ, ЕС, ООН и др.)</div>
+<ul class="sc-ev">
+<li><a href="https://topwar.ru/295832-mask-obvinil-kongressmena-v-predatelstve-ssha-iz-za-starlink-i-ukrainy.html" target="_blank" rel="noopener noreferrer">Маск обвинил конгрессмена в предательстве США из-за Starlink и Украины</a> <span class="sc-src">[topwar.ru, 2026-12-25 03:54]</span></li>
+<li><a href="https://tvzvezda.ru/news/20261225053-vQyOu.html" target="_blank" rel="noopener noreferrer">Маск вступил в перепалку с конгрессменом из-за Starlink для Украины</a> <span class="sc-src">[tvzvezda.ru, 2026-12-24 21:53]</span></li>
+<li><a href="https://tass.ru/mezhdunarodnaya-panorama/28452171" target="_blank" rel="noopener noreferrer">Маск ответил конгрессмену на критику ограничения Starlink на Украине</a> <span class="sc-src">[tass.ru, 2026-12-24 21:40]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Украина»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов со стороны Россия.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">61%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:61%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 57–64%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Украина»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">38%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:38%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 35–42%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Украина» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">2%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:2%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 1–3%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">26%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:26%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 22–31%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Украина»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">72%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:72%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 67–77%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Украина» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card">
+<summary><span class="sc-country">США</span><span class="sc-badge sc-st-response">ответ</span><span class="sc-pill">сторона давления/удара: <b>Иран</b></span><span class="sc-pill">материалов за 14 сут: 147</span><span class="sc-pill">ведущий исход 7 сут: <b>56%</b> (В. Продолжение ударов атакующей стороны без военного ответа)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">1. Признаки подготовки (66)</div>
+<div class="sc-step-d">Переброска сил, авиации/заправщиков, развёртывание или требования об эвакуации</div>
+<ul class="sc-ev">
+<li><a href="https://defence-blog.com/three-u-s-warships-with-4000-aboard-spotted-in-thailand" target="_blank" rel="noopener noreferrer">Three U.S. warships with 4,000 aboard spotted in Thailand</a> <span class="sc-src">[defence-blog.com, 2026-12-26 13:08]</span></li>
+<li><a href="https://vpk.name/news/1182447_amerikanskii_esminec_zumwalt_poluchil_sistemu_puska_giperzvukovyh_raket__no_ne_sami_rakety.html" target="_blank" rel="noopener noreferrer">Американский эсминец Zumwalt получил систему пуска гиперзвуковых ракет — но не сами ракеты</a> <span class="sc-src">[vpk.name, 2026-12-23 21:00]</span></li>
+<li><a href="https://defence-industry.eu/lockheed-says-its-skunk-works-mdcx-software-controlled-mq-25a-stingray-drone-tanker-on-first-ferry-flight" target="_blank" rel="noopener noreferrer">Lockheed says its Skunk Works MDCX software controlled MQ-25A Stingray drone tanker on first ferry flight</a> <span class="sc-src">[defence-industry.eu, 2026-12-23 12:57]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (70)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://fakti.bg/world/1115518-chetiri-f-35a-nanesoha-udar-po-korabostroitelnica-v-havana" target="_blank" rel="noopener noreferrer">Четири F-35A нанесоха удар по корабостроителница в Хавана</a> <span class="sc-src">[fakti.bg, 2026-12-28 18:52]</span></li>
+<li><a href="https://onalert.gr/eksoplismoi/small-diameter-bombs-oi-eksypnes-vomves-pou-xrisimopoiisan-ta-amerikanika-f-35-stin-kouva/842663" target="_blank" rel="noopener noreferrer">Small Diameter Bombs: Οι «έξυπνες» βόμβες που χρησιμοποίησαν τα αμερικανικά F-35 στην Κούβα</a> <span class="sc-src">[onalert.gr, 2026-12-28 16:28]</span></li>
+<li><a href="https://topwar.ru/295998-tramp-pokazal-snimki-kubinskogo-oruzhija-stavshego-povodom-dlja-udara-ssha.html" target="_blank" rel="noopener noreferrer">Трамп показал снимки кубинского оружия, ставшего поводом для удара США</a> <span class="sc-src">[topwar.ru, 2026-12-28 08:50]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">3. Ультиматум / сигнал (4)</div>
+<div class="sc-step-d">Прямое предупреждение, ультиматум или угроза усиления ударов</div>
+<ul class="sc-ev">
+<li><a href="https://belvpo.com/senator-demokrat-prizval-zakonodatelej-polozhit-konecz-militarizmu-v-ssha" target="_blank" rel="noopener noreferrer">Сенатор-демократ призвал законодателей положить конец милитаризму в США</a> <span class="sc-src">[belvpo.com, 2026-12-28 18:43]</span></li>
+<li><a href="https://t.me/newsby_btrc/212817" target="_blank" rel="noopener noreferrer">❗️Вашингтон действует строго по собственной Стратегии национальной безопасности: США перекладывают конфликт на плечи Европы и делают всё, чт</a> <span class="sc-src">[tg:newsby_btrc, 2026-12-26 10:09]</span></li>
+<li><a href="https://ukdefencejournal.org.uk/britain-eyed-rafale-and-naval-typhoon-if-f-35b-was-axed" target="_blank" rel="noopener noreferrer">Britain eyed Rafale and naval Typhoon if F-35B was axed</a> <span class="sc-src">[ukdefencejournal.org.uk, 2026-12-18 13:15]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (5)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://belvpo.com/senator-demokrat-prizval-zakonodatelej-polozhit-konecz-militarizmu-v-ssha" target="_blank" rel="noopener noreferrer">Сенатор-демократ призвал законодателей положить конец милитаризму в США</a> <span class="sc-src">[belvpo.com, 2026-12-28 18:43]</span></li>
+<li><a href="https://t.me/rybar/85662" target="_blank" rel="noopener noreferrer">📝Полетов все больше📝</a> <span class="sc-src">[tg:rybar, 2026-12-28 06:36]</span></li>
+<li><a href="https://eadaily.com/ru/news/2026/12/22/kuveyt-podvergsya-atake-dronov" target="_blank" rel="noopener noreferrer">Кувейт подвергся атаке дронов: EADaily</a> <span class="sc-src">[eadaily.com, 2026-12-22 02:30]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">5. Реакция третьих стран (15)</div>
+<div class="sc-step-d">Заявления и предупреждения внешних игроков (КНР, Иран, РФ, ЕС, ООН и др.)</div>
+<ul class="sc-ev">
+<li><a href="https://belvpo.com/senator-demokrat-prizval-zakonodatelej-polozhit-konecz-militarizmu-v-ssha" target="_blank" rel="noopener noreferrer">Сенатор-демократ призвал законодателей положить конец милитаризму в США</a> <span class="sc-src">[belvpo.com, 2026-12-28 18:43]</span></li>
+<li><a href="https://topwar.ru/295716-jekspert-vsu-ne-smogut-ispolzovat-novuju-partiju-f-16-odobrennuju-kongressom-ssha.html" target="_blank" rel="noopener noreferrer">Эксперт: ВСУ не смогут использовать новую партию F-16, одобренную Конгрессом США</a> <span class="sc-src">[topwar.ru, 2026-12-23 06:10]</span></li>
+<li><a href="https://armyrecognition.com/news/aerospace-news/2026/u-s-senator-proposes-multiyear-jdam-guided-bomb-deal-to-boost-pentagon-munition-stocks" target="_blank" rel="noopener noreferrer">U.S. Senator Proposes Multiyear JDAM Guided-Bomb Deal to Boost Pentagon Munition Stocks</a> <span class="sc-src">[armyrecognition.com-aerospace, 2026-12-22 08:50]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «США»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов со стороны Иран.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">2%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:2%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 2–3%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Уже фиксируются ответные военные удары; Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">42%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:42%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 38–45%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Уже фиксируются ответные военные удары; Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «США»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">56%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:56%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 52–60%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Уже фиксируются ответные военные удары; Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «США» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">5%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:5%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 3–6%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Уже фиксируются ответные военные удары; Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">14%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:14%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 9–19%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Уже фиксируются ответные военные удары; Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «США»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">81%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:81%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 77–86%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Уже фиксируются ответные военные удары; Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «США» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card">
+<summary><span class="sc-country">Турция</span><span class="sc-badge sc-st-strike">удар / атака</span><span class="sc-pill">сторона давления/удара: <b>США</b></span><span class="sc-pill">материалов за 14 сут: 114</span><span class="sc-pill">ведущий исход 7 сут: <b>51%</b> (Б. Дипломатический / информационный ответ без военного удара)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">1. Признаки подготовки (2)</div>
+<div class="sc-step-d">Переброска сил, авиации/заправщиков, развёртывание или требования об эвакуации</div>
+<ul class="sc-ev">
+<li><a href="https://t.me/SOF_news24/2969" target="_blank" rel="noopener noreferrer">🇬🇷 Греция: развёртывание массового производства беспилотных систем на базе военных предприятий</a> <span class="sc-src">[tg:SOF_news24, 2026-12-17 14:40]</span></li>
+<li><a href="https://c4defence.com/en/som-b1-akinci-test-firing" target="_blank" rel="noopener noreferrer">SOM-B1 Destroys Target in Test Firing from Bayraktar AKINCI</a> <span class="sc-src">[c4defence.com, 2026-12-26 18:00]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (113)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://vpk.name/news/1182952_novyi_uroven_morskoi_voiny_turciya_pokazala_sinhronnye_udary_bpla_s_fregata.html" target="_blank" rel="noopener noreferrer">«Новый уровень морской войны»: Турция показала синхронные удары БПЛА с фрегата</a> <span class="sc-src">[vpk.name, 2026-12-27 21:00]</span></li>
+<li><a href="https://haber7.com/dunya/haber/3688255-yunan-basini-sordu-washington-duyurdu-f-35te-kilit-nasil-aciliyor" target="_blank" rel="noopener noreferrer">Yunan basını sordu, Washington duyurdu! F-35’te kilit nasıl açılıyor?</a> <span class="sc-src">[haber7.com, 2026-12-26 20:17]</span></li>
+<li><a href="https://topwar.ru/295866-novyj-uroven-morskoj-vojny-turcija-pokazala-sinhronnye-udary-bpla-s-fregata.html" target="_blank" rel="noopener noreferrer">«Новый уровень морской войны»: Турция показала синхронные удары БПЛА с фрегата</a> <span class="sc-src">[topwar.ru, 2026-12-25 14:09]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (1)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://tvzvezda.ru/news/20261215247-7N5YB.html" target="_blank" rel="noopener noreferrer">США и Турция достигли договоренностей о продаже Анкаре истребителей F-35</a> <span class="sc-src">[tvzvezda.ru, 2026-12-14 23:47]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Турция»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов со стороны США.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Зафиксирована переброска дополнительных сил/авиации/заправщиков</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">51%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:51%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 47–54%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Турция»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">48%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:48%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 44–52%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Турция» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">3%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:3%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 2–5%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Зафиксирована переброска дополнительных сил/авиации/заправщиков</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">19%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:19%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 14–24%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Турция»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">78%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:78%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 73–82%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Турция» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card">
+<summary><span class="sc-country">Китай</span><span class="sc-badge sc-st-strike">удар / атака</span><span class="sc-pill">материалов за 14 сут: 30</span><span class="sc-pill">ведущий исход 7 сут: <b>61%</b> (Б. Дипломатический / информационный ответ без военного удара)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">1. Признаки подготовки (15)</div>
+<div class="sc-step-d">Переброска сил, авиации/заправщиков, развёртывание или требования об эвакуации</div>
+<ul class="sc-ev">
+<li><a href="https://vpk.name/news/1183171_avianosec_shandun_pokinul_dok_na_puti_k_stels-istrebitelyam_j-35.html" target="_blank" rel="noopener noreferrer">Авианосец «Шаньдун» покинул док на пути к стелс-истребителям J-35</a> <span class="sc-src">[vpk.name, 2026-12-27 21:00]</span></li>
+<li><a href="https://nypost.com/2026/12/21/world-news/youtubers-sneak-tracker-onto-british-warship-in-bizarre-china-stunt" target="_blank" rel="noopener noreferrer">YouTubers sneak tracker onto British warship, attempt to sell location to China</a> <span class="sc-src">[nypost.com, 2026-12-21 11:40]</span></li>
+<li><a href="https://ukdefencejournal.org.uk/youtubers-claim-to-have-hid-tracker-aboard-british-aircraft-carrier" target="_blank" rel="noopener noreferrer">YouTubers claim to have hid tracker aboard British aircraft carrier</a> <span class="sc-src">[ukdefencejournal.org.uk, 2026-12-20 19:42]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (11)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://galaxiamilitar.es/la-fuerza-aerea-italiana-retira-sus-tornado-ecr-a-medida-que-la-mision-sead-se-traslada-al-f-35a" target="_blank" rel="noopener noreferrer">La Fuerza Aérea Italiana retira sus Tornado ECR a medida que la misión SEAD se traslada al F-35A</a> <span class="sc-src">[galaxiamilitar.es, 2026-12-28 09:00]</span></li>
+<li><a href="https://digi24.ro/stiri/un-avion-de-vanatoare-misterios-a-fost-surprins-in-zbor-in-china-beijingul-ar-putea-dezvolta-un-rival-pentru-f-35b-american-4095027" target="_blank" rel="noopener noreferrer">Un avion de vânătoare misterios a fost surprins în zbor în China. Beijingul ar putea dezvolta un rival pentru F-35B american</a> <span class="sc-src">[digi24.ro, 2026-12-25 20:56]</span></li>
+<li><a href="https://defenseromania.ro/industrie-de-apararechina-scoate-in-zbor-un-nou-avion-de-lupta-stealth-la-doi-ani-dupa-aparitia-j-36-si-j-50-ipoteza-unei-replici-la-f-35b-sau-a-unui-model-stealth-ieftin-pentru-export-653486.html" target="_blank" rel="noopener noreferrer">China scoate în zbor un nou avion de luptă stealth, la doi ani după apariția J-36 și J-50. Ipoteza unei replici la F-35B sau a unui model st</a> <span class="sc-src">[defenseromania.ro, 2026-12-23 08:35]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">3. Ультиматум / сигнал (1)</div>
+<div class="sc-step-d">Прямое предупреждение, ультиматум или угроза усиления ударов</div>
+<ul class="sc-ev">
+<li><a href="https://t.me/newsby_btrc/212946" target="_blank" rel="noopener noreferrer">Белый дом предупредил американский Конгресс о том, что законодательство, ограничивающее экспорт чипов в Китай, делает нападение Китая на Тай</a> <span class="sc-src">[tg:newsby_btrc, 2026-12-28 05:21]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (3)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://t.me/newsby_btrc/212946" target="_blank" rel="noopener noreferrer">Белый дом предупредил американский Конгресс о том, что законодательство, ограничивающее экспорт чипов в Китай, делает нападение Китая на Тай</a> <span class="sc-src">[tg:newsby_btrc, 2026-12-28 05:21]</span></li>
+<li><a href="https://t.me/newsby_btrc/212900" target="_blank" rel="noopener noreferrer">Военная операция против Кубы может обернуться для США &quot;непредсказуемыми последствиями&quot;, — заявил представитель МИД Китая Го Цзякунь, отметив</a> <span class="sc-src">[tg:newsby_btrc, 2026-12-27 11:06]</span></li>
+<li><a href="https://vpk.name/news/1180613_kitai_pervym_v_mire_poluchil_palubnyi_uchebnyi_samolet_jl-15.html" target="_blank" rel="noopener noreferrer">Китай первым в мире получил палубный учебный самолет JL-15</a> <span class="sc-src">[vpk.name, 2026-12-16 21:00]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">5. Реакция третьих стран (4)</div>
+<div class="sc-step-d">Заявления и предупреждения внешних игроков (КНР, Иран, РФ, ЕС, ООН и др.)</div>
+<ul class="sc-ev">
+<li><a href="https://t.me/newsby_btrc/212946" target="_blank" rel="noopener noreferrer">Белый дом предупредил американский Конгресс о том, что законодательство, ограничивающее экспорт чипов в Китай, делает нападение Китая на Тай</a> <span class="sc-src">[tg:newsby_btrc, 2026-12-28 05:21]</span></li>
+<li><a href="https://news.by/news/v_mire/kitay-predupredil-ssha-o-posledstviyakh-agressii-protiv-kuby" target="_blank" rel="noopener noreferrer">Китай предупредил США о последствиях агрессии против Кубы</a> <span class="sc-src">[news.by, 2026-12-27 07:00]</span></li>
+<li><a href="https://vpk.name/news/1181574_voennyi_razvorot_yaponii_s_atomnymi_submarinami_obostril_spor_s_kitaem.html" target="_blank" rel="noopener noreferrer">Военный разворот Японии с атомными субмаринами обострил спор с Китаем</a> <span class="sc-src">[vpk.name, 2026-12-20 21:00]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Китай»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов атакующей стороны.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">61%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:61%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 57–64%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Китай»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">38%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:38%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 35–42%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Китай» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">2%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:2%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 1–3%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">26%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:26%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 22–31%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Китай»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">72%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:72%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 67–77%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Китай» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card">
+<summary><span class="sc-country">Бельгия</span><span class="sc-badge sc-st-strike">удар / атака</span><span class="sc-pill">сторона давления/удара: <b>США</b></span><span class="sc-pill">материалов за 14 сут: 11</span><span class="sc-pill">ведущий исход 7 сут: <b>59%</b> (Б. Дипломатический / информационный ответ без военного удара)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">1. Признаки подготовки (2)</div>
+<div class="sc-step-d">Переброска сил, авиации/заправщиков, развёртывание или требования об эвакуации</div>
+<ul class="sc-ev">
+<li><a href="https://kyivpost.com/post/93932" target="_blank" rel="noopener noreferrer">Belgium Warns Defense Firms of Imminent Arson, Drone Threat</a> <span class="sc-src">[kyivpost.com, 2026-12-25 10:40]</span></li>
+<li><a href="https://rg.ru/2026/12/22/fiuzeliazhi-kak-durshlag-dyriavye-ukrainskie-f-16-zametili-v-belgii.html" target="_blank" rel="noopener noreferrer">Фюзеляжи как дуршлаг: дырявые украинские F-16 заметили в Бельгии</a> <span class="sc-src">[rg.ru, 2026-12-22 16:05]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (9)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://tass.ru/mezhdunarodnaya-panorama/28448489" target="_blank" rel="noopener noreferrer">Посол США пригрозил Бельгии финансовыми потерями при срыве контракта на F-35</a> <span class="sc-src">[tass.ru, 2026-12-23 20:23]</span></li>
+<li><a href="https://bastion-karpenko.ru/%d0%b1%d0%b5%d0%bb%d1%8c%d0%b3%d0%b8%d1%8f-%d0%b2%d0%bf%d0%b5%d1%80%d0%b2%d1%8b%d0%b5-%d0%be%d1%82%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d1%82-%d1%88%d0%b5%d1%81%d1%82%d1%8c-f-35-%d0%b2-%d1%81%d0%be%d1%81" target="_blank" rel="noopener noreferrer">БЕЛЬГИЯ ВПЕРВЫЕ ОТПРАВИТ ШЕСТЬ F-35 В СОСТАВЕ МИССИИ НАТО В ИСЛАНДИЮ В 2027 ГОДУ</a> <span class="sc-src">[bastion-karpenko.ru, 2026-12-23 15:01]</span></li>
+<li><a href="https://vpk.name/news/1181862_ssha_prigrozili_belgii_posledstviyami_iz-za_sryva_sdelki_po_f-35.html" target="_blank" rel="noopener noreferrer">США пригрозили Бельгии последствиями из-за срыва сделки по F-35</a> <span class="sc-src">[vpk.name, 2026-12-21 21:00]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">3. Ультиматум / сигнал (5)</div>
+<div class="sc-step-d">Прямое предупреждение, ультиматум или угроза усиления ударов</div>
+<ul class="sc-ev">
+<li><a href="https://tass.ru/mezhdunarodnaya-panorama/28448489" target="_blank" rel="noopener noreferrer">Посол США пригрозил Бельгии финансовыми потерями при срыве контракта на F-35</a> <span class="sc-src">[tass.ru, 2026-12-23 20:23]</span></li>
+<li><a href="https://vpk.name/news/1181862_ssha_prigrozili_belgii_posledstviyami_iz-za_sryva_sdelki_po_f-35.html" target="_blank" rel="noopener noreferrer">США пригрозили Бельгии последствиями из-за срыва сделки по F-35</a> <span class="sc-src">[vpk.name, 2026-12-21 21:00]</span></li>
+<li><a href="https://t.me/belta_telegramm/408914" target="_blank" rel="noopener noreferrer">Посол США пригрозил Бельгии последствиями в случае срыва контракта на покупку F-35</a> <span class="sc-src">[tg:belta_telegramm, 2026-12-21 18:53]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Бельгия»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов со стороны США.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">59%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:59%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 56–63%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе)</div>
+<div class="sc-dn"><b>Понижает:</b> Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Бельгия»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">40%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:40%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 36–43%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Бельгия» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">2%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:2%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 1–3%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Зафиксирована переброска дополнительных сил/авиации/заправщиков</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">25%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:25%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 21–30%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе)</div>
+<div class="sc-dn"><b>Понижает:</b> Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Бельгия»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">73%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:73%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 68–78%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Бельгия» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card">
+<summary><span class="sc-country">Беларусь</span><span class="sc-badge sc-st-strike">удар / атака</span><span class="sc-pill">сторона давления/удара: <b>США</b></span><span class="sc-pill">материалов за 14 сут: 12</span><span class="sc-pill">ведущий исход 7 сут: <b>72%</b> (Б. Дипломатический / информационный ответ без военного удара)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (5)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://news.by/news/politika/belarus-reshitelno-osudila-silovoe-vmeshatelstvo-ssha-protiv-kuby" target="_blank" rel="noopener noreferrer">Беларусь решительно осудила удары США по Кубе</a> <span class="sc-src">[news.by, 2026-12-28 14:12]</span></li>
+<li><a href="https://belvpo.com/belorussiya-vystupila-za-bezotlagatelnyj-sozyv-sovbeza-oon-po-kube" target="_blank" rel="noopener noreferrer">Белоруссия выступила за безотлагательный созыв Совбеза ООН по Кубе</a> <span class="sc-src">[belvpo.com, 2026-12-28 14:23]</span></li>
+<li><a href="https://onalert.gr/kosmos/tourkia/s-400-nea-senaria-gia-ti-metavivasi-ton-tourkikon-systimaton-se-algeria-i-aithiopia/842454" target="_blank" rel="noopener noreferrer">S-400: Νέα σενάρια για τη μεταβίβαση των τουρκικών συστημάτων σε Αλγερία ή Αιθιοπία</a> <span class="sc-src">[onalert.gr, 2026-12-27 05:39]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">3. Ультиматум / сигнал (4)</div>
+<div class="sc-step-d">Прямое предупреждение, ультиматум или угроза усиления ударов</div>
+<ul class="sc-ev">
+<li><a href="https://nypost.com/2026/12/18/world-news/lukashenko-threatens-to-fire-russian-oreshnik-missile-after-witkoff-kushner-left-belarus-prisoner-swap" target="_blank" rel="noopener noreferrer">Lukashenko threatens to fire Russian Oreshnik missile after Witkoff, Kushner left Belarus prisoner swap</a> <span class="sc-src">[nypost.com, 2026-12-18 05:30]</span></li>
+<li><a href="https://news.by/news/politika/che-za-lukashenko-prigrozil-zadeystvovat-oreshnik-i-mobilizovat-okolo-700-tys-chelovek" target="_blank" rel="noopener noreferrer">Че за?.. Лукашенко пригрозил задействовать &quot;Орешник&quot; и мобилизовать около 700 тыс. человек</a> <span class="sc-src">[news.by, 2026-12-17 22:43]</span></li>
+<li><a href="https://focus.ua/voennye-novosti/778660-aleksandr-lukashenko-prigrozil-nato-nastupleniem-i-oreshnikom" target="_blank" rel="noopener noreferrer">Лукашенко пригрозил Европе &quot;Орешником&quot; и не исключил возможного наступления через Беларусь</a> <span class="sc-src">[focus.ua, 2026-12-17 13:10]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (3)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://belta.by/politics/view/posolstvo-belarusi-v-gavane-funktsioniruet-v-obychnom-rezhime-mid-817537-2026" target="_blank" rel="noopener noreferrer">Посольство Беларуси в Гаване функционирует в обычном режиме - МИД</a> <span class="sc-src">[belta.by-bpla, 2026-12-28 16:49]</span></li>
+<li><a href="https://belvpo.com/belorussiya-vystupila-za-bezotlagatelnyj-sozyv-sovbeza-oon-po-kube" target="_blank" rel="noopener noreferrer">Белоруссия выступила за безотлагательный созыв Совбеза ООН по Кубе</a> <span class="sc-src">[belvpo.com, 2026-12-28 14:23]</span></li>
+<li><a href="https://vpk.name/news/1181329_lukashenko_ugrozhal_zapustit_oreshnik_cherez_neskolko_chasov_posle_otezda_amerikanskih_poslannikov_iz_belorussii_fox_news_ssha.html" target="_blank" rel="noopener noreferrer">Лукашенко угрожал запустить &quot;Орешник&quot; через несколько часов после отъезда американских посланников из Белоруссии (Fox News, США)</a> <span class="sc-src">[vpk.name, 2026-12-20 21:00]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">5. Реакция третьих стран (1)</div>
+<div class="sc-step-d">Заявления и предупреждения внешних игроков (КНР, Иран, РФ, ЕС, ООН и др.)</div>
+<ul class="sc-ev">
+<li><a href="https://gp.by/novosti/obshchestvo/senator-aleksandr-lyakhov-prezident-pryamo-skazal-chto-trud-kazhdogo-belorusa-segodnya-ukreplyaet-shch-1657818" target="_blank" rel="noopener noreferrer">Сенатор Александр Ляхов: «Президент прямо сказал, что труд каждого белоруса сегодня укрепляет щит безопасности государства»</a> <span class="sc-src">[gp.by, 2026-12-17 14:20]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Беларусь»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов со стороны США.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">72%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:72%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 68–75%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Беларусь»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">27%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:27%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 24–31%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Беларусь» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">2%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:2%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 1–4%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">37%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:37%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 32–41%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Беларусь»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">61%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:61%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 56–66%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Острая дипломатическая реакция третьих стран (Китай, Иран, РФ, ЕС, ООН)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Беларусь» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card">
+<summary><span class="sc-country">Ирак</span><span class="sc-badge sc-st-strike">удар / атака</span><span class="sc-pill">материалов за 14 сут: 16</span><span class="sc-pill">ведущий исход 7 сут: <b>51%</b> (Б. Дипломатический / информационный ответ без военного удара)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">1. Признаки подготовки (5)</div>
+<div class="sc-step-d">Переброска сил, авиации/заправщиков, развёртывание или требования об эвакуации</div>
+<ul class="sc-ev">
+<li><a href="https://dronexl.co/2026/12/24/iraq-tests-anti-drone-system-defence-industries-commission" target="_blank" rel="noopener noreferrer">Iraq Says Anti-Drone System Passed Trials as Drones Hit Tankers</a> <span class="sc-src">[dronexl.co, 2026-12-24 15:27]</span></li>
+<li><a href="https://aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss" target="_blank" rel="noopener noreferrer">Drone attacks target three oil tankers near Basra, Iraq halts oil exports</a> <span class="sc-src">[aljazeera, 2026-12-23 19:50]</span></li>
+<li><a href="https://cyprus-mail.com/2026/12/15/drone-hits-tanker-near-iraqs-basra-oil-port" target="_blank" rel="noopener noreferrer">Drone hits tanker near Iraq’s Basra oil port</a> <span class="sc-src">[cyprus-mail.com, 2026-12-15 16:54]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (13)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://cyprusnews.eu/cnn-kosmos/iraqi-pm-tells-us-not-to-use-country-for-attacks-against-neighbors-after-lethal-drone-strike" target="_blank" rel="noopener noreferrer">Iraqi PM tells US not to use country for attacks against neighbors after lethal drone strike</a> <span class="sc-src">[cyprusnews.eu, 2026-12-22 16:13]</span></li>
+<li><a href="https://ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">Three Iranians killed in drone strike in Iraq</a> <span class="sc-src">[ft.com, 2026-12-22 13:18]</span></li>
+<li><a href="https://ru.irna.ir/news/86356811/%D0%9A%D0%B0%D1%82%D0%B0%D0%B8%D0%B1-%D0%A1%D0%B5%D0%B9%D0%B8%D0%B4-%D0%B0%D1%88-%D0%A8%D1%83%D1%85%D0%B0%D0%B4%D0%B0-%D0%BE%D1%81%D1%83%D0%B4%D0%B8%D0%BB%D0%B0-%D1%83%D0%B4%D0%B0%D1%80-%D0%91%D0%9F%D0%9B%D0%90-%D0%B2-%D0%B8%D1%80%D0%B0%D0%BA%D1%81%D0%BA%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B2%D0%B8%D0%BD%D1%86%D0%B8%D0%B8" target="_blank" rel="noopener noreferrer">«Катаиб Сейид аш-Шухада» осудила удар БПЛА в иракской провинции Ди-Кар</a> <span class="sc-src">[ru.irna.ir, 2026-12-22 10:26]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (1)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://fakti.bg/world/1112984-irak-izze-181-drona-pri-natiska-sreshtu-kataib-hizbula" target="_blank" rel="noopener noreferrer">Ирак иззе 181 дрона при натиска срещу Катаиб Хизбула</a> <span class="sc-src">[fakti.bg, 2026-12-19 12:37]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Ирак»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов атакующей стороны.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Зафиксирована переброска дополнительных сил/авиации/заправщиков</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">51%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:51%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 47–54%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Ирак»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">48%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:48%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 44–52%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Ирак» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">3%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:3%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 2–5%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Зафиксирована переброска дополнительных сил/авиации/заправщиков</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">19%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:19%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 14–24%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Ирак»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">78%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:78%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 73–82%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Ирак» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card">
+<summary><span class="sc-country">Польша</span><span class="sc-badge sc-st-strike">удар / атака</span><span class="sc-pill">материалов за 14 сут: 17</span><span class="sc-pill">ведущий исход 7 сут: <b>51%</b> (Б. Дипломатический / информационный ответ без военного удара)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">1. Признаки подготовки (3)</div>
+<div class="sc-step-d">Переброска сил, авиации/заправщиков, развёртывание или требования об эвакуации</div>
+<ul class="sc-ev">
+<li><a href="https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea" target="_blank" rel="noopener noreferrer">Polish fighter jets intercept Russian aircraft over Baltic Sea</a> <span class="sc-src">[kyivindependent.com, 2026-12-26 17:04]</span></li>
+<li><a href="https://c4defence.com/en/poland-11th-rotation-bayraktar-tb2" target="_blank" rel="noopener noreferrer">Poland Begins Operational Flights with Bayraktar TB2 in Türkiye</a> <span class="sc-src">[c4defence.com, 2026-12-14 12:42]</span></li>
+<li><a href="https://defence-industry.eu/poland-orders-quantum-systems-vector-ai-reconnaissance-drones-after-military-trials" target="_blank" rel="noopener noreferrer">Poland orders Quantum Systems’ Vector AI reconnaissance drones after military trials</a> <span class="sc-src">[defence-industry.eu, 2026-12-14 09:35]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (13)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://rg.ru/2026/12/28/gubernator-stavropolia-rasskazal-o-kompensaciiah-posle-ataki-bpla-na-nevinnomyssk.html" target="_blank" rel="noopener noreferrer">Губернатор Ставрополья рассказал о компенсациях после атаки БПЛА на Невинномысск</a> <span class="sc-src">[rg.ru, 2026-12-28 13:36]</span></li>
+<li><a href="https://eadaily.com/ru/news/2026/12/28/promzona-v-stavropolskom-krae-podverglas-atake-dronov" target="_blank" rel="noopener noreferrer">Промзона в Ставропольском крае подверглась атаке дронов: EADaily</a> <span class="sc-src">[eadaily.com, 2026-12-28 05:00]</span></li>
+<li><a href="https://tass.ru/proisshestviya/28458325" target="_blank" rel="noopener noreferrer">Под Невинномысском отражают атаку БПЛА на промзону</a> <span class="sc-src">[tass.ru, 2026-12-28 01:25]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (3)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://tvzvezda.ru/news/20261228209-sj1n4.html" target="_blank" rel="noopener noreferrer">Путин: российский дрон не мог залететь на территорию Польши</a> <span class="sc-src">[tvzvezda.ru, 2026-12-28 16:46]</span></li>
+<li><a href="https://rg.ru/2026/12/21/reg-ufo/pozhar-v-chastnom-dome-i-rabota-pvo-chto-izvestno-ob-atake-bpla-na-stavropole.html" target="_blank" rel="noopener noreferrer">Пожар в частном доме и работа ПВО: Что известно об атаке БПЛА на Ставрополье</a> <span class="sc-src">[rg.ru, 2026-12-21 07:47]</span></li>
+<li><a href="https://rg.ru/2026/12/17/reg-skfo/gubernator-vladimirov-sily-pvo-otrazili-vozdushnuiu-ataku-na-stavropolskij-kraj.html" target="_blank" rel="noopener noreferrer">Губернатор Владимиров: Силы ПВО отразили воздушную атаку на Ставропольский край</a> <span class="sc-src">[rg.ru, 2026-12-17 03:35]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Польша»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов атакующей стороны.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Зафиксирована переброска дополнительных сил/авиации/заправщиков</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">51%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:51%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 47–54%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Польша»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">48%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:48%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 44–52%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Польша» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">3%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:3%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 2–5%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Зафиксирована переброска дополнительных сил/авиации/заправщиков</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">19%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:19%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 14–24%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Польша»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">78%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:78%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 73–82%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Зафиксирована переброска дополнительных сил/авиации/заправщиков; Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Польша» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-card">
+<summary><span class="sc-country">Йемен</span><span class="sc-badge sc-st-strike">удар / атака</span><span class="sc-pill">материалов за 14 сут: 10</span><span class="sc-pill">ведущий исход 7 сут: <b>64%</b> (Б. Дипломатический / информационный ответ без военного удара)</span></summary>
+<div class="sc-body">
+<div class="sc-chain">
+<div class="sc-step">
+<div class="sc-step-h">2. Удар / военное действие (10)</div>
+<div class="sc-step-d">Зафиксированный военный удар, атака авиации/БПЛА/ракет по объектам</div>
+<ul class="sc-ev">
+<li><a href="https://theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz" target="_blank" rel="noopener noreferrer">Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz</a> <span class="sc-src">[theguardian.com, 2026-12-26 16:23]</span></li>
+<li><a href="https://cyprus-mail.com/2026/12/26/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says" target="_blank" rel="noopener noreferrer">Seven killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, government says</a> <span class="sc-src">[cyprus-mail.com, 2026-12-26 15:29]</span></li>
+<li><a href="https://en.abna24.com/news/1905698/Yemen-says-Saudi-Arabia-carried-out-135-airstrikes-missile-attacks" target="_blank" rel="noopener noreferrer">Yemen says Saudi Arabia carried out 135 airstrikes, missile attacks in 24 hours</a> <span class="sc-src">[en.abna24.com, 2026-12-26 06:20]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">3. Ультиматум / сигнал (1)</div>
+<div class="sc-step-d">Прямое предупреждение, ультиматум или угроза усиления ударов</div>
+<ul class="sc-ev">
+<li><a href="https://cyprus-mail.com/2026/12/26/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says" target="_blank" rel="noopener noreferrer">Seven killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, government says</a> <span class="sc-src">[cyprus-mail.com, 2026-12-26 15:29]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">4. Реакция атакованной стороны (1)</div>
+<div class="sc-step-d">Позиция руководства, приведение сил в готовность, ограничения или ответные меры</div>
+<ul class="sc-ev">
+<li><a href="https://cyprus-mail.com/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah" target="_blank" rel="noopener noreferrer">Saudi-led coalition says Houthi drone struck gas company in Jeddah</a> <span class="sc-src">[cyprus-mail.com, 2026-12-20 10:32]</span></li>
+</ul>
+</div>
+<div class="sc-step">
+<div class="sc-step-h">6. Ключевая развилка</div>
+<div class="sc-step-d">Ключевая развилка для «Йемен»: ответит ли сторона военным ударом, ограничится дипломатическим ответом без удара или последует продолжение ударов атакующей стороны.</div>
+</div>
+</div>
+<div class="sc-hgrid">
+<div class="sc-hbox">
+<h4><span>Горизонт 7 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-04</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">1%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:1%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 1% · диапазон оценки: 1–2%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 7 сут (до 2027-01-04) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">64%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:64%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 80% · диапазон оценки: 60–68%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Йемен»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">35%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:35%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 19% · диапазон оценки: 31–39%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 7 сут (до 2027-01-04) зафиксированы повторные военные удары по «Йемен» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+<div class="sc-hbox">
+<h4><span>Горизонт 30 суток</span><span class="sc-pill">база N=443, сверка до 2027-01-27</span></h4>
+<div class="sc-row">
+<div class="sc-row-top"><span>А. Военный ответ атакованной стороны</span><span class="sc-pct">3%</span></div>
+<div class="sc-bar"><i class="sc-tone-escalation" style="width:3%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 3% · диапазон оценки: 1–4%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div class="sc-dn"><b>Понижает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе)</div>
+<div><b>Считается сбывшимся, если:</b> В новостях Контура за 30 сут (до 2027-01-27) подтверждён ответный военный удар (ракеты, БПЛА, диверсия по силам/базам атакующей стороны).</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>Б. Дипломатический / информационный ответ без военного удара</span><span class="sc-pct">29%</span></div>
+<div class="sc-bar"><i class="sc-tone-deterrence" style="width:29%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 47% · диапазон оценки: 24–34%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе)</div>
+<div class="sc-dn"><b>Понижает:</b> Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) нет подтверждённых ответных военных ударов и нет новой волны ударов по «Йемен»; реакция ограничена заявлениями, ООН и санкциями.</div>
+</details>
+</div>
+<div class="sc-row">
+<div class="sc-row-top"><span>В. Продолжение ударов атакующей стороны без военного ответа</span><span class="sc-pct">68%</span></div>
+<div class="sc-bar"><i class="sc-tone-pressure" style="width:68%"></i></div>
+<div class="sc-sub">Базовая частота по истории: 50% · диапазон оценки: 64–73%</div>
+<details class="sc-factors"><summary>Что влияет на % и критерий сверки</summary>
+<div class="sc-up"><b>Повышает:</b> Жёсткий ультиматум атакующей стороны (угроза кратно усилить удар при ответе); Публичный отказ руководства от уступок и жёсткая риторика; Подтверждены удары по военной инфраструктуре (базы, склады, верфи, ПВО); Высокая плотность подтверждённых сообщений о кризисе (≥10 публикаций)</div>
+<div><b>Считается сбывшимся, если:</b> За 30 сут (до 2027-01-27) зафиксированы повторные военные удары по «Йемен» (≥2 подтверждённых эпизодов/дней) без ответного удара по атакующей стороне.</div>
+</details>
+</div>
+</div>
+</div>
+</div></details>
+<details class="sc-method"><summary>Как считаются проценты (простыми словами)</summary><p>Карточка создаётся автоматически для любой страны мира, по которой за последние 14 суток в базе Контура зафиксированы угроза, подготовка или факт военной агрессии (удар/атака). Базовая вероятность каждого исхода считается по реальной частоте похожих исторических эпизодов в архиве Контура (2023–2026, с шагом не чаще 14 суток, чтобы один сюжет не считался дважды), затем корректируется по наблюдаемым признакам (переброска сил, ультиматум, отказ от уступок, удары по военной инфраструктуре, реакция третьих стран) и нормируется строго к сумме 100%. Каждое звено цепочки подтверждено прямыми ссылками на источники; источники с пометкой iid_only исключены.</p><p><b>Цвета полос:</b> красный — военный ответ или начало удара (эскалация); зелёный — сдерживание, дипломатия без военного удара или деэскалация; оранжевый — продолжение ударов атакующей стороны без военного ответа.</p></details>
+</section>
 
 <div class="filters" id="filters">
   <span class="chip on" data-f="all">все типы</span>
