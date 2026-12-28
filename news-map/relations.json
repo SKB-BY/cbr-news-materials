@@ -85,7 +85,7 @@
 "to": "ent_28fea1c77915c37a",
 "type": "применение",
 "event_date": null,
-"evidence_count": 273,
+"evidence_count": 274,
 "evidence": [
 {
 "url": "https://t.me/mod_russia/70355",
@@ -525,12 +525,17 @@
 "to": "ent_b677547c4bb180c5",
 "type": "применение",
 "event_date": null,
-"evidence_count": 33,
+"evidence_count": 34,
 "evidence": [
 {
 "url": "https://belvpo.com/glava-pentagona-rasskazal-podrobnosti-udarov-ssha-po-kube",
 "published_at": "2026-12-28T08:03:31Z",
 "quote": "Глава Пентагона рассказал подробности ударов США по Кубе"
+},
+{
+"url": "https://news.by/news/v_mire/pentagon-prigrozil-kube-sokrushitelnoy-siloy-v-sluchae-otveta-na-udar-ssha",
+"published_at": "2026-12-28T07:49:04Z",
+"quote": "Пентагон пригрозил Кубе \"сокрушительной силой\" в случае ответа на удар США"
 },
 {
 "url": "https://focus.ua/voennye-novosti/779608-ssha-nanesli-udar-po-kube-tramp-zayavil-ob-unichtozhenii-bpla-i-raket-podrobnosti",
@@ -546,11 +551,6 @@
 "url": "https://defence-industry.eu/hegseth-says-pentagon-has-ordered-30000-drones-under-1-billion-bet-plans-autonomous-warfare-command",
 "published_at": "2026-12-16T21:11:21Z",
 "quote": "“The Pentagon used to move in years,” Hegseth said."
-},
-{
-"url": "https://t.me/uav_tech/37673",
-"published_at": "2026-12-16T18:24:50Z",
-"quote": "❗️❗️❗️ Иранские беспилотники поставили Пентагон перед неприятной реальностью Шеф Пентагона пират Хегсет признал, что американская военная стратегия столкнулась с серьёзной проблемой: США вынуждены тратить миллионы долларов на уничтожение ир"
 }
 ],
 "sentiment": {
@@ -18255,6 +18255,36 @@
 }
 },
 {
+"id": "rel_6a3d7dc817895849",
+"from": "ent_8fb86f78250fd022",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://t.me/newsby_btrc/213001",
+"published_at": "2026-12-28T10:39:02Z",
+"quote": "Лидеры обсудили двустороннюю торговлю, диалог с Евросоюзом, ситуацию вокруг Украины и американские удары по Кубе."
+},
+{
+"url": "https://israeldefense.co.il/en/node/73758",
+"published_at": "2026-12-07T00:00:00Z",
+"quote": "Dan Arkin | 07/12/2026 Photo: Courtesy of Natochannel / Public domain via Wikimedia Commons Amid escalating fighting in Ukraine and ongoing Russian strikes, the European Union has…"
+},
+{
+"url": "https://news.err.ee/1610210335/expert-us-hopes-to-reach-peace-deal-faster-by-praising-putin",
+"published_at": "2026-11-29T06:43:00Z",
+"quote": "He believes Russia is trying to destroy Ukraine's economy and make supporting the country too heavy a burden for the European Union."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_187d52b53f3dea92",
 "from": "ent_b0bba4c8f275ffd0",
 "to": "ent_14d1757585b55c53",
@@ -28057,31 +28087,6 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_6a3d7dc817895849",
-"from": "ent_8fb86f78250fd022",
-"to": "ent_76aae9f116d88191",
-"type": "применение",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://israeldefense.co.il/en/node/73758",
-"published_at": "2026-12-07T00:00:00Z",
-"quote": "Dan Arkin | 07/12/2026 Photo: Courtesy of Natochannel / Public domain via Wikimedia Commons Amid escalating fighting in Ukraine and ongoing Russian strikes, the European Union has…"
-},
-{
-"url": "https://news.err.ee/1610210335/expert-us-hopes-to-reach-peace-deal-faster-by-praising-putin",
-"published_at": "2026-11-29T06:43:00Z",
-"quote": "He believes Russia is trying to destroy Ukraine's economy and make supporting the country too heavy a burden for the European Union."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -112827,6 +112832,66 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_8c1f254e7d956ba4",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_ad059cb3b3af6951",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://news.by/news/v_mire/pentagon-prigrozil-kube-sokrushitelnoy-siloy-v-sluchae-otveta-na-udar-ssha",
+"published_at": "2026-12-28T07:49:04Z",
+"quote": "Пентагон пригрозил Кубе \"сокрушительной силой\" в случае ответа на удар США"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_ae3d840ad283fdf3",
+"from": "ent_8fb86f78250fd022",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/newsby_btrc/213001",
+"published_at": "2026-12-28T10:39:02Z",
+"quote": "Лидеры обсудили двустороннюю торговлю, диалог с Евросоюзом, ситуацию вокруг Украины и американские удары по Кубе."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_65038b262584670e",
+"from": "ent_8fb86f78250fd022",
+"to": "ent_ad059cb3b3af6951",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/newsby_btrc/213001",
+"published_at": "2026-12-28T10:39:02Z",
+"quote": "Лидеры обсудили двустороннюю торговлю, диалог с Евросоюзом, ситуацию вокруг Украины и американские удары по Кубе."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 }
 ]
