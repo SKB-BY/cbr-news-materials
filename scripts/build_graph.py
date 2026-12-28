@@ -567,7 +567,30 @@ def build(roots):
                     f"Стадия: {_card.get('stage','')}; 7 сут: {_top7.get('title','')} ({_top7.get('prob_pct',0)}%); "
                     f"материалов за 14 сут: {_card.get('items_14d',0)}"
                 )
+                # t197u-w3: ОИ, сферы, число доменов и даты по опубликованным материалам сценария
+                _sc_ev = {}
+                for _ch in _card.get("chain") or []:
+                    for _ev in _ch.get("evidence") or []:
+                        if isinstance(_ev, dict) and str(_ev.get("url") or "").startswith("http"):
+                            _sc_ev.setdefault(_ev["url"], _ev)
+                _sc_list = []
+                _asof = datetime.strptime(_sc_d["as_of"], "%Y-%m-%d") if _sc_d.get("as_of") else datetime.now(MINSK).replace(tzinfo=None)
+                for _u, _ev in _sc_ev.items():
+                    _day = ""
+                    _m = re.match(r"(\d{2})\.(\d{2}) ", str(_ev.get("published_at") or ""))
+                    if _m:
+                        try:
+                            _dt = datetime(_asof.year, int(_m.group(2)), int(_m.group(1)))
+                            if _dt.date() > _asof.date():
+                                _dt = datetime(_asof.year - 1, int(_m.group(2)), int(_m.group(1)))
+                            _day = _dt.strftime("%Y-%m-%d")
+                        except ValueError:
+                            pass
+                    _sc_list.append([_u, _day, _ev.get("title") or ""])
+                _sc_meta = ev_meta(_sc_list)
+                _sc_meta["oi"] = sorted(set(_sc_meta["oi"]) | {str(_ev["oi_code"]) for _ev in _sc_ev.values() if _ev.get("oi_code")})
                 edges.append(dict(
+                    **_sc_meta,
                     id="sc:%d" % _ci,
                     s=_aid,
                     t=_tid,

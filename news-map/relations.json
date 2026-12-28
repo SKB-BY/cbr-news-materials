@@ -5,8 +5,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 1323,
+"evidence_count": 1324,
 "evidence": [
+{
+"url": "https://eadaily.com/ru/news/2026/12/29/sily-pvo-sbili-29-dronov-nad-regionami-rossii",
+"published_at": "2026-12-29T01:00:00Z",
+"quote": "Фото: Евгений Биятов / РИА Новости Средства ПВО уничтожили 29 беспилотных летательных аппаратов ВСУ над территорией России за день, сообщили журналистам в Минобороны РФ."
+},
 {
 "url": "https://t.me/Belarus_VPO/91332",
 "published_at": "2026-12-28T20:34:01Z",
@@ -26,11 +31,6 @@
 "url": "https://tvzvezda.ru/news/20261228172-MTNeK.html",
 "published_at": "2026-12-28T15:29:27Z",
 "quote": "Расчеты БПЛА и артиллерии уничтожили пехоту ВСУ в районе Камышевахи"
-},
-{
-"url": "https://t.me/nm_dnr/16387",
-"published_at": "2026-12-28T15:02:36Z",
-"quote": "📹238 гвардейская артиллерийская бригада поразила антенну БПЛА ВСУ"
 }
 ],
 "sentiment": {
@@ -45,8 +45,13 @@
 "to": "ent_28fea1c77915c37a",
 "type": "применение",
 "event_date": null,
-"evidence_count": 376,
+"evidence_count": 377,
 "evidence": [
+{
+"url": "https://eadaily.com/ru/news/2026/12/29/sily-pvo-sbili-29-dronov-nad-regionami-rossii",
+"published_at": "2026-12-29T01:00:00Z",
+"quote": "Фото: Евгений Биятов / РИА Новости Средства ПВО уничтожили 29 беспилотных летательных аппаратов ВСУ над территорией России за день, сообщили журналистам в Минобороны РФ."
+},
 {
 "url": "https://rg.ru/2026/12/28/tyly-protivnika-koshmariat-nashi-drony.html",
 "published_at": "2026-12-28T18:28:37Z",
@@ -66,11 +71,6 @@
 "url": "https://tvzvezda.ru/news/202612281413-4cfzL.html",
 "published_at": "2026-12-28T11:35:51Z",
 "quote": "Ранее Минобороны России представило кадры уничтожения пункта управления беспилотниками ВСУ."
-},
-{
-"url": "https://tvzvezda.ru/news/202612281038-Z89gB.html",
-"published_at": "2026-12-28T08:29:39Z",
-"quote": "Операторы ударных беспилотников группировки войск «Восток» не дали малым группам ВСУ просочиться к российским позициям в Запорожской области."
 }
 ],
 "sentiment": {
@@ -200,6 +200,46 @@
 }
 },
 {
+"id": "rel_c474f78c59715bdf",
+"from": "ent_72167ac7999f6b9e",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 110,
+"evidence": [
+{
+"url": "https://eadaily.com/ru/news/2026/12/29/sily-pvo-sbili-29-dronov-nad-regionami-rossii",
+"published_at": "2026-12-29T01:00:00Z",
+"quote": "Фото: Евгений Биятов / РИА Новости Средства ПВО уничтожили 29 беспилотных летательных аппаратов ВСУ над территорией России за день, сообщили журналистам в Минобороны РФ."
+},
+{
+"url": "https://vpk.name/news/1183554_sputnikovoe_navedenie_pridaet_snaryadam_tornado-s_hirurgicheskuyu_tochnost.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "Минобороны России публикует кадры точных ударов расчетов новейших реактивных систем залпового огня (РСЗО) \"Торнадо-С\" 232-й гвардейской реактивной артиллерийской бригады группировки \"Центр\" на Днепропетровском направлении."
+},
+{
+"url": "https://tvzvezda.ru/news/202612281413-4cfzL.html",
+"published_at": "2026-12-28T11:35:51Z",
+"quote": "Кадры поражения объекта опубликовало Минобороны России."
+},
+{
+"url": "https://rg.ru/2026/12/28/sputnikovoe-navedenie-pridaet-snariadam-tornado-s-hirurgicheskuiu-tochnost.html",
+"published_at": "2026-12-28T02:00:35Z",
+"quote": "Минобороны России публикует кадры точных ударов расчетов новейших реактивных систем залпового огня (РСЗО) \"Торнадо-С\" 232-й гвардейской реактивной артиллерийской бригады группировки \"Центр\" на Днепропетровском направлении."
+},
+{
+"url": "https://vpk.name/news/1182807_dronovody_centra_obuchayutsya_na_noveishem_elektronnom_poligone.html",
+"published_at": "2026-12-27T21:00:01Z",
+"quote": "Операторы БПЛА \"Центра\" обучаются на новейшем электронном полигоне \"Небо-22\" Новейший электронный полигон \"Небо-22\" начали применять для обучения операторов беспилотных систем группировки войск \"Центр\", сообщило Минобороны России."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_10779e8458274135",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_0a0009fc82d3fadc",
@@ -235,46 +275,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_c474f78c59715bdf",
-"from": "ent_72167ac7999f6b9e",
-"to": "ent_28fea1c77915c37a",
-"type": "применение",
-"event_date": null,
-"evidence_count": 108,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/202612281413-4cfzL.html",
-"published_at": "2026-12-28T11:35:51Z",
-"quote": "Кадры поражения объекта опубликовало Минобороны России."
-},
-{
-"url": "https://rg.ru/2026/12/28/sputnikovoe-navedenie-pridaet-snariadam-tornado-s-hirurgicheskuiu-tochnost.html",
-"published_at": "2026-12-28T02:00:35Z",
-"quote": "Минобороны России публикует кадры точных ударов расчетов новейших реактивных систем залпового огня (РСЗО) \"Торнадо-С\" 232-й гвардейской реактивной артиллерийской бригады группировки \"Центр\" на Днепропетровском направлении."
-},
-{
-"url": "https://vpk.name/news/1182807_dronovody_centra_obuchayutsya_na_noveishem_elektronnom_poligone.html",
-"published_at": "2026-12-27T21:00:01Z",
-"quote": "Операторы БПЛА \"Центра\" обучаются на новейшем электронном полигоне \"Небо-22\" Новейший электронный полигон \"Небо-22\" начали применять для обучения операторов беспилотных систем группировки войск \"Центр\", сообщило Минобороны России."
-},
-{
-"url": "https://tvzvezda.ru/news/20261226959-v6RR2.html",
-"published_at": "2026-12-26T07:07:30Z",
-"quote": "Минобороны России опубликовало кадры ударов по транспортной инфраструктуре противника беспилотными летательными аппаратами «Герань»."
-},
-{
-"url": "https://tvzvezda.ru/news/202612231816-1XdGa.html",
-"published_at": "2026-12-23T15:29:01Z",
-"quote": "Как сообщили в Минобороны России, в результате ударов украинские формирования не смогли провести ротацию подразделений вблизи линии боевого соприкосновения."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -445,8 +445,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 42,
+"evidence_count": 43,
 "evidence": [
+{
+"url": "https://eadaily.com/ru/news/2026/12/29/sily-pvo-sbili-29-dronov-nad-regionami-rossii",
+"published_at": "2026-12-29T01:00:00Z",
+"quote": "Фото: Евгений Биятов / РИА Новости Средства ПВО уничтожили 29 беспилотных летательных аппаратов ВСУ над территорией России за день, сообщили журналистам в Минобороны РФ."
+},
 {
 "url": "https://tvzvezda.ru/news/202612281413-4cfzL.html",
 "published_at": "2026-12-28T11:35:51Z",
@@ -466,11 +471,46 @@
 "url": "https://tvzvezda.ru/news/202612211638-9aRdZ.html",
 "published_at": "2026-12-21T13:49:56Z",
 "quote": "Минобороны России опубликовало видео с уничтожением пункта управления беспилотными летательными аппаратами ВСУ в зоне проведения специальной военной операции."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
 },
 {
-"url": "https://vpk.name/news/1181404_raschety_rubikona_sbili_bespilotniki_vsu_lazernoi_ustanovkoi.html",
-"published_at": "2026-12-20T21:00:01Z",
-"quote": "Минобороны: расчеты центра \"Рубикон\" лазерной установкой сбили украинские дроны Расчеты Испытательного центра \"Рубикона\" лазерной установкой сбили беспилотники ВСУ, часть из них под действием луча сдетонировали в воздухе, сообщило Миноборон"
+"id": "rel_6d86617406752333",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 41,
+"evidence": [
+{
+"url": "https://c4isrnet.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+"published_at": "2026-12-28T21:02:20Z",
+"quote": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
+},
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+"published_at": "2026-12-28T21:02:20Z",
+"quote": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
+},
+{
+"url": "https://defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+"published_at": "2026-12-28T21:02:20Z",
+"quote": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
+},
+{
+"url": "https://militarytimes.com/news/your-military/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
+"published_at": "2026-12-28T18:29:36Z",
+"quote": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
+},
+{
+"url": "https://defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
+"published_at": "2026-12-28T18:29:36Z",
+"quote": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
 }
 ],
 "sentiment": {
@@ -520,46 +560,6 @@
 }
 },
 {
-"id": "rel_6d86617406752333",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_b677547c4bb180c5",
-"type": "применение",
-"event_date": null,
-"evidence_count": 38,
-"evidence": [
-{
-"url": "https://militarytimes.com/news/your-military/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
-"published_at": "2026-12-28T18:29:36Z",
-"quote": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
-},
-{
-"url": "https://defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
-"published_at": "2026-12-28T18:29:36Z",
-"quote": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
-},
-{
-"url": "https://belvpo.com/v-pentagone-nazvali-zashhitu-bazy-guantanamo-odnoj-iz-czelej-udarov-po-kube",
-"published_at": "2026-12-28T16:02:08Z",
-"quote": "В Пентагоне назвали защиту базы Гуантанамо одной из целей ударов по Кубе"
-},
-{
-"url": "https://belvpo.com/pentagon-nazval-prichinu-udara-ssha-po-kube",
-"published_at": "2026-12-28T08:05:46Z",
-"quote": "Пентагон назвал причину удара США по Кубе"
-},
-{
-"url": "https://belvpo.com/glava-pentagona-rasskazal-podrobnosti-udarov-ssha-po-kube",
-"published_at": "2026-12-28T08:03:31Z",
-"quote": "Глава Пентагона рассказал подробности ударов США по Кубе"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_b32b662b140fae74",
 "from": "ent_14d1757585b55c53",
 "to": "ent_76aae9f116d88191",
@@ -600,6 +600,46 @@
 }
 },
 {
+"id": "rel_e8e6e2acf2c100a2",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 32,
+"evidence": [
+{
+"url": "https://vpk.name/news/1183417_v_ssha_iz-za_pererashoda_raket_protiv_irana_ih_ne_hvatit_na_sluchai_voiny_s_knr.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "Атаки США на Иран в 2026 выявили серьёзные проблемы американских ВВС, которые могут поставить под угрозу способность Пентагона вести масштабную войну против Китая."
+},
+{
+"url": "https://belvpo.com/pentagon-sankczioniroval-sotni-chasov-poletov-dlya-deportaczij-pishut-smi",
+"published_at": "2026-12-26T00:16:33Z",
+"quote": "Пентагон санкционировал еще 800 часов полетов военной авиации для депортационных рейсов, осуществляемых министерством внутренней безопасности США, утверждает корреспондент агентства Ассошиэйтед Пресс Константин Торопин Журналист сообщил, чт"
+},
+{
+"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
+"published_at": "2026-12-25T01:09:23Z",
+"quote": "Ранее Financial Times сообщала, что около 60 ракет-перехватчиков для Patriot, которые США согласились передать Украине, все еще ожидали разрешения Пентагона на отправку."
+},
+{
+"url": "https://tvzvezda.ru/news/20261223049-FuwAl.html",
+"published_at": "2026-12-22T21:49:19Z",
+"quote": "Ранее Financial Times сообщала, что около 60 ракет-перехватчиков для Patriot, которые США согласились передать Украине, все еще ожидали разрешения Пентагона на отправку."
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28435607",
+"published_at": "2026-12-19T17:24:40Z",
+"quote": "Пентагон намерен поставлять американское оружие Европе для передачи Украине"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_3f35d02afecffe53",
 "from": "ent_c0c99898a36cd8a9",
 "to": "ent_8cddfe870b27d7c7",
@@ -637,46 +677,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_e8e6e2acf2c100a2",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_b677547c4bb180c5",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 31,
-"evidence": [
-{
-"url": "https://belvpo.com/pentagon-sankczioniroval-sotni-chasov-poletov-dlya-deportaczij-pishut-smi",
-"published_at": "2026-12-26T00:16:33Z",
-"quote": "Пентагон санкционировал еще 800 часов полетов военной авиации для депортационных рейсов, осуществляемых министерством внутренней безопасности США, утверждает корреспондент агентства Ассошиэйтед Пресс Константин Торопин Журналист сообщил, чт"
-},
-{
-"url": "https://tvzvezda.ru/news/2026122549-5ZRBT.html",
-"published_at": "2026-12-25T01:09:23Z",
-"quote": "Ранее Financial Times сообщала, что около 60 ракет-перехватчиков для Patriot, которые США согласились передать Украине, все еще ожидали разрешения Пентагона на отправку."
-},
-{
-"url": "https://tvzvezda.ru/news/20261223049-FuwAl.html",
-"published_at": "2026-12-22T21:49:19Z",
-"quote": "Ранее Financial Times сообщала, что около 60 ракет-перехватчиков для Patriot, которые США согласились передать Украине, все еще ожидали разрешения Пентагона на отправку."
-},
-{
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28435607",
-"published_at": "2026-12-19T17:24:40Z",
-"quote": "Пентагон намерен поставлять американское оружие Европе для передачи Украине"
-},
-{
-"url": "https://uasvision.com/2026/12/18/pentagon-picks-four-companies-to-build-reusable-bomber-drones",
-"published_at": "2026-12-18T06:45:51Z",
-"quote": "The Pentagon has picked four companies, two of them joint ventures with Ukrainian partners, as winners of a competition to supply the U."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -880,6 +880,46 @@
 }
 },
 {
+"id": "rel_07388c3a84cef149",
+"from": "ent_7902a5283b8ea891",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 24,
+"evidence": [
+{
+"url": "https://foxnews.com/opinion/rebecca-grant-f-35-stealth-strike-stops-cuba-drone-threat-90-miles-us",
+"published_at": "2026-12-28T21:28:22Z",
+"quote": "</p><p>Precision strikes by U."
+},
+{
+"url": "https://t.me/SOF_news24/3099",
+"published_at": "2026-12-28T18:33:49Z",
+"quote": "57 местного времени) четыре истребителя пятого поколения F-35A «Лайтнинг-2» ВВС США нанесли удар с применением малогабаритных управляемых авиационных бомб."
+},
+{
+"url": "https://warfiles.ru/274868-poka-ssha-vyjasnjali-unichtozhena-li-raketnaja-baza-irancy-vnov-pustili-ee-v-d.html",
+"published_at": "2026-12-28T08:15:15Z",
+"quote": "Пока в ВВС США выясняли, удалось ли уничтожить одну из иранских ракетных баз, иранцы успели расчистить завалы и вновь пустить её в дело."
+},
+{
+"url": "https://rg.ru/2026/12/28/srazu-tri-samoleta-vvs-ssha-letaiut-u-beregov-kuby.html",
+"published_at": "2026-12-28T07:22:04Z",
+"quote": "Сразу три самолета ВВС США заметили у берегов Кубы за час до удара"
+},
+{
+"url": "https://t.me/rybar/85621",
+"published_at": "2026-12-26T12:22:01Z",
+"quote": "📝В поисках «Гераней»📝 Дальнобойные БЛА как фактор сдерживания На фоне активизации ВМС и ВВС США у берегов Кубы в американской прессе ожидаемо появились инсайды о якобы наличии у кубинцев российских и иранских дальнобойных ударных дронов."
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_392ab80f6ee66acb",
 "from": "ent_e66a2be7fe38d473",
 "to": "ent_0a0009fc82d3fadc",
@@ -955,46 +995,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_07388c3a84cef149",
-"from": "ent_7902a5283b8ea891",
-"to": "ent_b677547c4bb180c5",
-"type": "применение",
-"event_date": null,
-"evidence_count": 23,
-"evidence": [
-{
-"url": "https://t.me/SOF_news24/3099",
-"published_at": "2026-12-28T18:33:49Z",
-"quote": "57 местного времени) четыре истребителя пятого поколения F-35A «Лайтнинг-2» ВВС США нанесли удар с применением малогабаритных управляемых авиационных бомб."
-},
-{
-"url": "https://warfiles.ru/274868-poka-ssha-vyjasnjali-unichtozhena-li-raketnaja-baza-irancy-vnov-pustili-ee-v-d.html",
-"published_at": "2026-12-28T08:15:15Z",
-"quote": "Пока в ВВС США выясняли, удалось ли уничтожить одну из иранских ракетных баз, иранцы успели расчистить завалы и вновь пустить её в дело."
-},
-{
-"url": "https://rg.ru/2026/12/28/srazu-tri-samoleta-vvs-ssha-letaiut-u-beregov-kuby.html",
-"published_at": "2026-12-28T07:22:04Z",
-"quote": "Сразу три самолета ВВС США заметили у берегов Кубы за час до удара"
-},
-{
-"url": "https://t.me/rybar/85621",
-"published_at": "2026-12-26T12:22:01Z",
-"quote": "📝В поисках «Гераней»📝 Дальнобойные БЛА как фактор сдерживания На фоне активизации ВМС и ВВС США у берегов Кубы в американской прессе ожидаемо появились инсайды о якобы наличии у кубинцев российских и иранских дальнобойных ударных дронов."
-},
-{
-"url": "https://ukdefencejournal.org.uk/u-s-air-force-surges-air-force-tanker-aircraft-near-cuba",
-"published_at": "2026-12-26T10:45:28Z",
-"quote": "Air Force’s refuelling fleet since the late 1950s, while the KC-46A, which is replacing it, can refuel aircraft using both the flying boom used by U."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -2160,6 +2160,46 @@
 }
 },
 {
+"id": "rel_1c93e1197d8901e4",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_43252652072753d2",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 14,
+"evidence": [
+{
+"url": "https://vpk.name/news/1183482_svr_v_sluchae_voiny_s_nato_pervye_otvetnye_udary_pridutsya_po_polshe_i_rumynii.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "В случае прямого вооружённого конфликта с НАТО ответные удары России будут нанесены по размещённым в Польше и Румынии немецким радиолокационным станциям."
+},
+{
+"url": "https://bastion-karpenko.ru/%d0%b3%d0%bb%d0%b0%d0%b2%d0%b0-%d0%bf%d0%be%d0%bb%d1%8c%d1%81%d0%ba%d0%be%d0%b3%d0%be-%d0%bc%d0%b8%d0%bd%d0%be%d0%b1%d0%be%d1%80%d0%be%d0%bd%d1%8b-%d0%bd%d0%b0%d0%bf%d0%be%d0%bc%d0%bd%d0%b8%d0%bb",
+"published_at": "2026-12-17T15:47:13Z",
+"quote": "ГЛАВА ПОЛЬСКОГО МИНОБОРОНЫ НАПОМНИЛ О РАЗВЕРНУТЫХ НА ВОСТОКЕ ПОЛЬШИ ЗРК PATRIOT ГЛАВА ПОЛЬСКОГО МИНОБОРОНЫ НАПОМНИЛ О РАЗВЕРНУТЫХ НА ВОСТОКЕ ПОЛЬШИ ЗРК PATRIOT Зенитные ракетные комплексы Patriot, стоящие на вооружении Войска Польского и со"
+},
+{
+"url": "https://c4defence.com/en/poland-11th-rotation-bayraktar-tb2",
+"published_at": "2026-12-14T12:42:06Z",
+"quote": "Poland’s 11th rotational contingent deployed in Türkiye has begun patrol and reconnaissance missions with the Bayraktar TB2 as part of NATO’s TAMT mission."
+},
+{
+"url": "https://defence24.com/defence-policy/germany-wants-to-deploy-ballistic-missile-defence-radars-in-poland-and-romania",
+"published_at": "2026-12-11T09:12:30Z",
+"quote": "Germany is negotiating with Poland and Romania over the deployment of up to ten long-range radars on NATO’s eastern flank."
+},
+{
+"url": "https://defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year",
+"published_at": "2026-12-04T10:34:46Z",
+"quote": "In the project’s initial deployment phase, the EFDI will cover NATO’s eastern flank nations along the north-south axis, including Finland, Estonia, Latvia, Lithuania, Poland, Slovakia, Romania and Bulgaria."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_9952377d07758483",
 "from": "ent_82d695889d3fa2fa",
 "to": "ent_6db9790c0b5ee6ca",
@@ -2475,46 +2515,6 @@
 ],
 "sentiment": {
 "score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_1c93e1197d8901e4",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_43252652072753d2",
-"type": "дислокация",
-"event_date": null,
-"evidence_count": 13,
-"evidence": [
-{
-"url": "https://bastion-karpenko.ru/%d0%b3%d0%bb%d0%b0%d0%b2%d0%b0-%d0%bf%d0%be%d0%bb%d1%8c%d1%81%d0%ba%d0%be%d0%b3%d0%be-%d0%bc%d0%b8%d0%bd%d0%be%d0%b1%d0%be%d1%80%d0%be%d0%bd%d1%8b-%d0%bd%d0%b0%d0%bf%d0%be%d0%bc%d0%bd%d0%b8%d0%bb",
-"published_at": "2026-12-17T15:47:13Z",
-"quote": "ГЛАВА ПОЛЬСКОГО МИНОБОРОНЫ НАПОМНИЛ О РАЗВЕРНУТЫХ НА ВОСТОКЕ ПОЛЬШИ ЗРК PATRIOT ГЛАВА ПОЛЬСКОГО МИНОБОРОНЫ НАПОМНИЛ О РАЗВЕРНУТЫХ НА ВОСТОКЕ ПОЛЬШИ ЗРК PATRIOT Зенитные ракетные комплексы Patriot, стоящие на вооружении Войска Польского и со"
-},
-{
-"url": "https://c4defence.com/en/poland-11th-rotation-bayraktar-tb2",
-"published_at": "2026-12-14T12:42:06Z",
-"quote": "Poland’s 11th rotational contingent deployed in Türkiye has begun patrol and reconnaissance missions with the Bayraktar TB2 as part of NATO’s TAMT mission."
-},
-{
-"url": "https://defence24.com/defence-policy/germany-wants-to-deploy-ballistic-missile-defence-radars-in-poland-and-romania",
-"published_at": "2026-12-11T09:12:30Z",
-"quote": "Germany is negotiating with Poland and Romania over the deployment of up to ten long-range radars on NATO’s eastern flank."
-},
-{
-"url": "https://defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year",
-"published_at": "2026-12-04T10:34:46Z",
-"quote": "In the project’s initial deployment phase, the EFDI will cover NATO’s eastern flank nations along the north-south axis, including Finland, Estonia, Latvia, Lithuania, Poland, Slovakia, Romania and Bulgaria."
-},
-{
-"url": "https://dronexl.co/2026/11/26/poland-nato-shoot-down-russian-missiles-drones-over-ukraine",
-"published_at": "2026-11-26T15:46:00Z",
-"quote": "</p> <h2 id=\"nato-sent-an-awacs-instead-of-a-mandate-to-fire-over-ukraine\">NATO Sent an AWACS Instead of a Mandate to Fire Over Ukraine</h2> <p>After the November 23 ambassadors’ meeting, spokesperson Allison Hart said the Supreme Allied Co"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -2880,6 +2880,46 @@
 }
 },
 {
+"id": "rel_1111cdc4a691a8d1",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_d54ac6fc23eb6450",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 12,
+"evidence": [
+{
+"url": "https://vpk.name/news/1183482_svr_v_sluchae_voiny_s_nato_pervye_otvetnye_udary_pridutsya_po_polshe_i_rumynii.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "В случае прямого вооружённого конфликта с НАТО ответные удары России будут нанесены по размещённым в Польше и Румынии немецким радиолокационным станциям."
+},
+{
+"url": "https://dronexl.co/2026/12/22/romania-nato-counter-drone-jammers-interceptors-january",
+"published_at": "2026-12-22T17:45:00Z",
+"quote": "com/world/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount-3017336\">told Reuters</a> that the allies are still offering help: <strong>“We have clear messages from Allies: tell us what else you need."
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28440491",
+"published_at": "2026-12-21T21:14:01Z",
+"quote": "Reuters: страны НАТО развернули в Румынии комплексы противодействия БПЛА"
+},
+{
+"url": "https://cyprus-mail.com/2026/12/21/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
+"published_at": "2026-12-21T18:36:00Z",
+"quote": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount"
+},
+{
+"url": "https://theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+"published_at": "2026-12-20T02:20:41Z",
+"quote": "com/world/2026/oct/20/nato-black-sea-deployment-escalating-russian-attacks-ships\">hit by drones in the Black Sea</a> off the coasts of Romania and Bulgaria, both Nato members."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_4399960c00385062",
 "from": "ent_7c4278bb1c2365e3",
 "to": "ent_d380c846b4a97fed",
@@ -3040,6 +3080,46 @@
 }
 },
 {
+"id": "rel_6197333c7f4159f6",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_28fea1c77915c37a",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 12,
+"evidence": [
+{
+"url": "https://vpk.name/news/1183482_svr_v_sluchae_voiny_s_nato_pervye_otvetnye_udary_pridutsya_po_polshe_i_rumynii.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "В случае прямого вооружённого конфликта с НАТО ответные удары России будут нанесены по размещённым в Польше и Румынии немецким радиолокационным станциям."
+},
+{
+"url": "https://t.me/Belarus_VPO/91330",
+"published_at": "2026-12-28T19:48:01Z",
+"quote": "Это создаёт предпосылки для размещения дальнобойного ракетного вооружения НАТО в непосредственной близости от российских границ."
+},
+{
+"url": "https://theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+"published_at": "2026-12-20T02:20:41Z",
+"quote": "com/world/2026/oct/20/nato-black-sea-deployment-escalating-russian-attacks-ships\">hit by drones in the Black Sea</a> off the coasts of Romania and Bulgaria, both Nato members."
+},
+{
+"url": "https://albeu.com/english/drone-attacks-near-romania-bucharest-accuses-russia-and-nato-deploys-f-16-jets/1147537",
+"published_at": "2026-12-19T20:37:29Z",
+"quote": "Drone attacks near Romania: Bucharest accuses Russia and NATO deploys F-16 jets"
+},
+{
+"url": "https://defence-blog.com/german-brigade-in-lithuania-to-get-thousands-of-hx-2-attack-drones",
+"published_at": "2026-12-15T12:27:35Z",
+"quote": "Thousands of HX-2 strike drones are leaving Helsing’s factories for the German armored brigade stationed in Lithuania, on NATO’s border with Russia and Belarus, the German defense company said on Tuesday."
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_cfc5492ee8cb7e7e",
 "from": "ent_e075b2ff37cd5b37",
 "to": "ent_e55238bf82c70aa9",
@@ -3155,46 +3235,6 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_1111cdc4a691a8d1",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_d54ac6fc23eb6450",
-"type": "дислокация",
-"event_date": null,
-"evidence_count": 11,
-"evidence": [
-{
-"url": "https://dronexl.co/2026/12/22/romania-nato-counter-drone-jammers-interceptors-january",
-"published_at": "2026-12-22T17:45:00Z",
-"quote": "com/world/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount-3017336\">told Reuters</a> that the allies are still offering help: <strong>“We have clear messages from Allies: tell us what else you need."
-},
-{
-"url": "https://tass.ru/mezhdunarodnaya-panorama/28440491",
-"published_at": "2026-12-21T21:14:01Z",
-"quote": "Reuters: страны НАТО развернули в Румынии комплексы противодействия БПЛА"
-},
-{
-"url": "https://cyprus-mail.com/2026/12/21/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
-"published_at": "2026-12-21T18:36:00Z",
-"quote": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount"
-},
-{
-"url": "https://theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
-"published_at": "2026-12-20T02:20:41Z",
-"quote": "com/world/2026/oct/20/nato-black-sea-deployment-escalating-russian-attacks-ships\">hit by drones in the Black Sea</a> off the coasts of Romania and Bulgaria, both Nato members."
-},
-{
-"url": "https://albeu.com/english/drone-attacks-near-romania-bucharest-accuses-russia-and-nato-deploys-f-16-jets/1147537",
-"published_at": "2026-12-19T20:37:29Z",
-"quote": "Drone attacks near Romania: Bucharest accuses Russia and NATO deploys F-16 jets"
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -3431,46 +3471,6 @@
 "url": "https://tvzvezda.ru/news/20261219544-FhrJZ.html",
 "published_at": "2026-12-19T02:51:07Z",
 "quote": "По его словам, крайнюю обеспокоенность Москвы вызывают и сообщения о возможном участии Федеральной разведывательной службы Германии в выборе целей для ударов ВСУ по России."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_6197333c7f4159f6",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_28fea1c77915c37a",
-"type": "дислокация",
-"event_date": null,
-"evidence_count": 11,
-"evidence": [
-{
-"url": "https://t.me/Belarus_VPO/91330",
-"published_at": "2026-12-28T19:48:01Z",
-"quote": "Это создаёт предпосылки для размещения дальнобойного ракетного вооружения НАТО в непосредственной близости от российских границ."
-},
-{
-"url": "https://theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
-"published_at": "2026-12-20T02:20:41Z",
-"quote": "com/world/2026/oct/20/nato-black-sea-deployment-escalating-russian-attacks-ships\">hit by drones in the Black Sea</a> off the coasts of Romania and Bulgaria, both Nato members."
-},
-{
-"url": "https://albeu.com/english/drone-attacks-near-romania-bucharest-accuses-russia-and-nato-deploys-f-16-jets/1147537",
-"published_at": "2026-12-19T20:37:29Z",
-"quote": "Drone attacks near Romania: Bucharest accuses Russia and NATO deploys F-16 jets"
-},
-{
-"url": "https://defence-blog.com/german-brigade-in-lithuania-to-get-thousands-of-hx-2-attack-drones",
-"published_at": "2026-12-15T12:27:35Z",
-"quote": "Thousands of HX-2 strike drones are leaving Helsing’s factories for the German armored brigade stationed in Lithuania, on NATO’s border with Russia and Belarus, the German defense company said on Tuesday."
-},
-{
-"url": "https://focus.ua/voennye-novosti/778183-yadernoe-oruzhie-u-granic-nato-v-rossii-zayavili-o-novom-razmeshchenii-boegolovok",
-"published_at": "2026-12-14T07:50:35Z",
-"quote": "Ядерное оружие у границ НАТО: в России заявили о новом размещении боеголовок"
 }
 ],
 "sentiment": {
@@ -3720,6 +3720,46 @@
 }
 },
 {
+"id": "rel_dcb709c6b181932d",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_d54ac6fc23eb6450",
+"type": "применение",
+"event_date": null,
+"evidence_count": 10,
+"evidence": [
+{
+"url": "https://vpk.name/news/1183482_svr_v_sluchae_voiny_s_nato_pervye_otvetnye_udary_pridutsya_po_polshe_i_rumynii.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "СВР: в случае войны с НАТО первые ответные удары придутся по Польше и Румынии"
+},
+{
+"url": "https://cyprus-mail.com/2026/12/21/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
+"published_at": "2026-12-21T18:36:00Z",
+"quote": "NATO allies have deployed anti-drone equipment to Romania in recent weeks after a series of deadly drone strikes on merchant vessels in or near its territorial waters in the Black Sea, a government source said on Monday."
+},
+{
+"url": "https://foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+"published_at": "2026-12-19T17:54:06Z",
+"quote": "com/world/drone-strikes-apartment-building-nato-member-romania-russia-attacks-neighboring-ukraine\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>DRONE STRIKES APARTMENT BUILDING IN NATO MEMBER ROMANIA AS RUSSIA ATTACKS NEIGHBORING UKRAI"
+},
+{
+"url": "https://onalert.gr/kosmos/roumania-dyo-emporika-ploia-xtypithikan-apo-drones-sti-mayri-thalassa/841207",
+"published_at": "2026-12-18T19:39:32Z",
+"quote": "BREAKING: Two more merchant ships have been struck by drones in NATO member Romania’s Black Sea waters, bringing the total to THREE commercial vessels hit today, per Reuters and the Romanian Naval Authority."
+},
+{
+"url": "https://albeu.com/english/maritime-drones-threaten-global-trade-from-the-mediterranean-to-the-black-sea-the-threat-to-commercial-vessels-is-growing/1115116",
+"published_at": "2026-11-25T08:39:06Z",
+"quote": "Strikes have also been reported near the coasts of Bulgaria and Romania, including within the maritime economic zones of these two NATO member states."
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_9bf393cadc73ba10",
 "from": "ent_14d1757585b55c53",
 "to": "ent_e7e61f26b8fd6566",
@@ -3797,6 +3837,46 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_6d282b6ad179b40d",
+"from": "ent_7c4278bb1c2365e3",
+"to": "ent_ad059cb3b3af6951",
+"type": "применение",
+"event_date": null,
+"evidence_count": 10,
+"evidence": [
+{
+"url": "https://foxnews.com/opinion/rebecca-grant-f-35-stealth-strike-stops-cuba-drone-threat-90-miles-us",
+"published_at": "2026-12-28T21:28:22Z",
+"quote": "REBECCA GRANT: F-35 stealth strike stops Cuba's drone threat 90 miles from US"
+},
+{
+"url": "https://defensedaily.com/u-s-used-four-f-35as-with-small-diameter-bombs-in-cuba-strike-dems-condemn-attack/pentagon",
+"published_at": "2026-12-28T21:01:43Z",
+"quote": "Used Four F-35As With Small Diameter Bombs In Cuba Strike, Dems Condemn Attack"
+},
+{
+"url": "https://militarytimes.com/news/your-military/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
+"published_at": "2026-12-28T19:08:23Z",
+"quote": "Four F-35A Lightning fighter jets then dropped small-diameter bombs and struck a weapons facility in the Cuban capital of Havana at 1:57 a."
+},
+{
+"url": "https://defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
+"published_at": "2026-12-28T19:08:23Z",
+"quote": "Four F-35A Lightning fighter jets then dropped small-diameter bombs and struck a weapons facility in the Cuban capital of Havana at 1:57 a."
+},
+{
+"url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba",
+"published_at": "2026-12-28T18:01:18Z",
+"quote": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba"
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -3920,46 +4000,6 @@
 }
 },
 {
-"id": "rel_dcb709c6b181932d",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_d54ac6fc23eb6450",
-"type": "применение",
-"event_date": null,
-"evidence_count": 9,
-"evidence": [
-{
-"url": "https://cyprus-mail.com/2026/12/21/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
-"published_at": "2026-12-21T18:36:00Z",
-"quote": "NATO allies have deployed anti-drone equipment to Romania in recent weeks after a series of deadly drone strikes on merchant vessels in or near its territorial waters in the Black Sea, a government source said on Monday."
-},
-{
-"url": "https://foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
-"published_at": "2026-12-19T17:54:06Z",
-"quote": "com/world/drone-strikes-apartment-building-nato-member-romania-russia-attacks-neighboring-ukraine\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>DRONE STRIKES APARTMENT BUILDING IN NATO MEMBER ROMANIA AS RUSSIA ATTACKS NEIGHBORING UKRAI"
-},
-{
-"url": "https://onalert.gr/kosmos/roumania-dyo-emporika-ploia-xtypithikan-apo-drones-sti-mayri-thalassa/841207",
-"published_at": "2026-12-18T19:39:32Z",
-"quote": "BREAKING: Two more merchant ships have been struck by drones in NATO member Romania’s Black Sea waters, bringing the total to THREE commercial vessels hit today, per Reuters and the Romanian Naval Authority."
-},
-{
-"url": "https://albeu.com/english/maritime-drones-threaten-global-trade-from-the-mediterranean-to-the-black-sea-the-threat-to-commercial-vessels-is-growing/1115116",
-"published_at": "2026-11-25T08:39:06Z",
-"quote": "Strikes have also been reported near the coasts of Bulgaria and Romania, including within the maritime economic zones of these two NATO member states."
-},
-{
-"url": "https://defence-industry.eu/hanwha-demonstrates-counter-drone-and-grunt-robotic-systems-integration-with-romanian-military-networks-in-exercise",
-"published_at": "2026-11-19T06:47:07Z",
-"quote": "It used NATO-aligned communication standards to share operational information with Romanian command-and-control systems."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_b6c74eececa8b892",
 "from": "ent_76aae9f116d88191",
 "to": "ent_ff94773595f94176",
@@ -3997,6 +4037,46 @@
 "score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_9bb1303fd7df7ba9",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_43252652072753d2",
+"type": "применение",
+"event_date": null,
+"evidence_count": 9,
+"evidence": [
+{
+"url": "https://vpk.name/news/1183482_svr_v_sluchae_voiny_s_nato_pervye_otvetnye_udary_pridutsya_po_polshe_i_rumynii.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "СВР: в случае войны с НАТО первые ответные удары придутся по Польше и Румынии"
+},
+{
+"url": "https://ukdefencejournal.org.uk/nato-jets-identify-russian-fighters-over-the-baltic",
+"published_at": "2026-12-23T17:00:26Z",
+"quote": "Italian jets flying from Šiauliai shot down a drone that violated Lithuanian airspace in September, which NATO Secretary General Mark Rutte called collective defence in action, and the alliance has stepped up its presence over the region un"
+},
+{
+"url": "https://irishnews.com/news/world/fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace-UW2ZTOQYRJOBDA2MFNHMV4XS3Q",
+"published_at": "2026-12-23T14:32:16Z",
+"quote": "Poland has urged its Nato partners to consider shooting down missiles and drones threatening the alliance’s territory after three Russian missiles struck Polish territory last month just as European troops were holding military exercises."
+},
+{
+"url": "https://defence24.com/defence-policy/romania-battles-drones-is-it-doing-better-than-poland",
+"published_at": "2026-11-29T09:00:01Z",
+"quote": "Poland is not the only NATO member state whose territory is being struck by the „outgrowths” of Russian military technology."
+},
+{
+"url": "https://focus.ua/voennye-novosti/776012-gur-unichtozhilo-unikalnyy-kompleks-vozdushno-kosmicheskoy-razvedki-rf",
+"published_at": "2026-11-25T12:19:26Z",
+"quote": "Путин \"считал\" слабость еще в 2022 году: почему на самом деле Польша не сбила Х-101 и решится ли теперь НАТО показать \"зубы\""
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -4920,46 +5000,6 @@
 }
 },
 {
-"id": "rel_9bb1303fd7df7ba9",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_43252652072753d2",
-"type": "применение",
-"event_date": null,
-"evidence_count": 8,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/nato-jets-identify-russian-fighters-over-the-baltic",
-"published_at": "2026-12-23T17:00:26Z",
-"quote": "Italian jets flying from Šiauliai shot down a drone that violated Lithuanian airspace in September, which NATO Secretary General Mark Rutte called collective defence in action, and the alliance has stepped up its presence over the region un"
-},
-{
-"url": "https://irishnews.com/news/world/fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace-UW2ZTOQYRJOBDA2MFNHMV4XS3Q",
-"published_at": "2026-12-23T14:32:16Z",
-"quote": "Poland has urged its Nato partners to consider shooting down missiles and drones threatening the alliance’s territory after three Russian missiles struck Polish territory last month just as European troops were holding military exercises."
-},
-{
-"url": "https://defence24.com/defence-policy/romania-battles-drones-is-it-doing-better-than-poland",
-"published_at": "2026-11-29T09:00:01Z",
-"quote": "Poland is not the only NATO member state whose territory is being struck by the „outgrowths” of Russian military technology."
-},
-{
-"url": "https://focus.ua/voennye-novosti/776012-gur-unichtozhilo-unikalnyy-kompleks-vozdushno-kosmicheskoy-razvedki-rf",
-"published_at": "2026-11-25T12:19:26Z",
-"quote": "Путин \"считал\" слабость еще в 2022 году: почему на самом деле Польша не сбила Х-101 и решится ли теперь НАТО показать \"зубы\""
-},
-{
-"url": "https://focus.ua/voennye-novosti/775982-vzryvy-v-rf-na-baze-savaslaeevo-popali-po-mig-31-i-su-34-detali",
-"published_at": "2026-11-25T10:35:49Z",
-"quote": "Путин \"считал\" слабость еще в 2022 году: почему на самом деле Польша не сбила Х-101 и решится ли теперь НАТО показать \"зубы\""
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_fa7f31fb329c3f5b",
 "from": "ent_fa323d4f8a738909",
 "to": "ent_b677547c4bb180c5",
@@ -5360,37 +5400,37 @@
 }
 },
 {
-"id": "rel_6d282b6ad179b40d",
-"from": "ent_7c4278bb1c2365e3",
-"to": "ent_ad059cb3b3af6951",
-"type": "применение",
+"id": "rel_c3c9358e7fa35bbd",
+"from": "ent_be35683ea12f33a6",
+"to": "ent_2e36d1080cdd0731",
+"type": "должность",
 "event_date": null,
 "evidence_count": 8,
 "evidence": [
 {
+"url": "https://foxnews.com/opinion/rebecca-grant-f-35-stealth-strike-stops-cuba-drone-threat-90-miles-us",
+"published_at": "2026-12-28T21:28:22Z",
+"quote": "Target aim points, as always, were selected to minimize collateral damage and reviewed by military lawyers.</p><p>Notice how Chairman of the Joint Chiefs of Staff, General Dan Caine, once again expressed his gratitude for the U.S. Space For"
+},
+{
+"url": "https://twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba",
+"published_at": "2026-12-28T20:22:39Z",
+"quote": "Careful planning, rigorous training, and disciplined information control enabled the joint force to act when directed.” Gen. Dan Caine, Chairman of the Joint Chiefs of Staff, walks us through the incredible action of the U.S. military in de"
+},
+{
+"url": "https://airandspaceforces.com/us-strikes-cuba-drone-site",
+"published_at": "2026-12-28T19:24:12Z",
+"quote": "The F-35s were supported by air-to-air refueling tankers, intelligence aircraft, and other warplanes, said Chairman of the Joint Chiefs of Staff Air Force Gen. Dan Caine, at a press conference with Trump and other top administration officia"
+},
+{
 "url": "https://militarytimes.com/news/your-military/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
 "published_at": "2026-12-28T19:08:23Z",
-"quote": "Four F-35A Lightning fighter jets then dropped small-diameter bombs and struck a weapons facility in the Cuban capital of Havana at 1:57 a."
+"quote": "During the early Monday morning “ precision strikes ” the U.S. military launched against Cuba’s unmanned weapons program, several intelligence, refueling, attack and fighter aircraft were deployed in support of the operation , Gen. Dan Cain"
 },
 {
 "url": "https://defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
 "published_at": "2026-12-28T19:08:23Z",
-"quote": "Four F-35A Lightning fighter jets then dropped small-diameter bombs and struck a weapons facility in the Cuban capital of Havana at 1:57 a."
-},
-{
-"url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba",
-"published_at": "2026-12-28T18:01:18Z",
-"quote": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba"
-},
-{
-"url": "https://defensenews.com/video/2026/12/28/trump-officials-outline-cuba-strikes",
-"published_at": "2026-12-28T16:32:18Z",
-"quote": "Dan Caine gave details of the overnight strikes against Cuba, saying F-35A Lightning fighters dropped small diameter bombs on targets in Havana."
-},
-{
-"url": "https://militarytimes.com/video/2026/12/28/trump-officials-outline-cuba-strikes",
-"published_at": "2026-12-28T16:32:18Z",
-"quote": "Dan Caine gave details of the overnight strikes against Cuba, saying F-35A Lightning fighters dropped small diameter bombs on targets in Havana."
+"quote": "During the early Monday morning “ precision strikes ” the U.S. military launched against Cuba’s unmanned weapons program, several intelligence, refueling, attack and fighter aircraft were deployed in support of the operation , Gen. Dan Cain"
 }
 ],
 "sentiment": {
@@ -7000,46 +7040,6 @@
 }
 },
 {
-"id": "rel_c3c9358e7fa35bbd",
-"from": "ent_be35683ea12f33a6",
-"to": "ent_2e36d1080cdd0731",
-"type": "должность",
-"event_date": null,
-"evidence_count": 7,
-"evidence": [
-{
-"url": "https://twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba",
-"published_at": "2026-12-28T20:22:39Z",
-"quote": "Careful planning, rigorous training, and disciplined information control enabled the joint force to act when directed.” Gen. Dan Caine, Chairman of the Joint Chiefs of Staff, walks us through the incredible action of the U.S. military in de"
-},
-{
-"url": "https://airandspaceforces.com/us-strikes-cuba-drone-site",
-"published_at": "2026-12-28T19:24:12Z",
-"quote": "The F-35s were supported by air-to-air refueling tankers, intelligence aircraft, and other warplanes, said Chairman of the Joint Chiefs of Staff Air Force Gen. Dan Caine, at a press conference with Trump and other top administration officia"
-},
-{
-"url": "https://militarytimes.com/news/your-military/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
-"published_at": "2026-12-28T19:08:23Z",
-"quote": "During the early Monday morning “ precision strikes ” the U.S. military launched against Cuba’s unmanned weapons program, several intelligence, refueling, attack and fighter aircraft were deployed in support of the operation , Gen. Dan Cain"
-},
-{
-"url": "https://defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
-"published_at": "2026-12-28T19:08:23Z",
-"quote": "During the early Monday morning “ precision strikes ” the U.S. military launched against Cuba’s unmanned weapons program, several intelligence, refueling, attack and fighter aircraft were deployed in support of the operation , Gen. Dan Cain"
-},
-{
-"url": "https://defence-industry.eu/trump-calls-u-s-precision-strike-on-cubas-drone-program-successful-citing-monroe-doctrine",
-"published_at": "2026-12-28T18:39:38Z",
-"quote": "Gen. Dan Caine, chairman of the Joint Chiefs of Staff, then set out how the operation was carried out."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_92960be3fd9513cb",
 "from": "ent_d2e22355d8368901",
 "to": "ent_cd3c86a3a1af0b40",
@@ -7317,6 +7317,46 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_46267abffa70e7b2",
+"from": "ent_72167ac7999f6b9e",
+"to": "ent_e5f190ccc39e3fdd",
+"type": "применение",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://vpk.name/news/1183554_sputnikovoe_navedenie_pridaet_snaryadam_tornado-s_hirurgicheskuyu_tochnost.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "Минобороны России публикует кадры точных ударов расчетов новейших реактивных систем залпового огня (РСЗО) \"Торнадо-С\" 232-й гвардейской реактивной артиллерийской бригады группировки \"Центр\" на Днепропетровском направлении."
+},
+{
+"url": "https://rg.ru/2026/12/28/sputnikovoe-navedenie-pridaet-snariadam-tornado-s-hirurgicheskuiu-tochnost.html",
+"published_at": "2026-12-28T02:00:35Z",
+"quote": "Минобороны России публикует кадры точных ударов расчетов новейших реактивных систем залпового огня (РСЗО) \"Торнадо-С\" 232-й гвардейской реактивной артиллерийской бригады группировки \"Центр\" на Днепропетровском направлении."
+},
+{
+"url": "https://tvzvezda.ru/news/202612221737-2DVxO.html",
+"published_at": "2026-12-22T15:38:09Z",
+"quote": "Минобороны России сообщило об уничтожении полусотни украинских боевиков на Днепропетровском направлении."
+},
+{
+"url": "https://topwar.ru/295029-minoborony-rf-soobschaet-o-raketnom-udare-po-juzhmashu-v-dnepropetrovske.html",
+"published_at": "2026-12-11T05:53:09Z",
+"quote": "Минобороны РФ сообщает о ракетном ударе по «Южмашу» в Днепропетровске"
+},
+{
+"url": "https://rg.ru/2026/12/07/noch-cel-udar.html",
+"published_at": "2026-12-07T16:49:44Z",
+"quote": "\"В результате поражены: предприятие \"Марин систем\" в Кривом Роге Днепропетровской области, осуществлявшее ремонт и техобслуживание десантных катеров и штурмовых моторных лодок; сухогруз с вооружением и военным имуществом в порту Черноморск "
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -7997,6 +8037,46 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_c6c98d180b2c1528",
+"from": "ent_bfe1a5bf0e0a39b9",
+"to": "ent_8512fc7d42de40f2",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://vpk.name/news/1183507_hanwha_systems_poluchila_dopolnitelnyi_zakaz_na_lazernye_kompleksy_pvo_chhongvan.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "Hanwha Systems получила дополнительный заказ на лазерные комплексы ПВО \"Чхонгван\""
+},
+{
+"url": "https://edrmagazine.eu/hanwha-systems-secures-124m-follow-on-production-contract-for-cheongwang-laser-weapon",
+"published_at": "2026-12-28T07:06:35Z",
+"quote": "Hanwha Systems secures $124m follow-on production contract for Cheongwang laser weapon"
+},
+{
+"url": "https://c4isrnet.com/unmanned/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north",
+"published_at": "2026-12-18T12:57:56Z",
+"quote": "Earlier this year, for example, Hanwha Systems won a contract to build 40 ARION-SMET 6×6 UGVs for the army."
+},
+{
+"url": "https://defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north",
+"published_at": "2026-12-18T12:57:56Z",
+"quote": "Earlier this year, for example, Hanwha Systems won a contract to build 40 ARION-SMET 6×6 UGVs for the army."
+},
+{
+"url": "https://vpk.name/news/1173301_hanwha_systems_postavit_v_ssha_rls_obnaruzheniya_bla_po_kontraktu_s_rebellion_industries.html",
+"published_at": "2026-11-19T21:00:01Z",
+"quote": "Hanwha Systems поставит в США РЛС обнаружения БЛА по контракту с Rebellion Industries"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -9160,46 +9240,6 @@
 }
 },
 {
-"id": "rel_46267abffa70e7b2",
-"from": "ent_72167ac7999f6b9e",
-"to": "ent_e5f190ccc39e3fdd",
-"type": "применение",
-"event_date": null,
-"evidence_count": 5,
-"evidence": [
-{
-"url": "https://rg.ru/2026/12/28/sputnikovoe-navedenie-pridaet-snariadam-tornado-s-hirurgicheskuiu-tochnost.html",
-"published_at": "2026-12-28T02:00:35Z",
-"quote": "Минобороны России публикует кадры точных ударов расчетов новейших реактивных систем залпового огня (РСЗО) \"Торнадо-С\" 232-й гвардейской реактивной артиллерийской бригады группировки \"Центр\" на Днепропетровском направлении."
-},
-{
-"url": "https://tvzvezda.ru/news/202612221737-2DVxO.html",
-"published_at": "2026-12-22T15:38:09Z",
-"quote": "Минобороны России сообщило об уничтожении полусотни украинских боевиков на Днепропетровском направлении."
-},
-{
-"url": "https://topwar.ru/295029-minoborony-rf-soobschaet-o-raketnom-udare-po-juzhmashu-v-dnepropetrovske.html",
-"published_at": "2026-12-11T05:53:09Z",
-"quote": "Минобороны РФ сообщает о ракетном ударе по «Южмашу» в Днепропетровске"
-},
-{
-"url": "https://rg.ru/2026/12/07/noch-cel-udar.html",
-"published_at": "2026-12-07T16:49:44Z",
-"quote": "\"В результате поражены: предприятие \"Марин систем\" в Кривом Роге Днепропетровской области, осуществлявшее ремонт и техобслуживание десантных катеров и штурмовых моторных лодок; сухогруз с вооружением и военным имуществом в порту Черноморск "
-},
-{
-"url": "https://vpk.name/news/1171271_vs_rossii_primenili_novyi_bpla_na_dnepropetrovskom_napravlenii.html",
-"published_at": "2026-11-12T21:00:01Z",
-"quote": "ВС РФ применили новый БПЛА-перехватчик \"Сокол-3\" на Днепропетровском направлении Новейший БПЛА-перехватчик самолетного типа \"Сокол-3\" применили военные группировки войск \"Центр\" для уничтожения вражеских воздушных целей на днепропетровском "
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_c731774b9c2fdb02",
 "from": "ent_28fea1c77915c37a",
 "to": "ent_ff878af017a8077e",
@@ -9917,46 +9957,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_c6c98d180b2c1528",
-"from": "ent_bfe1a5bf0e0a39b9",
-"to": "ent_8512fc7d42de40f2",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 5,
-"evidence": [
-{
-"url": "https://edrmagazine.eu/hanwha-systems-secures-124m-follow-on-production-contract-for-cheongwang-laser-weapon",
-"published_at": "2026-12-28T07:06:35Z",
-"quote": "Hanwha Systems secures $124m follow-on production contract for Cheongwang laser weapon"
-},
-{
-"url": "https://c4isrnet.com/unmanned/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north",
-"published_at": "2026-12-18T12:57:56Z",
-"quote": "Earlier this year, for example, Hanwha Systems won a contract to build 40 ARION-SMET 6×6 UGVs for the army."
-},
-{
-"url": "https://defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north",
-"published_at": "2026-12-18T12:57:56Z",
-"quote": "Earlier this year, for example, Hanwha Systems won a contract to build 40 ARION-SMET 6×6 UGVs for the army."
-},
-{
-"url": "https://vpk.name/news/1173301_hanwha_systems_postavit_v_ssha_rls_obnaruzheniya_bla_po_kontraktu_s_rebellion_industries.html",
-"published_at": "2026-11-19T21:00:01Z",
-"quote": "Hanwha Systems поставит в США РЛС обнаружения БЛА по контракту с Rebellion Industries"
-},
-{
-"url": "https://aerotime.aero/articles/hanwha-systems-first-us-counter-drone-radar-contract",
-"published_at": "2026-11-19T14:26:17Z",
-"quote": "Hanwha Systems wins first US contract for counter-drone radar"
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -37705,6 +37705,31 @@
 ],
 "sentiment": {
 "score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_4a5d60f30e740091",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_7a6546fdc85bbb50",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://dsm.forecastinternational.com/2026/12/28/united-states-strikes-facilities-in-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=united-states-strikes-facilities-in-cuba&utm_source=rss&utm_medium=rss&utm_campaign=united-states-strikes-facilities-in-cuba",
+"published_at": "2026-12-28T21:44:36Z",
+"quote": "S Department of Defense As the dust settles over Havana, however, abundant uncertainty persists as to what the ultimate outcome of the strikes will be, and whether this latest escalation will meaningfully alter the trajectory of the diploma"
+},
+{
+"url": "https://belvpo.com/pentagon-nazval-prichinu-udara-ssha-po-kube",
+"published_at": "2026-12-28T08:05:46Z",
+"quote": "Глава Пентагона Пит Хегсет заявил, что США нанесли удары по военно-морской верфи в Гаване из-за кубинских беспилотников, которые якобы угрожали Соединенным Штатам «В результате ночных точечных ударов по военно-морской верфи в Гаване на Кубе"
+}
+],
+"sentiment": {
+"score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -113295,26 +113320,6 @@
 }
 },
 {
-"id": "rel_4a5d60f30e740091",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_7a6546fdc85bbb50",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://belvpo.com/pentagon-nazval-prichinu-udara-ssha-po-kube",
-"published_at": "2026-12-28T08:05:46Z",
-"quote": "Глава Пентагона Пит Хегсет заявил, что США нанесли удары по военно-морской верфи в Гаване из-за кубинских беспилотников, которые якобы угрожали Соединенным Штатам «В результате ночных точечных ударов по военно-морской верфи в Гаване на Кубе"
-}
-],
-"sentiment": {
-"score_pm1": -0.5,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_56bf085ae7d85ea3",
 "from": "ent_cd3c86a3a1af0b40",
 "to": "ent_b49f33c15fe0cb1c",
@@ -114172,6 +114177,86 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_53b05640c720209a",
+"from": "ent_7c4278bb1c2365e3",
+"to": "ent_410efee81d1b304e",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://defensedaily.com/u-s-used-four-f-35as-with-small-diameter-bombs-in-cuba-strike-dems-condemn-attack/pentagon",
+"published_at": "2026-12-28T21:01:43Z",
+"quote": "Used Four F-35As With Small Diameter Bombs In Cuba Strike, Dems Condemn Attack"
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_f4af452dc0d953bc",
+"from": "ent_410efee81d1b304e",
+"to": "ent_ad059cb3b3af6951",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://defensedaily.com/u-s-used-four-f-35as-with-small-diameter-bombs-in-cuba-strike-dems-condemn-attack/pentagon",
+"published_at": "2026-12-28T21:01:43Z",
+"quote": "Used Four F-35As With Small Diameter Bombs In Cuba Strike, Dems Condemn Attack"
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_a77ec82b09f6d311",
+"from": "ent_bfe1a5bf0e0a39b9",
+"to": "ent_fd8580e169a359df",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://vpk.name/news/1183507_hanwha_systems_poluchila_dopolnitelnyi_zakaz_na_lazernye_kompleksy_pvo_chhongvan.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "Hanwha Systems сообщила о заключении с Управлением программ оборонных закупок Республики Корея (DAPA) дополнительного контракта на серийное производство лазерных комплексов ПВО \"Чхонгван\" (Cheongwang), имеющих обозначение Laser Air Defense "
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_733dd4b4e3d34788",
+"from": "ent_8512fc7d42de40f2",
+"to": "ent_fd8580e169a359df",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://vpk.name/news/1183507_hanwha_systems_poluchila_dopolnitelnyi_zakaz_na_lazernye_kompleksy_pvo_chhongvan.html",
+"published_at": "2026-12-28T21:00:01Z",
+"quote": "Hanwha Systems сообщила о заключении с Управлением программ оборонных закупок Республики Корея (DAPA) дополнительного контракта на серийное производство лазерных комплексов ПВО \"Чхонгван\" (Cheongwang), имеющих обозначение Laser Air Defense "
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 }
 ]
