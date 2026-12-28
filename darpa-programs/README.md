@@ -12,7 +12,7 @@
 
 | Офис | Программ | Действуют | Завершены | С исполнителями | С новостями |
 |---|---|---|---|---|---|
-| [Tactical Technology Office (TTO) — тактические технологии](#office-tto) | 76 | 22 | 54 | 48 | 16 |
+| [Tactical Technology Office (TTO) — тактические технологии](#office-tto) | 76 | 22 | 54 | 48 | 17 |
 | [Strategic Technology Office (STO) — стратегические технологии](#office-sto) | 71 | 23 | 46 | 30 | 1 |
 | [Information Processing Techniques Office (IPTO) — обработка информации](#office-ipto) | 137 | 37 | 100 | 48 | 1 |
 | [Multi X Office (MXO; расширение Microsystems Technology Office, MTO)](#office-mxo) | 128 | 44 | 84 | 62 | 4 |
@@ -145,7 +145,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 | [SPRINT](programs/speed-runway-independent-technologies/README.md) | Speed and Runway Independent Technologies | действует | авиация |  | Ian Higgins | 3: Northrop Grumman, AURORA FLIGHT SCIENCES CORPORATION, PIASECKI AIRCRAFT CORP | 43,7 | 1 |
 | [Squad X](programs/squad-x/README.md) | Squad X Core Technologies | завершена |  | ИИ/автономность, сенсоры/фотоника |  | 3: SRI International, THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC, SIX3 ADVANCED SYSTEMS INC | 12,7 | 0 |
 | [SST](programs/space-surveillance-telescope/README.md) | Space Surveillance Telescope | завершена |  | космос |  | 0 |  | 0 |
-| [SubT](programs/subt/README.md) | DARPA Subterranean Challenge | завершена |  |  |  | 3: MICHIGAN TECHNOLOGICAL UNIVERSITY, OPEN SOURCE ROBOTICS FOUNDATION, INC., SCIENTIFIC SYSTEMS COMPANY, INC. | 9,7 | 0 |
+| [SubT](programs/subt/README.md) | DARPA Subterranean Challenge | завершена |  |  |  | 3: MICHIGAN TECHNOLOGICAL UNIVERSITY, OPEN SOURCE ROBOTICS FOUNDATION, INC., SCIENTIFIC SYSTEMS COMPANY, INC. | 9,7 | 1 |
 | [System F6](programs/system-f6/README.md) | System F6 | завершена |  | космос |  | 2: THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC, ORBITAL SCIENCES LLC | 48,3 | 0 |
 | [TBG](programs/tactical-boost-glide/README.md) | Tactical Boost Glide | завершена |  | гиперзвук |  | 4: BAE Systems, Boeing, RTX (Raytheon) и ещё 1 | 61,1 | 0 |
 | [TEMP](programs/tactically-expandable-maritime-platform/README.md) | Tactically Expandable Maritime Platform | завершена |  |  |  | 1: RTX (Raytheon) | 0,2 | 0 |
