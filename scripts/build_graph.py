@@ -516,8 +516,13 @@ def build(roots):
 
     # t376u: отражение активных связок «агрессор -> страна-цель» из модуля сценариев (forecast/scenarios.json)
     try:
-        _sc_path = Path("/data/setup/news-aggregator/forecast/scenarios.json")
-        if _sc_path.exists():
+        # t374u2: сборка идёт в контейнере cbr-public-export, где корень агрегатора — /agg
+        _sc_path = None
+        for _sc_cand in (Path("/agg/forecast/scenarios.json"), Path("/data/setup/news-aggregator/forecast/scenarios.json")):
+            if _sc_cand.exists():
+                _sc_path = _sc_cand
+                break
+        if _sc_path is not None:
             _sc_d = json.loads(_sc_path.read_text(encoding="utf-8"))
             for _ci, _card in enumerate(_sc_d.get("countries") or []):
                 _tgt = (_card.get("country") or "").strip()
