@@ -514,6 +514,46 @@ def build(roots):
             _out_e.append(e)
     edges = _out_e
 
+    # t376u: отражение активных связок «агрессор -> страна-цель» из модуля сценариев (forecast/scenarios.json)
+    try:
+        _sc_path = Path("/data/setup/news-aggregator/forecast/scenarios.json")
+        if _sc_path.exists():
+            _sc_d = json.loads(_sc_path.read_text(encoding="utf-8"))
+            for _ci, _card in enumerate(_sc_d.get("countries") or []):
+                _tgt = (_card.get("country") or "").strip()
+                _att = (_card.get("attacker") or "").strip()
+                if not _tgt or not _att or _att.startswith("Источник угрозы"):
+                    continue
+                _tid = byname.get(norm(_tgt)) or ("scenario_country:" + norm(_tgt))
+                _aid = byname.get(norm(_att)) or ("scenario_country:" + norm(_att))
+                if _tid == _aid:
+                    continue
+                add_node(_tid, label=_tgt, kind="country", country=_tgt, src="сценарии прогноза",
+                         n=int(_card.get("items_14d") or 1), url="../forecast/#scenarios",
+                         role="страна-цель (" + (_card.get("stage") or "") + ")", reg=False)
+                add_node(_aid, label=_att, kind="country", country=_att, src="сценарии прогноза",
+                         n=int(_card.get("items_14d") or 1), url="../forecast/#scenarios",
+                         role="источник угрозы / агрессор", reg=False)
+                _h7s = ((_card.get("horizons") or {}).get("7d") or {}).get("scenarios") or []
+                _top7 = max(_h7s, key=lambda x: x.get("prob_pct", 0)) if _h7s else {}
+                _basis = (
+                    f"Стадия: {_card.get('stage','')}; 7 сут: {_top7.get('title','')} ({_top7.get('prob_pct',0)}%); "
+                    f"материалов за 14 сут: {_card.get('items_14d',0)}"
+                )
+                edges.append(dict(
+                    id="sc:%d" % _ci,
+                    s=_aid,
+                    t=_tid,
+                    type="военная агрессия / угроза",
+                    g="сценарии",
+                    basis=_basis,
+                    url="../forecast/#scenarios",
+                    date=_sc_d.get("as_of") or "",
+                    n=int(_card.get("items_14d") or 1),
+                ))
+    except Exception:
+        pass
+
     # t234u: накопление — свежие узлы и связи дополняют учётную книгу, выбывшие не теряются
     sl_label, sl_iso = slice_info(roots)
     all_n, all_e, acc, ledger = accumulate(nodes, edges, sl_label, sl_iso)

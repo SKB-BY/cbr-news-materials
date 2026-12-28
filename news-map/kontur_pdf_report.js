@@ -2185,7 +2185,8 @@
         ["2", "Методология и охват данных", "история, источники, определения вероятности, обычной частоты, превышения и точности"],
         ["3", "Основная часть", "риски по вероятности и превышению, окна, группы прогнозов, точность модели"],
         ["4", "Диагностика, тренды и ограничения", "факторы рисков, пониженные риски, свежесть данных, выводы"],
-        ["5", "Приложение: опубликованные риски", "риски по убыванию превышения обычной частоты, с пояснениями и действиями"]
+        ["5", "Прогноз развития и зависимости по странам (с % вероятности)", "сводная таблица, диаграмма вероятностей, цепочки с ОИ и критерии сверки"],
+        ["6", "Приложение: опубликованные риски", "риски по убыванию превышения обычной частоты, с пояснениями и действиями"]
       ]
     }));
 
@@ -2308,8 +2309,161 @@
     concl.push("<b>Рекомендация:</b> готовиться прежде всего к рискам ближайшего окна и рискам с вероятностью 40 % и выше; перепроверять прогноз после каждого нового выпуска.");
     H.push(ulList(concl));
 
-    /* ---------- 5 ---------- */
-    H.push(secHd("5", "Приложение: опубликованные риски", "по убыванию превышения"));
+    /* ---------- 5 (t374u + t375u + t376u): Универсальные сценарии развития и зависимости по странам ---------- */
+    var SC_EL = document.getElementById("t371u-scenarios-data");
+    var SC_DATA = null;
+    if (SC_EL && SC_EL.textContent) {
+      try { SC_DATA = JSON.parse(SC_EL.textContent); } catch (_e) { SC_DATA = null; }
+    }
+    if (SC_DATA && SC_DATA.countries && SC_DATA.countries.length) {
+      var scCards = SC_DATA.countries;
+      var scMeth = SC_DATA.methodology || {};
+      var scHist = scMeth.history || {};
+      var scGref = scMeth.gdelt_reference || null;
+      var scTr = scMeth.translation_stats || {};
+      H.push(secHd("5", "Прогноз развития и зависимости по странам (с % вероятности)", scCards.length + " активных стран"));
+      H.push('<p class="pd-p">Универсальный модуль отслеживает <b>любую страну мира</b>, в отношении которой за последние ' +
+        esc(String(SC_DATA.window_days || 14)) + ' суток зафиксированы угроза, подготовка или факт военной агрессии (удара/атаки). ' +
+        'Ранжирование выполняется строго по объективной свежести, разнообразию независимых источников и надёжности прогноза без ручных приоритетов. ' +
+        'Все материалы прошли штатный анализ Контура (ОИ, окрас, субъективность) и приведены с русским переводом (русских/переведённых заголовков: ' +
+        nf((scTr.already_ru || 0) + (scTr.from_oi || 0) + (scTr.translated_vpo || 0), 0) + '). Историческая база: ' +
+        nf(scHist.matched_crisis_items || 0, 0) + ' кризисных материалов по ' + nf(scHist.countries_in_history || 0, 0) + ' странам' +
+        (scGref ? '; справка GDELT (' + esc(scGref.period) + '): ' + nf(scGref.episodes_n, 0) + ' всплесков боевых событий (повтор за 7 сут — ' + nf(scGref.repeat_fight_7d_pct, 1) + ' %, за 30 сут — ' + nf(scGref.repeat_fight_30d_pct, 1) + ' %)' : '') + '.</p>');
+
+      // 5.1 Сводная аналитическая таблица по всем активным странам
+      H.push('<h3 class="pd-h3">5.1. Сводная таблица активных стран, источников угрозы и вероятностей</h3>');
+      H.push(tblCap("Таблица 5.1. Активные страны по объективному рейтингу свежести и достоверности"));
+      H.push(tbl2(
+        [
+          { t: "№", cls: "num" },
+          { t: "Страна-цель" },
+          { t: "Агрессор / источник угрозы" },
+          { t: "Стадия" },
+          { t: "ОИ / Окрас / Субъ." },
+          { t: "Мат. / ист.", cls: "num" },
+          { t: "Ведущий исход 7 сут" },
+          { t: "Ведущий исход 30 сут" },
+          { t: "Сверка до", cls: "pd-nowrap" }
+        ],
+        scCards.map(function (c, idx) {
+          var h7 = (c.horizons && c.horizons["7d"]) || {};
+          var h30 = (c.horizons && c.horizons["30d"]) || {};
+          var s7 = (h7.scenarios || []).slice().sort(function (a, b) { return (b.prob_pct || 0) - (a.prob_pct || 0); })[0] || {};
+          var s30 = (h30.scenarios || []).slice().sort(function (a, b) { return (b.prob_pct || 0) - (a.prob_pct || 0); })[0] || {};
+          var asum = c.analysis_summary || {};
+          var toneCls = s7.tone === "escalation" ? "tc-bad" : (s7.tone === "deterrence" ? "tc-ok" : "tc-warn");
+          var toneCls30 = s30.tone === "escalation" ? "tc-bad" : (s30.tone === "deterrence" ? "tc-ok" : "tc-warn");
+          var oiBadge = "ОИ " + esc(asum.oi_top_code || "—") + " · " + esc(asum.sentiment_dominant || "—") + (asum.subjectivity_avg_pct != null ? " · " + asum.subjectivity_avg_pct + "%" : "");
+          return {
+            cls: (c.stage_code === "strike" || c.stage_code === "escalation") ? "pd-row-risk-hi" : "",
+            cells: [
+              idx + 1,
+              "<b>" + esc(c.country) + "</b><div class=\"pd-ev-sum\">рейтинг " + nf(c.ranking_score || 0, 1) + "/100</div>",
+              esc(c.attacker || "Источник угрозы не назван в публикациях"),
+              esc(c.stage || "—"),
+              '<span class="pd-ev-sum">' + oiBadge + '</span>',
+              nf(c.items_14d || 0, 0) + " / " + nf(c.unique_sources_n || 0, 0),
+              '<span class="' + toneCls + '"><b>' + nf(s7.prob_pct || 0, 0) + ' %</b></span> <span class="pd-ev-sum">' + esc((s7.title || "").replace(/^[А-Я]\.\s*/, "")) + '</span>',
+              '<span class="' + toneCls30 + '"><b>' + nf(s30.prob_pct || 0, 0) + ' %</b></span> <span class="pd-ev-sum">' + esc((s30.title || "").replace(/^[А-Я]\.\s*/, "")) + '</span>',
+              dmy(h7.check_by || "")
+            ]
+          };
+        }),
+        "pd-tight-tbl"
+      ));
+
+      // Рис. 5.1 SVG-диаграмма сравнения вероятностей сценариев (7 сут и 30 сут) по топ-8 странам
+      (function () {
+        var topC = scCards.slice(0, 8);
+        var W = 680, rowH = 34, labelW = 155, barW = 420, padT = 10, padB = 10;
+        var svgH = padT + topC.length * rowH + padB;
+        var out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + svgH + '" width="100%" style="max-width:' + W + 'px;display:block">'];
+        var toneColor = { escalation: "#dc2626", pressure: "#d97706", deterrence: "#16a34a" };
+        topC.forEach(function (c, i) {
+          var y = padT + i * rowH;
+          out.push('<text x="' + (labelW - 8) + '" y="' + (y + 13) + '" text-anchor="end" font-size="11" font-weight="600" fill="#1e293b">' + esc(c.country) + '</text>');
+          out.push('<text x="' + (labelW - 8) + '" y="' + (y + 25) + '" text-anchor="end" font-size="9" fill="#64748b">' + esc((c.attacker || "").slice(0, 22)) + '</text>');
+          // 7d bar (top thin) and 30d bar (bottom thin)
+          [["7d", y + 3, 10], ["30d", y + 16, 10]].forEach(function (pair) {
+            var hk = pair[0], by = pair[1], bh = pair[2];
+            var hObj = (c.horizons && c.horizons[hk]) || {};
+            var x = labelW;
+            (hObj.scenarios || []).forEach(function (sc) {
+              var w = Math.max(0, (sc.prob_pct || 0) * barW / 100);
+              var col = toneColor[sc.tone] || "#64748b";
+              if (w > 0.5) {
+                out.push('<rect x="' + x.toFixed(1) + '" y="' + by + '" width="' + w.toFixed(1) + '" height="' + bh + '" fill="' + col + '" />');
+                if (w >= 26) {
+                  out.push('<text x="' + (x + w / 2).toFixed(1) + '" y="' + (by + 8) + '" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff">' + (sc.prob_pct || 0) + '%</text>');
+                }
+              }
+              x += w;
+            });
+            out.push('<text x="' + (labelW + barW + 6) + '" y="' + (by + 8) + '" font-size="8.5" fill="#475569">' + (hk === "7d" ? "7 сут" : "30 сут") + '</text>');
+          });
+        });
+        out.push('</svg>');
+        H.push(fig("Рис. 5.1", "Распределение вероятностей сценариев на 7 и 30 суток по ключевым странам", "сумма по каждой полосе = 100 %; верхняя полоса — 7 сут, нижняя — 30 сут",
+          out.join(""),
+          "Цвета по правилу Контура: красный — эскалация / военный ответ / начало удара; янтарный — продолжение ударов / давления без военного ответа; зелёный — дипломатический ответ / сдерживание / деэскалация.",
+          legend([{ color: "#dc2626", label: "эскалация / удар" }, { color: "#d97706", label: "продолжение ударов / давления" }, { color: "#16a34a", label: "сдерживание / дипломатия" }])));
+      })();
+
+      // 5.2 Подробные аналитические карточки по топ-5 странам (по объективному рейтингу)
+      H.push('<h3 class="pd-h3">5.2. Подробный разбор топ-5 стран: цепочки зависимостей, факторы и критерии сверки</h3>');
+      scCards.slice(0, 5).forEach(function (c, idx) {
+        var asum = c.analysis_summary || {};
+        var h7 = (c.horizons && c.horizons["7d"]) || {};
+        var h30 = (c.horizons && c.horizons["30d"]) || {};
+        H.push('<div class="pd-card" style="margin:0 0 10px;padding:8px 10px;border:1px solid #cbd5e1;page-break-inside:avoid">');
+        H.push('<div style="font-weight:700;font-size:12px;margin-bottom:4px">' + (idx + 1) + '. ' + esc(c.country) +
+          ' — <span style="color:#b91c1c">' + esc(c.stage) + '</span> · Источник угрозы / агрессор: <b>' + esc(c.attacker || "Источник угрозы не назван в публикациях") + '</b>' +
+          ' <span style="color:#64748b;font-weight:400">(рейтинг ' + nf(c.ranking_score || 0, 1) + '/100; ОИ ' + esc(asum.oi_top_code || "—") + ', А–Б/1–2: ' + nf(asum.oi_ab12_pct || 0, 0) + '%; окрас: ' + esc(asum.sentiment_dominant || "—") + '; субъ.: ' + (asum.subjectivity_avg_pct != null ? asum.subjectivity_avg_pct + "%" : "—") + ')</span></div>');
+        // Цепочка зависимостей
+        var chItems = (c.chain || []).map(function (st) {
+          var ev1 = (st.evidence && st.evidence[0]) ? (' — «' + esc(st.evidence[0].title) + '» [' + esc(st.evidence[0].source) + ', ОИ ' + esc(st.evidence[0].oi_code || "—") + ']') : (' — ' + esc(st.summary || ""));
+          return '<b>' + esc(st.label) + '</b>' + (st.count ? ' (' + st.count + ')' : '') + ev1;
+        });
+        H.push('<div class="pd-ev-sum" style="margin:0 0 6px">' + chItems.join(" → ") + '</div>');
+        // Таблица сценариев 7 и 30 сут
+        var scRows = [];
+        (h7.scenarios || []).forEach(function (s7, si) {
+          var s30 = (h30.scenarios && h30.scenarios[si]) || {};
+          var factors = [];
+          if (s7.raises && s7.raises.length) factors.push("↑ " + s7.raises.slice(0, 2).join("; "));
+          if (s7.lowers && s7.lowers.length) factors.push("↓ " + s7.lowers.slice(0, 2).join("; "));
+          scRows.push([
+            "<b>" + esc(s7.title) + "</b>",
+            "<b>" + nf(s7.prob_pct, 0) + " %</b> <span class=\"pd-ev-sum\">(база " + nf(s7.baseline_pct, 0) + "%, " + s7.ci_low_pct + "–" + s7.ci_high_pct + "%)</span>",
+            "<b>" + nf(s30.prob_pct || 0, 0) + " %</b> <span class=\"pd-ev-sum\">(база " + nf(s30.baseline_pct || 0, 0) + "%, " + (s30.ci_low_pct || 0) + "–" + (s30.ci_high_pct || 0) + "%)</span>",
+            '<span class="pd-ev-sum">' + esc(factors.join(" | ") || "—") + '</span>',
+            '<span class="pd-ev-sum">' + esc(s7.verify_criterion || "—") + '</span>'
+          ]);
+        });
+        H.push(tbl2(
+          [{ t: "Сценарий" }, { t: "7 сут (N=" + (h7.baseline_n || 0) + ")" }, { t: "30 сут (N=" + (h30.baseline_n || 0) + ")" }, { t: "Ключевые факторы" }, { t: "Критерий сверки" }],
+          scRows,
+          "pd-tight-tbl"
+        ));
+        H.push('</div>');
+      });
+
+      // 5.3 Практические выводы и рекомендации по модулю сценариев
+      H.push('<h3 class="pd-h3">5.3. Практические выводы и рекомендации по сценариям</h3>');
+      var top1 = scCards[0];
+      var highEsc = scCards.filter(function (c) {
+        var s7 = ((c.horizons && c.horizons["7d"] && c.horizons["7d"].scenarios) || []);
+        return s7.some(function (x) { return (x.tone === "escalation" || x.tone === "pressure") && (x.prob_pct || 0) >= 50; });
+      });
+      H.push(ulList([
+        "<b>Лидер объективного рейтинга:</b> " + esc(top1.country) + " (рейтинг " + nf(top1.ranking_score || 0, 1) + "/100; источник угрозы: " + esc(top1.attacker || "—") + "; стадия: " + esc(top1.stage) + ").",
+        "<b>Повышенный риск продолжения ударов или эскалации на 7 сут (≥50 %):</b> " + (highEsc.length ? highEsc.map(function (c) { return esc(c.country); }).join(", ") : "не выявлено") + ".",
+        "<b>Контроль достоверности:</b> проверять срабатывание заявленных критериев сверки к датам окончания горизонтов (7 и 30 суток) и сопоставлять с картой напряжённости, новостной картой и Графом связей Контура."
+      ]));
+    }
+
+    /* ---------- 6 ---------- */
+    H.push(secHd("6", "Приложение: опубликованные риски", "по убыванию превышения"));
     H.push('<p class="pd-p">Опубликованные риски' + (fam && fam !== "all" ? " с учётом фильтра (" + esc(filterText) + ")" : "") + " по убыванию превышения обычной частоты, как в разделе. Пояснения приведены понятными формулировками.</p>");
     if (risks.length) {
       H.push(tbl2([{ t: "№", cls: "num" }, { t: "Риск и окно", w: "22%" }, { t: "Пояснение" }, { t: "Вероятность", cls: "num" }, { t: "Превышение", cls: "num" }, { t: "Рекомендуемые действия" }],
