@@ -126,6 +126,28 @@ def accumulate(nodes, edges, sl_label, sl_iso):
     prevs = [s for s in L.get("slices") or [] if s.get("iso") != sl_iso]
     prev = prevs[-1] if prevs else None
     LN, LE = L["nodes"], L["edges"]
+    # t374u2: перенести прежние связи сценариев в допустимую группу, сохранив даты
+    for _lk in list(LE):
+        _lr = LE[_lk]
+        _le = _lr.get("rec") or {}
+        if _le.get("g") == "сценарии" and _le.get("type") == "военная агрессия / угроза":
+            _le = dict(_le)
+            _le["g"] = "контур"
+            if not str(_le.get("url") or "").startswith("http"):
+                _le["url"] = "https://skb-by.github.io/cbr-news-materials/forecast/#scenarios"
+            if not str(_le.get("basis") or "").startswith("Сценарии прогноза. "):
+                _le["basis"] = "Сценарии прогноза. " + str(_le.get("basis") or "")
+            _nk = edge_key(_le, {})
+            del LE[_lk]
+            _nr = dict(_lr, rec=_le)
+            if _nk in LE:
+                _ex = LE[_nk]
+                _first = min(_ex["first"], _nr["first"])
+                if _nr["last"] > _ex["last"]:
+                    _ex = _nr
+                LE[_nk] = dict(_ex, first=_first)
+            else:
+                LE[_nk] = _nr
     seen, fresh_keys = {}, {}
     for nid, n in nodes.items():
         old = LN.get(nid)
@@ -550,9 +572,9 @@ def build(roots):
                     s=_aid,
                     t=_tid,
                     type="военная агрессия / угроза",
-                    g="сценарии",
-                    basis=_basis,
-                    url="../forecast/#scenarios",
+                    g="контур",
+                    basis="Сценарии прогноза. " + _basis,
+                    url="https://skb-by.github.io/cbr-news-materials/forecast/#scenarios",
                     date=_sc_d.get("as_of") or "",
                     n=int(_card.get("items_14d") or 1),
                 ))
