@@ -20,6 +20,7 @@
     { re: /\/iid\/?/i, name: "ИИД-100", slug: "iid_100", closed: true },
     { re: /\/tension\/?/i, name: "Карта напряжённости", slug: "tension_karta", closed: false },
     { re: /\/vpo\/?/i, name: "Военно-политическая обстановка (мир)", slug: "vpo_mir", closed: true },
+    { re: /\/teiti\/?/i, name: "ТЭиТИ (ТЭК и транспорт)", slug: "teiti", closed: true },
     { re: /\/forecast\/FORMULAS/i, name: "Прогноз 15 суток — формулы", slug: "prognoz_formulas", closed: false },
     { re: /\/forecast\/CASES/i, name: "Прогноз 15 суток — кейсы", slug: "prognoz_cases", closed: false },
     { re: /\/forecast\/WHY/i, name: "Прогноз 15 суток — обоснование", slug: "prognoz_why", closed: false },
@@ -2488,6 +2489,82 @@
   REPORT_BUILDERS.prognoz_15d = { build: buildForecastReport, title: "Аналитический отчёт: Прогноз на 15 суток" };
 
   REPORT_BUILDERS.vpo_mir = { build: buildVpoReport, title: "Аналитический отчёт: ВПО (мир)" };
+
+  function buildTeitiReport(sec, info) {
+    var D = window.TEITI_DATA;
+    if (!D || typeof D !== "object" || !D.kpis) return null;
+    var M = D.meta || {}, K = D.kpis || {}, EV = D.events || [], MKS = D.markets || [], SCS = D.scenarios || [], OBJS = D.objects_registry || [], GR = D.graph || {nodes:[], edges:[]};
+    var genAt = String(M.generated_at || info.asof || "").replace(/Europe\/Minsk/i, "").trim();
+    var H = [];
+    H.push('<div class="pd-cover">');
+    H.push('<div class="pd-kicker">КОНТУР - I-OSINT BY · ЗАКРЫТЫЙ АНАЛИТИЧЕСКИЙ ОТЧЁТ · СНГ, ЕАЭС И СОСЕДИ</div>');
+    H.push('<h1 class="pd-title">ТЭиТИ — Топливно-энергетическая и транспортная инфраструктуры</h1>');
+    H.push('<p class="pd-sub">Структурированный информационно-аналитический отчёт по открытым источникам, рынкам, сбоям, проектам, объектам и сценариям развития в 25 странах зоны охвата.</p>');
+    H.push('<div class="pd-meta-grid">' +
+      '<div class="pd-meta-cell"><div class="pd-meta-k">Дата и время среза (Минск, UTC+3)</div><div class="pd-meta-v">' + esc(genAt || "—") + '</div></div>' +
+      '<div class="pd-meta-cell"><div class="pd-meta-k">Анализируемый период</div><div class="pd-meta-v">' + esc((M.period_from||"—") + " – " + (M.period_to||"—")) + ' (30 суток)</div></div>' +
+      '<div class="pd-meta-cell"><div class="pd-meta-k">Охват</div><div class="pd-meta-v">25 стран (СНГ, ЕАЭС и граничащие по суше) + трансграничные коридоры</div></div>' +
+      '<div class="pd-meta-cell"><div class="pd-meta-k">Доступ и границы</div><div class="pd-meta-v">Закрытый раздел (t296u) · мониторинг открытых данных</div></div>' +
+      '</div></div>');
+
+    H.push('<h2 class="pd-h2">1. Введение и сводные показатели (30 суток)</h2>');
+    H.push('<p class="pd-p">За 30 суток обработано <b>' + esc(K.materials_30d) + '</b> уникальных материалов с русским переводом, объединённых в <b>' + esc(K.events_30d) + '</b> событий (ТЭК — <b>' + esc(K.tek_events_30d) + '</b>, транспорт — <b>' + esc(K.transport_events_30d) + '</b>). Зафиксировано <b>' + esc(K.disruptions_30d) + '</b> сбоев и ограничений, <b>' + esc(K.restored_30d) + '</b> восстановлений, <b>' + esc(K.confirmed_30d) + '</b> подтверждённых событий. Доля негативных материалов: <b>' + esc(K.negative_pct != null ? K.negative_pct + "%" : "нет данных") + '</b>; охват картой (объект/город): <b>' + esc(K.map_coverage_pct != null ? K.map_coverage_pct + "%" : "нет данных") + '</b>.</p>');
+    H.push(tblCap("Таблица 1.1. Ключевые показатели ТЭиТИ"));
+    H.push(tbl2([{t:"Показатель"},{t:"Значение"},{t:"Методическое определение"}], [
+      ["Материалы (30 сут)", String(K.materials_30d), "Уникальные публикации, прошедшие отбор, перевод и фильтрацию без iid_only"],
+      ["События (30 сут)", String(K.events_30d), "Кластеризованные уникальные события; изменение к пред. 30 сут: " + (K.delta_events_pct != null ? K.delta_events_pct + "%" : "нет данных")],
+      ["ТЭК / Транспорт", K.tek_events_30d + " / " + K.transport_events_30d, "События по отраслям (одно событие может относиться к обеим ветвям)"],
+      ["Сбои и ограничения", String(K.disruptions_30d), "Аварии, повреждения, закрытия и ограничения; восстановлено: " + K.restored_30d],
+      ["Подтверждённые события", String(K.confirmed_30d), "Официальный источник либо ≥ 2 независимых источников"]
+    ]));
+
+    H.push('<h2 class="pd-h2">2. Методология, охват и источники</h2>');
+    H.push('<p class="pd-p">Охват включает 10 государств СНГ/ЕАЭС (Армения, Беларусь, Казахстан, Кыргызстан, Россия, Азербайджан, Молдова, Таджикистан, Туркменистан, Узбекистан) и 15 стран, граничащих с ними по суше (Польша, Литва, Латвия, Эстония, Финляндия, Норвегия, Украина, Румыния, Грузия, Турция, Иран, Афганистан, Китай, Монголия, КНДР), плюс трансграничные коридоры и санкции. Привязка к стране ведётся строго по содержанию текста. ' + esc(M.boundaries || "") + '</p>');
+
+    var byC = {}; EV.forEach(function(e){ (e.countries||[]).forEach(function(c){ byC[c] = (byC[c]||0) + 1; }); });
+    var cRows = Object.keys(byC).map(function(k){ return {label: k, value: byC[k], color: C_AMB}; }).sort(function(a,b){ return b.value - a.value; }).slice(0, 12);
+    if (cRows.length && typeof svgHBars === "function" && typeof fig === "function") {
+      H.push(fig("Рис. 1", "События ТЭиТИ по странам зоны охвата (топ-12)", "за 30 суток", svgHBars(cRows, {labelW: 150}), "Привязка к стране выполнена по содержанию материала."));
+    }
+    H.push('<h2 class="pd-h2">3. Важнейшие события и диагностика сбоев</h2>');
+    H.push(tblCap("Таблица 3.1. Топ-15 событий по убыванию важности"));
+    H.push(tbl2([{t:"Дата"},{t:"Страны"},{t:"Вид / Оценки"},{t:"Событие и источник"}], EV.slice(0, 15).map(function(e){
+      return [esc(e.date_msk), esc((e.countries||[]).join(", ")), esc(e.event_type_name + " · ОИ " + e.oi_code + " · " + e.sentiment), esc(e.title_ru + " (" + e.source + ")")];
+    })));
+
+    H.push('<h2 class="pd-h2">4. Рыночные индикаторы и санкционное регулирование</h2>');
+    if (MKS.length) {
+      H.push(tblCap("Таблица 4.1. Индикаторы энергоносителей и валют"));
+      H.push(tbl2([{t:"Индикатор"},{t:"Значение"},{t:"Изм. 30 сут"},{t:"Дата"}], MKS.map(function(m){
+        return [esc(m.name), esc(m.value + " " + m.unit), esc(m.chg30_pct != null ? (m.chg30_pct > 0 ? "+" : "") + m.chg30_pct + "%" : "—"), esc(m.as_of)];
+      })));
+    }
+
+    H.push('<h2 class="pd-h2">5. Реестр ключевых объектов и связи</h2>');
+    var actObj = OBJS.filter(function(o){ return o.events_30d > 0; }).slice(0, 15);
+    if (actObj.length) {
+      H.push(tblCap("Таблица 5.1. Активные объекты инфраструктуры за 30 суток"));
+      H.push(tbl2([{t:"Объект"},{t:"Страна / Вид"},{t:"Оператор"},{t:"Событий (сбоев)"}], actObj.map(function(o){
+        return [esc(o.name), esc(o.country + " · " + o.kind), esc(o.operator), esc(o.events_30d + " (" + o.disruptions_30d + ")")];
+      })));
+    }
+    H.push('<p class="pd-p">Во внутреннем графе связей ТЭиТИ зафиксировано <b>' + esc(GR.nodes.length) + '</b> узлов и <b>' + esc(GR.edges.length) + '</b> подтверждённых связей. ' + esc(GR.isolated_note || "") + '</p>');
+
+    H.push('<h2 class="pd-h2">6. Сценарии развития (7 и 30 суток) и выводы</h2>');
+    if (SCS.length) {
+      H.push(tblCap("Таблица 6.1. Сценарии по активным странам (ранжирование по свежести и достоверности)"));
+      H.push(tbl2([{t:"Страна"},{t:"Подтема / База"},{t:"Горизонт 7 сут"},{t:"Горизонт 30 сут"}], SCS.slice(0, 8).map(function(s){
+        var s7 = s.prob_ready ? s.h7.map(function(x){ return x.pct + "% " + x.name; }).join("; ") : s.prob_note;
+        var s30 = s.prob_ready ? s.h30.map(function(x){ return x.pct + "% " + x.name; }).join("; ") : s.prob_note;
+        return [esc(s.country + " (" + s.rank_score + ")"), esc(s.dominant_subtheme + " · N=" + s.base_n), esc(s7), esc(s30)];
+      })));
+    }
+    H.push('<p class="pd-p"><b>Выводы и рекомендации:</b> приоритетного контроля требуют узлы с повторяющимися сбоями и пограничными ограничениями; при планировании перевозок и энергоснабжения учитывать сроки вступления санкционных пакетов ЕС, динамику цен Brent/TTF и резервные маршруты в зоне СНГ/ЕАЭС.</p>');
+    H.push(endNote2("ТЭиТИ (ТЭК и транспорт)", genAt, true));
+    return H.join("\n");
+  }
+  REPORT_BUILDERS.teiti = { build: buildTeitiReport, title: "Аналитический отчёт: ТЭиТИ" };
+
 
 
   /* ======================= t367u3: ЭТАП 3 — НОВОСТНАЯ КАРТА, КАРТА РЕЕСТРА, ГРАФ СВЯЗЕЙ, ОИ 5×5, ОБЩИЕ СТРАНИЦЫ ======================= */
