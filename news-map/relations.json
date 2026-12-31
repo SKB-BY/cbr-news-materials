@@ -5,8 +5,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 1394,
+"evidence_count": 1395,
 "evidence": [
+{
+"url": "https://lenta.ru/news/2026/12/31/long-vsu-udarili-po-mnogoetazhke-za-dva-chasa-do-peremiriya-esche-neskolko-dronov-atakovali-sbili-v-prednovogodnyuyu-noch-chto-izvestno",
+"published_at": "2026-12-31T04:53:06Z",
+"quote": "ВСУ ударили по многоэтажке за два часа до перемирия."
+},
 {
 "url": "https://tass.ru/obschestvo/28468551",
 "published_at": "2026-12-30T18:54:58Z",
@@ -26,11 +31,6 @@
 "url": "https://tvzvezda.ru/news/202612301827-X7R2O.html",
 "published_at": "2026-12-30T15:43:17Z",
 "quote": "Расчет «Панциря-С» уничтожил беспилотник ВСУ в зоне ответственности «Центра»"
-},
-{
-"url": "https://t.me/ZalaAero/1895",
-"published_at": "2026-12-30T12:59:02Z",
-"quote": "Операторы РУК «Ланцет» 20-й гвардейской армии нанесли очередную серию ударов по технике и подразделениям ВСУ западнее Богородичного и Студенка."
 }
 ],
 "sentiment": {
@@ -118901,6 +118901,66 @@
 "url": "https://armadainternational.com/2026/12/usaf-massed-modular-aircraft-mma-to-replace-reaper-foc",
 "published_at": "2026-12-31T01:17:58Z",
 "quote": "Otto Aerospace has only designed a next-generation executive jet, the Phantom 3500, but has not yet produced a UAV."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_16c0479901cafbef",
+"from": "ent_e075b2ff37cd5b37",
+"to": "ent_9f4c6b93ed71be6a",
+"type": "разработка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/u-s-navy-fires-seasparrow-missile-from-new-launcher",
+"published_at": "2026-12-31T05:00:13Z",
+"quote": "” The Naval Air Warfare Center Weapons Division and the China Lake range team led the test series alongside PMX-312, Naval Surface Warfare Center Indian Head Division, Naval Surface Warfare Center Port Hueneme Division and BAE Systems Land "
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_86bf8c31b3233d36",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_5ef06d4929a4484b",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://rg.ru/2026/12/31/riutte-nameknul-na-plany-nato-po-razmeshcheniiu-iadernogo-oruzhiia-v-kosmose.html",
+"published_at": "2026-12-31T04:17:09Z",
+"quote": "Генеральный секретарь НАТО Марк Рютте заявил, что альянс готовится к возможному размещению Россией ядерного оружия в космосе, и, при этом, стремится быть на шаг впереди Москвы."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_c52681ad447e916f",
+"from": "ent_dd8f79642d6916a5",
+"to": "ent_bcd1ba4af2efceff",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tass.ru/ekonomika/28469163",
+"published_at": "2026-12-31T04:04:00Z",
+"quote": "Также решается задача устойчивости полетов при отсутствии спутникового сигнала, рассказал заместитель гендиректора по науке инновационного научно-технологического центра \"Аэрокосмическая инновационная долина\" Андрей Цветков"
 }
 ],
 "sentiment": {
