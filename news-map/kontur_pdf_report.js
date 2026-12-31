@@ -2536,7 +2536,7 @@
     if (MKS.length) {
       H.push(tblCap("Таблица 4.1. Индикаторы энергоносителей и валют"));
       H.push(tbl2([{t:"Индикатор"},{t:"Значение"},{t:"Изм. 30 сут"},{t:"Дата"}], MKS.map(function(m){
-        return [esc(m.name), esc(m.value + " " + m.unit), esc(m.chg30_pct != null ? (m.chg30_pct > 0 ? "+" : "") + m.chg30_pct + "%" : "—"), esc(m.as_of)];
+        return [esc(m.name), esc(m.value + " " + m.unit), esc((m.chg_short_label||"") + ": " + (m.chg_short_pct!=null?(m.chg_short_pct>0?"+":"")+m.chg_short_pct+"%":"—") + " · " + (m.chg_long_label||"") + ": " + (m.chg_long_pct!=null?(m.chg_long_pct>0?"+":"")+m.chg_long_pct+"%":"—")), esc(m.as_of)];
       })));
     }
 
@@ -2554,9 +2554,9 @@
     if (SCS.length) {
       H.push(tblCap("Таблица 6.1. Сценарии по активным странам (ранжирование по свежести и достоверности)"));
       H.push(tbl2([{t:"Страна"},{t:"Подтема / База"},{t:"Горизонт 7 сут"},{t:"Горизонт 30 сут"}], SCS.slice(0, 8).map(function(s){
-        var s7 = s.prob_ready ? s.h7.map(function(x){ return x.pct + "% " + x.name; }).join("; ") : s.prob_note;
-        var s30 = s.prob_ready ? s.h30.map(function(x){ return x.pct + "% " + x.name; }).join("; ") : s.prob_note;
-        return [esc(s.country + " (" + s.rank_score + ")"), esc(s.dominant_subtheme + " · N=" + s.base_n), esc(s7), esc(s30)];
+        var s7 = s.prob_ready ? s.h7.map(function(x){ return x.pct + "% [" + x.ci_lo + "–" + x.ci_hi + "%] " + x.label; }).join("; ") : s.prob_note;
+        var s30 = s.prob_ready ? s.h30.map(function(x){ return x.pct + "% [" + x.ci_lo + "–" + x.ci_hi + "%] " + x.label; }).join("; ") : s.prob_note;
+        return [esc(s.country + " · " + s.subtheme), esc(s.base_scope), esc(s7), esc(s30)];
       })));
     }
     H.push('<p class="pd-p"><b>Выводы и рекомендации:</b> приоритетного контроля требуют узлы с повторяющимися сбоями и пограничными ограничениями; при планировании перевозок и энергоснабжения учитывать сроки вступления санкционных пакетов ЕС, динамику цен Brent/TTF и резервные маршруты в зоне СНГ/ЕАЭС.</p>');

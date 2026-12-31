@@ -16,97 +16,118 @@
 <link rel="stylesheet" href="../news-map/vendor/leaflet.css">
 <style>
 html,body{max-width:100%;overflow-x:clip}
-.cbr-nav{flex-wrap:wrap!important;overflow-x:visible!important}
-.cbr-bar{height:auto!important;min-height:48px;flex-wrap:wrap}
-@media(max-width:768px){.cbr-bar{position:static!important;padding:8px 10px!important;gap:6px!important}.cbr-nav{width:100%!important;gap:4px 8px!important}.cbr-nav a{font-size:11px!important;padding:3px 6px!important}}
 *{box-sizing:border-box}
-.teiti-wrap{max-width:1240px;margin:0 auto;padding:16px 14px 42px;min-width:0}
-.teiti-hero{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-left:3px solid var(--accent,#2563eb);border-radius:4px;padding:16px 18px;margin-bottom:14px}
-.teiti-badge-top{display:inline-block;font:600 11px var(--mono,monospace);letter-spacing:.06em;text-transform:uppercase;color:#93c5fd;background:rgba(37,99,235,.16);border:1px solid rgba(59,130,246,.35);padding:3px 8px;border-radius:3px;margin-bottom:8px}
-.teiti-hero h1{margin:0 0 6px;font-size:22px;line-height:1.25}
-.teiti-sub{color:var(--muted,#8b949e);font-size:13.5px;margin:0;line-height:1.5}
-.teiti-kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0 16px}
-@media(max-width:900px){.teiti-kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.teiti-kpi{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:4px;padding:11px 13px;min-width:0}
-.teiti-kpi-lbl{font:600 10.5px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--muted,#8b949e)}
-.teiti-kpi-val{font:600 24px/1.2 var(--mono,monospace);margin:4px 0 2px;color:var(--text,#e6edf3)}
-.teiti-kpi-det{font-size:11.5px;color:var(--muted,#8b949e);line-height:1.35}
+.teiti-wrap{max-width:1240px;margin:0 auto;padding:10px 14px 38px;min-width:0}
+.teiti-hero{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-left:3px solid var(--accent,#2563eb);border-radius:4px;padding:10px 14px;margin-bottom:10px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px}
+.teiti-badge-top{display:inline-block;font:600 10.5px var(--mono,monospace);letter-spacing:.06em;text-transform:uppercase;color:#93c5fd;background:rgba(37,99,235,.16);border:1px solid rgba(59,130,246,.35);padding:2px 7px;border-radius:3px;margin-right:8px}
+.teiti-hero h1{margin:0;font-size:18px;line-height:1.25;display:inline}
+.teiti-sub{color:var(--muted,#8b949e);font-size:12px;margin:4px 0 0;line-height:1.4;width:100%}
 
-/* Фильтры и вкладки — без горизонтальной прокрутки */
-.teiti-flt{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:4px;padding:10px 12px;margin-bottom:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
-.teiti-flt select,.teiti-flt input{width:100%;min-width:0;padding:7px 9px;background:var(--bg-2,#0d1219);color:var(--text,#e6edf3);border:1px solid var(--line,#2a3441);border-radius:3px;font:12.5px var(--sans,sans-serif)}
-.teiti-flt-info{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--muted,#8b949e);padding-top:2px}
-.teiti-btn{padding:6px 11px;background:var(--panel-2,#0f151d);color:var(--text,#e6edf3);border:1px solid var(--line,#2a3441);border-radius:3px;font:600 12px var(--sans,sans-serif);cursor:pointer}
-.teiti-btn:hover,.teiti-btn.on{background:var(--accent,#2563eb);border-color:var(--accent,#2563eb);color:#fff}
+/* Вкладки сразу под шапкой — чтобы карта и содержимое были на первом экране */
+.teiti-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.teiti-tab{padding:7px 11px;background:var(--panel,#131922);color:var(--muted,#8b949e);border:1px solid var(--line,#2a3441);border-radius:4px;font:600 12.5px var(--sans,sans-serif);cursor:pointer;flex:0 1 auto;max-width:100%}
+.teiti-tab.on{background:var(--accent,#2563eb);color:#fff;border-color:var(--accent,#2563eb)}
+.teiti-pane{display:none;min-width:0}
+.teiti-pane.on{display:block}
 
-.teiti-tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line,#2a3441);padding-bottom:8px;margin:0 0 16px}
-.teiti-tab{background:var(--panel-2,#0f151d);border:1px solid var(--line,#2a3441);color:var(--muted,#8b949e);padding:8px 12px;font:600 12.5px var(--sans,sans-serif);cursor:pointer;border-radius:4px;transition:color .15s,background .15s;line-height:1.2}
-.teiti-tab:hover{color:var(--text,#e6edf3);border-color:#3b82f6}
-.teiti-tab.on{color:#fff;background:var(--accent,#2563eb);border-color:var(--accent,#2563eb)}
-.teiti-pane{display:none;min-width:0}.teiti-pane.on{display:block}
+/* Фильтры без обрезания подписей и без горизонтальной прокрутки */
+.teiti-flt{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:4px;padding:8px 10px;margin-bottom:10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.teiti-flt select,.teiti-flt input{width:100%;min-width:0;padding:6px 8px;background:var(--bg-2,#0d1219);color:var(--text,#e6edf3);border:1px solid var(--line,#2a3441);border-radius:3px;font:12px var(--sans,sans-serif);text-overflow:ellipsis}
+.teiti-flt-q{grid-column:span 2}
+.teiti-flt-info{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px;color:var(--muted,#8b949e);padding-top:2px}
+.teiti-btn{padding:5px 10px;background:var(--panel-2,#0f151d);color:var(--text,#e6edf3);border:1px solid var(--line,#2a3441);border-radius:3px;font:600 11.5px var(--sans,sans-serif);cursor:pointer}
+.teiti-btn:hover{border-color:var(--accent,#2563eb)}
+.teiti-btn.on{background:var(--accent,#2563eb);color:#fff;border-color:var(--accent,#2563eb)}
 
-.card{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:5px;margin-bottom:16px;min-width:0;overflow:hidden}
-.card-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:11px 14px;background:var(--panel-2,#0f151d);border-bottom:1px solid var(--line,#2a3441)}
-.card-head h2,.card-head h3{margin:0;font-size:15px;color:var(--text,#e6edf3)}
-.card-body{padding:12px 14px;min-width:0}
+/* KPI 4x2 внутри Сводки */
+.teiti-kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:0 0 12px}
+.teiti-kpi{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:4px;padding:10px 12px;min-width:0}
+.teiti-kpi-lbl{font:600 10px var(--mono,monospace);letter-spacing:.05em;text-transform:uppercase;color:var(--muted,#8b949e)}
+.teiti-kpi-val{font:600 22px/1.2 var(--mono,monospace);margin:3px 0 2px;color:var(--text,#e6edf3)}
+.teiti-kpi-det{font-size:11px;color:var(--muted,#8b949e);line-height:1.35}
 
-/* Цветные плашки ОИ, окраса, субъективности */
-.badge{display:inline-block;padding:2px 7px;border-radius:3px;font:600 11px var(--mono,monospace);letter-spacing:.02em;vertical-align:middle;line-height:1.35}
-.b-good{background:#14532d;color:#bbf7d0;border:1px solid #166534}
-.b-mid{background:#713f12;color:#fef08a;border:1px solid #854d0e}
-.b-bad{background:#7f1d1d;color:#fecaca;border:1px solid #991b1b}
-.b-neu{background:#1e293b;color:#cbd5e1;border:1px solid #334155}
-.b-acc{background:rgba(37,99,235,.22);color:#93c5fd;border:1px solid rgba(59,130,246,.4)}
+/* Карточки и секции */
+.teiti-card{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:4px;padding:13px 14px;margin-bottom:12px;min-width:0}
+.teiti-card h2{margin:0 0 10px;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.teiti-card h3{margin:10px 0 7px;font-size:13.5px;color:var(--text,#e6edf3)}
+.teiti-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.teiti-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 
-/* 4-слойные карточки сюжетов */
-.story{background:var(--panel-2,#0f151d);border:1px solid var(--line,#2a3441);border-radius:4px;padding:12px 13px;margin-bottom:10px;min-width:0}
-.story-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px;font-size:11.5px;color:var(--muted,#8b949e)}
-.story-title{margin:0 0 6px;font-size:14.5px;line-height:1.35;color:var(--text,#e6edf3);overflow-wrap:anywhere}
-.story-title a{color:inherit;text-decoration:none}.story-title a:hover{color:#93c5fd;text-decoration:underline}
-.story-layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:8px}
-.layer{background:var(--panel,#131922);border:1px solid var(--line,#2a3441);border-radius:3px;padding:7px 9px;font-size:12px;line-height:1.4;min-width:0;overflow-wrap:anywhere}
-.layer b{display:block;font:600 10.5px var(--mono,monospace);text-transform:uppercase;color:#93c5fd;margin-bottom:2px}
-.orig-box{margin-top:5px;font-size:11.5px;color:var(--muted,#8b949e);font-style:italic;overflow-wrap:anywhere}
+/* Цветовые бейджи (ОИ, окрас, субъективность, факты/предположения) */
+.b{display:inline-block;font:600 10.5px var(--mono,monospace);padding:2px 6px;border-radius:3px;border:1px solid var(--line,#2a3441);background:var(--panel-2,#0f151d);color:var(--text,#e6edf3);max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.b-green{color:#6ee7b7;border-color:rgba(16,185,129,.45);background:rgba(16,185,129,.12)}
+.b-red{color:#fca5a5;border-color:rgba(239,68,68,.45);background:rgba(239,68,68,.12)}
+.b-amber{color:#fcd34d;border-color:rgba(245,158,11,.45);background:rgba(245,158,11,.12)}
+.b-blue{color:#93c5fd;border-color:rgba(59,130,246,.45);background:rgba(59,130,246,.12)}
+.b-slate{color:#9ca3af;border-color:rgba(156,163,175,.35);background:rgba(156,163,175,.08)}
 
-/* Таблицы (полностью адаптивные без горизонтальной прокрутки) */
-.vt{width:100%;border-collapse:collapse;font-size:12.5px}
-.vt th,.vt td{padding:7px 8px;border-bottom:1px solid var(--line,#2a3441);text-align:left;vertical-align:top;overflow-wrap:anywhere}
-.vt th{font:600 11px var(--mono,monospace);text-transform:uppercase;color:var(--muted,#8b949e);background:var(--panel-2,#0f151d)}
-.vt td.num,.vt th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.vt tr:hover td{background:rgba(255,255,255,.02)}
-.vt-note{font-size:12px;color:var(--muted,#8b949e);line-height:1.45}
+/* Лента событий */
+.ev-list{display:flex;flex-direction:column;gap:8px;min-width:0}
+.ev-item{background:var(--panel-2,#0f151d);border:1px solid var(--line,#2a3441);border-radius:4px;padding:10px 12px;min-width:0}
+.ev-head{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:5px;font-size:11.5px;color:var(--muted,#8b949e)}
+.ev-title{font-size:13.5px;font-weight:600;line-height:1.35;margin:0 0 4px;overflow-wrap:anywhere}
+.ev-title a{color:var(--text,#e6edf3);text-decoration:none}
+.ev-title a:hover{color:#93c5fd;text-decoration:underline}
+.ev-sum{font-size:12.5px;color:var(--muted,#8b949e);line-height:1.45;margin:0 0 6px;overflow-wrap:anywhere}
+.ev-foot{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:11px;color:var(--muted,#8b949e)}
+.pager-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;font-size:12px;color:var(--muted,#8b949e)}
 
 /* Карта */
 .leaflet-tile-pane{filter:invert(100%) hue-rotate(180deg) brightness(88%) contrast(92%) saturate(75%)}
-#teiti-map{width:100%;height:480px;border-radius:4px;border:1px solid var(--line,#2a3441);background:#0b111a;z-index:1}
-.map-layers{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;font-size:12px}
-.map-layers label{display:inline-flex;align-items:center;gap:5px;background:var(--panel-2,#0f151d);border:1px solid var(--line,#2a3441);padding:5px 9px;border-radius:3px;cursor:pointer}
+#teiti-map{width:100%;height:500px;border-radius:4px;border:1px solid var(--line,#2a3441);background:#0b111a}
+/* t387u: без виджета атрибуции Leaflet, как на карте реестра */
+.leaflet-control-attribution{display:none!important}
+.map-layers{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px;font-size:12px;align-items:center}
+.map-layers label{display:inline-flex;align-items:center;gap:5px;cursor:pointer}
 
-/* Рынки и графики */
-.mkt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+/* Таблицы (адаптация в карточки на мобильном — 0 горизонтальной прокрутки) */
+.vt{width:100%;border-collapse:collapse;font-size:12.5px;table-layout:fixed}
+.vt th,.vt td{padding:7px 8px;border-bottom:1px solid var(--line,#2a3441);text-align:left;vertical-align:top;overflow-wrap:anywhere;word-break:break-word}
+.vt th{font:600 10.5px var(--mono,monospace);text-transform:uppercase;color:var(--muted,#8b949e);background:var(--panel-2,#0f151d)}
+.vt td.num{font-family:var(--mono,monospace);text-align:right;white-space:nowrap}
+
+/* Полосы и графики */
+.bar-row{display:grid;grid-template-columns:minmax(0,180px) 1fr 56px;gap:8px;align-items:center;margin-bottom:6px;font-size:12px}
+.bar-track{height:10px;background:var(--bg-2,#0d1219);border-radius:2px;overflow:hidden;border:1px solid var(--line,#2a3441)}
+.bar-fill{height:100%;background:#3b82f6}
+.bar-fill.red{background:#ef4444}
+.bar-fill.amber{background:#f59e0b}
+.svg-box{width:100%;overflow:hidden}
+.svg-box svg{width:100%;height:auto;display:block}
+
+/* Рынки */
 .mkt-card{background:var(--panel-2,#0f151d);border:1px solid var(--line,#2a3441);border-radius:4px;padding:10px 12px;min-width:0}
 .mkt-val{font:600 20px var(--mono,monospace);margin:4px 0}
-.bar-row{display:grid;grid-template-columns:minmax(110px,180px) 1fr 48px;gap:8px;align-items:center;margin-bottom:7px;font-size:12.5px}
-.bar-track{background:#0d1219;border:1px solid var(--line,#2a3441);height:14px;border-radius:3px;overflow:hidden}
-.bar-fill{height:100%;border-radius:2px}
+.mkt-chg{display:flex;flex-wrap:wrap;gap:8px;font:600 11.5px var(--mono,monospace)}
+.up{color:#6ee7b7}.dn{color:#fca5a5}.flat{color:#9ca3af}
 
-/* Граф */
-#teiti-graph-svg{width:100%;height:auto;max-height:460px;background:#0b111a;border:1px solid var(--line,#2a3441);border-radius:4px;display:block}
-.sc-bar{display:flex;height:18px;border-radius:3px;overflow:hidden;margin:6px 0;border:1px solid var(--line,#2a3441)}
-.sc-seg{display:flex;align-items:center;justify-content:center;font:600 10.5px var(--mono,monospace);color:#fff;overflow:hidden}
+/* Сценарии */
+.sc-card{background:var(--panel-2,#0f151d);border:1px solid var(--line,#2a3441);border-radius:4px;padding:12px 14px;margin-bottom:10px;min-width:0}
+.sc-bar-wrap{margin:6px 0}
+.sc-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;font-size:12px;margin-bottom:3px;align-items:baseline}
+.sc-chain{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line,#2a3441);display:flex;flex-direction:column;gap:5px}
+.sc-step{font-size:12px;line-height:1.4;color:var(--text,#e6edf3);overflow-wrap:anywhere}
+.sc-step a{color:#93c5fd;text-decoration:none}
+.sc-step a:hover{text-decoration:underline}
 
-.teiti-footer{margin-top:24px;padding-top:12px;border-top:1px solid var(--line,#2a3441);font-size:12px;color:var(--muted,#8b949e);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+/* Футер и методика */
+.teiti-foot{margin-top:20px;padding-top:12px;border-top:1px solid var(--line,#2a3441);font-size:12px;color:var(--muted,#8b949e);line-height:1.5}
+.gloss-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.gloss-item{background:var(--panel-2,#0f151d);border:1px solid var(--line,#2a3441);border-radius:3px;padding:7px 9px;font-size:12px}
 
-@media (max-width:720px){
-  .teiti-wrap{padding:12px 10px 36px}
-  .teiti-hero{padding:12px}
-  .teiti-hero h1{font-size:18px}
-  .teiti-kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-  .teiti-kpi-val{font-size:20px}
-  .teiti-flt{grid-template-columns:1fr}
-  .teiti-tab{padding:7px 9px;font-size:12px;flex:1 1 auto;text-align:center}
-  #teiti-map{height:350px}
-  .bar-row{grid-template-columns:1fr 44px}
+@media (max-width:960px){
+  .teiti-flt{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .teiti-flt-q{grid-column:1/-1}
+  .teiti-kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .teiti-grid2,.teiti-grid3{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .teiti-wrap{padding:8px 10px 30px}
+  .teiti-hero h1{font-size:16px}
+  .teiti-flt{grid-template-columns:minmax(0,1fr)}
+  .teiti-tab{flex:1 1 calc(50% - 6px);text-align:center;font-size:11.5px;padding:6px 6px}
+  #teiti-map{height:380px}
+  .bar-row{grid-template-columns:minmax(0,1fr) 44px}
   .bar-row .bar-lbl{grid-column:1/-1;margin-bottom:-4px}
   .vt thead{display:none}
   .vt,.vt tbody,.vt tr,.vt td{display:block;width:100%}
@@ -164,37 +185,15 @@ html,body{max-width:100%;overflow-x:clip}
 
 <main class="teiti-wrap" id="teiti-app">
   <section class="teiti-hero">
-    <div class="teiti-badge-top" id="teiti-badge">ЗАКРЫТЫЙ РАЗДЕЛ · СНГ, ЕАЭС И СОСЕДИ</div>
-    <h1>ТЭиТИ — Топливно-энергетическая и транспортная инфраструктуры</h1>
-    <p class="teiti-sub">
-      Закрытый информационно-аналитический раздел проекта «КОНТУР — I-OSINT BY»: мониторинг открытых новостей, рынков, проектов, сбоев и регулирования в 25 странах (СНГ, ЕАЭС и граничащие по суше государства), а также трансграничных поставок и коридоров.
-      <span id="teiti-gen-at"></span>
-    </p>
-  </section>
-
-  <section class="teiti-kpi-grid" id="teiti-kpis"></section>
-
-  <section class="teiti-flt" aria-label="Общие фильтры раздела">
-    <select id="f-branch"><option value="">Все отрасли (ТЭК + Транспорт)</option><option value="tek">Только ТЭК</option><option value="transport">Только Транспорт</option></select>
-    <select id="f-sub"><option value="">Все 16 подтем</option></select>
-    <select id="f-zone">
-      <option value="">Вся зона (25 стран)</option>
-      <option value="eaeu">Только ЕАЭС (5 стран)</option>
-      <option value="cis">Только СНГ (10 стран)</option>
-      <option value="neighbor">Соседние страны (15 стран)</option>
-    </select>
-    <select id="f-country"><option value="">Все страны зоны</option></select>
-    <select id="f-evtype"><option value="">Все виды событий</option></select>
-    <select id="f-sent"><option value="">Любой окрас</option><option value="bad">Негативный</option><option value="mid">Нейтральный</option><option value="good">Позитивный</option></select>
-    <select id="f-period"><option value="30">Период: 30 суток</option><option value="7">Период: 7 суток</option><option value="1">Период: 24 часа</option></select>
-    <input id="f-q" type="search" placeholder="Поиск по заголовку, объекту, источнику…">
-    <div class="teiti-flt-info">
-      <span id="f-count">Загрузка данных…</span>
-      <button type="button" class="teiti-btn" id="f-reset">Сбросить фильтры</button>
+    <div>
+      <span class="teiti-badge-top" id="teiti-badge">ЗАКРЫТЫЙ РАЗДЕЛ · СНГ, ЕАЭС И СОСЕДИ</span>
+      <h1>ТЭиТИ — Топливно-энергетическая и транспортная инфраструктуры</h1>
     </div>
+    <p class="teiti-sub" id="teiti-sub">Мониторинг открытых новостей, рынков, проектов, сбоев и регулирования в 25 странах зоны охвата и на трансграничных коридорах.</p>
   </section>
 
-  <div class="teiti-tabs" role="tablist" id="teiti-tabs">
+  <!-- 9 вкладок сразу под шапкой — карта и содержимое видны на первом экране -->
+  <nav class="teiti-tabs" id="teiti-tabs" role="tablist">
     <button class="teiti-tab on" data-pane="p-summary" role="tab">1. Сводка</button>
     <button class="teiti-tab" data-pane="p-map" role="tab">2. Карта</button>
     <button class="teiti-tab" data-pane="p-tek" role="tab">3. Анализ ТЭК</button>
@@ -204,99 +203,154 @@ html,body{max-width:100%;overflow-x:clip}
     <button class="teiti-tab" data-pane="p-graph" role="tab">7. Связи</button>
     <button class="teiti-tab" data-pane="p-scenarios" role="tab">8. Сценарии</button>
     <button class="teiti-tab" data-pane="p-timeline" role="tab">9. Хронология</button>
-  </div>
+  </nav>
 
-  <!-- 1. СВОДКА -->
-  <div class="teiti-pane on" id="p-summary">
-    <section class="card"><div class="card-head"><h2>Динамика событий ТЭиТИ за 30 суток (Минск, UTC+3)</h2><span class="badge b-neu">ТЭК · Транспорт · Сбои</span></div><div class="card-body" id="sum-daily"></div></section>
-    <section class="card"><div class="card-head"><h2>Важнейшие события (сортировка по убыванию важности)</h2><span class="badge b-acc" id="sum-top-cnt"></span></div><div class="card-body" id="sum-stories"></div></section>
-  </div>
-
-  <!-- 2. КАРТА -->
-  <div class="teiti-pane" id="p-map">
-    <section class="card">
-      <div class="card-head"><h2>Интерактивная карта объектов, событий и коридоров</h2><span class="badge b-acc" id="map-pts-cnt"></span></div>
-      <div class="card-body">
-        <div class="map-layers">
-          <label><input type="checkbox" id="ml-tek" checked> События ТЭК</label>
-          <label><input type="checkbox" id="ml-tr" checked> События транспорта</label>
-          <label><input type="checkbox" id="ml-obj" checked> Опорные объекты</label>
-          <label><input type="checkbox" id="ml-cor" checked> Коридоры и трубопроводы</label>
-          <label><input type="checkbox" id="ml-ctry"> Контур стран зоны (число событий)</label>
-        </div>
-        <div id="teiti-map"></div>
-        <p class="vt-note" style="margin-top:8px">Цвет маркера: <span class="badge b-bad">красный</span> — сбой/ограничение/риск, <span class="badge b-good">зелёный</span> — восстановление/ввод, <span class="badge b-neu">синий/серый</span> — иные события и опорные объекты. Точность координат указана в каждой карточке.</p>
-      </div>
-    </section>
-    <section class="card"><div class="card-head"><h3>События без точного объекта (уровень страны или место не установлено)</h3><span class="badge b-neu" id="map-unloc-cnt"></span></div><div class="card-body" id="map-unloc"></div></section>
-  </div>
-
-  <!-- 3. АНАЛИЗ ТЭК -->
-  <div class="teiti-pane" id="p-tek">
-    <section class="card"><div class="card-head"><h2>Структура событий ТЭК по 7 подтемам</h2><span class="badge b-mid">Топливно-энергетический комплекс</span></div><div class="card-body" id="tek-bars"></div></section>
-    <section class="card"><div class="card-head"><h3>Матрица «Страна × подтема ТЭК»</h3></div><div class="card-body" id="tek-matrix"></div></section>
-    <section class="card"><div class="card-head"><h3>События ТЭК (4 слоя: Оценки / Доказательства / Результаты / Прогнозы)</h3></div><div class="card-body" id="tek-stories"></div></section>
-  </div>
-
-  <!-- 4. АНАЛИЗ ТРАНСПОРТА -->
-  <div class="teiti-pane" id="p-transport">
-    <section class="card"><div class="card-head"><h2>Структура событий транспорта по 9 подтемам</h2><span class="badge b-acc">Транспортная инфраструктура</span></div><div class="card-body" id="tr-bars"></div></section>
-    <section class="card"><div class="card-head"><h3>Реестр сбоев, ограничений и восстановлений транспорта</h3></div><div class="card-body" id="tr-disr"></div></section>
-    <section class="card"><div class="card-head"><h3>События транспорта (по убыванию важности)</h3></div><div class="card-body" id="tr-stories"></div></section>
-  </div>
-
-  <!-- 5. РЫНКИ И РЕГУЛИРОВАНИЕ -->
-  <div class="teiti-pane" id="p-markets">
-    <section class="card"><div class="card-head"><h2>Рыночные индикаторы энергоносителей и валют</h2><span class="badge b-neu">FRED · НБРБ · ЦБ РФ · ЕЦБ</span></div><div class="card-body"><div class="mkt-grid" id="mkt-cards"></div><p class="vt-note" style="margin-top:8px">Рост цены энергоносителя сам по себе не окрашивается в зелёный или красный; стрелка показывает только направление изменения за 30 суток. Газ Henry Hub отражает рынок США и не равен цене газа в Европе или Беларуси.</p></div></section>
-    <section class="card"><div class="card-head"><h3>Санкционные режимы и пакеты ЕС (энергетика, транспорт, зона охвата)</h3><span class="badge b-bad" id="sanc-cnt"></span></div><div class="card-body" id="mkt-sanctions"></div></section>
-    <section class="card"><div class="card-head"><h3>Регулирование, договоры, тарифы и рыночные события</h3></div><div class="card-body" id="mkt-events"></div></section>
-  </div>
-
-  <!-- 6. РЕЕСТР ОБЪЕКТОВ -->
-  <div class="teiti-pane" id="p-objects">
-    <section class="card"><div class="card-head"><h2>Реестр ключевых объектов ТЭиТИ</h2><span class="badge b-acc" id="obj-cnt"></span></div><div class="card-body"><p class="vt-note" style="margin-top:0">Российские операторы энергетики и транспорта отображаются <b>строго внутри закрытого раздела ТЭиТИ</b> и не передаются в общий реестр, /map/ и /graph/.</p><div id="obj-table"></div></div></section>
-  </div>
-
-  <!-- 7. СВЯЗИ -->
-  <div class="teiti-pane" id="p-graph">
-    <section class="card"><div class="card-head"><h2>Внутренний граф связей ТЭиТИ</h2><span class="badge b-acc" id="gr-cnt"></span></div><div class="card-body">
-      <p class="vt-note" style="margin-top:0" id="gr-note"></p>
-      <svg id="teiti-graph-svg" viewBox="0 0 920 420" role="img" aria-label="Граф связей ТЭиТИ"></svg>
-      <div id="gr-selected" style="margin-top:10px"></div>
-    </div></section>
-    <section class="card"><div class="card-head"><h3>Подтверждённые связи (только с указанием источника и даты)</h3></div><div class="card-body" id="gr-edges"></div></section>
-  </div>
-
-  <!-- 8. СЦЕНАРИИ -->
-  <div class="teiti-pane" id="p-scenarios">
-    <section class="card"><div class="card-head"><h2>Сценарии развития на 7 и 30 суток (с % вероятности)</h2><span class="badge b-mid">Сумма вероятностей = 100 %</span></div><div class="card-body"><p class="vt-note" style="margin-top:0">Страны ранжируются строго по объективной свежести и достоверности данных без ручного приоритета. При недостаточной базе (N &lt; 5) вероятность не выдумывается. Сведения ТЭиТИ не передаются в открытый /forecast/.</p><div id="sc-list"></div></div></section>
-  </div>
-
-  <!-- 9. ХРОНОЛОГИЯ -->
-  <div class="teiti-pane" id="p-timeline">
-    <section class="card"><div class="card-head"><h2>Хронология событий ТЭиТИ</h2><div><button type="button" class="teiti-btn on" data-tl="date">По дате</button> <button type="button" class="teiti-btn" data-tl="imp">По важности</button></div></div><div class="card-body" id="tl-list"></div></section>
-    <section class="card"><div class="card-head"><h3>Календарь объявленных будущих сроков и решений</h3></div><div class="card-body" id="tl-upcoming"></div></section>
-  </div>
-
-  <!-- МЕТОДИКА И СЛОВАРЬ -->
-  <section class="card">
-    <div class="card-head"><h3>Методика, границы охвата (25 стран) и словарь терминов</h3></div>
-    <div class="card-body">
-      <p class="vt-note" style="margin-top:0" id="meth-zone"></p>
-      <p class="vt-note" id="meth-bound"></p>
-      <div class="vt-note" id="meth-gloss">
-        <b>ОИ 5×5</b> — оценка информации: буква (А–Д) означает надёжность источника, цифра (1–5) — достоверность сведений; код не выдумывается, если материал ещё не прошёл проход ОИ.<br>
-        <b>Окрас</b> — эмоционально-фактическая направленность материала (негативный — красный, нейтральный — жёлтый, позитивный — зелёный).<br>
-        <b>Субъективность</b> — доля оценочных суждений в тексте (%): до 25 % — низкая (зелёный), 26–50 % — средняя (жёлтый), выше 50 % — высокая (красный).<br>
-        <b>Важность события</b> — прозрачная сумма: 10×тяжесть + 5×ширина последствий + 3×min(независимые источники, 4) + 2×надёжность + 10×свежесть.<br>
-        <b>Привязка к стране</b> — определяется строго по содержанию текста (месту события/объекта), а не по стране источника.
-      </div>
+  <!-- Компактная строка фильтров без обрезания подписей -->
+  <section class="teiti-flt" aria-label="Фильтры ТЭиТИ">
+    <select id="f-branch" aria-label="Отрасль"><option value="">Отрасль: все (ТЭК и транспорт)</option><option value="tek">Только ТЭК</option><option value="transport">Только транспорт</option></select>
+    <select id="f-sub" aria-label="Подтема"><option value="">Подтема: все (16)</option></select>
+    <select id="f-zone" aria-label="Зона"><option value="">Зона: все 25 стран</option><option value="ЕАЭС + СНГ">ЕАЭС + СНГ (5 стран)</option><option value="СНГ">СНГ (5 стран)</option><option value="Соседние страны">Соседние страны (15 стран)</option></select>
+    <select id="f-country" aria-label="Страна"><option value="">Страна: все</option></select>
+    <select id="f-evtype" aria-label="Вид события"><option value="">Вид события: все</option></select>
+    <select id="f-sent" aria-label="Окрас"><option value="">Окрас: любой</option><option value="негатив">Негативный</option><option value="нейтрал">Нейтральный</option><option value="позитив">Позитивный</option></select>
+    <select id="f-period" aria-label="Период"><option value="30">Период: 30 суток</option><option value="14">Период: 14 суток</option><option value="7">Период: 7 суток</option></select>
+    <input id="f-q" class="teiti-flt-q" type="search" placeholder="Поиск по заголовку, объекту, оператору или источнику…">
+    <div class="teiti-flt-info">
+      <span id="flt-stat">Загрузка данных…</span>
+      <button type="button" class="teiti-btn" id="f-reset">Сбросить фильтры</button>
     </div>
   </section>
 
-  <footer class="teiti-footer">
-    <span>© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR.</span>
-    <span>Проект «КОНТУР — I-OSINT BY» · Закрытый раздел «ТЭиТИ»</span>
+  <!-- 1. СВОДКА -->
+  <section class="teiti-pane on" id="p-summary">
+    <div class="teiti-kpi-grid" id="teiti-kpis"></div>
+    <div class="teiti-card">
+      <h2>
+        <span>Динамика событий ТЭиТИ за 30 суток (по Минску)</span>
+        <span style="display:flex;gap:6px;flex-wrap:wrap">
+          <button type="button" class="teiti-btn on" data-ch="base">Сопоставимые источники</button>
+          <button type="button" class="teiti-btn" data-ch="all">Все источники (+новые с 30.12)</button>
+        </span>
+      </h2>
+      <div class="svg-box" id="sum-chart"></div>
+      <div id="sum-chart-note" style="font-size:11.5px;color:var(--muted,#8b949e);margin-top:6px"></div>
+    </div>
+    <div class="teiti-grid2">
+      <div class="teiti-card"><h2>Страны зоны охвата (30 суток)</h2><div id="sum-countries"></div></div>
+      <div class="teiti-card"><h2>Подтемы ТЭК и транспорта</h2><div id="sum-subs"></div></div>
+    </div>
+    <div class="teiti-card">
+      <h2>Важнейшие события (по убыванию важности) <span class="b b-blue" id="sum-ev-cnt"></span></h2>
+      <div class="ev-list" id="sum-events"></div>
+      <div class="pager-row" id="sum-pager"></div>
+    </div>
+  </section>
+
+  <!-- 2. КАРТА -->
+  <section class="teiti-pane" id="p-map">
+    <div class="teiti-card">
+      <h2>Интерактивная карта объектов, событий и коридоров <span class="b b-blue" id="map-stat"></span></h2>
+      <div class="map-layers">
+        <label><input type="checkbox" id="ml-tek" checked> События ТЭК (объект/город)</label>
+        <label><input type="checkbox" id="ml-tr" checked> События транспорта (объект/город)</label>
+        <label><input type="checkbox" id="ml-obj" checked> Опорные объекты</label>
+        <label><input type="checkbox" id="ml-cor" checked> Коридоры и трубопроводы (схема)</label>
+        <label><input type="checkbox" id="ml-cnt"> Счётчик по странам зоны</label>
+      </div>
+      <div id="teiti-map"></div>
+      <p style="font-size:11.5px;color:var(--muted,#8b949e);margin:7px 0 0">Точками на карте показаны только события с установленным объектом или городом. События с точностью «страна» в центр страны не ставятся (учитываются в списках и счётчике стран). Линии коридоров — условная обзорная схема.</p>
+    </div>
+  </section>
+
+  <!-- 3. АНАЛИЗ ТЭК -->
+  <section class="teiti-pane" id="p-tek">
+    <div class="teiti-card"><h2>Разрез по 7 подтемам ТЭК</h2><div id="tek-bars"></div></div>
+    <div class="teiti-card"><h2>События ТЭК (по убыванию важности) <span class="b b-amber" id="tek-cnt"></span></h2><div class="ev-list" id="tek-events"></div><div class="pager-row" id="tek-pager"></div></div>
+  </section>
+
+  <!-- 4. АНАЛИЗ ТРАНСПОРТА -->
+  <section class="teiti-pane" id="p-transport">
+    <div class="teiti-card"><h2>Разрез по 9 подтемам транспорта</h2><div id="tr-bars"></div></div>
+    <div class="teiti-card"><h2>События транспорта (по убыванию важности) <span class="b b-blue" id="tr-cnt"></span></h2><div class="ev-list" id="tr-events"></div><div class="pager-row" id="tr-pager"></div></div>
+  </section>
+
+  <!-- 5. РЫНКИ И РЕГУЛИРОВАНИЕ -->
+  <section class="teiti-pane" id="p-markets">
+    <div class="teiti-card">
+      <h2>Котировки энергоносителей и курсы валют <span class="b b-slate">Изменения по календарным датам</span></h2>
+      <div class="teiti-grid3" id="mkt-grid"></div>
+    </div>
+    <div class="teiti-card">
+      <h2>Санкционные режимы ЕС: только энергетика и транспорт в зоне охвата</h2>
+      <table class="vt" id="sanc-reg-tbl"><thead><tr><th>Код</th><th>Режим ЕС (энергетика и транспорт)</th><th>Страны</th><th>Ключевые ограничения</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div class="teiti-card">
+      <h2>Пакеты санкций ЕС по энергетике и транспорту</h2>
+      <table class="vt" id="sanc-pkg-tbl"><thead><tr><th>Пакет</th><th>Дата</th><th>Контур</th><th>Меры в сфере ТЭК и транспорта</th></tr></thead><tbody></tbody></table>
+    </div>
+  </section>
+
+  <!-- 6. РЕЕСТР ОБЪЕКТОВ -->
+  <section class="teiti-pane" id="p-objects">
+    <div class="teiti-card">
+      <h2>Реестр объектов инфраструктуры <span class="b b-blue" id="obj-cnt"></span></h2>
+      <p style="font-size:12px;color:var(--muted,#8b949e);margin:0 0 10px" id="obj-note"></p>
+      <table class="vt" id="obj-tbl">
+        <thead><tr><th>Объект</th><th>Вид / Отрасль</th><th>Страна</th><th>Оператор</th><th>Статус</th><th>Событий (сбоев)</th><th>Последнее сообщение</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 7. СВЯЗИ -->
+  <section class="teiti-pane" id="p-graph">
+    <div class="teiti-card">
+      <h2>Внутренний граф связей ТЭиТИ (операторы, объекты, страны, коридоры) <span class="b b-amber" id="gr-cnt"></span></h2>
+      <p style="font-size:12px;color:var(--muted,#8b949e);margin:0 0 10px" id="gr-note"></p>
+      <div class="svg-box" id="gr-svg"></div>
+      <h3>Подтверждённые связи с основанием и источником</h3>
+      <table class="vt" id="gr-tbl">
+        <thead><tr><th>Узел 1 (оператор / объект)</th><th>Связь</th><th>Узел 2</th><th>Дата / ОИ</th><th>Основание</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 8. СЦЕНАРИИ -->
+  <section class="teiti-pane" id="p-scenarios">
+    <div class="teiti-card">
+      <h2>Сценарии по свежим событиям и эмпирические исходы прошлых сбоев (7 и 30 суток)</h2>
+      <p style="font-size:12px;color:var(--muted,#8b949e);margin:0 0 10px" id="sc-method"></p>
+      <div id="sc-list"></div>
+    </div>
+  </section>
+
+  <!-- 9. ХРОНОЛОГИЯ -->
+  <section class="teiti-pane" id="p-timeline">
+    <div class="teiti-card">
+      <h2>
+        <span>Хронологическая лента событий</span>
+        <span style="display:flex;gap:6px;flex-wrap:wrap">
+          <button type="button" class="teiti-btn on" data-tl="all">Все события</button>
+          <button type="button" class="teiti-btn" data-tl="disr">Только сбои и ограничения</button>
+          <button type="button" class="teiti-btn" data-tl="rest">Восстановления и ввод</button>
+        </span>
+      </h2>
+      <div class="ev-list" id="tl-events"></div>
+      <div class="pager-row" id="tl-pager"></div>
+    </div>
+  </section>
+
+  <!-- Методика, словарь терминов и границы -->
+  <section class="teiti-card" id="teiti-method">
+    <h2>Методика, охват (25 стран) и словарь терминов</h2>
+    <p style="font-size:12.5px;color:var(--muted,#8b949e);margin:0 0 8px" id="m-scope"></p>
+    <p style="font-size:12.5px;color:var(--muted,#8b949e);margin:0 0 10px" id="m-bounds"></p>
+    <div class="gloss-grid" id="m-gloss"></div>
+  </section>
+
+  <footer class="teiti-foot">
+    <div>© 2026 GREEN-CBR. Все права защищены. Разработчик — GREEN-CBR. Подложка карты: © OpenStreetMap (ODbL, тёмная инверсия). Справочники объектов: OurAirports (Public Domain), WRI Global Power Plant Database (CC BY 4.0) и открытый реестр Контура.</div>
   </footer>
 </main>
 
@@ -306,386 +360,360 @@ html,body{max-width:100%;overflow-x:clip}
 <script src="../map/kgate.js?v=t296u"></script>
 
 <script src="../assets/asof.js?v=t143"></script>
-<script src="../news-map/kontur_pdf_report.js?v=t383u"></script>
+<script src="../news-map/explain.js?v=t385u"></script>
+<script src="../news-map/kontur_pdf_report.js?v=t383u2"></script>
 <script type="text/cbr-deferred">
 (function(){
-  "use strict";
   var D = window.TEITI_DATA;
-  if (!D) return;
-  function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
-  function nf(n, d){ if (n == null || isNaN(n)) return "нет данных"; return Number(n).toLocaleString("ru-RU", {minimumFractionDigits: d||0, maximumFractionDigits: d||0}); }
-  function toneCls(t){ return t === "good" ? "b-good" : (t === "bad" ? "b-bad" : (t === "mid" ? "b-mid" : "b-neu")); }
+  if (!D || !D.kpis) {
+    document.getElementById("flt-stat").textContent = "Нет данных среза ТЭиТИ.";
+    return;
+  }
+  var M = D.meta || {}, K = D.kpis || {}, EV_ALL = D.events || [];
+  var state = {branch:"", sub:"", zone:"", country:"", evtype:"", sent:"", period:30, q:"", tl:"all", chMode:"base", page:{sum:30, tek:30, tr:30, tl:30}};
 
-  var M = D.meta || {};
-  var K = D.kpis || {};
-  var EV_ALL = D.events || [];
-  var SUB_MAP = {}; (M.subthemes || []).forEach(function(s){ SUB_MAP[s.id] = s; });
-  var ZONE_MAP = {}; (M.zone_countries || []).forEach(function(c){ ZONE_MAP[c.name] = c; });
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+  function nf(v){ return v==null?"нет данных":Number(v).toLocaleString("ru-RU"); }
+  function pct(v){ return v==null?"нет данных":Number(v).toFixed(1).replace(".",",")+"%"; }
 
+  // Шапка
   document.getElementById("teiti-badge").textContent = M.badge || "ЗАКРЫТЫЙ РАЗДЕЛ · СНГ, ЕАЭС И СОСЕДИ";
-  document.getElementById("teiti-gen-at").innerHTML = " · Срез: <b>" + esc(M.generated_at) + "</b> · Период: " + esc(M.period_from) + " – " + esc(M.period_to);
+  document.getElementById("teiti-sub").innerHTML =
+    "Срез: <b>" + esc(M.generated_at) + "</b> · Период: <b>" + esc(M.period_from) + " – " + esc(M.period_to) + "</b> (30 сут) · 25 стран (СНГ, ЕАЭС и граничащие по суше) + трансграничные коридоры.";
 
-  // Методика
-  var cisL = [], eaeuL = [], nbL = [];
-  (M.zone_countries || []).forEach(function(c){ if (c.is_eaeu) eaeuL.push(c.name); else if (c.is_cis) cisL.push(c.name); else nbL.push(c.name); });
-  document.getElementById("meth-zone").innerHTML = "<b>Охват (25 стран):</b> ЕАЭС и СНГ (5): " + esc(eaeuL.join(", ")) + "; прочие участники СНГ (5): " + esc(cisL.join(", ")) + "; граничащие по суше соседние страны (15): " + esc(nbL.join(", ")) + ". Также учитываются трансграничные поставки, санкции и коридоры, начинающиеся или заканчивающиеся в этой зоне.";
-  document.getElementById("meth-bound").innerHTML = "<b>Границы раздела:</b> " + esc(M.boundaries || "");
+  // Заполнение списков фильтров
+  var fSub = document.getElementById("f-sub");
+  (M.subthemes || []).forEach(function(s){
+    var o = document.createElement("option");
+    o.value = s.id; o.textContent = (s.branch==="tek"?"ТЭК · ":"Транспорт · ") + s.name;
+    fSub.appendChild(o);
+  });
+  var fC = document.getElementById("f-country");
+  (M.countries || []).forEach(function(c){
+    var o = document.createElement("option"); o.value = c.name; o.textContent = c.name + " (" + c.group + ")";
+    fC.appendChild(o);
+  });
+  var fEt = document.getElementById("f-evtype");
+  (M.event_types || []).forEach(function(e){
+    var o = document.createElement("option"); o.value = e.id; o.textContent = e.name;
+    fEt.appendChild(o);
+  });
 
-  // KPI
-  var deltaStr = K.delta_events_pct == null ? "нет данных" : ((K.delta_events_pct > 0 ? "+" : "") + nf(K.delta_events_pct, 1) + "% к пред. 30 сут");
+  // KPI 4x2 (внутри Сводки)
+  var dBaseTxt = K.delta_events_pct != null ? ((K.delta_events_pct > 0 ? "+" : "") + K.delta_events_pct.toFixed(1).replace(".",",") + "% к пред. 30 сут (база " + K.base_events_30d + "/" + K.base_events_prev30d + ")") : "нет базы сравнения";
   var kpis = [
-    {l:"Материалы (30 сут)", v:nf(K.materials_30d), d:"Уникальные публикации с переводом"},
-    {l:"События (30 сут)", v:nf(K.events_30d), d:deltaStr},
-    {l:"ТЭК / Транспорт", v:nf(K.tek_events_30d) + " / " + nf(K.transport_events_30d), d:"Уникальные события по ветвям"},
-    {l:"Сбои и ограничения", v:nf(K.disruptions_30d), d:"Восстановлено: " + nf(K.restored_30d), c:K.disruptions_30d > 0 ? "#fecaca" : ""},
-    {l:"Подтверждено", v:nf(K.confirmed_30d), d:"Официальные или ≥ 2 источников"},
-    {l:"Доля негатива", v:K.negative_pct == null ? "—" : nf(K.negative_pct, 1) + "%", d:"Среди материалов с окрасом"},
-    {l:"Охват картой", v:K.map_coverage_pct == null ? "—" : nf(K.map_coverage_pct, 1) + "%", d:"Точность до объекта/города: " + nf(K.located_exact_30d)},
-    {l:"Объекты / Рынки", v:nf((D.objects_registry||[]).length) + " / " + nf((D.markets||[]).length), d:"Реестр объектов и живые ряды"}
+    ["Материалы (30 сут)", nf(K.materials_30d), "Уникальные публикации с переводом"],
+    ["События (30 сут)", nf(K.events_30d), dBaseTxt],
+    ["ТЭК / Транспорт", nf(K.tek_events_30d) + " / " + nf(K.transport_events_30d), "Новые каналы с 30.12: +" + nf(K.teiti_new_events_30d)],
+    ["Сбои и ограничения", '<span style="color:#fca5a5">' + nf(K.disruptions_30d) + '</span>', "Восстановлено: " + nf(K.restored_30d)],
+    ["Подтверждено", nf(K.confirmed_30d), "Официальные (А1/А2) или ≥ 2 источников"],
+    ["Доля негатива", pct(K.negative_pct), "Методика Контура (contour / sentiment_v2)"],
+    ["Точки на карте", pct(K.map_coverage_pct), "Объект: " + nf(K.object_located_30d) + " · Город/объект: " + nf(K.located_events_30d)],
+    ["Объекты / Рынки", nf(K.objects_total) + " / " + nf(K.markets_count), "В справочнике: " + nf(K.gazetteer_total) + " объектов"],
   ];
-  document.getElementById("teiti-kpis").innerHTML = kpis.map(function(x){
-    return '<div class="teiti-kpi"><div class="teiti-kpi-lbl">'+esc(x.l)+'</div><div class="teiti-kpi-val"'+(x.c?' style="color:'+x.c+'"':'')+'>'+esc(x.v)+'</div><div class="teiti-kpi-det">'+esc(x.d)+'</div></div>';
+  document.getElementById("teiti-kpis").innerHTML = kpis.map(function(k){
+    return '<div class="teiti-kpi"><div class="teiti-kpi-lbl">' + k[0] + '</div><div class="teiti-kpi-val">' + k[1] + '</div><div class="teiti-kpi-det">' + k[2] + '</div></div>';
   }).join("");
 
-  // Заполняем селекты фильтров
-  var fSub = document.getElementById("f-sub");
-  (M.subthemes || []).forEach(function(s){ var o = document.createElement("option"); o.value = s.id; o.textContent = (s.branch==="tek"?"[ТЭК] ":"[Транспорт] ") + s.name; fSub.appendChild(o); });
-  var fCtry = document.getElementById("f-country");
-  (M.zone_countries || []).forEach(function(c){ var o = document.createElement("option"); o.value = c.name; o.textContent = c.name; fCtry.appendChild(o); });
-  var fEv = document.getElementById("f-evtype");
-  (M.event_types || []).forEach(function(e){ var o = document.createElement("option"); o.value = e.id; o.textContent = e.name; fEv.appendChild(o); });
-
-  var state = {branch:"", sub:"", zone:"", country:"", evtype:"", sent:"", period:30, q:"", tl:"date"};
-
+  // Фильтрация
+  var maxTs = EV_ALL.length ? Math.max.apply(null, EV_ALL.map(function(e){ return e.pub_ts || 0; })) : Date.now()/1000;
   function getFiltered(){
-    var nowTs = EV_ALL.length ? Math.max.apply(null, EV_ALL.map(function(e){ return e.pub_ts || 0; })) : Date.now()/1000;
-    var minTs = nowTs - state.period * 86400;
-    var ql = (state.q || "").trim().toLowerCase();
+    var q = state.q.trim().toLowerCase();
+    var cutTs = maxTs - state.period * 86400;
     return EV_ALL.filter(function(e){
-      if (state.period < 30 && e.pub_ts < minTs) return false;
-      if (state.branch && (e.branches || []).indexOf(state.branch) < 0) return false;
-      if (state.sub && (e.subthemes || []).indexOf(state.sub) < 0) return false;
-      if (state.country && (e.countries || []).indexOf(state.country) < 0) return false;
-      if (state.zone){
-        var okZ = (e.countries || []).some(function(cn){
-          var z = ZONE_MAP[cn]; if (!z) return false;
-          if (state.zone === "eaeu") return z.is_eaeu;
-          if (state.zone === "cis") return z.is_cis;
-          if (state.zone === "neighbor") return z.is_neighbor;
-          return true;
-        });
-        if (!okZ) return false;
-      }
+      if (e.pub_ts < cutTs) return false;
+      if (state.branch && e.branches.indexOf(state.branch) < 0) return false;
+      if (state.sub && e.subthemes.indexOf(state.sub) < 0) return false;
+      if (state.zone && e.zone_groups.indexOf(state.zone) < 0) return false;
+      if (state.country && e.countries.indexOf(state.country) < 0) return false;
       if (state.evtype && e.event_type !== state.evtype) return false;
-      if (state.sent && e.sent_tone !== state.sent) return false;
-      if (ql){
-        var hay = (e.title_ru + " " + (e.title_orig||"") + " " + e.summary_ru + " " + e.source + " " + e.place_label + " " + (e.countries||[]).join(" ")).toLowerCase();
-        if (hay.indexOf(ql) < 0) return false;
+      if (state.sent && (e.sentiment || "").toLowerCase().indexOf(state.sent) < 0) return false;
+      if (q) {
+        var hay = (e.title_ru + " " + e.summary_ru + " " + e.source + " " + e.place_label + " " + e.countries.join(" ")).toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
       }
       return true;
     });
   }
 
-  function renderStoryCard(e){
-    var subBadges = (e.subthemes || []).slice(0,3).map(function(sid){
-      var s = SUB_MAP[sid]; return '<span class="badge b-neu">' + esc(s ? s.name : sid) + '</span>';
-    }).join(" ");
-    var oiTxt = e.oi_code && e.oi_code !== "—" ? ("ОИ " + e.oi_code) : "ОИ: не оценено";
-    var subjTxt = e.subjectivity_pct != null ? ("Субъективн. " + e.subjectivity_pct + "%") : "Субъективн.: —";
-    var origHtml = e.title_orig ? '<details style="margin-top:4px"><summary class="vt-note" style="cursor:pointer">Показать оригинал</summary><div class="orig-box">'+esc(e.title_orig)+'</div></details>' : '';
-    return '<article class="story">' +
-      '<div class="story-top">' +
-        '<span class="badge ' + toneCls(e.event_tone) + '">' + esc(e.event_type_name) + '</span>' +
-        '<span class="badge ' + toneCls(e.oi_tone) + '">' + esc(oiTxt) + '</span>' +
-        '<span class="badge ' + toneCls(e.sent_tone) + '">' + esc(e.sentiment) + '</span>' +
-        '<span class="badge ' + toneCls(e.subj_tone) + '">' + esc(subjTxt) + '</span>' +
-        '<span>' + esc(e.date_msk) + ' · ' + esc((e.countries||[]).join(", ")) + ' · ' + esc(e.place_label) + '</span>' +
-      '</div>' +
-      '<h4 class="story-title"><a href="' + esc(e.url) + '" target="_blank" rel="noopener noreferrer">' + esc(e.title_ru) + '</a></h4>' +
-      origHtml +
-      '<div class="story-layers">' +
-        '<div class="layer"><b>Оценки</b>' + esc(e.layers.eval) + '</div>' +
-        '<div class="layer"><b>Доказательства</b>' + esc(e.layers.evidence) + '</div>' +
-        '<div class="layer"><b>Результаты</b>' + esc(e.layers.results) + '</div>' +
-        '<div class="layer"><b>Прогнозы</b>' + esc(e.layers.forecast) + '</div>' +
-      '</div>' +
-      '<div class="story-top" style="margin-top:6px;margin-bottom:0">Источник: <b>' + esc(e.source) + '</b> · Важность: <b>' + nf(e.importance, 1) + '</b> · ' + subBadges + '</div>' +
+  function evCard(e){
+    var oiB = '<span class="b b-' + esc(e.oi_tone) + '">ОИ ' + esc(e.oi_code) + '</span>';
+    var sB = '<span class="b b-' + esc(e.sentiment_tone) + '">' + esc(e.sentiment) + '</span>';
+    var subB = e.subj_pct != null ? '<span class="b b-' + esc(e.subj_tone) + '">субъективн. ' + e.subj_pct + '%</span>' : '';
+    var evB = '<span class="b ' + (e.event_type==="disruption"||e.event_type==="restriction"||e.event_type==="sanctions"?"b-red":e.event_type==="restoration"||e.event_type==="commissioning"?"b-green":"b-slate") + '">' + esc(e.event_type_name) + '</span>';
+    var plB = e.precision === "object" ? '<span class="b b-blue">объект: ' + esc(e.place_label) + '</span>' : (e.precision === "city" ? '<span class="b b-slate">город: ' + esc(e.place_label) + '</span>' : '');
+    return '<article class="ev-item">' +
+      '<div class="ev-head"><span>' + esc(e.date_msk) + '</span> · <b>' + esc(e.countries.join(", ")) + '</b> ' + evB + ' ' + oiB + ' ' + sB + ' ' + subB + '</div>' +
+      '<h3 class="ev-title"><a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.title_ru) + '</a></h3>' +
+      (e.summary_ru ? '<p class="ev-sum">' + esc(e.summary_ru) + '</p>' : '') +
+      '<div class="ev-foot"><span>Источник: <b>' + esc(e.source) + '</b>' + (e.sources_count > 1 ? ' (+' + (e.sources_count - 1) + ' ист.)' : '') + '</span> ' + plB + ' <span>Подтемы: ' + esc(e.subtheme_names.join(", ")) + '</span></div>' +
     '</article>';
   }
 
-  function renderDailySvg(){
-    var rows = D.daily30 || [];
-    if (!rows.length){ document.getElementById("sum-daily").innerHTML = '<p class="vt-note">Нет данных за 30 суток.</p>'; return; }
-    var W = 880, H = 180, padL = 34, padB = 26, padT = 12, padR = 10;
-    var maxV = Math.max(4, Math.max.apply(null, rows.map(function(r){ return (r.tek||0) + (r.transport||0); })));
-    var bw = (W - padL - padR) / rows.length;
-    var bars = rows.map(function(r, i){
-      var x = padL + i * bw + 2;
-      var w = Math.max(4, bw - 4);
-      var hTr = ((r.transport||0) / maxV) * (H - padT - padB);
-      var hTk = ((r.tek||0) / maxV) * (H - padT - padB);
-      var yTr = H - padB - hTr;
-      var yTk = yTr - hTk;
-      var lbl = (i % 5 === 0 || i === rows.length - 1) ? '<text x="'+(x+w/2)+'" y="'+(H-8)+'" text-anchor="middle" fill="#8b949e" font-size="10">'+esc(r.day.slice(5))+'</text>' : '';
-      return '<rect x="'+x.toFixed(1)+'" y="'+yTr.toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+hTr.toFixed(1)+'" fill="#3b82f6"><title>'+r.day+': Транспорт '+r.transport+', ТЭК '+r.tek+', Сбои '+r.disruptions+'</title></rect>' +
-             '<rect x="'+x.toFixed(1)+'" y="'+yTk.toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+hTk.toFixed(1)+'" fill="#f59e0b"></rect>' + lbl;
-    }).join("");
-    document.getElementById("sum-daily").innerHTML =
-      '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto;display:block">' +
-      '<line x1="'+padL+'" y1="'+(H-padB)+'" x2="'+(W-padR)+'" y2="'+(H-padB)+'" stroke="#2a3441"/>' +
-      '<text x="4" y="'+(padT+8)+'" fill="#8b949e" font-size="10">'+maxV+'</text>' +
-      '<text x="4" y="'+(H-padB)+'" fill="#8b949e" font-size="10">0</text>' + bars + '</svg>' +
-      '<div class="vt-note" style="margin-top:6px"><span class="badge" style="background:#f59e0b;color:#111">ТЭК</span> <span class="badge" style="background:#3b82f6;color:#fff">Транспорт</span> · По оси X — даты (ММ-ДД), по оси Y — число уникальных событий в сутки.</div>';
+  function renderPagedList(listId, pagerId, items, pageKey){
+    var lim = state.page[pageKey] || 30;
+    var slice = items.slice(0, lim);
+    document.getElementById(listId).innerHTML = slice.length ? slice.map(evCard).join("") : '<p style="color:var(--muted);font-size:13px">Нет событий по заданным фильтрам.</p>';
+    var pg = document.getElementById(pagerId);
+    if (!pg) return;
+    if (items.length > slice.length) {
+      pg.innerHTML = '<span>Показано <b>' + slice.length + '</b> из <b>' + items.length + '</b> событий</span>' +
+        '<button type="button" class="teiti-btn" data-more="' + pageKey + '">Показать ещё (+30)</button>';
+    } else {
+      pg.innerHTML = items.length ? '<span>Показаны все <b>' + items.length + '</b> событий</span>' : '';
+    }
   }
 
-  function renderBranchBars(hostId, branch, evs){
-    var subs = (M.subthemes || []).filter(function(s){ return s.branch === branch; });
-    var cnt = {}; subs.forEach(function(s){ cnt[s.id] = 0; });
-    evs.forEach(function(e){ (e.subthemes||[]).forEach(function(sid){ if (cnt[sid] != null) cnt[sid]++; }); });
-    var maxV = Math.max(1, Math.max.apply(null, Object.keys(cnt).map(function(k){ return cnt[k]; })));
-    document.getElementById(hostId).innerHTML = subs.map(function(s){
-      var v = cnt[s.id] || 0;
-      var pct = Math.round(v / maxV * 100);
-      return '<div class="bar-row"><div class="bar-lbl"><b>'+esc(s.name)+'</b><div class="vt-note" style="font-size:11px">'+esc(s.def)+'</div></div><div class="bar-track"><div class="bar-fill" style="width:'+pct+'%;background:'+s.color+'"></div></div><div style="text-align:right;font:600 12px var(--mono,monospace)">'+v+'</div></div>';
+  // График динамики (с разделением сопоставимых и новых источников!)
+  function renderChart(){
+    var days = D.daily_30d || [];
+    if (!days.length) return;
+    var W = 900, H = 190, padL = 34, padR = 10, padT = 14, padB = 26;
+    var maxV = Math.max(4, Math.max.apply(null, days.map(function(d){
+      return state.chMode === "base" ? d.base_total : d.total;
+    })));
+    var bw = (W - padL - padR) / days.length;
+    var parts = ['<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg">'];
+    parts.push('<line x1="'+padL+'" y1="'+(H-padB)+'" x2="'+(W-padR)+'" y2="'+(H-padB)+'" stroke="#2a3441"/>');
+    parts.push('<text x="4" y="'+(padT+8)+'" fill="#8b949e" font-size="10" font-family="monospace">'+maxV+'</text>');
+    parts.push('<text x="4" y="'+(H-padB)+'" fill="#8b949e" font-size="10" font-family="monospace">0</text>');
+    days.forEach(function(d, i){
+      var x = padL + i * bw + 2, w = Math.max(4, bw - 4);
+      var bTek = d.base_tek || 0, bTr = d.base_transport || 0, nTeiti = state.chMode === "all" ? (d.new_teiti || 0) : 0;
+      var hTr = (bTr / maxV) * (H - padT - padB);
+      var hTek = (bTek / maxV) * (H - padT - padB);
+      var hNew = (nTeiti / maxV) * (H - padT - padB);
+      var y0 = H - padB;
+      if (hTr > 0) parts.push('<rect x="'+x.toFixed(1)+'" y="'+(y0-hTr).toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+hTr.toFixed(1)+'" fill="#3b82f6"><title>'+d.day+': Транспорт (база) '+bTr+'</title></rect>');
+      if (hTek > 0) parts.push('<rect x="'+x.toFixed(1)+'" y="'+(y0-hTr-hTek).toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+hTek.toFixed(1)+'" fill="#f59e0b"><title>'+d.day+': ТЭК (база) '+bTek+'</title></rect>');
+      if (hNew > 0) parts.push('<rect x="'+x.toFixed(1)+'" y="'+(y0-hTr-hTek-hNew).toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+hNew.toFixed(1)+'" fill="#10b981" fill-opacity="0.75"><title>'+d.day+': Новые отраслевые каналы ТЭиТИ (с 30.12) '+nTeiti+'</title></rect>');
+      if (i % 5 === 0 || i === days.length - 1) {
+        parts.push('<text x="'+(x+w/2).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" fill="#8b949e" font-size="9.5" font-family="monospace">'+d.day.slice(5)+'</text>');
+      }
+    });
+    parts.push('</svg>');
+    document.getElementById("sum-chart").innerHTML = parts.join("");
+    document.getElementById("sum-chart-note").innerHTML =
+      '<span class="b b-amber">ТЭК (база)</span> <span class="b b-blue">Транспорт (база)</span> ' +
+      (state.chMode === "all" ? '<span class="b b-green">Новые отраслевые каналы (подключены 30.12)</span> · ' : '· Режим сопоставимых источников (без скачка от новых каналов 30.12). ') +
+      esc(K.delta_note || "");
+  }
+
+  function renderBars(elId, rows, colorCls){
+    var maxV = Math.max(1, Math.max.apply(null, rows.map(function(r){ return r.v; })));
+    document.getElementById(elId).innerHTML = rows.map(function(r){
+      var w = Math.round((r.v / maxV) * 100);
+      return '<div class="bar-row"><div class="bar-lbl">' + esc(r.lbl) + '</div><div class="bar-track"><div class="bar-fill ' + (colorCls||"") + '" style="width:' + w + '%"></div></div><div style="text-align:right;font-family:var(--mono,monospace)">' + r.v + (r.sub ? ' <span style="color:#fca5a5">(' + r.sub + ')</span>' : '') + '</div></div>';
+    }).join("") || '<p style="color:var(--muted);font-size:12px">Нет данных.</p>';
+  }
+
+  // Рынки и санкции
+  function renderMarkets(){
+    var mk = D.markets || [];
+    document.getElementById("mkt-grid").innerHTML = mk.map(function(m){
+      var cs = m.chg_short_pct == null ? '<span class="flat">' + esc(m.chg_short_label) + ': —</span>' : '<span class="' + (m.chg_short_pct > 0 ? "up" : m.chg_short_pct < 0 ? "dn" : "flat") + '">' + esc(m.chg_short_label) + ': ' + (m.chg_short_pct>0?"+":"") + m.chg_short_pct.toFixed(2).replace(".",",") + '%</span>';
+      var cl = m.chg_long_pct == null ? '<span class="flat">' + esc(m.chg_long_label) + ': —</span>' : '<span class="' + (m.chg_long_pct > 0 ? "up" : m.chg_long_pct < 0 ? "dn" : "flat") + '">' + esc(m.chg_long_label) + ': ' + (m.chg_long_pct>0?"+":"") + m.chg_long_pct.toFixed(2).replace(".",",") + '%</span>';
+      return '<div class="mkt-card">' +
+        '<div class="teiti-kpi-lbl">' + esc(m.group) + ' · ' + esc(m.freq) + '</div>' +
+        '<div style="font-weight:600;font-size:13px;margin-top:2px">' + esc(m.name) + '</div>' +
+        '<div class="mkt-val">' + esc(m.value) + ' <span style="font-size:12px;color:var(--muted)">' + esc(m.unit) + '</span></div>' +
+        '<div class="mkt-chg">' + cs + ' · ' + cl + '</div>' +
+        '<div style="font-size:11px;color:var(--muted);margin-top:4px">На дату: ' + esc(m.as_of) + ' · ' + esc(m.src || "") + (m.stale ? ' · <span style="color:#fcd34d">обновляется с лагом</span>' : '') + '</div>' +
+      '</div>';
+    }).join("");
+
+    var sr = (D.sanctions || {}).regimes || [];
+    document.querySelector("#sanc-reg-tbl tbody").innerHTML = sr.map(function(r){
+      return '<tr><td data-label="Код"><b>' + esc(r.code) + '</b></td><td data-label="Режим ЕС">' + esc(r.name) + '</td><td data-label="Страны">' + esc((r.countries||[]).join(", ")) + '</td><td data-label="Ограничения">' + esc(r.notes) + '</td></tr>';
+    }).join("") || '<tr><td colspan="4">Нет данных.</td></tr>';
+
+    var sp = (D.sanctions || {}).packages || [];
+    document.querySelector("#sanc-pkg-tbl tbody").innerHTML = sp.map(function(p){
+      return '<tr><td data-label="Пакет"><b>' + esc(p.num) + '</b></td><td data-label="Дата">' + esc(p.date) + '</td><td data-label="Контур">' + esc(p.scope) + '</td><td data-label="Меры">' + esc(p.title) + '</td></tr>';
+    }).join("") || '<tr><td colspan="4">Нет данных.</td></tr>';
+  }
+
+  // Реестр объектов
+  function renderObjects(){
+    var obs = D.objects_registry || [];
+    document.getElementById("obj-cnt").textContent = obs.length + " в таблице · " + (K.gazetteer_total || obs.length) + " в справочнике";
+    document.getElementById("obj-note").textContent = "Извлечение объектов ведётся по открытому справочнику из " + (K.gazetteer_total || obs.length) + " объектов (OurAirports, WRI Global Power Plant Database, пункты пропуска, порты, НПЗ, АЭС). Российские операторы отображаются строго внутри закрытого раздела ТЭиТИ.";
+    document.querySelector("#obj-tbl tbody").innerHTML = obs.map(function(o){
+      var stCls = o.status.indexOf("сбой")>=0 ? "b-red" : (o.status.indexOf("восст")>=0 ? "b-green" : "b-slate");
+      return '<tr>' +
+        '<td data-label="Объект"><b>' + esc(o.name) + '</b></td>' +
+        '<td data-label="Вид">' + esc(o.kind) + ' · ' + (o.branch==="tek"?"ТЭК":"Транспорт") + '</td>' +
+        '<td data-label="Страна">' + esc(o.country) + '</td>' +
+        '<td data-label="Оператор">' + esc(o.operator) + (o.is_ru ? ' <span class="b b-amber">только ТЭиТИ</span>' : '') + '</td>' +
+        '<td data-label="Статус"><span class="b ' + stCls + '">' + esc(o.status) + '</span></td>' +
+        '<td data-label="Событий" class="num">' + o.events_30d + (o.disruptions_30d ? ' (' + o.disruptions_30d + ')' : '') + '</td>' +
+        '<td data-label="Последнее">' + (o.last_url ? '<a href="' + esc(o.last_url) + '" target="_blank" rel="noopener" style="color:#93c5fd">' + esc(o.last_date) + '</a>' : esc(o.last_date)) + '</td>' +
+      '</tr>';
     }).join("");
   }
 
-  // Карта Leaflet
-  var map = null, lgTek = null, lgTr = null, lgObj = null, lgCor = null, lgCtry = null;
-  function initMap(evs){
-    if (!window.L) return;
-    if (!map){
-      map = L.map("teiti-map", {center: [50.0, 48.0], zoom: 4, preferCanvas: true});
-      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap",maxZoom:17}).addTo(map);
+  // Внутренний граф связей
+  function renderGraph(){
+    var G = D.graph || {nodes:[], edges:[]};
+    var ops = G.nodes.filter(function(n){ return n.type === "operator"; }).length;
+    document.getElementById("gr-cnt").textContent = G.nodes.length + " узлов (" + ops + " операторов) · " + G.edges.length + " связей";
+    document.getElementById("gr-note").textContent = G.isolated_note || "";
+    var byId = {}; G.nodes.forEach(function(n){ byId[n.id] = n; });
+    var W = 900, H = 340, cx = W/2, cy = H/2, R = 135;
+    var pos = {};
+    G.nodes.forEach(function(n, i){
+      var ang = (2 * Math.PI * i) / Math.max(1, G.nodes.length);
+      var rad = n.type === "operator" ? R * 0.52 : (n.type === "country" ? R * 1.05 : R * 0.82);
+      pos[n.id] = {x: cx + Math.cos(ang)*rad*1.75, y: cy + Math.sin(ang)*rad};
+    });
+    var col = {operator:"#f59e0b", object:"#10b981", country:"#3b82f6", corridor:"#a78bfa"};
+    var svg = ['<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" style="background:#0d1219;border:1px solid #2a3441;border-radius:4px">'];
+    G.edges.forEach(function(e){
+      var a = pos[e.from], b = pos[e.to]; if (!a || !b) return;
+      svg.push('<line x1="'+a.x.toFixed(1)+'" y1="'+a.y.toFixed(1)+'" x2="'+b.x.toFixed(1)+'" y2="'+b.y.toFixed(1)+'" stroke="#334155" stroke-width="1.2"/>');
+    });
+    G.nodes.forEach(function(n){
+      var p = pos[n.id]; if (!p) return;
+      var r = Math.min(12, 4.5 + (n.degree||1)*0.9);
+      svg.push('<circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="'+r.toFixed(1)+'" fill="'+(col[n.type]||"#94a3b8")+'"><title>'+esc(n.label)+' ('+esc(n.type)+')</title></circle>');
+      if (n.type === "operator" || n.type === "country" || n.degree >= 2) {
+        svg.push('<text x="'+(p.x+r+3).toFixed(1)+'" y="'+(p.y+3).toFixed(1)+'" fill="#cbd5e1" font-size="9.5" font-family="sans-serif">'+esc(n.label.slice(0,26))+'</text>');
+      }
+    });
+    svg.push('</svg>');
+    document.getElementById("gr-svg").innerHTML = svg.join("") + '<div style="margin-top:6px;font-size:11.5px;display:flex;gap:8px;flex-wrap:wrap"><span class="b b-amber">Оператор</span><span class="b b-green">Объект</span><span class="b b-blue">Страна</span><span class="b b-slate">Коридор (схема)</span></div>';
+
+    document.querySelector("#gr-tbl tbody").innerHTML = G.edges.slice(0, 60).map(function(e){
+      var a = byId[e.from] ? byId[e.from].label : e.from;
+      var b = byId[e.to] ? byId[e.to].label : e.to;
+      return '<tr><td data-label="Узел 1"><b>' + esc(a) + '</b></td><td data-label="Связь"><span class="b b-blue">' + esc(e.rel) + '</span></td><td data-label="Узел 2">' + esc(b) + '</td><td data-label="Дата / ОИ">' + esc(e.date || "справ.") + (e.oi ? ' · ' + esc(e.oi) : '') + '</td><td data-label="Основание">' + (e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener" style="color:#93c5fd">' + esc(e.quote) + '</a>' : esc(e.quote)) + '</td></tr>';
+    }).join("") || '<tr><td colspan="5">Нет связей.</td></tr>';
+  }
+
+  // Сценарии (эмпирические исходы прошлых сбоев + ДИ Уилсона + причинно-следственная цепочка)
+  function renderScenarios(){
+    var scs = D.scenarios || [];
+    document.getElementById("sc-method").textContent = scs.length ? (scs[0].hist_method + " Период исторической базы: " + scs[0].hist_period + ".") : "Нет данных для расчёта сценариев.";
+    document.getElementById("sc-list").innerHTML = scs.map(function(s){
+      function drawH(title, arr){
+        if (!s.prob_ready || !arr || !arr.length) return '<div style="font-size:12px;color:#fcd34d">' + esc(title) + ': ' + esc(s.prob_note) + '</div>';
+        return '<div style="margin-top:6px"><div style="font:600 11px var(--mono,monospace);color:var(--muted);margin-bottom:4px">' + esc(title) + ' (N=' + s.base_n + ', 95% ДИ Уилсона)</div>' +
+          arr.map(function(o){
+            var cls = o.key==="repeat_disruption" ? "red" : (o.key==="restored_only" ? "" : "amber");
+            return '<div class="sc-bar-wrap"><div class="sc-row"><span>' + esc(o.label) + '</span><b>' + o.pct.toFixed(1).replace(".",",") + '% <span style="color:var(--muted);font-weight:400">[' + o.ci_lo.toFixed(1).replace(".",",") + '–' + o.ci_hi.toFixed(1).replace(".",",") + '% · ' + o.k + '/' + o.n + ']</span></b></div>' +
+              '<div class="bar-track"><div class="bar-fill ' + cls + '" style="width:' + Math.round(o.pct) + '%"></div></div></div>';
+          }).join("") + '</div>';
+      }
+      var chainHtml = (s.chain || []).map(function(st){
+        var bCls = st.kind === "assumption" ? "b-amber" : "b-blue";
+        return '<div class="sc-step"><span class="b ' + bCls + '">' + esc(st.tag) + '</span> ' + (st.url ? '<a href="' + esc(st.url) + '" target="_blank" rel="noopener">' + esc(st.text) + '</a>' : esc(st.text)) + '</div>';
+      }).join("");
+      return '<div class="sc-card">' +
+        '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin-bottom:6px">' +
+          '<div><b>' + esc(s.country) + '</b> · <span class="b b-blue">' + esc(s.subtheme) + '</span>' + (s.object_name ? ' <span class="b b-green">' + esc(s.object_name) + '</span>' : '') + '</div>' +
+          '<div style="font-size:11.5px;color:var(--muted)">Оценка свежести и достоверности: <b>' + s.rank_score + '</b></div>' +
+        '</div>' +
+        '<div style="font-size:13px;font-weight:600;margin-bottom:4px"><a href="' + esc(s.anchor_url) + '" target="_blank" rel="noopener" style="color:var(--text);text-decoration:none">' + esc(s.anchor_title) + '</a></div>' +
+        '<div style="font-size:11.5px;color:var(--muted);margin-bottom:8px">' + esc(s.anchor_date) + ' · ' + esc(s.anchor_source) + ' · <span class="b b-' + esc(s.anchor_oi_tone) + '">ОИ ' + esc(s.anchor_oi) + '</span> <span class="b b-' + esc(s.anchor_sent_tone) + '">' + esc(s.anchor_sent) + '</span></div>' +
+        '<div style="font-size:11.5px;color:#93c5fd;margin-bottom:6px">База эмпирического расчёта: ' + esc(s.base_scope) + '</div>' +
+        '<div class="teiti-grid2">' + drawH("Горизонт 7 суток", s.h7) + drawH("Горизонт 30 суток", s.h30) + '</div>' +
+        '<div class="sc-chain"><div style="font:600 10.5px var(--mono,monospace);color:var(--muted);text-transform:uppercase">Причинно-следственная цепочка</div>' + chainHtml + '</div>' +
+      '</div>';
+    }).join("") || '<p style="color:var(--muted)">Нет активных сценариев.</p>';
+  }
+
+  // Карта (Leaflet + OpenStreetMap dark)
+  var map = null, lgTek, lgTr, lgObj, lgCor, lgCnt;
+  function initMap(filtered){
+    if (!map && typeof L !== "undefined") {
+      map = L.map("teiti-map", {center:[52.5, 48.0], zoom:4, scrollWheelZoom:true, attributionControl:false}); /* t387u: как на карте реестра */
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {attribution:"© OpenStreetMap", maxZoom:17}).addTo(map);
       lgTek = L.layerGroup().addTo(map);
       lgTr = L.layerGroup().addTo(map);
       lgObj = L.layerGroup().addTo(map);
       lgCor = L.layerGroup().addTo(map);
-      lgCtry = L.layerGroup();
-      ["ml-tek","ml-tr","ml-obj","ml-cor","ml-ctry"].forEach(function(id, idx){
-        var lgs = [lgTek, lgTr, lgObj, lgCor, lgCtry];
-        document.getElementById(id).addEventListener("change", function(){
-          if (this.checked) lgs[idx].addTo(map); else map.removeLayer(lgs[idx]);
+      lgCnt = L.layerGroup();
+      [["ml-tek",lgTek],["ml-tr",lgTr],["ml-obj",lgObj],["ml-cor",lgCor],["ml-cnt",lgCnt]].forEach(function(p){
+        document.getElementById(p[0]).addEventListener("change", function(){
+          if (this.checked) p[1].addTo(map); else map.removeLayer(p[1]);
         });
       });
     }
-    lgTek.clearLayers(); lgTr.clearLayers(); lgObj.clearLayers(); lgCor.clearLayers(); lgCtry.clearLayers();
-    var pts = 0;
-    evs.forEach(function(e){
-      if (e.lat == null || e.lon == null) return;
-      pts++;
-      var col = e.event_tone === "bad" ? "#ef4444" : (e.event_tone === "good" ? "#10b981" : (e.branch === "tek" ? "#f59e0b" : "#3b82f6"));
-      var rad = e.precision === "object" ? 7 : (e.precision === "city" ? 6 : 4.5);
-      var m = L.circleMarker([e.lat, e.lon], {radius: rad, color: "#fff", weight: 1, fillColor: col, fillOpacity: 0.85});
-      var pTxt = e.precision === "object" ? "конкретный объект" : (e.precision === "city" ? "населённый пункт" : "уровень страны");
-      m.bindPopup('<div style="max-width:260px;font-size:12px"><b>'+esc(e.title_ru)+'</b><br><span style="color:#64748b">'+esc(e.date_msk)+' · '+esc(e.place_label)+' (точность: '+pTxt+')</span><br>ОИ: <b>'+esc(e.oi_code)+'</b> · Окрас: <b>'+esc(e.sentiment)+'</b><br><a href="'+esc(e.url)+'" target="_blank" rel="noopener">Первоисточник ('+esc(e.source)+') →</a></div>');
-      if (e.branch === "tek") m.addTo(lgTek); else m.addTo(lgTr);
+    if (!map) return;
+    setTimeout(function(){ map.invalidateSize(); }, 120);
+    lgTek.clearLayers(); lgTr.clearLayers(); lgObj.clearLayers(); lgCor.clearLayers(); lgCnt.clearLayers();
+
+    var withPt = 0, countryOnly = 0;
+    filtered.forEach(function(e){
+      if (e.lat == null || e.lon == null || e.precision === "country") { countryOnly++; return; }
+      withPt++;
+      var isDisr = (e.event_type==="disruption" || e.event_type==="restriction");
+      var isTek = e.branches.indexOf("tek") >= 0;
+      var col = isDisr ? "#ef4444" : (isTek ? "#f59e0b" : "#3b82f6");
+      var m = L.circleMarker([e.lat, e.lon], {radius: e.precision==="object"?7:5, color:"#fff", weight:1, fillColor:col, fillOpacity:0.85});
+      m.bindPopup('<b>' + esc(e.title_ru) + '</b><br>' + esc(e.date_msk) + ' · ' + esc(e.place_label) + '<br>ОИ ' + esc(e.oi_code) + ' · ' + esc(e.sentiment) + '<br><a href="' + esc(e.url) + '" target="_blank" rel="noopener">Источник (' + esc(e.source) + ')</a>');
+      (isTek ? lgTek : lgTr).addLayer(m);
     });
+
     (D.objects_registry || []).forEach(function(o){
-      var m = L.circleMarker([o.lat, o.lon], {radius: 5, color: "#e2e8f0", weight: 1.5, fillColor: o.branch==="tek"?"#d97706":"#0284c7", fillOpacity: 0.9});
-      m.bindPopup('<div style="max-width:250px;font-size:12px"><b>'+esc(o.name)+'</b> ('+esc(o.kind)+')<br>Страна: '+esc(o.country)+', '+esc(o.city)+'<br>Оператор: '+esc(o.operator)+'<br>Событий за 30 сут: <b>'+o.events_30d+'</b><br>'+esc(o.specs)+'</div>');
-      m.addTo(lgObj);
+      if (o.lat == null || o.lon == null) return;
+      var m = L.circleMarker([o.lat, o.lon], {radius:5.5, color:"#6ee7b7", weight:1.5, fillColor:"#065f46", fillOpacity:0.9});
+      m.bindPopup('<b>' + esc(o.name) + '</b><br>' + esc(o.kind) + ' · ' + esc(o.country) + '<br>Оператор: ' + esc(o.operator) + '<br>Событий за 30 сут: ' + o.events_30d);
+      lgObj.addLayer(m);
     });
-    ((D.map||{}).corridors || []).forEach(function(c){
-      var line = L.polyline(c.points, {color: c.branch==="tek"?"#f59e0b":"#6366f1", weight: 3, dashArray: "6 5", opacity: 0.8});
-      line.bindPopup('<div style="max-width:250px;font-size:12px"><b>'+esc(c.name)+'</b> ('+esc(c.kind)+')<br>Страны: '+esc(c.countries.join(", "))+'<br>'+esc(c.desc)+'</div>');
-      line.addTo(lgCor);
+
+    (D.corridors || []).forEach(function(c){
+      if (!c.points || c.points.length < 2) return;
+      var pl = L.polyline(c.points, {color: c.branch==="tek" ? "#f59e0b" : "#818cf8", weight:2.2, dashArray:"6 6", opacity:0.8});
+      pl.bindPopup('<b>' + esc(c.name) + ' (схема)</b><br>' + esc(c.desc) + '<br><i>' + esc(c.schema_note || "Условная обзорная траектория") + '</i>');
+      lgCor.addLayer(pl);
     });
-    (D.country_stats || []).forEach(function(cs){
-      if (!cs.events) return;
-      var rad = Math.min(22, 6 + Math.sqrt(cs.events) * 1.4);
-      var col = cs.disruptions >= 5 ? "#ef4444" : (cs.disruptions >= 1 ? "#f59e0b" : "#3b82f6");
-      var m = L.circleMarker([cs.lat, cs.lon], {radius: rad, color: col, weight: 2, fillColor: col, fillOpacity: 0.25});
-      m.bindPopup('<b>'+esc(cs.name)+'</b><br>Событий: <b>'+cs.events+'</b> (ТЭК: '+cs.tek+', Транспорт: '+cs.transport+')<br>Сбоев/ограничений: <b>'+cs.disruptions+'</b>');
-      m.addTo(lgCtry);
+
+    (D.by_country || []).forEach(function(c){
+      if (!c.events || c.lat == null) return;
+      var m = L.circleMarker([c.lat, c.lon], {radius: Math.min(22, 6 + Math.sqrt(c.events)*2.2), color:"#93c5fd", weight:1, fillColor:"#2563eb", fillOpacity:0.28});
+      m.bindPopup('<b>' + esc(c.name) + '</b> (' + esc(c.group) + ')<br>Всего событий за 30 сут: ' + c.events + ' (ТЭК: ' + c.tek + ', транспорт: ' + c.transport + ', сбоев: ' + c.disruptions + ')');
+      lgCnt.addLayer(m);
     });
-    document.getElementById("map-pts-cnt").textContent = pts + " событий на карте · " + (D.objects_registry||[]).length + " объектов · " + ((D.map||{}).corridors||[]).length + " коридоров";
-    setTimeout(function(){ if (map) map.invalidateSize(); }, 80);
+
+    document.getElementById("map-stat").textContent = withPt + " событий с точкой (объект/город) · " + countryOnly + " уровня страны (без точки) · " + (D.objects_registry||[]).length + " объектов · " + (D.corridors||[]).length + " коридоров (схема)";
   }
 
-  function renderGraph(){
-    var G = D.graph || {nodes:[], edges:[]};
-    document.getElementById("gr-cnt").textContent = G.nodes.length + " узлов · " + G.edges.length + " связей";
-    document.getElementById("gr-note").textContent = G.isolated_note || "";
-    var svg = document.getElementById("teiti-graph-svg");
-    var W = 920, H = 420, cx = W/2, cy = H/2;
-    var pos = {};
-    var groups = {country:[], corridor:[], operator:[], object:[], event:[]};
-    G.nodes.forEach(function(n){ (groups[n.type] = groups[n.type] || []).push(n); });
-    var rings = [{k:"country",r:85,col:"#3b82f6"},{k:"corridor",r:120,col:"#6366f1"},{k:"object",r:155,col:"#f59e0b"},{k:"operator",r:185,col:"#10b981"},{k:"event",r:205,col:"#94a3b8"}];
-    rings.forEach(function(rg){
-      var arr = groups[rg.k] || [];
-      arr.forEach(function(n, i){
-        var a = (2 * Math.PI * i) / Math.max(1, arr.length) - Math.PI / 2;
-        pos[n.id] = {x: cx + Math.cos(a) * rg.r * 1.9, y: cy + Math.sin(a) * rg.r * 0.92, col: rg.col, n: n};
-      });
-    });
-    var eHtml = G.edges.map(function(e){
-      var a = pos[e.from], b = pos[e.to]; if (!a || !b) return "";
-      return '<line x1="'+a.x.toFixed(1)+'" y1="'+a.y.toFixed(1)+'" x2="'+b.x.toFixed(1)+'" y2="'+b.y.toFixed(1)+'" stroke="#334155" stroke-width="1" opacity="0.7"/>';
-    }).join("");
-    var nHtml = G.nodes.map(function(n){
-      var p = pos[n.id]; if (!p) return "";
-      var rad = n.type==="country"?9:(n.type==="object"?7:(n.type==="corridor"?7:5));
-      var lbl = (n.type==="country"||n.type==="corridor"||n.degree>=3) ? '<text x="'+(p.x+rad+3).toFixed(1)+'" y="'+(p.y+3).toFixed(1)+'" fill="#cbd5e1" font-size="10">'+esc(n.label.slice(0,26))+'</text>' : '';
-      return '<g class="gn" data-id="'+esc(n.id)+'" style="cursor:pointer"><circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="'+rad+'" fill="'+p.col+'" stroke="#fff" stroke-width="1"><title>'+esc(n.label)+' ('+n.type+', связей: '+n.degree+')</title></circle>'+lbl+'</g>';
-    }).join("");
-    svg.innerHTML = eHtml + nHtml;
-    svg.onclick = function(ev){
-      var g = ev.target.closest(".gn"); if (!g) return;
-      var id = g.getAttribute("data-id");
-      var nd = G.nodes.find(function(x){ return x.id === id; });
-      var rels = G.edges.filter(function(e){ return e.from === id || e.to === id; });
-      document.getElementById("gr-selected").innerHTML = '<div class="layer"><b>Выбранный узел: '+esc(nd.label)+' ('+esc(nd.type)+')</b>' +
-        rels.slice(0,8).map(function(e){ return '<div>• '+esc(e.rel)+' ('+esc(e.date||'справ.')+', ОИ '+esc(e.oi)+'): '+esc(e.quote)+(e.url?' <a href="'+esc(e.url)+'" target="_blank" rel="noopener">источник →</a>':'')+'</div>'; }).join("") + '</div>';
-    };
-    var nmap = {}; G.nodes.forEach(function(n){ nmap[n.id] = n.label; });
-    document.getElementById("gr-edges").innerHTML = '<table class="vt"><thead><tr><th>От узла</th><th>Связь</th><th>К узлу</th><th>Дата</th><th>ОИ</th><th>Основание</th></tr></thead><tbody>' +
-      G.edges.slice(0,40).map(function(e){
-        return '<tr><td data-label="От узла">'+esc(nmap[e.from]||e.from)+'</td><td data-label="Связь"><span class="badge b-neu">'+esc(e.rel)+'</span></td><td data-label="К узлу">'+esc(nmap[e.to]||e.to)+'</td><td data-label="Дата">'+esc(e.date||'—')+'</td><td data-label="ОИ">'+esc(e.oi||'—')+'</td><td data-label="Основание">'+(e.url?'<a href="'+esc(e.url)+'" target="_blank" rel="noopener">'+esc(e.quote.slice(0,90))+'</a>':esc(e.quote.slice(0,90)))+'</td></tr>';
-      }).join("") + '</tbody></table>';
-  }
-
-  function renderMarketsAndSanctions(evs){
-    var mks = D.markets || [];
-    document.getElementById("mkt-cards").innerHTML = mks.map(function(m){
-      var sp = m.spark || [];
-      var svg = "";
-      if (sp.length >= 2){
-        var vals = sp.map(function(x){ return x.v; });
-        var mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals), rng = (mx - mn) || 1;
-        var pts = sp.map(function(x, i){ return ((i/(sp.length-1))*180).toFixed(1)+","+((1-(x.v-mn)/rng)*34+3).toFixed(1); }).join(" ");
-        svg = '<svg viewBox="0 0 180 40" style="width:100%;height:38px;display:block;margin-top:4px"><polyline fill="none" stroke="#60a5fa" stroke-width="1.8" points="'+pts+'"/></svg>';
-      }
-      var dir = m.chg30_pct == null ? "—" : ((m.chg30_pct > 0 ? "↑ +" : (m.chg30_pct < 0 ? "↓ " : "→ ")) + nf(m.chg30_pct, 2) + "% за 30 сут");
-      var stale = m.stale ? ' <span class="badge b-mid">устарел ('+m.age_days+' сут)</span>' : '';
-      return '<div class="mkt-card"><div class="teiti-kpi-lbl">'+esc(m.group)+' · '+esc(m.freq)+'</div><div style="font-weight:600;font-size:13px;margin-top:2px">'+esc(m.name)+'</div><div class="mkt-val">'+nf(m.value, m.value<10?4:2)+' <span style="font-size:12px;color:var(--muted)">'+esc(m.unit)+'</span></div><div class="vt-note">'+esc(dir)+' · на '+esc(m.as_of)+stale+'</div>'+svg+'</div>';
-    }).join("");
-
-    var S = D.sanctions || {regimes:[], packages:[]};
-    document.getElementById("sanc-cnt").textContent = S.regimes.length + " режимов · " + S.packages.length + " пакетов";
-    var sh = "";
-    if (S.packages.length){
-      sh += '<table class="vt"><thead><tr><th>Пакет ЕС</th><th>Дата</th><th>Контур</th><th class="num">Фигурантов</th><th>Основные меры</th></tr></thead><tbody>' +
-        S.packages.map(function(p){ return '<tr><td data-label="Пакет ЕС"><b>'+esc(p.num)+'</b></td><td data-label="Дата">'+esc(p.date)+'</td><td data-label="Контур">'+esc(p.scope)+'</td><td data-label="Фигурантов" class="num">'+nf(p.entries)+'</td><td data-label="Основные меры">'+esc(p.title)+'</td></tr>'; }).join("") + '</tbody></table>';
-    }
-    if (S.regimes.length){
-      sh += '<details style="margin-top:10px"><summary class="vt-note" style="cursor:pointer">Показать санкционные режимы ЕС по зоне охвата ('+S.regimes.length+')</summary><table class="vt" style="margin-top:6px"><thead><tr><th>Код</th><th>Режим</th><th>Примечание</th></tr></thead><tbody>' +
-        S.regimes.map(function(r){ return '<tr><td data-label="Код">'+esc(r.code)+'</td><td data-label="Режим"><b>'+esc(r.name)+'</b></td><td data-label="Примечание">'+esc(r.notes)+'</td></tr>'; }).join("") + '</tbody></table></details>';
-    }
-    document.getElementById("mkt-sanctions").innerHTML = sh || '<p class="vt-note">Нет данных санкций ЕС.</p>';
-
-    var mevs = evs.filter(function(e){ return e.event_type==="market" || e.event_type==="regulation" || e.event_type==="sanctions" || (e.subthemes||[]).indexOf("energy_markets")>=0; });
-    document.getElementById("mkt-events").innerHTML = mevs.slice(0,25).map(renderStoryCard).join("") || '<p class="vt-note">Нет событий по выбранным фильтрам.</p>';
-  }
-
-  function renderObjects(){
-    var objs = D.objects_registry || [];
-    if (state.branch) objs = objs.filter(function(o){ return o.branch === state.branch; });
-    if (state.country) objs = objs.filter(function(o){ return o.country === state.country; });
-    document.getElementById("obj-cnt").textContent = objs.length + " объектов";
-    document.getElementById("obj-table").innerHTML = '<table class="vt"><thead><tr><th>Объект</th><th>Вид / Подтема</th><th>Страна / Город</th><th>Оператор (открытые данные)</th><th class="num">Событий 30д</th><th>Последнее событие</th></tr></thead><tbody>' +
-      objs.map(function(o){
-        var ruTag = o.is_ru ? ' <span class="badge b-neu">только в ТЭиТИ</span>' : '';
-        return '<tr><td data-label="Объект"><b>'+esc(o.name)+'</b><div class="vt-note">'+esc(o.orig)+' · '+esc(o.specs)+'</div></td>' +
-          '<td data-label="Вид">'+esc(o.kind)+'<div class="vt-note">'+esc(o.subtheme_name)+'</div></td>' +
-          '<td data-label="Страна">'+esc(o.country)+'<div class="vt-note">'+esc(o.city)+'</div></td>' +
-          '<td data-label="Оператор">'+esc(o.operator)+ruTag+'</td>' +
-          '<td data-label="Событий 30д" class="num"><b>'+o.events_30d+'</b>'+(o.disruptions_30d?' <span class="badge b-bad">сбоев: '+o.disruptions_30d+'</span>':'')+'</td>' +
-          '<td data-label="Последнее событие">'+(o.last_url?'<a href="'+esc(o.last_url)+'" target="_blank" rel="noopener">'+esc(o.last_event)+'</a><div class="vt-note">'+esc(o.last_title.slice(0,80))+'</div>':'—')+'</td></tr>';
-      }).join("") + '</tbody></table>';
-  }
-
-  function renderScenarios(){
-    var scs = D.scenarios || [];
-    if (state.country) scs = scs.filter(function(s){ return s.country === state.country; });
-    document.getElementById("sc-list").innerHTML = scs.map(function(s){
-      function bar(arr, ttl){
-        if (!arr || !arr.length) return '<p class="vt-note">'+esc(s.prob_note)+'</p>';
-        var segs = arr.map(function(x){
-          var bg = x.tone==="good"?"#15803d":(x.tone==="bad"?"#b91c1c":"#a16207");
-          return '<div class="sc-seg" style="width:'+x.pct+'%;background:'+bg+'">'+x.pct+'%</div>';
-        }).join("");
-        var leg = arr.map(function(x){ return '<span class="badge '+toneCls(x.tone)+'">'+x.pct+'%</span> '+esc(x.name); }).join("<br>");
-        return '<div style="margin-bottom:8px"><b>'+ttl+'</b><div class="sc-bar">'+segs+'</div><div class="vt-note">'+leg+'</div></div>';
-      }
-      var evHtml = (s.evidence||[]).map(function(e){
-        return '<div style="margin-top:4px;font-size:12px"><span class="badge '+toneCls(e.oi_tone)+'">ОИ '+esc(e.oi_code)+'</span> <span class="badge '+toneCls(e.sent_tone)+'">'+esc(e.sentiment)+'</span> <a href="'+esc(e.url)+'" target="_blank" rel="noopener">'+esc(e.title_ru)+'</a> <span class="vt-note">('+esc(e.source)+', '+esc(e.date)+')</span></div>';
-      }).join("");
-      return '<article class="story">' +
-        '<div class="story-top"><b style="font-size:15px;color:#fff">'+esc(s.country)+'</b> <span class="badge b-acc">Индекс свежести/достоверности: '+nf(s.rank_score,1)+'</span> <span class="badge b-neu">'+esc(s.dominant_subtheme)+'</span> <span class="badge b-bad">Сбоев 30д: '+s.disruptions_30d+'</span></div>' +
-        '<div class="story-layers">' +
-          '<div class="layer"><b>Горизонт 7 суток</b>'+bar(s.h7, "Взаимоисключающие исходы (7 сут)")+'</div>' +
-          '<div class="layer"><b>Горизонт 30 суток</b>'+bar(s.h30, "Взаимоисключающие исходы (30 сут)")+'</div>' +
-        '</div>' +
-        '<div class="layer" style="margin-top:8px"><b>Причинно-следственная цепочка</b>' +
-          (s.chain||[]).map(function(c){ return '<div><b>'+esc(c.step)+':</b> '+esc(c.text)+'</div>'; }).join("") +
-        '</div>' +
-        '<div class="layer" style="margin-top:8px"><b>Опорные материалы (ОИ, окрас, перевод)</b>'+evHtml+'<div class="vt-note" style="margin-top:4px">'+esc(s.prob_note)+'</div></div>' +
-      '</article>';
-    }).join("") || '<p class="vt-note">Нет активных сценариев по выбранному фильтру.</p>';
-  }
+  // Методика и словарь
+  document.getElementById("m-scope").innerHTML = "<b>Зона охвата (25 стран):</b> ЕАЭС+СНГ — Армения, Беларусь, Казахстан, Кыргызстан, Россия; СНГ — Азербайджан, Молдова, Таджикистан, Туркменистан, Узбекистан; все 15 стран, граничащих с ними по суше — Польша, Литва, Латвия, Эстония, Финляндия, Норвегия, Украина, Румыния, Грузия, Турция, Иран, Афганистан, Китай, Монголия, КНДР; плюс трансграничные поставки, санкции и коридоры. Привязка к стране — строго по содержанию материала.";
+  document.getElementById("m-bounds").innerHTML = "<b>Границы раздела:</b> " + esc(M.boundaries || "");
+  document.getElementById("m-gloss").innerHTML = (M.glossary || []).map(function(g){
+    return '<div class="gloss-item"><b>' + esc(g.term) + '</b> — ' + esc(g.def) + '</div>';
+  }).join("");
 
   function renderAll(){
-    var evs = getFiltered();
-    document.getElementById("f-count").innerHTML = "Показано событий: <b>" + evs.length + "</b> из " + EV_ALL.length + " (уникальные события, по убыванию важности)";
+    var flt = getFiltered();
+    document.getElementById("flt-stat").innerHTML = "Отобрано событий: <b>" + flt.length + "</b> из <b>" + EV_ALL.length + "</b> (все уникальные события за 30 суток, по убыванию важности)";
+    document.getElementById("sum-ev-cnt").textContent = flt.length + " событий";
+    renderChart();
+    renderBars("sum-countries", (D.by_country||[]).filter(function(c){return c.events>0;}).slice(0,12).map(function(c){return {lbl:c.name, v:c.events, sub:c.disruptions||""};}));
+    renderBars("sum-subs", (D.by_subtheme||[]).filter(function(s){return s.events>0;}).slice(0,12).map(function(s){return {lbl:s.name, v:s.events, sub:s.disruptions||""};}), "amber");
+    renderPagedList("sum-events", "sum-pager", flt, "sum");
 
-    // 1. Сводка
-    renderDailySvg();
-    document.getElementById("sum-top-cnt").textContent = "Топ-" + Math.min(12, evs.length) + " из " + evs.length;
-    document.getElementById("sum-stories").innerHTML = evs.slice(0, 12).map(renderStoryCard).join("") || '<p class="vt-note">Нет событий по заданным фильтрам.</p>';
+    var tekEvs = flt.filter(function(e){ return e.branches.indexOf("tek") >= 0; });
+    document.getElementById("tek-cnt").textContent = tekEvs.length + " событий";
+    renderBars("tek-bars", (D.by_subtheme||[]).filter(function(s){return s.branch==="tek";}).map(function(s){return {lbl:s.name, v:s.events, sub:s.disruptions||""};}), "amber");
+    renderPagedList("tek-events", "tek-pager", tekEvs, "tek");
 
-    // 2. Карта (и список без точного объекта)
-    if (document.getElementById("p-map").classList.contains("on")) initMap(evs);
-    var unloc = evs.filter(function(e){ return e.precision === "none" || e.precision === "country"; });
-    document.getElementById("map-unloc-cnt").textContent = unloc.length + " событий";
-    document.getElementById("map-unloc").innerHTML = '<table class="vt"><thead><tr><th>Дата</th><th>Страны</th><th>Событие</th><th>Точность</th><th>Источник</th></tr></thead><tbody>' +
-      unloc.slice(0, 25).map(function(e){
-        return '<tr><td data-label="Дата">'+esc(e.date_msk)+'</td><td data-label="Страны">'+esc((e.countries||[]).join(", "))+'</td><td data-label="Событие"><a href="'+esc(e.url)+'" target="_blank" rel="noopener">'+esc(e.title_ru)+'</a></td><td data-label="Точность">'+esc(e.place_label)+'</td><td data-label="Источник">'+esc(e.source)+'</td></tr>';
-      }).join("") + '</tbody></table>';
+    var trEvs = flt.filter(function(e){ return e.branches.indexOf("transport") >= 0; });
+    document.getElementById("tr-cnt").textContent = trEvs.length + " событий";
+    renderBars("tr-bars", (D.by_subtheme||[]).filter(function(s){return s.branch==="transport";}).map(function(s){return {lbl:s.name, v:s.events, sub:s.disruptions||""};}));
+    renderPagedList("tr-events", "tr-pager", trEvs, "tr");
 
-    // 3. Анализ ТЭК
-    var tekEvs = evs.filter(function(e){ return (e.branches||[]).indexOf("tek") >= 0; });
-    renderBranchBars("tek-bars", "tek", tekEvs);
-    var tekSubs = (M.subthemes||[]).filter(function(s){ return s.branch==="tek"; });
-    document.getElementById("tek-matrix").innerHTML = '<table class="vt"><thead><tr><th>Страна</th>'+tekSubs.map(function(s){ return '<th class="num">'+esc(s.name.split(" ")[0])+'</th>'; }).join("")+'</tr></thead><tbody>' +
-      (D.matrix||[]).slice(0,15).map(function(r){
-        var tot = tekSubs.reduce(function(a,s){ return a + (r.subs[s.id]||0); }, 0);
-        if (!tot) return "";
-        return '<tr><td data-label="Страна"><b>'+esc(r.country)+'</b></td>'+tekSubs.map(function(s){ return '<td data-label="'+esc(s.name)+'" class="num">'+(r.subs[s.id]||0)+'</td>'; }).join("")+'</tr>';
-      }).join("") + '</tbody></table>';
-    document.getElementById("tek-stories").innerHTML = tekEvs.slice(0, 25).map(renderStoryCard).join("") || '<p class="vt-note">Нет событий ТЭК по фильтрам.</p>';
+    var tlEvs = flt.slice().sort(function(a,b){ return b.pub_ts - a.pub_ts; });
+    if (state.tl === "disr") tlEvs = tlEvs.filter(function(e){ return e.event_type==="disruption" || e.event_type==="restriction"; });
+    else if (state.tl === "rest") tlEvs = tlEvs.filter(function(e){ return e.event_type==="restoration" || e.event_type==="commissioning"; });
+    renderPagedList("tl-events", "tl-pager", tlEvs, "tl");
 
-    // 4. Анализ транспорта
-    var trEvs = evs.filter(function(e){ return (e.branches||[]).indexOf("transport") >= 0; });
-    renderBranchBars("tr-bars", "transport", trEvs);
-    var trDisr = trEvs.filter(function(e){ return e.event_type==="disruption" || e.event_type==="restriction" || e.event_type==="restoration"; });
-    document.getElementById("tr-disr").innerHTML = '<table class="vt"><thead><tr><th>Дата</th><th>Статус</th><th>Страна / Место</th><th>Событие</th><th>ОИ</th><th>Источник</th></tr></thead><tbody>' +
-      trDisr.slice(0, 25).map(function(e){
-        return '<tr><td data-label="Дата">'+esc(e.date_msk)+'</td><td data-label="Статус"><span class="badge '+toneCls(e.event_tone)+'">'+esc(e.event_type_name)+'</span></td><td data-label="Место">'+esc(e.place_label)+'</td><td data-label="Событие"><a href="'+esc(e.url)+'" target="_blank" rel="noopener">'+esc(e.title_ru)+'</a></td><td data-label="ОИ"><span class="badge '+toneCls(e.oi_tone)+'">'+esc(e.oi_code)+'</span></td><td data-label="Источник">'+esc(e.source)+'</td></tr>';
-      }).join("") + '</tbody></table>';
-    document.getElementById("tr-stories").innerHTML = trEvs.slice(0, 25).map(renderStoryCard).join("") || '<p class="vt-note">Нет событий транспорта по фильтрам.</p>';
-
-    // 5. Рынки и регулирование
-    renderMarketsAndSanctions(evs);
-    // 6. Реестр объектов
-    renderObjects();
-    // 7. Связи
-    renderGraph();
-    // 8. Сценарии
-    renderScenarios();
-    // 9. Хронология
-    var tl = evs.slice().sort(function(a,b){ return state.tl==="date" ? (b.pub_ts - a.pub_ts) : (b.importance - a.importance); });
-    document.getElementById("tl-list").innerHTML = '<table class="vt"><thead><tr><th>Дата (Минск)</th><th>Отрасль / Вид</th><th>Страна</th><th>Событие</th><th>Оценки</th></tr></thead><tbody>' +
-      tl.slice(0, 50).map(function(e){
-        return '<tr><td data-label="Дата">'+esc(e.date_msk)+'</td><td data-label="Вид"><span class="badge '+toneCls(e.event_tone)+'">'+esc(e.event_type_name)+'</span></td><td data-label="Страна">'+esc((e.countries||[]).join(", "))+'</td><td data-label="Событие"><a href="'+esc(e.url)+'" target="_blank" rel="noopener">'+esc(e.title_ru)+'</a></td><td data-label="Оценки"><span class="badge '+toneCls(e.oi_tone)+'">ОИ '+esc(e.oi_code)+'</span> <span class="badge '+toneCls(e.sent_tone)+'">'+esc(e.sentiment)+'</span></td></tr>';
-      }).join("") + '</tbody></table>';
-    var up = D.upcoming || [];
-    document.getElementById("tl-upcoming").innerHTML = up.length ? '<table class="vt"><thead><tr><th>Объявленный срок</th><th>Страна</th><th>Подтема</th><th>Событие</th><th>Источник</th></tr></thead><tbody>' +
-      up.map(function(u){ return '<tr><td data-label="Срок"><b>'+esc(u.date_hint)+'</b></td><td data-label="Страна">'+esc(u.country)+'</td><td data-label="Подтема">'+esc(u.subtheme)+'</td><td data-label="Событие"><a href="'+esc(u.url)+'" target="_blank" rel="noopener">'+esc(u.title_ru)+'</a></td><td data-label="Источник">'+esc(u.source)+'</td></tr>'; }).join("") + '</tbody></table>' : '<p class="vt-note">В текущем срезе нет опубликованных будущих дат.</p>';
+    if (document.getElementById("p-map").classList.contains("on")) initMap(flt);
   }
 
-  // Переключение 9 вкладок
+  // Обработчики вкладок, фильтров, постраничного показа и графика
   document.getElementById("teiti-tabs").addEventListener("click", function(ev){
     var b = ev.target.closest(".teiti-tab"); if (!b) return;
     var pid = b.getAttribute("data-pane");
@@ -693,26 +721,38 @@ html,body{max-width:100%;overflow-x:clip}
     Array.prototype.forEach.call(document.querySelectorAll(".teiti-pane"), function(x){ x.classList.toggle("on", x.id === pid); });
     if (pid === "p-map") initMap(getFiltered());
   });
-
-  // Фильтры
-  [["f-branch","branch"],["f-sub","sub"],["f-zone","zone"],["f-country","country"],["f-evtype","evtype"],["f-sent","sent"]].forEach(function(pair){
-    document.getElementById(pair[0]).addEventListener("change", function(){ state[pair[1]] = this.value; renderAll(); });
+  document.getElementById("teiti-app").addEventListener("click", function(ev){
+    var mb = ev.target.closest("button[data-more]");
+    if (mb) { var k = mb.getAttribute("data-more"); state.page[k] = (state.page[k]||30) + 30; renderAll(); return; }
+    var cb = ev.target.closest("button[data-ch]");
+    if (cb) {
+      state.chMode = cb.getAttribute("data-ch");
+      Array.prototype.forEach.call(document.querySelectorAll("button[data-ch]"), function(x){ x.classList.toggle("on", x===cb); });
+      renderChart();
+    }
   });
-  document.getElementById("f-period").addEventListener("change", function(){ state.period = Number(this.value) || 30; renderAll(); });
-  document.getElementById("f-q").addEventListener("input", function(){ state.q = this.value; renderAll(); });
+  [["f-branch","branch"],["f-sub","sub"],["f-zone","zone"],["f-country","country"],["f-evtype","evtype"],["f-sent","sent"]].forEach(function(pair){
+    document.getElementById(pair[0]).addEventListener("change", function(){ state[pair[1]] = this.value; state.page={sum:30,tek:30,tr:30,tl:30}; renderAll(); });
+  });
+  document.getElementById("f-period").addEventListener("change", function(){ state.period = Number(this.value)||30; state.page={sum:30,tek:30,tr:30,tl:30}; renderAll(); });
+  document.getElementById("f-q").addEventListener("input", function(){ state.q = this.value; state.page={sum:30,tek:30,tr:30,tl:30}; renderAll(); });
   document.getElementById("f-reset").addEventListener("click", function(){
-    state = {branch:"", sub:"", zone:"", country:"", evtype:"", sent:"", period:30, q:"", tl:state.tl};
+    state = {branch:"", sub:"", zone:"", country:"", evtype:"", sent:"", period:30, q:"", tl:state.tl, chMode:state.chMode, page:{sum:30,tek:30,tr:30,tl:30}};
     ["f-branch","f-sub","f-zone","f-country","f-evtype","f-sent","f-q"].forEach(function(id){ document.getElementById(id).value = ""; });
     document.getElementById("f-period").value = "30";
     renderAll();
   });
   document.getElementById("p-timeline").addEventListener("click", function(ev){
     var b = ev.target.closest("button[data-tl]"); if (!b) return;
-    state.tl = b.getAttribute("data-tl");
+    state.tl = b.getAttribute("data-tl"); state.page.tl = 30;
     Array.prototype.forEach.call(document.querySelectorAll("#p-timeline button[data-tl]"), function(x){ x.classList.toggle("on", x===b); });
     renderAll();
   });
 
+  renderMarkets();
+  renderObjects();
+  renderGraph();
+  renderScenarios();
   renderAll();
 })();
 </script>

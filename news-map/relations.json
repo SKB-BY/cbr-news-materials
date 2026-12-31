@@ -1480,6 +1480,46 @@
 }
 },
 {
+"id": "rel_5832e273e6c238ea",
+"from": "ent_4cd59525919863d6",
+"to": "ent_b0bba4c8f275ffd0",
+"type": "должность",
+"event_date": null,
+"evidence_count": 18,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/20261231019-prKnW.html",
+"published_at": "2026-12-30T21:30:01Z",
+"quote": "Карлсон полагает, что эту инициативу президента США Дональда Трампа поддерживают глава Пентагона Пит Хегсет и руководитель Центрального командования ВС США Брэд Купер."
+},
+{
+"url": "https://sb.by/articles/ogon-demokratii-nad-ostrovom-svobody-ssha-atakovali-kubu.html",
+"published_at": "2026-12-29T04:50:00Z",
+"quote": "В качестве подтверждения своих слов Трамп опубликовал снимки морских и воздушных дронов, которые якобы производились на территории верфи в Гаване, атакованной, согласно информации главы Пентагона Пита Хегсета, истребителями F-35 из-за преде"
+},
+{
+"url": "https://tvzvezda.ru/news/202612281755-dJKgx.html",
+"published_at": "2026-12-28T15:05:52Z",
+"quote": "Ранее глава Пентагона Пит Хегсет заявил, что Куба тайно закупала, собирала, хранила и испытывала ударные дроны."
+},
+{
+"url": "https://focus.ua/voennye-novosti/779635-udar-ssha-po-kube-v-gavane-proizoshlo-shest-popadaniy-v-portu-detali",
+"published_at": "2026-12-28T10:32:20Z",
+"quote": "Как заявил глава Пентагона Пит Хегсет, по целям на Кубе нанесли удары самолеты F-35."
+},
+{
+"url": "https://warfiles.ru/274870-hegset-otchitalsja-ob-udare-amerikanskih-f-35-po-verfi-v-portu-gavany.html",
+"published_at": "2026-12-28T08:44:42Z",
+"quote": "Такие подробности атаки на Кубу сообщил глава Пентагона Пит Хегсет."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_72ffa192f848e759",
 "from": "ent_7af60e51312772aa",
 "to": "ent_461f895cd3ecdc32",
@@ -1677,46 +1717,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_5832e273e6c238ea",
-"from": "ent_4cd59525919863d6",
-"to": "ent_b0bba4c8f275ffd0",
-"type": "должность",
-"event_date": null,
-"evidence_count": 17,
-"evidence": [
-{
-"url": "https://sb.by/articles/ogon-demokratii-nad-ostrovom-svobody-ssha-atakovali-kubu.html",
-"published_at": "2026-12-29T04:50:00Z",
-"quote": "В качестве подтверждения своих слов Трамп опубликовал снимки морских и воздушных дронов, которые якобы производились на территории верфи в Гаване, атакованной, согласно информации главы Пентагона Пита Хегсета, истребителями F-35 из-за преде"
-},
-{
-"url": "https://tvzvezda.ru/news/202612281755-dJKgx.html",
-"published_at": "2026-12-28T15:05:52Z",
-"quote": "Ранее глава Пентагона Пит Хегсет заявил, что Куба тайно закупала, собирала, хранила и испытывала ударные дроны."
-},
-{
-"url": "https://focus.ua/voennye-novosti/779635-udar-ssha-po-kube-v-gavane-proizoshlo-shest-popadaniy-v-portu-detali",
-"published_at": "2026-12-28T10:32:20Z",
-"quote": "Как заявил глава Пентагона Пит Хегсет, по целям на Кубе нанесли удары самолеты F-35."
-},
-{
-"url": "https://warfiles.ru/274870-hegset-otchitalsja-ob-udare-amerikanskih-f-35-po-verfi-v-portu-gavany.html",
-"published_at": "2026-12-28T08:44:42Z",
-"quote": "Такие подробности атаки на Кубу сообщил глава Пентагона Пит Хегсет."
-},
-{
-"url": "https://belvpo.com/glava-pentagona-rasskazal-podrobnosti-udarov-ssha-po-kube",
-"published_at": "2026-12-28T08:03:31Z",
-"quote": "Вооруженные силы США задействовали для нанесения ударов по Кубе истребители F-35, сообщил глава Пентагона Пит Хегсет Ранее в понедельник президент США Дональд Трамп заявил, что США нанесли точечный удар по Кубе."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -3120,6 +3120,46 @@
 }
 },
 {
+"id": "rel_b7f2148d65f69bbb",
+"from": "ent_fa323d4f8a738909",
+"to": "ent_b677547c4bb180c5",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 12,
+"evidence": [
+{
+"url": "https://lenta.ru/news/2026/12/31/armiya-ssha-poluchila-novyy-abrams",
+"published_at": "2026-12-30T21:33:32Z",
+"quote": "Армия США получила новый Abrams"
+},
+{
+"url": "https://defence-blog.com/general-dynamics-delivers-its-first-m1e3-abrams-to-u-s-army",
+"published_at": "2026-12-30T07:38:43Z",
+"quote": "General Dynamics delivers its first M1E3 Abrams to U."
+},
+{
+"url": "https://ukdefencejournal.org.uk/u-s-army-takes-delivery-of-first-new-powerful-abrams-tank",
+"published_at": "2026-12-29T22:19:18Z",
+"quote": "Army has accepted the first M1E3 Abrams prototype delivered by General Dynamics Land Systems (GDLS), an early asset that arrived roughly one year ahead of the full Prototype Vehicles and will be used to mature the design through the program"
+},
+{
+"url": "https://defence-blog.com/mission-master-ugv-clears-safety-test-for-u-s-army-program",
+"published_at": "2026-12-23T08:32:32Z",
+"quote": "American Rheinmetall says its Mission Master SP, an unmanned ground vehicle built to carry supplies to frontline troops and bring wounded soldiers back, has completed a “successful safety evaluation” in a U."
+},
+{
+"url": "https://defence-blog.com/rheinmetall-tests-uncrewed-supply-vehicle-for-u-s-army",
+"published_at": "2026-12-16T14:24:09Z",
+"quote": "Rheinmetall tests uncrewed supply vehicle for U."
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_4399960c00385062",
 "from": "ent_7c4278bb1c2365e3",
 "to": "ent_d380c846b4a97fed",
@@ -3357,46 +3397,6 @@
 "score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_b7f2148d65f69bbb",
-"from": "ent_fa323d4f8a738909",
-"to": "ent_b677547c4bb180c5",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 11,
-"evidence": [
-{
-"url": "https://defence-blog.com/general-dynamics-delivers-its-first-m1e3-abrams-to-u-s-army",
-"published_at": "2026-12-30T07:38:43Z",
-"quote": "General Dynamics delivers its first M1E3 Abrams to U."
-},
-{
-"url": "https://ukdefencejournal.org.uk/u-s-army-takes-delivery-of-first-new-powerful-abrams-tank",
-"published_at": "2026-12-29T22:19:18Z",
-"quote": "Army has accepted the first M1E3 Abrams prototype delivered by General Dynamics Land Systems (GDLS), an early asset that arrived roughly one year ahead of the full Prototype Vehicles and will be used to mature the design through the program"
-},
-{
-"url": "https://defence-blog.com/mission-master-ugv-clears-safety-test-for-u-s-army-program",
-"published_at": "2026-12-23T08:32:32Z",
-"quote": "American Rheinmetall says its Mission Master SP, an unmanned ground vehicle built to carry supplies to frontline troops and bring wounded soldiers back, has completed a “successful safety evaluation” in a U."
-},
-{
-"url": "https://defence-blog.com/rheinmetall-tests-uncrewed-supply-vehicle-for-u-s-army",
-"published_at": "2026-12-16T14:24:09Z",
-"quote": "Rheinmetall tests uncrewed supply vehicle for U."
-},
-{
-"url": "https://dronexl.co/2026/12/14/jiatf-401-d-fend-200-million-counter-drone-idiq",
-"published_at": "2026-12-14T11:46:00Z",
-"quote": "7 million delivery order pays for D-Fend sensors for U."
-}
-],
-"sentiment": {
-"score_pm1": 0.2,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -9600,6 +9600,46 @@
 }
 },
 {
+"id": "rel_945972baed792cdf",
+"from": "ent_7b571e1fe52f6233",
+"to": "ent_720263201d62883a",
+"type": "должность",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://tass.ru/ekonomika/28469041",
+"published_at": "2026-12-31T01:02:42Z",
+"quote": "За секунду полета аппарат делает свыше 20 кадров, позже поэтапно \"сшивая\" их в одно изображение для более точного ориентирования, сообщил директор по разработке компании \"Транспорт будущего\" Илья Пронин"
+},
+{
+"url": "https://warfiles.ru/274923-izdelie-80-mozhet-za-odin-vylet-sbrosit-po-ocheredi-chetyre-protivotankovye.html",
+"published_at": "2026-12-30T12:23:04Z",
+"quote": "Как рассказал 30 декабря ТАСС директор по разработке компании «Транспорт будущего» Илья Пронин, такую возможность дала замена системы сброса."
+},
+{
+"url": "https://tass.ru/armiya-i-opk/28465961",
+"published_at": "2026-12-30T02:03:47Z",
+"quote": "Директор по разработке компании \"Транспорт будущего\" Илья Пронин отметил, что производитель поставил порядка 1,5 тыс. таких БПЛА на фронт в 2026 году"
+},
+{
+"url": "https://vpk.name/news/1183705_rossiiskii_dron-ryukzak_lyagushka_pereneset_do_20_kilogrammov.html",
+"published_at": "2026-12-29T21:00:01Z",
+"quote": "Об этом со ссылкой на директора по разработке компании «Транспорт будущего» Ильи Пронина сообщает ТАСС."
+},
+{
+"url": "https://vpk.name/news/1183835_rossiiskii_burlak_zamenit_dvuh_tylovikov_so_snabzheniem.html",
+"published_at": "2026-12-29T21:00:01Z",
+"quote": "Об этом со ссылкой на директора по разработке компании «Транспорт будущего» Илью Пронина сообщает ТАСС."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_d2da7b7cc8061ce9",
 "from": "ent_7d6438c0636fce49",
 "to": "ent_0cf94809207eaa8c",
@@ -9755,6 +9795,46 @@
 ],
 "sentiment": {
 "score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_2dd17aa26685421d",
+"from": "ent_fa323d4f8a738909",
+"to": "ent_31fc8fd80270acae",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://lenta.ru/news/2026/12/31/armiya-ssha-poluchila-novyy-abrams",
+"published_at": "2026-12-30T21:33:32Z",
+"quote": "Армия США получила новый Abrams"
+},
+{
+"url": "https://c4defence.com/en/first-m1e3-abrams-prototype",
+"published_at": "2026-12-30T11:00:34Z",
+"quote": "Delivered ahead of the development schedule, the first M1E3 Abrams prototype marks a significant milestone in the US Army’s modernisation efforts for its next-generation main battle tank."
+},
+{
+"url": "https://defence-blog.com/general-dynamics-delivers-its-first-m1e3-abrams-to-u-s-army",
+"published_at": "2026-12-30T07:38:43Z",
+"quote": "General Dynamics delivers its first M1E3 Abrams to U."
+},
+{
+"url": "https://ukdefencejournal.org.uk/u-s-army-takes-delivery-of-first-new-powerful-abrams-tank",
+"published_at": "2026-12-29T22:19:18Z",
+"quote": "Army has accepted the first M1E3 Abrams prototype delivered by General Dynamics Land Systems (GDLS), an early asset that arrived roughly one year ahead of the full Prototype Vehicles and will be used to mature the design through the program"
+},
+{
+"url": "https://army-technology.com/news/allison-us-army-abrams-tank",
+"published_at": "2026-11-13T12:42:03Z",
+"quote": "Allison Transmission has secured a $67m contract to supply propulsion systems and support services for the US Army’s 2027 Abrams tank orders."
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
 "score_pm2": 1,
 "label": "умеренно позитивный"
 }
@@ -11880,46 +11960,6 @@
 }
 },
 {
-"id": "rel_945972baed792cdf",
-"from": "ent_7b571e1fe52f6233",
-"to": "ent_720263201d62883a",
-"type": "должность",
-"event_date": null,
-"evidence_count": 5,
-"evidence": [
-{
-"url": "https://warfiles.ru/274923-izdelie-80-mozhet-za-odin-vylet-sbrosit-po-ocheredi-chetyre-protivotankovye.html",
-"published_at": "2026-12-30T12:23:04Z",
-"quote": "Как рассказал 30 декабря ТАСС директор по разработке компании «Транспорт будущего» Илья Пронин, такую возможность дала замена системы сброса."
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28465961",
-"published_at": "2026-12-30T02:03:47Z",
-"quote": "Директор по разработке компании \"Транспорт будущего\" Илья Пронин отметил, что производитель поставил порядка 1,5 тыс. таких БПЛА на фронт в 2026 году"
-},
-{
-"url": "https://vpk.name/news/1183705_rossiiskii_dron-ryukzak_lyagushka_pereneset_do_20_kilogrammov.html",
-"published_at": "2026-12-29T21:00:01Z",
-"quote": "Об этом со ссылкой на директора по разработке компании «Транспорт будущего» Ильи Пронина сообщает ТАСС."
-},
-{
-"url": "https://vpk.name/news/1183835_rossiiskii_burlak_zamenit_dvuh_tylovikov_so_snabzheniem.html",
-"published_at": "2026-12-29T21:00:01Z",
-"quote": "Об этом со ссылкой на директора по разработке компании «Транспорт будущего» Илью Пронина сообщает ТАСС."
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28462547",
-"published_at": "2026-12-29T02:01:31Z",
-"quote": "Дрон может перенести до 40 кг полезной нагрузки за один вылет, сообщил директор по разработке компании \"Транспорт будущего\" Илья Пронин"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_8d053ece5722a225",
 "from": "ent_16fffeaf49ae5fdd",
 "to": "ent_8cddfe870b27d7c7",
@@ -12161,41 +12201,6 @@
 "url": "https://army-technology.com/news/allison-us-army-abrams-tank",
 "published_at": "2026-11-13T12:42:03Z",
 "quote": "Allison wins $67m US Army contract for Abrams tank transmissions"
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_2dd17aa26685421d",
-"from": "ent_fa323d4f8a738909",
-"to": "ent_31fc8fd80270acae",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://c4defence.com/en/first-m1e3-abrams-prototype",
-"published_at": "2026-12-30T11:00:34Z",
-"quote": "Delivered ahead of the development schedule, the first M1E3 Abrams prototype marks a significant milestone in the US Army’s modernisation efforts for its next-generation main battle tank."
-},
-{
-"url": "https://defence-blog.com/general-dynamics-delivers-its-first-m1e3-abrams-to-u-s-army",
-"published_at": "2026-12-30T07:38:43Z",
-"quote": "General Dynamics delivers its first M1E3 Abrams to U."
-},
-{
-"url": "https://ukdefencejournal.org.uk/u-s-army-takes-delivery-of-first-new-powerful-abrams-tank",
-"published_at": "2026-12-29T22:19:18Z",
-"quote": "Army has accepted the first M1E3 Abrams prototype delivered by General Dynamics Land Systems (GDLS), an early asset that arrived roughly one year ahead of the full Prototype Vehicles and will be used to mature the design through the program"
-},
-{
-"url": "https://army-technology.com/news/allison-us-army-abrams-tank",
-"published_at": "2026-11-13T12:42:03Z",
-"quote": "Allison Transmission has secured a $67m contract to supply propulsion systems and support services for the US Army’s 2027 Abrams tank orders."
 }
 ],
 "sentiment": {
@@ -118862,6 +118867,46 @@
 "score_pm1": -0.5,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_784164a3bcce627e",
+"from": "ent_ff878af017a8077e",
+"to": "ent_0cd95a38dd7f8f40",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/fpv-dron-zi-starlink-povstantsiv-atakuvav-reaktyvnyy-litak-k-8-khunty-u-mianmi",
+"published_at": "2026-12-30T16:43:50Z",
+"quote": "На українському F-16 помітили позначку про збиття російського Су-35"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_28daea31b22a425c",
+"from": "ent_18e89092cc626c84",
+"to": "ent_c7d8c36146a3ff8a",
+"type": "разработка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://armadainternational.com/2026/12/usaf-massed-modular-aircraft-mma-to-replace-reaper-foc",
+"published_at": "2026-12-31T01:17:58Z",
+"quote": "Otto Aerospace has only designed a next-generation executive jet, the Phantom 3500, but has not yet produced a UAV."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 }
 ]
