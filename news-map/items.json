@@ -798285,5 +798285,744 @@
 "subjectivity": 0.1,
 "risk_tags": []
 }
+},
+{
+"dedupe_hash": "abea8df1d6dd4996e744c6758728162c53ec9ecd443ac3eae2482105afa6c29e",
+"url": "https://aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+"published_at": "2026-12-31T00:00:00Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3e9b0fa74dff11a4dc58fcbdbf258af8abf5875a9a5fda56abff5c890b1db930",
+"url": "https://t.me/uav_tech/37748",
+"published_at": "2026-12-31T06:04:33Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "3c1622a826c57e39a9f6f05cb4984830bb45de16010b2b3d1393771ab8ce3d10",
+"url": "https://army-technology.com/news/finland-drones-radar-acquisition",
+"published_at": "2026-12-30T09:22:34Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "07c1b1a0ec8a3264ea0585ee28069aecbb2bc224a7bca6c8c3c0537d69d833cd",
+"url": "https://topwar.ru/296140-zakon-bumeranga-v-kolumbii-nachali-gibnut-voennye-ot-atak-bespilotnikov.html",
+"published_at": "2026-12-31T06:24:16Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "c1ac8ec9e634a5a81fa06718f781b6850d1ceba8e4811635505416c25e5ca0dd",
+"url": "https://tass.ru/kosmos/28469401",
+"published_at": "2026-12-31T06:16:47Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "9946eada591ab56b3ca58f51b7da5a29156a795fac55b0754c877f5dae79bd4c",
+"url": "https://topwar.ru/296139-tramp-dumaet-a-ne-vernut-li-emu-iran-za-stol-peregovorov-novymi-udarami.html",
+"published_at": "2026-12-31T06:10:00Z",
+"event_date": "2026-12-30",
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "dd0598d0f54c9c0ffb0588726932bafba91a328672fa4bdd582d28979e0480a1",
+"url": "https://tass.ru/politika/28469397",
+"published_at": "2026-12-31T06:13:30Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Regulatory"
+]
+}
+},
+{
+"dedupe_hash": "3ae2bb3fe13447d1f191a9fe544d93c16fd67ba45fcf7a081b908ce89f2a7bea",
+"url": "https://topwar.ru/296138-poslednij-v-serii-prototipov-armija-ssha-poluchila-novyj-tank-m1e3-abrams.html",
+"published_at": "2026-12-31T06:06:26Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "78c8f5a6b864f84a43ce3c0a1637bb985d1b0a754b6156b60a4e0a1e0373e667",
+"url": "https://tass.ru/ekonomika/28469365",
+"published_at": "2026-12-31T06:00:36Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2dc67e158c1267f0384e8f08d20e74bf4baa22e3537133b3516824d697c5f1ff",
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28469321",
+"published_at": "2026-12-31T05:20:29Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "e7552e21823f2ca4b6c8deffb6af71fad22cf2768c801b0721ef18729b0a4c95",
+"url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway",
+"published_at": "2026-12-31T05:46:13Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "64328291bcf40101c098939050aa0ffed6146bf0b5dcfefdbe0e67806dc355ea",
+"url": "https://defence-ua.com/army_and_war/rf_pratsjuvala_nad_tankom_t_95_abo_obekt_195_iz_152_mm_garmatoju_hotila_minimum_400_shtuk_chomu_nichogo_ne_vijshlo-25193.html",
+"published_at": "2026-12-31T05:43:23Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "артиллерийские системы",
+"subfilter": null
+},
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b71026816683c780b975c2045451f2cc9951726247e50f7bf62815435a5fab4b",
+"url": "https://ria.ru/20261231/rossija-2142665728.html",
+"published_at": "2026-12-31T06:28:10Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "05ab66fe38b9cd4b7307c8dfa3a57203fb80114510ccbba875b619f0bc8118ae",
+"url": "https://ria.ru/20261231/mid-2142663354.html",
+"published_at": "2026-12-31T06:11:19Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Regulatory"
+]
+}
+},
+{
+"dedupe_hash": "2395bdd7fedb1f61f84455bceb79e809fc9fd02069f462dd3e194337c6fc215f",
+"url": "https://ria.ru/20261231/plennye-2142662208.html",
+"published_at": "2026-12-31T06:04:54Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d13375c98ce121739ebbc8d1248ce35f3017f952f581a156e41d304323c1f24d",
+"url": "https://ria.ru/20261231/kuba-2142662052.html",
+"published_at": "2026-12-31T06:04:34Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "dfebe5d22dc05023b44883e2fc5e103f988a4c1778ece695f55348179e9cb1d7",
+"url": "https://ria.ru/20261231/tsru-2142659455.html",
+"published_at": "2026-12-31T05:45:42Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "71873165e21a26e1e3842764b0be2359dcf1fb61b91d8d5e166692b4ff0848ca",
+"url": "https://belvpo.com/mid-rossiya-predlagaet-ssha-vyrabotat-zapret-na-razmeshhenie-oruzhiya-v-kosmose",
+"published_at": "2026-12-31T06:19:10Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "вооружение",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.2,
+"risk_tags": [
+"Regulatory"
+]
+}
+},
+{
+"dedupe_hash": "b85dcb36ff49461aa42cf82f67460cce126263d46be414fb779a6def2ca81926",
+"url": "https://defence24.pl/przemysl/f-35-borsuki-i-miliardy-na-wojsko-10-tematow-ktore-rozpalily-dyskusje-w-2026-roku",
+"published_at": "2026-12-31T06:00:01Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "авиация",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.2,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6c6be8d8c937ba0cf440bf7eeac6d350f6ded6b2c0e4ed381c9f6742d697abe5",
+"url": "https://defence24.pl/przemysl/kupia-te-same-czolgi-co-polska-modernizacja-w-korpusie-piechoty-morskiej-republiki-korei",
+"published_at": "2026-12-31T05:30:02Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "бронетехника",
+"subfilter": "танки"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2b19e3c9ba78261e618be43111779c80d76ceaa18b2dbe4a2db8ed52dc9cf3f2",
+"url": "https://dronewatch.eu/nordic-baltic-programme-helps-25-drone-companies-expand-across-borders/?utm_source=rss&utm_medium=rss&utm_campaign=nordic-baltic-programme-helps-25-drone-companies-expand-across-borders",
+"published_at": "2026-12-31T06:06:29Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "4b566991e46648a9244649bda8e48e53b40b66ce20750009b1c872162415afbc",
+"url": "https://zona-militar.com/2026/12/31/con-11-destructores-tipo-055-y-un-cuarto-portaaviones-en-construccion-asi-finaliza-el-2026-la-armada-de-china",
+"published_at": "2026-12-31T06:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2f833a38ab150638f396770db79f2a29ca625ba2adc01a2420d95d927525c37b",
+"url": "https://tvzvezda.ru/news/20261231847-anWhK.html",
+"published_at": "2026-12-31T05:47:21Z",
+"event_date": "2026-12-28",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+},
+{
+"sphere": "авиация",
+"subfilter": null
+},
+{
+"sphere": "флот",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0852ddd020090c32cbd72ecb9f09378d1de8199a91c42ee4916e87495c440209",
+"url": "https://tvzvezda.ru/news/20261231811-fOqTJ.html",
+"published_at": "2026-12-31T05:30:28Z",
+"event_date": "2026-12-28",
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "b1cad36edf8949a80950e21628eebfa00d38b5e52feea5ddc2985550692af6d2",
+"url": "https://warfiles.ru/274941-chej-teper-motor-u-reaktivnyh-geranej-kitajskij-ili-uzhe-nash.html",
+"published_at": "2026-12-31T05:33:35Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6c798b4caaa2cb07b2a2f4473cc779064483f5756545e2a063f926f0d070b351",
+"url": "https://rg.ru/2026/12/31/tramp-zapretil-denezhnye-perevody-v-somali-iz-ssha.html",
+"published_at": "2026-12-31T06:26:14Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Regulatory"
+]
+}
+},
+{
+"dedupe_hash": "26194809cbe9e97363a430c2545448b3129f25d1e93e25e6d072f4746bbce3f9",
+"url": "https://arxiv.org/abs/2612.47452",
+"published_at": "2026-12-31T05:00:00Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.4,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "0543ac655d19cbf086b2daa71fb137f7df0cd39a05ad277e2770458724d1129f",
+"url": "https://arxiv.org/abs/2612.47951",
+"published_at": "2026-12-31T05:00:00Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "ea2c2d685552a5581718b9072368d13f945195319202fab06669d23e5bb3506f",
+"url": "https://arxiv.org/abs/2612.48026",
+"published_at": "2026-12-31T05:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f0e5ed0fbc2ba2de9498097279ef97c046ad52e876249eafd486ee9e5fbbdff4",
+"url": "https://arxiv.org/abs/2612.48060",
+"published_at": "2026-12-31T05:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "fa2b98448caa29ae6b83e60dcaef85a27c68907491141fec39db64f7d19a09ea",
+"url": "https://arxiv.org/abs/2612.48130",
+"published_at": "2026-12-31T05:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "f2d08ed3001baf2c4b626584d8b9bee6d031228dd0a54eec8537a3ad6c7a20a4",
+"url": "https://arxiv.org/abs/2612.48133",
+"published_at": "2026-12-31T05:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "a352d555fbe4905cddb90a52b2e7da5978af0deb12503ff1cf0fb0fcd6389d3b",
+"url": "https://arxiv.org/abs/2612.48680",
+"published_at": "2026-12-31T05:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "816b6e4393a2698218b1755fb3d4c35eabb0148dc2e413ac2f0eaaa542d74967",
+"url": "https://arxiv.org/abs/2612.49120",
+"published_at": "2026-12-31T05:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "98255670ac3884c202b8067d4c41f2a978151f03dab12d263fef3b3f69ed5673",
+"url": "https://arxiv.org/abs/2607.13789",
+"published_at": "2026-12-31T05:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "6ab05749e464152fa46aeb9198c34d3a76308be8dccecdece9fff18535fc9834",
+"url": "https://arxiv.org/abs/2611.28416",
+"published_at": "2026-12-31T05:00:00Z",
+"event_date": null,
+"spheres": [
+{
+"sphere": "БПЛА",
+"subfilter": null
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "cda3e17f5cf6eb1815687108d6397811968ffa72f93622f4b13643035379d8d4",
+"url": "https://news.by/news/ekonomika/itogi-2026-goda-ekonomika-belarusi-vyrosla-na-2-3-vopreki-sanktsiyam",
+"published_at": "2026-12-31T06:26:00Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": [
+"Regulatory"
+]
+}
+},
+{
+"dedupe_hash": "8603e2b4cf07024cbc528aa249bcecc876c4b8f75acc45e38d8dd730681add8f",
+"url": "https://eccis.org/news/34020/2026-god-god-ohrany-zdorovja-v-sng-nadezhnyj-fundament-dlja-zdorovja-buduschih-pokolenij",
+"published_at": "2026-12-31T09:21:50Z",
+"event_date": "2026-11-26",
+"spheres": [],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "2a10af1f80ed562c425e6c8c656fc3abfec469824ab751667fe4dddf8c25bd6b",
+"url": "https://ndb.int/news/new-development-bank-starts-disbursing-funds-for-guwahati-water-project",
+"published_at": "2026-12-31T04:11:54Z",
+"event_date": "2026-12-31",
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.1,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "03da12108c872c3818bdea3b452656b97fba8c1cbb64a48e30ef2ff8abb54a3b",
+"url": "https://t.me/kb_radar/1112",
+"published_at": "2026-12-31T06:02:08Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.5,
+"risk_tags": []
+}
+},
+{
+"dedupe_hash": "d722c8d39de56ee0ba994d39ccffa6777f5b06d05a901bcb10d1f19986c36b69",
+"url": "https://t.me/rybar/85751",
+"published_at": "2026-12-31T06:27:01Z",
+"event_date": null,
+"spheres": [],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный",
+"subjectivity": 0.2,
+"risk_tags": [
+"Legal",
+"Financial"
+]
+}
 }
 ]
