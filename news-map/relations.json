@@ -5,8 +5,13 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 1400,
+"evidence_count": 1401,
 "evidence": [
+{
+"url": "https://tass.ru/obschestvo/28470239",
+"published_at": "2027-01-01T03:01:01Z",
+"quote": "\"Север\" украсил блиндажи елочными игрушками из гильз и сбитых дронов ВСУ"
+},
 {
 "url": "https://focus.ua/voennye-novosti/780050-sdaval-zapuski-dronov-zhenshchine-iz-rf-v-vsu-razoblachili-krota",
 "published_at": "2026-12-31T12:39:31Z",
@@ -26,11 +31,6 @@
 "url": "https://tass.ru/armiya-i-opk/28469653",
 "published_at": "2026-12-31T09:16:56Z",
 "quote": "ВС РФ до начала режима прекращения огня поразили места запуска дронов ВСУ"
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28469641",
-"published_at": "2026-12-31T09:14:56Z",
-"quote": "Российские войска также уничтожили четыре крылатые ракеты ВСУ, сообщили в Минобороны"
 }
 ],
 "sentiment": {
@@ -440,6 +440,86 @@
 }
 },
 {
+"id": "rel_6d86617406752333",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 44,
+"evidence": [
+{
+"url": "https://twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+"published_at": "2026-12-31T20:38:29Z",
+"quote": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba"
+},
+{
+"url": "https://t.me/rybar/85756",
+"published_at": "2026-12-31T10:03:39Z",
+"quote": "Пентагон хочет и защищать передовые модели, и применять их."
+},
+{
+"url": "https://belvpo.com/pentagon-izuchaet-vozmozhnost-osnashheniya-dronov-rentgenovskimi-skanerami",
+"published_at": "2026-12-30T12:44:02Z",
+"quote": "Американское военное ведомство изучает возможность оснащения беспилотников рентгеновскими сканерами для обнаружения оружия массового поражения, следует из тендерной базы американского правительства, изученной РИА Новости «Оборонное агентств"
+},
+{
+"url": "https://c4isrnet.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+"published_at": "2026-12-28T21:02:20Z",
+"quote": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
+},
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+"published_at": "2026-12-28T21:02:20Z",
+"quote": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_36dc9b13ddf1a45c",
+"from": "ent_76aae9f116d88191",
+"to": "ent_ff878af017a8077e",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 44,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28470483",
+"published_at": "2026-12-31T22:43:26Z",
+"quote": "Зеленский заявил, что Украина обсуждает с США поставки 100 F-16"
+},
+{
+"url": "https://overtdefense.com/2026/12/29/belgium-transfers-10-f-16-fighter-jets-to-ukraine",
+"published_at": "2026-12-29T15:00:14Z",
+"quote": "Belgium Transfers 10 F-16 Fighter Jets to Ukraine"
+},
+{
+"url": "https://tass.ru/obschestvo/28462417",
+"published_at": "2026-12-29T00:01:36Z",
+"quote": "Эксперт Кнутов заявил, что около 75% переданных Украине F-16 неисправны"
+},
+{
+"url": "https://vpk.name/news/1182820_belgiya_peredaet_ukraine_desyat_ustarevshih_istrebitelei_f-16.html",
+"published_at": "2026-12-27T21:00:01Z",
+"quote": "Бельгия передает Украине десять устаревших истребителей F-16"
+},
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/27/8069611",
+"published_at": "2026-12-27T13:31:00Z",
+"quote": "The Netherlands was drawing up a plan to service F-16 fighter jets supplied to Ukraine on its own territory because of delays in maintenance work in Belgium."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_96dc9e95a2eed3e0",
 "from": "ent_72167ac7999f6b9e",
 "to": "ent_76aae9f116d88191",
@@ -477,86 +557,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_6d86617406752333",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_b677547c4bb180c5",
-"type": "применение",
-"event_date": null,
-"evidence_count": 43,
-"evidence": [
-{
-"url": "https://t.me/rybar/85756",
-"published_at": "2026-12-31T10:03:39Z",
-"quote": "Пентагон хочет и защищать передовые модели, и применять их."
-},
-{
-"url": "https://belvpo.com/pentagon-izuchaet-vozmozhnost-osnashheniya-dronov-rentgenovskimi-skanerami",
-"published_at": "2026-12-30T12:44:02Z",
-"quote": "Американское военное ведомство изучает возможность оснащения беспилотников рентгеновскими сканерами для обнаружения оружия массового поражения, следует из тендерной базы американского правительства, изученной РИА Новости «Оборонное агентств"
-},
-{
-"url": "https://c4isrnet.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
-"published_at": "2026-12-28T21:02:20Z",
-"quote": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
-},
-{
-"url": "https://militarytimes.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
-"published_at": "2026-12-28T21:02:20Z",
-"quote": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
-},
-{
-"url": "https://defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
-"published_at": "2026-12-28T21:02:20Z",
-"quote": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_36dc9b13ddf1a45c",
-"from": "ent_76aae9f116d88191",
-"to": "ent_ff878af017a8077e",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 43,
-"evidence": [
-{
-"url": "https://overtdefense.com/2026/12/29/belgium-transfers-10-f-16-fighter-jets-to-ukraine",
-"published_at": "2026-12-29T15:00:14Z",
-"quote": "Belgium Transfers 10 F-16 Fighter Jets to Ukraine"
-},
-{
-"url": "https://tass.ru/obschestvo/28462417",
-"published_at": "2026-12-29T00:01:36Z",
-"quote": "Эксперт Кнутов заявил, что около 75% переданных Украине F-16 неисправны"
-},
-{
-"url": "https://vpk.name/news/1182820_belgiya_peredaet_ukraine_desyat_ustarevshih_istrebitelei_f-16.html",
-"published_at": "2026-12-27T21:00:01Z",
-"quote": "Бельгия передает Украине десять устаревших истребителей F-16"
-},
-{
-"url": "https://pravda.com.ua/eng/news/2026/12/27/8069611",
-"published_at": "2026-12-27T13:31:00Z",
-"quote": "The Netherlands was drawing up a plan to service F-16 fighter jets supplied to Ukraine on its own territory because of delays in maintenance work in Belgium."
-},
-{
-"url": "https://tvzvezda.ru/news/20261226444-CgGIu.html",
-"published_at": "2026-12-26T01:44:21Z",
-"quote": "По данным Sohu, из более чем 40 F-16, переданных Украине Нидерландами и Данией, в боеготовом состоянии остаются менее десяти машин."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -920,6 +920,46 @@
 }
 },
 {
+"id": "rel_94a004dd432484e5",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 25,
+"evidence": [
+{
+"url": "https://news.err.ee/1610237977/aimar-ventsel-what-do-they-think-about-estonia-in-russia",
+"published_at": "2026-12-31T14:40:00Z",
+"quote": "Better-informed Russians also know that Russian forces have actually been fighting NATO forces in Ukraine for a long time, since the Ukrainian army was successfully destroyed long ago."
+},
+{
+"url": "https://news.err.ee/1610235523/estonian-politicians-russian-boundary-testing-demands-a-response",
+"published_at": "2026-12-29T07:14:00Z",
+"quote": "The politicians' remarks follow a week of heightened tension along NATO's eastern flank after Finland's air force shot down a suspected Russian Kh-101 cruise missile that crossed into Finnish airspace on December 23."
+},
+{
+"url": "https://ukdefencejournal.org.uk/european-hypersonic-interceptor-wins-hundred-million-grant",
+"published_at": "2026-12-27T06:00:36Z",
+"quote": "Russia has used its Kinzhal and Zircon missiles against Ukraine, and China has fielded hypersonic glide vehicles, prompting NATO allies to invest in sensors and interceptors able to deal with them."
+},
+{
+"url": "https://thinkdefence.co.uk/2026/12/week-in-defence-2026-w52",
+"published_at": "2026-12-26T09:00:00Z",
+"quote": "On Christmas Day, Finnish President Alexander Stubb said an explosive-carrying object shot down by Finnish Air Force jets over central Finland on 23 December was highly likely a Russian Kh-101 cruise missile—an incident Helsinki assessed as"
+},
+{
+"url": "https://t.me/newsby_btrc/212772",
+"published_at": "2026-12-25T13:42:02Z",
+"quote": "Генеральный секретарь НАТО Марк Рютте заявил, что финские военные сбили в воздушном пространстве страны объект, который с высокой долей вероятности был российской крылатой ракетой"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_1dbc206839b46242",
 "from": "ent_82d695889d3fa2fa",
 "to": "ent_28fea1c77915c37a",
@@ -957,46 +997,6 @@
 "score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_94a004dd432484e5",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_28fea1c77915c37a",
-"type": "применение",
-"event_date": null,
-"evidence_count": 24,
-"evidence": [
-{
-"url": "https://news.err.ee/1610235523/estonian-politicians-russian-boundary-testing-demands-a-response",
-"published_at": "2026-12-29T07:14:00Z",
-"quote": "The politicians' remarks follow a week of heightened tension along NATO's eastern flank after Finland's air force shot down a suspected Russian Kh-101 cruise missile that crossed into Finnish airspace on December 23."
-},
-{
-"url": "https://ukdefencejournal.org.uk/european-hypersonic-interceptor-wins-hundred-million-grant",
-"published_at": "2026-12-27T06:00:36Z",
-"quote": "Russia has used its Kinzhal and Zircon missiles against Ukraine, and China has fielded hypersonic glide vehicles, prompting NATO allies to invest in sensors and interceptors able to deal with them."
-},
-{
-"url": "https://thinkdefence.co.uk/2026/12/week-in-defence-2026-w52",
-"published_at": "2026-12-26T09:00:00Z",
-"quote": "On Christmas Day, Finnish President Alexander Stubb said an explosive-carrying object shot down by Finnish Air Force jets over central Finland on 23 December was highly likely a Russian Kh-101 cruise missile—an incident Helsinki assessed as"
-},
-{
-"url": "https://t.me/newsby_btrc/212772",
-"published_at": "2026-12-25T13:42:02Z",
-"quote": "Генеральный секретарь НАТО Марк Рютте заявил, что финские военные сбили в воздушном пространстве страны объект, который с высокой долей вероятности был российской крылатой ракетой"
-},
-{
-"url": "https://defence-blog.com/finland-says-it-shot-down-a-russian-kh-101-cruise-missile",
-"published_at": "2026-12-25T11:56:54Z",
-"quote": "The object that a Finnish fighter jet shot down over central Finland on Wednesday was “highly likely” a Russian Kh-101 cruise missile carrying explosives, Finnish President Alexander Stubb said Friday, two days after it crossed the border f"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -1320,6 +1320,46 @@
 }
 },
 {
+"id": "rel_b389a96449de5b8b",
+"from": "ent_7c4278bb1c2365e3",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 21,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/rozvidka-ssha-ne-pidtverdyla-slova-trampa-pro-zahrozu-z-kuby-drony-ne-dolitaiut-raket-ne-znayshly",
+"published_at": "2026-12-31T14:19:50Z",
+"quote": "Нагадаємо, 28 грудня США атакували військовий об'єкт і верф у Гавані, застосувавши винищувачі F-35."
+},
+{
+"url": "https://topwar.ru/296064-ssha-primenjali-f-35-opasajas-chto-na-kube-est-sovremennye-zrk-iz-rf-ili-kitaja.html",
+"published_at": "2026-12-29T10:53:31Z",
+"quote": "США применяли F-35, опасаясь, что на Кубе есть современные ЗРК из РФ или Китая"
+},
+{
+"url": "https://focus.ua/voennye-novosti/779741-udary-ssha-po-kube-pochemu-bespilotniki-ostrova-ne-byli-opasnymi-dlya-shtatov",
+"published_at": "2026-12-29T06:22:07Z",
+"quote": "Операция проводилась под руководством Южного командования ВС США, удары были нанесены американскими истребителями F-35."
+},
+{
+"url": "https://foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
+"published_at": "2026-12-29T01:33:55Z",
+"quote": "F-35A fighter jets struck a weapons facility and a naval shipyard in the Cuban capital after U."
+},
+{
+"url": "https://fakti.bg/world/1115518-chetiri-f-35a-nanesoha-udar-po-korabostroitelnica-v-havana",
+"published_at": "2026-12-28T18:52:19Z",
+"quote": "Четири американски изтребителя F-35A Lightning II са нанесли удар по военноморска корабостроителница в пристанището на Хавана рано сутринта в понеделник, 28 декември."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_73679d0dfe29d7fd",
 "from": "ent_14d1757585b55c53",
 "to": "ent_b677547c4bb180c5",
@@ -1360,6 +1400,46 @@
 }
 },
 {
+"id": "rel_5832e273e6c238ea",
+"from": "ent_4cd59525919863d6",
+"to": "ent_b0bba4c8f275ffd0",
+"type": "должность",
+"event_date": null,
+"evidence_count": 20,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202711846-hJuDc.html",
+"published_at": "2027-01-01T06:03:33Z",
+"quote": "По его словам, за возобновление боевых действий выступают глава Пентагона Пит Хегсет и командующий CENTCOM Брэд Купер."
+},
+{
+"url": "https://tvzvezda.ru/news/20261231811-fOqTJ.html",
+"published_at": "2026-12-31T05:30:28Z",
+"quote": "Позже глава Пентагона Пит Хегсет заявил, что Гавана втайне занималась закупкой, сборкой и испытаниями БПЛА."
+},
+{
+"url": "https://tvzvezda.ru/news/20261231019-prKnW.html",
+"published_at": "2026-12-30T21:30:01Z",
+"quote": "Карлсон полагает, что эту инициативу президента США Дональда Трампа поддерживают глава Пентагона Пит Хегсет и руководитель Центрального командования ВС США Брэд Купер."
+},
+{
+"url": "https://sb.by/articles/ogon-demokratii-nad-ostrovom-svobody-ssha-atakovali-kubu.html",
+"published_at": "2026-12-29T04:50:00Z",
+"quote": "В качестве подтверждения своих слов Трамп опубликовал снимки морских и воздушных дронов, которые якобы производились на территории верфи в Гаване, атакованной, согласно информации главы Пентагона Пита Хегсета, истребителями F-35 из-за преде"
+},
+{
+"url": "https://tvzvezda.ru/news/202612281755-dJKgx.html",
+"published_at": "2026-12-28T15:05:52Z",
+"quote": "Ранее глава Пентагона Пит Хегсет заявил, что Куба тайно закупала, собирала, хранила и испытывала ударные дроны."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_45e8ee5eb18d7389",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_934031688aa80182",
@@ -1397,86 +1477,6 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_b389a96449de5b8b",
-"from": "ent_7c4278bb1c2365e3",
-"to": "ent_b677547c4bb180c5",
-"type": "применение",
-"event_date": null,
-"evidence_count": 20,
-"evidence": [
-{
-"url": "https://topwar.ru/296064-ssha-primenjali-f-35-opasajas-chto-na-kube-est-sovremennye-zrk-iz-rf-ili-kitaja.html",
-"published_at": "2026-12-29T10:53:31Z",
-"quote": "США применяли F-35, опасаясь, что на Кубе есть современные ЗРК из РФ или Китая"
-},
-{
-"url": "https://focus.ua/voennye-novosti/779741-udary-ssha-po-kube-pochemu-bespilotniki-ostrova-ne-byli-opasnymi-dlya-shtatov",
-"published_at": "2026-12-29T06:22:07Z",
-"quote": "Операция проводилась под руководством Южного командования ВС США, удары были нанесены американскими истребителями F-35."
-},
-{
-"url": "https://foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
-"published_at": "2026-12-29T01:33:55Z",
-"quote": "F-35A fighter jets struck a weapons facility and a naval shipyard in the Cuban capital after U."
-},
-{
-"url": "https://fakti.bg/world/1115518-chetiri-f-35a-nanesoha-udar-po-korabostroitelnica-v-havana",
-"published_at": "2026-12-28T18:52:19Z",
-"quote": "Четири американски изтребителя F-35A Lightning II са нанесли удар по военноморска корабостроителница в пристанището на Хавана рано сутринта в понеделник, 28 декември."
-},
-{
-"url": "https://t.me/SOF_news24/3099",
-"published_at": "2026-12-28T18:33:49Z",
-"quote": "57 местного времени) четыре истребителя пятого поколения F-35A «Лайтнинг-2» ВВС США нанесли удар с применением малогабаритных управляемых авиационных бомб."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_5832e273e6c238ea",
-"from": "ent_4cd59525919863d6",
-"to": "ent_b0bba4c8f275ffd0",
-"type": "должность",
-"event_date": null,
-"evidence_count": 19,
-"evidence": [
-{
-"url": "https://tvzvezda.ru/news/20261231811-fOqTJ.html",
-"published_at": "2026-12-31T05:30:28Z",
-"quote": "Позже глава Пентагона Пит Хегсет заявил, что Гавана втайне занималась закупкой, сборкой и испытаниями БПЛА."
-},
-{
-"url": "https://tvzvezda.ru/news/20261231019-prKnW.html",
-"published_at": "2026-12-30T21:30:01Z",
-"quote": "Карлсон полагает, что эту инициативу президента США Дональда Трампа поддерживают глава Пентагона Пит Хегсет и руководитель Центрального командования ВС США Брэд Купер."
-},
-{
-"url": "https://sb.by/articles/ogon-demokratii-nad-ostrovom-svobody-ssha-atakovali-kubu.html",
-"published_at": "2026-12-29T04:50:00Z",
-"quote": "В качестве подтверждения своих слов Трамп опубликовал снимки морских и воздушных дронов, которые якобы производились на территории верфи в Гаване, атакованной, согласно информации главы Пентагона Пита Хегсета, истребителями F-35 из-за преде"
-},
-{
-"url": "https://tvzvezda.ru/news/202612281755-dJKgx.html",
-"published_at": "2026-12-28T15:05:52Z",
-"quote": "Ранее глава Пентагона Пит Хегсет заявил, что Куба тайно закупала, собирала, хранила и испытывала ударные дроны."
-},
-{
-"url": "https://focus.ua/voennye-novosti/779635-udar-ssha-po-kube-v-gavane-proizoshlo-shest-popadaniy-v-portu-detali",
-"published_at": "2026-12-28T10:32:20Z",
-"quote": "Как заявил глава Пентагона Пит Хегсет, по целям на Кубе нанесли удары самолеты F-35."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -1720,6 +1720,46 @@
 }
 },
 {
+"id": "rel_4e599c1a189813fc",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 17,
+"evidence": [
+{
+"url": "https://news.err.ee/1610237977/aimar-ventsel-what-do-they-think-about-estonia-in-russia",
+"published_at": "2026-12-31T14:40:00Z",
+"quote": "Better-informed Russians also know that Russian forces have actually been fighting NATO forces in Ukraine for a long time, since the Ukrainian army was successfully destroyed long ago."
+},
+{
+"url": "https://defence-industry.eu/ukraine-will-spend-e1-billion-of-its-eu-defence-loan-on-drones-missiles-and-air-defence-production",
+"published_at": "2026-12-30T10:58:20Z",
+"quote": "Ukraine has joined NATO’s Prioritised Ukraine Requirements List (PURL) and used part of the loan to buy US weapons, including PAC-3 missiles for its Patriot air defence systems."
+},
+{
+"url": "https://ukdefencejournal.org.uk/european-hypersonic-interceptor-wins-hundred-million-grant",
+"published_at": "2026-12-27T06:00:36Z",
+"quote": "Russia has used its Kinzhal and Zircon missiles against Ukraine, and China has fielded hypersonic glide vehicles, prompting NATO allies to invest in sensors and interceptors able to deal with them."
+},
+{
+"url": "https://ukdefencejournal.org.uk/britain-pays-for-two-of-ukraines-sixteen-new-gripen-jets",
+"published_at": "2026-12-24T11:33:10Z",
+"quote": "Ukraine has used part of the money to buy American weapons through NATO’s Prioritised Ukraine Requirements List, including PAC-3 missiles for Patriot systems."
+},
+{
+"url": "https://foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+"published_at": "2026-12-19T17:54:06Z",
+"quote": "com/world/drone-strikes-apartment-building-nato-member-romania-russia-attacks-neighboring-ukraine\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>DRONE STRIKES APARTMENT BUILDING IN NATO MEMBER ROMANIA AS RUSSIA ATTACKS NEIGHBORING UKRAI"
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_96cf90f7abd2f7ff",
 "from": "ent_14d1757585b55c53",
 "to": "ent_28fea1c77915c37a",
@@ -1880,46 +1920,6 @@
 }
 },
 {
-"id": "rel_4e599c1a189813fc",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_76aae9f116d88191",
-"type": "применение",
-"event_date": null,
-"evidence_count": 16,
-"evidence": [
-{
-"url": "https://defence-industry.eu/ukraine-will-spend-e1-billion-of-its-eu-defence-loan-on-drones-missiles-and-air-defence-production",
-"published_at": "2026-12-30T10:58:20Z",
-"quote": "Ukraine has joined NATO’s Prioritised Ukraine Requirements List (PURL) and used part of the loan to buy US weapons, including PAC-3 missiles for its Patriot air defence systems."
-},
-{
-"url": "https://ukdefencejournal.org.uk/european-hypersonic-interceptor-wins-hundred-million-grant",
-"published_at": "2026-12-27T06:00:36Z",
-"quote": "Russia has used its Kinzhal and Zircon missiles against Ukraine, and China has fielded hypersonic glide vehicles, prompting NATO allies to invest in sensors and interceptors able to deal with them."
-},
-{
-"url": "https://ukdefencejournal.org.uk/britain-pays-for-two-of-ukraines-sixteen-new-gripen-jets",
-"published_at": "2026-12-24T11:33:10Z",
-"quote": "Ukraine has used part of the money to buy American weapons through NATO’s Prioritised Ukraine Requirements List, including PAC-3 missiles for Patriot systems."
-},
-{
-"url": "https://foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
-"published_at": "2026-12-19T17:54:06Z",
-"quote": "com/world/drone-strikes-apartment-building-nato-member-romania-russia-attacks-neighboring-ukraine\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>DRONE STRIKES APARTMENT BUILDING IN NATO MEMBER ROMANIA AS RUSSIA ATTACKS NEIGHBORING UKRAI"
-},
-{
-"url": "https://t.me/operativnoZSU/228461",
-"published_at": "2026-12-13T18:21:03Z",
-"quote": "Ведучий: Тож у НАТО немає консенсусу щодо фактичного збиття ракет і дронів, що летять у бік нашого кордону, поки вони ще перебувають над Україною?"
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_0adaa5890cc9097b",
 "from": "ent_76aae9f116d88191",
 "to": "ent_86a408b5b14fa5a6",
@@ -2071,6 +2071,46 @@
 "url": "https://foxnews.com/opinion/rebecca-grant-f-35-stealth-strike-stops-cuba-drone-threat-90-miles-us",
 "published_at": "2026-12-28T21:28:22Z",
 "quote": "REBECCA GRANT: F-35 stealth strike stops Cuba's drone threat 90 miles from US"
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_b09092916e22ffc0",
+"from": "ent_7c4278bb1c2365e3",
+"to": "ent_7a6546fdc85bbb50",
+"type": "применение",
+"event_date": null,
+"evidence_count": 16,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/rozvidka-ssha-ne-pidtverdyla-slova-trampa-pro-zahrozu-z-kuby-drony-ne-dolitaiut-raket-ne-znayshly",
+"published_at": "2026-12-31T14:19:50Z",
+"quote": "Нагадаємо, 28 грудня США атакували військовий об'єкт і верф у Гавані, застосувавши винищувачі F-35."
+},
+{
+"url": "https://aerotime.aero/articles/american-airlines-boeing-737-stranded-cuba-us-strikes",
+"published_at": "2026-12-30T04:03:05Z",
+"quote": "The FAA initially imposed the restrictions after US Air Force F-35 fighter jets struck a naval shipyard in Havana during the early morning hours of December 28."
+},
+{
+"url": "https://kyivpost.com/post/94159",
+"published_at": "2026-12-29T11:42:00Z",
+"quote": "In response, US diplomatic missions in Spain, France, Switzerland, and Italy warned American citizens of further planned demonstrations near embassies and consulates, following Monday’s widely criticized F-35 strikes on a military facility "
+},
+{
+"url": "https://onalert.gr/apopsi/epithesi-ton-ipa-stin-kouva-ta-f-35-apenanti-sta-psyxropolemika-sovietika-opla-i-diataksi-pou-den-deixnei-eisvoli-kai-ta-didagmata-gia-tin-ellada/842745",
+"published_at": "2026-12-29T09:29:39Z",
+"quote": "F-35s conducted precision strikes on a naval shipyard in Havana, Cuba – destroying air and sea attack drones that threaten the United States."
+},
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/29/8069859",
+"published_at": "2026-12-29T07:20:00Z",
+"quote": "US F-35 fighter jets struck four warehouse complexes and a naval shipyard in the port of Havana, where, according to the US, attack drones were being stored and tested."
 }
 ],
 "sentiment": {
@@ -2280,6 +2320,86 @@
 }
 },
 {
+"id": "rel_39afbfb4accaa021",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_42945ce6b8f796c3",
+"type": "применение",
+"event_date": null,
+"evidence_count": 15,
+"evidence": [
+{
+"url": "https://twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+"published_at": "2026-12-31T20:38:29Z",
+"quote": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba"
+},
+{
+"url": "https://vpk.name/news/1182603_zhnecov_na_pereprave_resheno_ne_menyat_v_ssha_vozobnovili_vypusk_mq-9_reaper.html",
+"published_at": "2026-12-24T21:00:01Z",
+"quote": "Пока Пентагон ищет замену своим изрядно поредевшим в войне с Ираном ударным беспилотникам MQ-9 Reaper (\"Жнец\"), их производитель нашел весьма оригинальный выход из положения."
+},
+{
+"url": "https://rg.ru/2026/12/24/zhnecov-na-pereprave-resheno-ne-meniat-v-ssha-vozobnovili-vypusk-mq-9-reaper.html",
+"published_at": "2026-12-24T05:00:03Z",
+"quote": "Пока Пентагон ищет замену своим изрядно поредевшим в войне с Ираном ударным беспилотникам MQ-9 Reaper (\"Жнец\"), их производитель нашел весьма оригинальный выход из положения."
+},
+{
+"url": "https://t.me/uav_tech/37673",
+"published_at": "2026-12-16T18:24:50Z",
+"quote": "❗️❗️❗️ Иранские беспилотники поставили Пентагон перед неприятной реальностью Шеф Пентагона пират Хегсет признал, что американская военная стратегия столкнулась с серьёзной проблемой: США вынуждены тратить миллионы долларов на уничтожение ир"
+},
+{
+"url": "https://en.abna24.com/news/1901553/Democratic-senators-called-for-ceasefire-and-end-to-US-naval",
+"published_at": "2026-12-14T07:40:01Z",
+"quote": "They are also working to prevent Pentagon funding from being used for offensive operations against Iran."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_f598e5e67a5231ea",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_9e51a7ee6340af7b",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 15,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters",
+"published_at": "2026-12-31T23:00:19Z",
+"quote": "The Czech Air Force operates 14 Gripen C/D fighters leased from Sweden, which it uses for air policing of Czech airspace and has deployed on NATO air policing missions in the Baltic states and Iceland."
+},
+{
+"url": "https://ukdefencejournal.org.uk/stunning-photos-show-british-forces-from-arctic-to-cyprus",
+"published_at": "2026-12-30T10:48:44Z",
+"quote": "In addition to 1,750 troops held at high readiness for UK operations, around 4,800 British Army personnel will be in the UK over Christmas at high readiness for operations overseas, while soldiers remain deployed in Estonia and Poland on NA"
+},
+{
+"url": "https://ukdefencejournal.org.uk/nato-jets-identify-russian-fighters-over-the-baltic",
+"published_at": "2026-12-23T17:00:26Z",
+"quote": "The NATO Baltic Air Policing mission is flown from Ämari in Estonia and Šiauliai in Lithuania, and allies take turns to deploy fighters."
+},
+{
+"url": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
+"published_at": "2026-12-21T10:49:00Z",
+"quote": "ee NATO air defense aircraft stationed in the Baltic states will conduct low-level and supersonic training flights in Estonian airspace starting today, December 21."
+},
+{
+"url": "https://defence-blog.com/german-brigade-in-lithuania-to-get-thousands-of-hx-2-attack-drones",
+"published_at": "2026-12-15T12:27:35Z",
+"quote": "Thousands of HX-2 strike drones are leaving Helsing’s factories for the German armored brigade stationed in Lithuania, on NATO’s border with Russia and Belarus, the German defense company said on Tuesday."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_ae365a077c3b45e7",
 "from": "ent_b0bba4c8f275ffd0",
 "to": "ent_76aae9f116d88191",
@@ -2400,37 +2520,37 @@
 }
 },
 {
-"id": "rel_b09092916e22ffc0",
-"from": "ent_7c4278bb1c2365e3",
-"to": "ent_7a6546fdc85bbb50",
+"id": "rel_5e9b6cae48511d8b",
+"from": "ent_c9797c9635450715",
+"to": "ent_b677547c4bb180c5",
 "type": "применение",
 "event_date": null,
-"evidence_count": 15,
+"evidence_count": 14,
 "evidence": [
 {
-"url": "https://aerotime.aero/articles/american-airlines-boeing-737-stranded-cuba-us-strikes",
-"published_at": "2026-12-30T04:03:05Z",
-"quote": "The FAA initially imposed the restrictions after US Air Force F-35 fighter jets struck a naval shipyard in Havana during the early morning hours of December 28."
+"url": "https://t.me/SOF_news24/3148",
+"published_at": "2026-12-31T18:58:36Z",
+"quote": "– В Аравийском море сохраняется группировка ВМС США в составе двух авианосных ударных групп во главе с атомными авианосцами «Джордж Буш» и «Теодор Рузвельт»."
 },
 {
-"url": "https://kyivpost.com/post/94159",
-"published_at": "2026-12-29T11:42:00Z",
-"quote": "In response, US diplomatic missions in Spain, France, Switzerland, and Italy warned American citizens of further planned demonstrations near embassies and consulates, following Monday’s widely criticized F-35 strikes on a military facility "
+"url": "https://ukdefencejournal.org.uk/hii-brings-ai-powered-robot-blasting-to-warship-yard",
+"published_at": "2026-12-30T13:00:49Z",
+"quote": "Ingalls builds amphibious assault ships, amphibious transport docks, Arleigh Burke-class destroyers and National Security Cutters for the U."
 },
 {
-"url": "https://onalert.gr/apopsi/epithesi-ton-ipa-stin-kouva-ta-f-35-apenanti-sta-psyxropolemika-sovietika-opla-i-diataksi-pou-den-deixnei-eisvoli-kai-ta-didagmata-gia-tin-ellada/842745",
-"published_at": "2026-12-29T09:29:39Z",
-"quote": "F-35s conducted precision strikes on a naval shipyard in Havana, Cuba – destroying air and sea attack drones that threaten the United States."
+"url": "https://ukdefencejournal.org.uk/u-s-air-force-surges-air-force-tanker-aircraft-near-cuba",
+"published_at": "2026-12-26T10:45:28Z",
+"quote": "Air Force jets and the probe-and-drogue system used by U."
 },
 {
-"url": "https://pravda.com.ua/eng/news/2026/12/29/8069859",
-"published_at": "2026-12-29T07:20:00Z",
-"quote": "US F-35 fighter jets struck four warehouse complexes and a naval shipyard in the port of Havana, where, according to the US, attack drones were being stored and tested."
+"url": "https://twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+"published_at": "2026-12-21T21:10:18Z",
+"quote": "Both strike groups, as well as nearly 20 U."
 },
 {
-"url": "https://kyivpost.com/post/94131",
-"published_at": "2026-12-29T06:45:00Z",
-"quote": "Following Monday’s US F-35 strikes on a military facility and naval shipyard in Havana, President Donald Trump warned of potential further military action against Cuba if senior officials fail to find a “free Cuba” solution during upcoming "
+"url": "https://vpk.name/news/1180616_vms_ssha_pokazali_pervuyu_atomnuyu_podlodku_arizona_s_giperzvukovymi_raketami.html",
+"published_at": "2026-12-16T21:00:01Z",
+"quote": "Military Watch: ВМС США показали подлодку «Аризона» с 12 гиперзвуковыми ракетами Атомную ударную подводную лодку «Аризона» типа «Вирджиния», предназначенную для применения гиперзвуковых ракет CPS, впервые показали в составе ВМС США."
 }
 ],
 "sentiment": {
@@ -2600,83 +2720,43 @@
 }
 },
 {
-"id": "rel_39afbfb4accaa021",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_42945ce6b8f796c3",
-"type": "применение",
+"id": "rel_2a880ee5da38f938",
+"from": "ent_78f1ace85264a541",
+"to": "ent_f4de600127d3237b",
+"type": "контракт",
 "event_date": null,
 "evidence_count": 14,
 "evidence": [
 {
-"url": "https://vpk.name/news/1182603_zhnecov_na_pereprave_resheno_ne_menyat_v_ssha_vozobnovili_vypusk_mq-9_reaper.html",
-"published_at": "2026-12-24T21:00:01Z",
-"quote": "Пока Пентагон ищет замену своим изрядно поредевшим в войне с Ираном ударным беспилотникам MQ-9 Reaper (\"Жнец\"), их производитель нашел весьма оригинальный выход из положения."
+"url": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet",
+"published_at": "2026-12-31T22:00:58Z",
+"quote": "Saab has signed a contract amendment with the Brazilian Federal Government for 16 additional Gripen E fighters, with an order value of approximately SEK 22."
 },
 {
-"url": "https://rg.ru/2026/12/24/zhnecov-na-pereprave-resheno-ne-meniat-v-ssha-vozobnovili-vypusk-mq-9-reaper.html",
-"published_at": "2026-12-24T05:00:03Z",
-"quote": "Пока Пентагон ищет замену своим изрядно поредевшим в войне с Ираном ударным беспилотникам MQ-9 Reaper (\"Жнец\"), их производитель нашел весьма оригинальный выход из положения."
+"url": "https://militarnyi.com/uk/news/shvetsiia-zamovyla-u-saab-podalshu-modernizatsiiu-vynyshchuvachiv-gripen-cd",
+"published_at": "2026-12-24T15:57:37Z",
+"quote": "Швеція замовила у Saab подальшу модернізацію винищувачів Gripen C/D Шведська компанія Saab отримала замовлення від Управління оборонних матеріалів Швеції на подальший розвиток та оновлення винищувачів JAS 39 Gripen C/D."
 },
 {
-"url": "https://t.me/uav_tech/37673",
-"published_at": "2026-12-16T18:24:50Z",
-"quote": "❗️❗️❗️ Иранские беспилотники поставили Пентагон перед неприятной реальностью Шеф Пентагона пират Хегсет признал, что американская военная стратегия столкнулась с серьёзной проблемой: США вынуждены тратить миллионы долларов на уничтожение ир"
+"url": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters",
+"published_at": "2026-12-24T14:00:51Z",
+"quote": "Saab said the order, announced on 21 December, covers several areas and is an addition to the existing contract for the Gripen C/D block upgrade."
 },
 {
-"url": "https://en.abna24.com/news/1901553/Democratic-senators-called-for-ceasefire-and-end-to-US-naval",
-"published_at": "2026-12-14T07:40:01Z",
-"quote": "They are also working to prevent Pentagon funding from being used for offensive operations against Iran."
+"url": "https://c4defence.com/en/gripen-c-d-modernisation",
+"published_at": "2026-12-24T07:26:35Z",
+"quote": "Saab Receives Additional Order for Gripen C/D Modernisation"
 },
 {
-"url": "https://dronexl.co/2026/12/12/irgc-claims-ew-landed-three-us-red-dragon-drones",
-"published_at": "2026-12-12T13:39:00Z",
-"quote": "The one-way attack drone the Pentagon has said it used in combat against Iran is SpektreWorks’ <strong>LUCAS</strong>, which <a href=\"https://dronexl."
+"url": "https://c4defence.com/en/brazil-orders-16-additional-gripen-e-fighters",
+"published_at": "2026-12-22T14:05:59Z",
+"quote": "Saab signed a contract amendment for the Brazilian Federal Government’s Gripen Programme with the Brazilian Ministry of Defence through the Aeronautics Command (COMAER)."
 }
 ],
 "sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_f598e5e67a5231ea",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_9e51a7ee6340af7b",
-"type": "дислокация",
-"event_date": null,
-"evidence_count": 14,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/stunning-photos-show-british-forces-from-arctic-to-cyprus",
-"published_at": "2026-12-30T10:48:44Z",
-"quote": "In addition to 1,750 troops held at high readiness for UK operations, around 4,800 British Army personnel will be in the UK over Christmas at high readiness for operations overseas, while soldiers remain deployed in Estonia and Poland on NA"
-},
-{
-"url": "https://ukdefencejournal.org.uk/nato-jets-identify-russian-fighters-over-the-baltic",
-"published_at": "2026-12-23T17:00:26Z",
-"quote": "The NATO Baltic Air Policing mission is flown from Ämari in Estonia and Šiauliai in Lithuania, and allies take turns to deploy fighters."
-},
-{
-"url": "https://news.err.ee/1610230747/nato-aircrews-plan-christmas-week-flights-in-estonia-risking-sonic-booms",
-"published_at": "2026-12-21T10:49:00Z",
-"quote": "ee NATO air defense aircraft stationed in the Baltic states will conduct low-level and supersonic training flights in Estonian airspace starting today, December 21."
-},
-{
-"url": "https://defence-blog.com/german-brigade-in-lithuania-to-get-thousands-of-hx-2-attack-drones",
-"published_at": "2026-12-15T12:27:35Z",
-"quote": "Thousands of HX-2 strike drones are leaving Helsing’s factories for the German armored brigade stationed in Lithuania, on NATO’s border with Russia and Belarus, the German defense company said on Tuesday."
-},
-{
-"url": "https://defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year",
-"published_at": "2026-12-04T10:34:46Z",
-"quote": "In the project’s initial deployment phase, the EFDI will cover NATO’s eastern flank nations along the north-south axis, including Finland, Estonia, Latvia, Lithuania, Poland, Slovakia, Romania and Bulgaria."
-}
-],
-"sentiment": {
-"score_pm1": -0.1,
-"score_pm2": 0,
-"label": "нейтральный"
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -2760,6 +2840,46 @@
 }
 },
 {
+"id": "rel_5e36c222946a5c9b",
+"from": "ent_e9549e1a12518b22",
+"to": "ent_cd3c86a3a1af0b40",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 13,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "The NATO Support and Procurement Agency has awarded COMLOG, a joint venture between Raytheon and MBDA Deutschland, a €2."
+},
+{
+"url": "https://dronexl.co/2026/12/26/quantum-systems-twister-nato-nspa-framework-contract",
+"published_at": "2026-12-26T18:28:00Z",
+"quote": "<strong>Quantum Systems</strong>, the German company that makes it, announced the multi-year framework contract with the NATO Support and Procurement Agency (NSPA) on December 7."
+},
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-opens-route-for-allies-to-buy-twister-drones",
+"published_at": "2026-12-26T08:00:28Z",
+"quote": "The NATO Support and Procurement Agency has awarded German drone maker Quantum Systems a multi-year framework contract for its Twister short-range reconnaissance drone, allowing NATO nations and other eligible customers to buy the system th"
+},
+{
+"url": "https://ukdefencejournal.org.uk/four-allies-order-patriot-gem-t-missiles-through-nato",
+"published_at": "2026-12-23T13:00:34Z",
+"quote": "The NATO Support and Procurement Agency has awarded COMLOG a €2."
+},
+{
+"url": "https://calibredefence.co.uk/sweden-buys-mpu5-radios-for-navy-through-nspa",
+"published_at": "2026-12-18T13:10:50Z",
+"quote": "The contract is worth approximately SEK 400 million (around £30 million/€35 million) and was signed through NATO’s procurement organisation, the NATO Support and Procurement Agency (NSPA)."
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_b7f2148d65f69bbb",
 "from": "ent_fa323d4f8a738909",
 "to": "ent_b677547c4bb180c5",
@@ -2797,46 +2917,6 @@
 "score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_5e9b6cae48511d8b",
-"from": "ent_c9797c9635450715",
-"to": "ent_b677547c4bb180c5",
-"type": "применение",
-"event_date": null,
-"evidence_count": 13,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/hii-brings-ai-powered-robot-blasting-to-warship-yard",
-"published_at": "2026-12-30T13:00:49Z",
-"quote": "Ingalls builds amphibious assault ships, amphibious transport docks, Arleigh Burke-class destroyers and National Security Cutters for the U."
-},
-{
-"url": "https://ukdefencejournal.org.uk/u-s-air-force-surges-air-force-tanker-aircraft-near-cuba",
-"published_at": "2026-12-26T10:45:28Z",
-"quote": "Air Force jets and the probe-and-drogue system used by U."
-},
-{
-"url": "https://twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
-"published_at": "2026-12-21T21:10:18Z",
-"quote": "Both strike groups, as well as nearly 20 U."
-},
-{
-"url": "https://vpk.name/news/1180616_vms_ssha_pokazali_pervuyu_atomnuyu_podlodku_arizona_s_giperzvukovymi_raketami.html",
-"published_at": "2026-12-16T21:00:01Z",
-"quote": "Military Watch: ВМС США показали подлодку «Аризона» с 12 гиперзвуковыми ракетами Атомную ударную подводную лодку «Аризона» типа «Вирджиния», предназначенную для применения гиперзвуковых ракет CPS, впервые показали в составе ВМС США."
-},
-{
-"url": "https://israeldefense.co.il/en/node/74074",
-"published_at": "2026-12-14T00:00:00Z",
-"quote": "sharing CBO: Replacing Trump-Class Battleships with Destroyers Would Save $66B According to budget analysts, the U."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -3040,86 +3120,6 @@
 }
 },
 {
-"id": "rel_2a880ee5da38f938",
-"from": "ent_78f1ace85264a541",
-"to": "ent_f4de600127d3237b",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 13,
-"evidence": [
-{
-"url": "https://militarnyi.com/uk/news/shvetsiia-zamovyla-u-saab-podalshu-modernizatsiiu-vynyshchuvachiv-gripen-cd",
-"published_at": "2026-12-24T15:57:37Z",
-"quote": "Швеція замовила у Saab подальшу модернізацію винищувачів Gripen C/D Шведська компанія Saab отримала замовлення від Управління оборонних матеріалів Швеції на подальший розвиток та оновлення винищувачів JAS 39 Gripen C/D."
-},
-{
-"url": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters",
-"published_at": "2026-12-24T14:00:51Z",
-"quote": "Saab said the order, announced on 21 December, covers several areas and is an addition to the existing contract for the Gripen C/D block upgrade."
-},
-{
-"url": "https://c4defence.com/en/gripen-c-d-modernisation",
-"published_at": "2026-12-24T07:26:35Z",
-"quote": "Saab Receives Additional Order for Gripen C/D Modernisation"
-},
-{
-"url": "https://c4defence.com/en/brazil-orders-16-additional-gripen-e-fighters",
-"published_at": "2026-12-22T14:05:59Z",
-"quote": "Saab signed a contract amendment for the Brazilian Federal Government’s Gripen Programme with the Brazilian Ministry of Defence through the Aeronautics Command (COMAER)."
-},
-{
-"url": "https://vpk.name/news/1181666_saab_postavit_dopolnitelnye_istrebiteli_gripen_vvs_brazilii.html",
-"published_at": "2026-12-21T21:00:01Z",
-"quote": "Шведская компания Saab 18 декабря объявила о подписании с правительством Бразилии дополнения к контракту в рамках программы поставки истребителей Gripen."
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_5e36c222946a5c9b",
-"from": "ent_e9549e1a12518b22",
-"to": "ent_cd3c86a3a1af0b40",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 12,
-"evidence": [
-{
-"url": "https://dronexl.co/2026/12/26/quantum-systems-twister-nato-nspa-framework-contract",
-"published_at": "2026-12-26T18:28:00Z",
-"quote": "<strong>Quantum Systems</strong>, the German company that makes it, announced the multi-year framework contract with the NATO Support and Procurement Agency (NSPA) on December 7."
-},
-{
-"url": "https://ukdefencejournal.org.uk/nato-agency-opens-route-for-allies-to-buy-twister-drones",
-"published_at": "2026-12-26T08:00:28Z",
-"quote": "The NATO Support and Procurement Agency has awarded German drone maker Quantum Systems a multi-year framework contract for its Twister short-range reconnaissance drone, allowing NATO nations and other eligible customers to buy the system th"
-},
-{
-"url": "https://ukdefencejournal.org.uk/four-allies-order-patriot-gem-t-missiles-through-nato",
-"published_at": "2026-12-23T13:00:34Z",
-"quote": "The NATO Support and Procurement Agency has awarded COMLOG a €2."
-},
-{
-"url": "https://calibredefence.co.uk/sweden-buys-mpu5-radios-for-navy-through-nspa",
-"published_at": "2026-12-18T13:10:50Z",
-"quote": "The contract is worth approximately SEK 400 million (around £30 million/€35 million) and was signed through NATO’s procurement organisation, the NATO Support and Procurement Agency (NSPA)."
-},
-{
-"url": "https://vpk.name/news/1180763_sp_comlog_zaklyuchilo_kontrakt_na_proizvodstvo_zur_patriot_gem-t_dlya_chetyreh_evropeiskih_stran.html",
-"published_at": "2026-12-17T21:00:01Z",
-"quote": "Агентство НАТО по поддержке и закупкам (NSPA) заключило с компанией COMLOG контракт стоимостью 2,42 млрд."
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_1111cdc4a691a8d1",
 "from": "ent_cd3c86a3a1af0b40",
 "to": "ent_d54ac6fc23eb6450",
@@ -3277,6 +3277,46 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_ff86d149181bda37",
+"from": "ent_b677547c4bb180c5",
+"to": "ent_ff878af017a8077e",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 12,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28470483",
+"published_at": "2026-12-31T22:43:26Z",
+"quote": "Зеленский заявил, что Украина обсуждает с США поставки 100 F-16"
+},
+{
+"url": "https://militarnyi.com/uk/news/belhiia-ofitsiyno-pohodyla-peredachu-ukrayini-10-vynyshchuvachiv-f-16",
+"published_at": "2026-12-24T13:33:33Z",
+"quote": "Бельгійські F-16 для України Нагадаємо, що на початку грудня стало відомо, що Державний департамент США погодив передачу Україні восьми бельгійських винищувачів F-16."
+},
+{
+"url": "https://focus.ua/voennye-novosti/779234-rakety-pvo-dlya-ukrainy-ssha-poobeshchali-ukraine-nebolshoy-paket-detali",
+"published_at": "2026-12-23T12:12:52Z",
+"quote": "2026 в 14:12 108 Украина надеется получить ракеты ПВО Patriot от США (иллюстративное фото) | Фото: коллаж Фокус США задерживают поставку Украине ракет Patriot, NASAMS и ракет \"воздух-воздух\" для F-16: этими средствами сбивают ракеты и дроны"
+},
+{
+"url": "https://rg.ru/2026/12/22/politico-v-ssha-kongressmeny-hotiat-peredat-kievu-100-istrebitelej-f-16.html",
+"published_at": "2026-12-21T23:57:01Z",
+"quote": "Politico: В США конгрессмены хотят передать Киеву 100 истребителей F-16"
+},
+{
+"url": "https://vpk.name/news/1181625_intensivnoe_ispolzovanie_f-16_na_ukraine_obernulos_ostrym_deficitom_boegotovyh_samoletov__evropa_ne_uspevaet_ih_obsluzhivat_i_postavlyat_boepripasy_military_watch_magazine_ssha.html",
+"published_at": "2026-12-21T21:00:01Z",
+"quote": "Интенсивное использование F-16 на Украине обернулось острым дефицитом боеготовых самолетов — Европа не успевает их обслуживать и поставлять боеприпасы (Military Watch Magazine, США)"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -3797,46 +3837,6 @@
 "score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_ff86d149181bda37",
-"from": "ent_b677547c4bb180c5",
-"to": "ent_ff878af017a8077e",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 11,
-"evidence": [
-{
-"url": "https://militarnyi.com/uk/news/belhiia-ofitsiyno-pohodyla-peredachu-ukrayini-10-vynyshchuvachiv-f-16",
-"published_at": "2026-12-24T13:33:33Z",
-"quote": "Бельгійські F-16 для України Нагадаємо, що на початку грудня стало відомо, що Державний департамент США погодив передачу Україні восьми бельгійських винищувачів F-16."
-},
-{
-"url": "https://focus.ua/voennye-novosti/779234-rakety-pvo-dlya-ukrainy-ssha-poobeshchali-ukraine-nebolshoy-paket-detali",
-"published_at": "2026-12-23T12:12:52Z",
-"quote": "2026 в 14:12 108 Украина надеется получить ракеты ПВО Patriot от США (иллюстративное фото) | Фото: коллаж Фокус США задерживают поставку Украине ракет Patriot, NASAMS и ракет \"воздух-воздух\" для F-16: этими средствами сбивают ракеты и дроны"
-},
-{
-"url": "https://rg.ru/2026/12/22/politico-v-ssha-kongressmeny-hotiat-peredat-kievu-100-istrebitelej-f-16.html",
-"published_at": "2026-12-21T23:57:01Z",
-"quote": "Politico: В США конгрессмены хотят передать Киеву 100 истребителей F-16"
-},
-{
-"url": "https://vpk.name/news/1181625_intensivnoe_ispolzovanie_f-16_na_ukraine_obernulos_ostrym_deficitom_boegotovyh_samoletov__evropa_ne_uspevaet_ih_obsluzhivat_i_postavlyat_boepripasy_military_watch_magazine_ssha.html",
-"published_at": "2026-12-21T21:00:01Z",
-"quote": "Интенсивное использование F-16 на Украине обернулось острым дефицитом боеготовых самолетов — Европа не успевает их обслуживать и поставлять боеприпасы (Military Watch Magazine, США)"
-},
-{
-"url": "https://vpk.name/news/1180413_tramp_zayavil_o_gotovnosti_peredat_turcii_istrebiteli_f-35_i_f-16.html",
-"published_at": "2026-12-16T21:00:01Z",
-"quote": "Президент США Дональд Трамп заявил, что Штаты готовы к передаче Турции истребителей F-35 и F-16, их доставят быстро."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -4400,6 +4400,86 @@
 }
 },
 {
+"id": "rel_9b2060d92dc9ada7",
+"from": "ent_ff878af017a8077e",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 9,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/na-ukrayinskomu-f-16-pomityly-poznachku-pro-zbyttia-rosiyskoho-su-35",
+"published_at": "2026-12-30T13:28:14Z",
+"quote": "На українському F-16 помітили позначку про збиття російського Су-35"
+},
+{
+"url": "https://defence24.com/armed-forces/f-16s-destroy-russian-drones-over-ukraine-pilot-reveals-statistics",
+"published_at": "2026-12-22T13:00:00Z",
+"quote": "F-16s destroy Russian drones over Ukraine."
+},
+{
+"url": "https://foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+"published_at": "2026-12-19T17:54:06Z",
+"quote": "com/world/drone-strikes-apartment-building-nato-member-romania-russia-attacks-neighboring-ukraine\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>DRONE STRIKES APARTMENT BUILDING IN NATO MEMBER ROMANIA AS RUSSIA ATTACKS NEIGHBORING UKRAI"
+},
+{
+"url": "https://militarnyi.com/uk/news/rumunskyy-vynyshchuvach-f-16-zbyv-dron-nad-chornym-morem",
+"published_at": "2026-12-19T16:11:52Z",
+"quote": "Румунський винищувач F-16 збив дрон над Чорним морем СВІТ 18:11, 19 грудня 2026 Поділитися Винищувач F-16 Міністерство оборони Румунії ВЛАДИСЛАВ ХОМЕНКО Редактор та автор коротких відеороликів Мілітарного Згадки в матеріалі Румунія Україна "
+},
+{
+"url": "https://kyivpost.com/post/92297",
+"published_at": "2026-12-07T16:14:21Z",
+"quote": "A Ukrainian F-16 unit has destroyed more than 600 cruise missiles and 2,500 Shahed drones in two years, The Atlantic reported."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_12709ebbc2b847e2",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_470885ea93d65177",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 9,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/31/8070241",
+"published_at": "2026-12-31T12:49:00Z",
+"quote": "In October, the US military ordered an additional 1,320 drones from Ukrainian company F-Drones as part of the Pentagon's Drone Dominance programme."
+},
+{
+"url": "https://dronexl.co/2026/12/24/neros-bandit-interceptor-shipping-ukraine-socom-marines",
+"published_at": "2026-12-24T13:30:00Z",
+"quote": "co/2026/09/30/neros-gauntlet-ii-100-million-order-800-bonus-drones/\">14,000-drone order worth more than $100 million</a> in the Pentagon’s Drone Dominance Gauntlet II, and in November the Office of Strategic Capital offered it <a href=\"http"
+},
+{
+"url": "https://dronexl.co/2026/12/09/aerovironment-q2-fiscal-2027-record-backlog-red-cat-sued",
+"published_at": "2026-12-09T11:18:00Z",
+"quote": "AeroVironment’s release does not mention the Pentagon’s Drone Dominance program that Red Cat had counted on, and the orders its finance chief pointed to were for lasers and for a contract AV is not allowed to name."
+},
+{
+"url": "https://dronexl.co/2026/12/07/anno-ai-lake-superior-drone-test-range-umd",
+"published_at": "2026-12-07T12:03:00Z",
+"quote": "co/2025/07/11/defense-secretary-hegseths-directive-drone-dominance/\">Defense Secretary Hegseth’s July 2025 drone dominance directive</a>, which ordered the Pentagon to field drones faster."
+},
+{
+"url": "https://dronexl.co/2026/12/03/unusual-machines-investor-day-fcc-ban-us-drone-parts-63-percent",
+"published_at": "2026-12-03T19:24:00Z",
+"quote": "co/2026/05/28/pentagon-drone-funding-equity-neros-unusual-machines-pdw/\">Pentagon’s Drone Dominance program</a> and pass component orders on, the future of that program itself, and “technical or other issues that may affect the FAA’s rule m"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_b6c74eececa8b892",
 "from": "ent_76aae9f116d88191",
 "to": "ent_ff94773595f94176",
@@ -4557,6 +4637,46 @@
 "score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_ff09bd6c59617ad9",
+"from": "ent_461f895cd3ecdc32",
+"to": "ent_2ea283e971c4fe16",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 9,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters",
+"published_at": "2026-12-31T23:00:19Z",
+"quote": "Germany has delivered multiple IRIS-T SLM batteries to Kyiv, and the system has been adopted by several European countries under the European Sky Shield Initiative."
+},
+{
+"url": "https://onalert.gr/eksoplismoi/iris-t-i-oukraniki-aeramyna-enisxyetai-me-akomi-ena-systima-apo-tin-germania/841577",
+"published_at": "2026-12-21T15:00:58Z",
+"quote": "Ukraine’s President Zelenskyy has announced that Germany has delivered another IRIS-T SLM fire unit to Ukraine."
+},
+{
+"url": "https://fakti.bg/world/1113271-ukraina-poluchi-iris-t-rusia-saobshti-za-porazen-korab-krai-odesa",
+"published_at": "2026-12-20T17:00:59Z",
+"quote": "Украйна е получила още една система за противовъздушна отбрана IRIS-T от Германия, съобщи президентът Володимир Зеленски в обръщението си от 20 декември."
+},
+{
+"url": "https://focus.ua/voennye-novosti/777997-radary-protivoraketnoy-oborony-v-ukraine-evropa-hochet-nablyudat-za-puskami-rossiyskih-raket",
+"published_at": "2026-12-11T13:00:07Z",
+"quote": "Ранее сообщалось, что Германия решила в срочном порядке передать Украине дополнительные управляемые ракеты для систем противовоздушной обороны IRIS-T SLM из собственных военных запасов."
+},
+{
+"url": "https://focus.ua/voennye-novosti/777166-obstrel-posolstva-germanii-v-kieve-berlin-v-srochnom-poryadke-postavlyaet-ukraine-rakety-dlya-pvo",
+"published_at": "2026-12-04T14:19:41Z",
+"quote": "Германия приняла решение в срочном порядке передать Украине дополнительные управляемые ракеты для систем противовоздушной обороны IRIS-T SLM из собственных военных запасов."
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -5120,86 +5240,6 @@
 }
 },
 {
-"id": "rel_9b2060d92dc9ada7",
-"from": "ent_ff878af017a8077e",
-"to": "ent_76aae9f116d88191",
-"type": "применение",
-"event_date": null,
-"evidence_count": 8,
-"evidence": [
-{
-"url": "https://defence24.com/armed-forces/f-16s-destroy-russian-drones-over-ukraine-pilot-reveals-statistics",
-"published_at": "2026-12-22T13:00:00Z",
-"quote": "F-16s destroy Russian drones over Ukraine."
-},
-{
-"url": "https://foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
-"published_at": "2026-12-19T17:54:06Z",
-"quote": "com/world/drone-strikes-apartment-building-nato-member-romania-russia-attacks-neighboring-ukraine\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>DRONE STRIKES APARTMENT BUILDING IN NATO MEMBER ROMANIA AS RUSSIA ATTACKS NEIGHBORING UKRAI"
-},
-{
-"url": "https://militarnyi.com/uk/news/rumunskyy-vynyshchuvach-f-16-zbyv-dron-nad-chornym-morem",
-"published_at": "2026-12-19T16:11:52Z",
-"quote": "Румунський винищувач F-16 збив дрон над Чорним морем СВІТ 18:11, 19 грудня 2026 Поділитися Винищувач F-16 Міністерство оборони Румунії ВЛАДИСЛАВ ХОМЕНКО Редактор та автор коротких відеороликів Мілітарного Згадки в матеріалі Румунія Україна "
-},
-{
-"url": "https://kyivpost.com/post/92297",
-"published_at": "2026-12-07T16:14:21Z",
-"quote": "A Ukrainian F-16 unit has destroyed more than 600 cruise missiles and 2,500 Shahed drones in two years, The Atlantic reported."
-},
-{
-"url": "https://focus.ua/voennye-novosti/776471-f-16-istrebiteli-remontiruyut-v-belgii",
-"published_at": "2026-11-29T18:46:40Z",
-"quote": "Вооруженные силы Украины применяют самолеты F-16 преимущественно для защиты городов и критически важной инфраструктуры от российских \"Шахедов\", не используя в полной мере их наступательный потенциал."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_12709ebbc2b847e2",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_470885ea93d65177",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 8,
-"evidence": [
-{
-"url": "https://dronexl.co/2026/12/24/neros-bandit-interceptor-shipping-ukraine-socom-marines",
-"published_at": "2026-12-24T13:30:00Z",
-"quote": "co/2026/09/30/neros-gauntlet-ii-100-million-order-800-bonus-drones/\">14,000-drone order worth more than $100 million</a> in the Pentagon’s Drone Dominance Gauntlet II, and in November the Office of Strategic Capital offered it <a href=\"http"
-},
-{
-"url": "https://dronexl.co/2026/12/09/aerovironment-q2-fiscal-2027-record-backlog-red-cat-sued",
-"published_at": "2026-12-09T11:18:00Z",
-"quote": "AeroVironment’s release does not mention the Pentagon’s Drone Dominance program that Red Cat had counted on, and the orders its finance chief pointed to were for lasers and for a contract AV is not allowed to name."
-},
-{
-"url": "https://dronexl.co/2026/12/07/anno-ai-lake-superior-drone-test-range-umd",
-"published_at": "2026-12-07T12:03:00Z",
-"quote": "co/2025/07/11/defense-secretary-hegseths-directive-drone-dominance/\">Defense Secretary Hegseth’s July 2025 drone dominance directive</a>, which ordered the Pentagon to field drones faster."
-},
-{
-"url": "https://dronexl.co/2026/12/03/unusual-machines-investor-day-fcc-ban-us-drone-parts-63-percent",
-"published_at": "2026-12-03T19:24:00Z",
-"quote": "co/2026/05/28/pentagon-drone-funding-equity-neros-unusual-machines-pdw/\">Pentagon’s Drone Dominance program</a> and pass component orders on, the future of that program itself, and “technical or other issues that may affect the FAA’s rule m"
-},
-{
-"url": "https://dronexl.co/2026/11/26/pentagon-diu-500-million-extended-range-strike-drones",
-"published_at": "2026-11-26T15:34:00Z",
-"quote": "webp\" alt=\"Two technicians stand beside a gray delta-wing LUCAS one-way attack drone with a wooden propeller, mounted on a test stand outside a hangar\" /></p> <p>The Pentagon’s Defense Innovation Unit has opened Drone Dominance: Extended Ra"
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_ed70178a7bef62e3",
 "from": "ent_f2dcf230404a0bff",
 "to": "ent_76aae9f116d88191",
@@ -5397,46 +5437,6 @@
 "score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_ff09bd6c59617ad9",
-"from": "ent_461f895cd3ecdc32",
-"to": "ent_2ea283e971c4fe16",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 8,
-"evidence": [
-{
-"url": "https://onalert.gr/eksoplismoi/iris-t-i-oukraniki-aeramyna-enisxyetai-me-akomi-ena-systima-apo-tin-germania/841577",
-"published_at": "2026-12-21T15:00:58Z",
-"quote": "Ukraine’s President Zelenskyy has announced that Germany has delivered another IRIS-T SLM fire unit to Ukraine."
-},
-{
-"url": "https://fakti.bg/world/1113271-ukraina-poluchi-iris-t-rusia-saobshti-za-porazen-korab-krai-odesa",
-"published_at": "2026-12-20T17:00:59Z",
-"quote": "Украйна е получила още една система за противовъздушна отбрана IRIS-T от Германия, съобщи президентът Володимир Зеленски в обръщението си от 20 декември."
-},
-{
-"url": "https://focus.ua/voennye-novosti/777997-radary-protivoraketnoy-oborony-v-ukraine-evropa-hochet-nablyudat-za-puskami-rossiyskih-raket",
-"published_at": "2026-12-11T13:00:07Z",
-"quote": "Ранее сообщалось, что Германия решила в срочном порядке передать Украине дополнительные управляемые ракеты для систем противовоздушной обороны IRIS-T SLM из собственных военных запасов."
-},
-{
-"url": "https://focus.ua/voennye-novosti/777166-obstrel-posolstva-germanii-v-kieve-berlin-v-srochnom-poryadke-postavlyaet-ukraine-rakety-dlya-pvo",
-"published_at": "2026-12-04T14:19:41Z",
-"quote": "Германия приняла решение в срочном порядке передать Украине дополнительные управляемые ракеты для систем противовоздушной обороны IRIS-T SLM из собственных военных запасов."
-},
-{
-"url": "https://bastion-karpenko.ru/%d0%b3%d0%b5%d1%80%d0%bc%d0%b0%d0%bd%d0%b8%d1%8f-%d0%bf%d0%b5%d1%80%d0%b5%d0%b4%d0%b0%d1%81%d1%82-%d1%83%d0%ba%d1%80%d0%b0%d0%b8%d0%bd%d0%b5-%d0%b7%d0%b5%d0%bd%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%80",
-"published_at": "2026-12-04T09:00:05Z",
-"quote": "ГЕРМАНИЯ ПЕРЕДАСТ УКРАИНЕ ЗЕНИТНЫЕ РАКЕТЫ ДЛЯ СИСТЕМ ПВО IRIS-T SLM"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -5915,6 +5915,86 @@
 ],
 "sentiment": {
 "score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_ef763f0786026d39",
+"from": "ent_c4d02534cbe847ba",
+"to": "ent_14d1757585b55c53",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 8,
+"evidence": [
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "SpaceX confirmed last week that it capped Starlink-based connections in Ukraine at 80 mph over unauthorized drone use and said the limit remains in Russian-controlled territory."
+},
+{
+"url": "https://c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "SpaceX confirmed last week that it capped Starlink-based connections in Ukraine at 80 mph over unauthorized drone use and said the limit remains in Russian-controlled territory."
+},
+{
+"url": "https://t.me/newsby_btrc/212934",
+"published_at": "2026-12-27T19:13:02Z",
+"quote": "Информация о дополнительных ограничениях Starlink со стороны США или SpaceX не подтвердилась, заявил советник Зеленского."
+},
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/27/8069637",
+"published_at": "2026-12-27T16:45:00Z",
+"quote": "Also in December, SpaceX officially confirmed for the first time that it had limited the operation of Starlink satellite communication terminals in Ukraine to a speed of 80 miles per hour (128."
+},
+{
+"url": "https://focus.ua/voennye-novosti/779574-ogranicheniya-starshield-chto-vyyavila-proverka-genshtaba",
+"published_at": "2026-12-27T14:22:39Z",
+"quote": "Фокус писал, что ранее американская компания SpaceX подтвердила ограничение скорости Starlink на украинском фронте и объяснила этот шаг тем, что Вооружённые силы \"несанкционированно\" использовали терминалы на беспилотниках."
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_8c1f254e7d956ba4",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_ad059cb3b3af6951",
+"type": "применение",
+"event_date": null,
+"evidence_count": 8,
+"evidence": [
+{
+"url": "https://twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+"published_at": "2026-12-31T20:38:29Z",
+"quote": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba"
+},
+{
+"url": "https://defence-industry.eu/u-s-f-35-fighters-hit-havana-with-32-gbu-39-small-diameter-bombs-released-nine-minutes-before-impact",
+"published_at": "2026-12-29T12:52:41Z",
+"quote": "The bombs struck drone facilities at La Habana Naval Shipyard, where the Pentagon said Cuba was building drones that could operate on the surface, in the air and underwater."
+},
+{
+"url": "https://militarytimes.com/news/your-military/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
+"published_at": "2026-12-28T18:29:36Z",
+"quote": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
+},
+{
+"url": "https://defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
+"published_at": "2026-12-28T18:29:36Z",
+"quote": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
+},
+{
+"url": "https://defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000",
+"published_at": "2026-12-28T16:46:00Z",
+"quote": "</p> <p>Days before the Cuba strike, the Pentagon released a <a href=\"https://www."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -7517,46 +7597,6 @@
 "score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_8c1f254e7d956ba4",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_ad059cb3b3af6951",
-"type": "применение",
-"event_date": null,
-"evidence_count": 7,
-"evidence": [
-{
-"url": "https://defence-industry.eu/u-s-f-35-fighters-hit-havana-with-32-gbu-39-small-diameter-bombs-released-nine-minutes-before-impact",
-"published_at": "2026-12-29T12:52:41Z",
-"quote": "The bombs struck drone facilities at La Habana Naval Shipyard, where the Pentagon said Cuba was building drones that could operate on the surface, in the air and underwater."
-},
-{
-"url": "https://militarytimes.com/news/your-military/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
-"published_at": "2026-12-28T18:29:36Z",
-"quote": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
-},
-{
-"url": "https://defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
-"published_at": "2026-12-28T18:29:36Z",
-"quote": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
-},
-{
-"url": "https://defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000",
-"published_at": "2026-12-28T16:46:00Z",
-"quote": "</p> <p>Days before the Cuba strike, the Pentagon released a <a href=\"https://www."
-},
-{
-"url": "https://belvpo.com/v-pentagone-nazvali-zashhitu-bazy-guantanamo-odnoj-iz-czelej-udarov-po-kube",
-"published_at": "2026-12-28T16:02:08Z",
-"quote": "В Пентагоне назвали защиту базы Гуантанамо одной из целей ударов по Кубе"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -9520,6 +9560,46 @@
 }
 },
 {
+"id": "rel_e4ab4ae2fe488187",
+"from": "ent_097574baffc9bef9",
+"to": "ent_f4de600127d3237b",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 6,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet",
+"published_at": "2026-12-31T22:00:58Z",
+"quote": "Brazil orders more Gripen fighters to expand fleet"
+},
+{
+"url": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters",
+"published_at": "2026-12-24T14:00:51Z",
+"quote": "Sweden ordered 60 of the larger Gripen E in 2013, and Brazil, which builds part of its fleet locally, has just signed for a further 16 of the newer model."
+},
+{
+"url": "https://c4defence.com/en/brazil-orders-16-additional-gripen-e-fighters",
+"published_at": "2026-12-22T14:05:59Z",
+"quote": "Brazil Orders 16 Additional Gripen E Fighters"
+},
+{
+"url": "https://defence24.com/industry/good-news-for-the-gripen-brazil-is-buying-more-fighter-jets",
+"published_at": "2026-12-21T18:00:02Z",
+"quote": "After years of deliberation, Brazil has decided to buy 16 additional Gripen fighter jets, all of them ordered in the single-seat E configuration."
+},
+{
+"url": "https://overtdefense.com/2026/12/21/brazil-signs-order-for-16-more-gripen-es",
+"published_at": "2026-12-21T13:00:18Z",
+"quote": "Brazil Signs Order For 16 More Gripen Es"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_db1f10905c070cc6",
 "from": "ent_c767519db3c67969",
 "to": "ent_7c4278bb1c2365e3",
@@ -9637,46 +9717,6 @@
 "score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_ef763f0786026d39",
-"from": "ent_c4d02534cbe847ba",
-"to": "ent_14d1757585b55c53",
-"type": "подтверждение",
-"event_date": null,
-"evidence_count": 6,
-"evidence": [
-{
-"url": "https://t.me/newsby_btrc/212934",
-"published_at": "2026-12-27T19:13:02Z",
-"quote": "Информация о дополнительных ограничениях Starlink со стороны США или SpaceX не подтвердилась, заявил советник Зеленского."
-},
-{
-"url": "https://pravda.com.ua/eng/news/2026/12/27/8069637",
-"published_at": "2026-12-27T16:45:00Z",
-"quote": "Also in December, SpaceX officially confirmed for the first time that it had limited the operation of Starlink satellite communication terminals in Ukraine to a speed of 80 miles per hour (128."
-},
-{
-"url": "https://focus.ua/voennye-novosti/779574-ogranicheniya-starshield-chto-vyyavila-proverka-genshtaba",
-"published_at": "2026-12-27T14:22:39Z",
-"quote": "Фокус писал, что ранее американская компания SpaceX подтвердила ограничение скорости Starlink на украинском фронте и объяснила этот шаг тем, что Вооружённые силы \"несанкционированно\" использовали терминалы на беспилотниках."
-},
-{
-"url": "https://focus.ua/voennye-novosti/779455-ogranicheniya-starlink-ilon-mask-obvinil-ukrainu-v-umyshlennom-narushenii-pravil-ispolzovaniya-sistemy",
-"published_at": "2026-12-24T23:15:53Z",
-"quote": "Стоит напомнить, что на днях SpaceX подтвердила ограничение скорости Starlink для Украины."
-},
-{
-"url": "https://militarnyi.com/uk/news/zakonodavtsi-ssha-vymahaiut-vid-spacex-poiasnen-shchodo-obmezen-starlink-v-ukrayini",
-"published_at": "2026-12-24T08:04:04Z",
-"quote": "Законодавці США вимагають від SpaceX пояснень щодо обмежень Starlink в Україні Після публічного підтвердження SpaceX обмежень швидкості Starlink в Україні американські законодавці порушили питання про повноваження компанії та роль уряду США"
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -9877,6 +9917,46 @@
 "score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_2372d8d545627a3a",
+"from": "ent_ea737724a72411d4",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "Starshield first came into focus months ago, when speeds were suddenly throttled days after tensions soared between President Donald Trump and Ukrainian President Volodymyr Zelenskyy over strikes on Russian energy infrastructure."
+},
+{
+"url": "https://c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "Starshield first came into focus months ago, when speeds were suddenly throttled days after tensions soared between President Donald Trump and Ukrainian President Volodymyr Zelenskyy over strikes on Russian energy infrastructure."
+},
+{
+"url": "https://focus.ua/voennye-novosti/779900-ugrozy-rf-v-adres-ilona-maska-kreml-mog-sdelat-sputniki-starlink-mishenyami",
+"published_at": "2026-12-30T08:49:15Z",
+"quote": "По оценке издания, именно военная зашифрованная версия сервиса сыграла ключевую роль на фронте: \"Сервис Starshield от SpaceX — военная зашифрованная версия спутникового интернет-сервиса Starlink – помог украинцам провести в этом году очень "
+},
+{
+"url": "https://france24.com/en/video/20261116-russia-says-intercepted-over-1-300-ukrainian-drones-in-a-major-attack",
+"published_at": "2026-11-16T14:00:25Z",
+"quote": "Russia, meanwhile, has battered Ukrainian civilian areas with relentless strikes that seek to choke the economy and break public morale, in attacks President Volodymyr Zelensky said were made possible ⁠partly due to restrictions on Ukraine'"
+},
+{
+"url": "https://dronexl.co/2026/11/12/zelensky-starshield-100-mph-cap-returns-spacex-denies",
+"published_at": "2026-11-13T02:04:00Z",
+"quote": "com/starshield-speed-restrictions-return-hampering-efforts-to-intercept-russian-drones-zelensky-says/\">Kyiv Independent</a> the limit was still in place and made Ukraine’s mid-range strike drones easier for Russia to intercept or evade."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -11080,6 +11160,46 @@
 }
 },
 {
+"id": "rel_44970116a28722ad",
+"from": "ent_76aae9f116d88191",
+"to": "ent_2ea283e971c4fe16",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters",
+"published_at": "2026-12-31T23:00:19Z",
+"quote": "The IRIS-T family has grown significantly since 2022, with the ground-launched IRIS-T SLM air defence system becoming one of the most widely supplied systems to Ukraine."
+},
+{
+"url": "https://onalert.gr/eksoplismoi/iris-t-i-oukraniki-aeramyna-enisxyetai-me-akomi-ena-systima-apo-tin-germania/841577",
+"published_at": "2026-12-21T15:00:58Z",
+"quote": "Ukraine’s President Zelenskyy has announced that Germany has delivered another IRIS-T SLM fire unit to Ukraine."
+},
+{
+"url": "https://defence-ua.com/news/jakscho_ukrajina_tsogorich_otrimala_3_zrk_iris_t_slm_to_skilki_sche_rokiv_budut_postachati_tsi_sistemi_ppo_do_zsu-25104.html",
+"published_at": "2026-12-21T14:58:24Z",
+"quote": "Україна отримала 12-тий ЗРК Iris-T SLM, що збільшує арсенал перевірених систем ППО для перехоплення аеродинамічних цілей"
+},
+{
+"url": "https://militarnyi.com/uk/news/ukrayina-otrymala-12-y-zrk-iris-t-vid-nimechchyny",
+"published_at": "2026-12-20T15:17:51Z",
+"quote": "Україна отримала 12-й ЗРК IRIS-T від Німеччини"
+},
+{
+"url": "https://bastion-karpenko.ru/%d0%b3%d0%b5%d1%80%d0%bc%d0%b0%d0%bd%d0%b8%d1%8f-%d0%bf%d0%b5%d1%80%d0%b5%d0%b4%d0%b0%d1%81%d1%82-%d1%83%d0%ba%d1%80%d0%b0%d0%b8%d0%bd%d0%b5-%d0%b7%d0%b5%d0%bd%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%80",
+"published_at": "2026-12-04T09:00:05Z",
+"quote": "ГЕРМАНИЯ ПЕРЕДАСТ УКРАИНЕ ЗЕНИТНЫЕ РАКЕТЫ ДЛЯ СИСТЕМ ПВО IRIS-T SLM"
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_f7aa1ff98f84e331",
 "from": "ent_515b440c75f9b484",
 "to": "ent_57a85c543d9f8a85",
@@ -11600,6 +11720,46 @@
 }
 },
 {
+"id": "rel_161ea00912eaf533",
+"from": "ent_286ac1a705054b05",
+"to": "ent_ba903dccb0560ddb",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "The NATO Support and Procurement Agency has awarded COMLOG, a joint venture between Raytheon and MBDA Deutschland, a €2."
+},
+{
+"url": "https://israeldefense.co.il/en/node/74256",
+"published_at": "2026-12-17T00:00:00Z",
+"quote": "sharing Four European Nations Order Patriot GEM-T Interceptors Procured under the Sky Shield initiative, the missiles will be manufactured by Raytheon and MBDA at a facility in Schrobenhausen, Germany."
+},
+{
+"url": "https://defensedaily.com/rtx-and-mbda-joint-venture-win-2-7-billion-for-nato-patriot-interceptors/international",
+"published_at": "2026-12-16T22:15:31Z",
+"quote": "67 billion contract to a joint venture of RTX [RTX] and MBDA Deutchland GmbH to deliver Patriot GEM-T interceptors […"
+},
+{
+"url": "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture",
+"published_at": "2026-12-15T15:59:06Z",
+"quote": "7 billion order for Patriot interceptors from RTX, MBDA joint venture"
+},
+{
+"url": "https://overtdefense.com/2026/12/15/germany-approves-e2-4-billion-deal-for-400-patriot-air-defense-missiles",
+"published_at": "2026-12-15T13:00:23Z",
+"quote": "The prime contractor is COMLOG, a joint venture of MBDA Deutschland and Raytheon."
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_54170d1c8b4a9ffb",
 "from": "ent_aef6df32dcce869e",
 "to": "ent_54a6fa8993794d9e",
@@ -11920,43 +12080,83 @@
 }
 },
 {
-"id": "rel_e4ab4ae2fe488187",
-"from": "ent_097574baffc9bef9",
-"to": "ent_f4de600127d3237b",
-"type": "контракт",
+"id": "rel_593bbf56eb10226a",
+"from": "ent_3178a1a609edac4f",
+"to": "ent_78f1ace85264a541",
+"type": "должность",
 "event_date": null,
 "evidence_count": 5,
 "evidence": [
 {
-"url": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters",
-"published_at": "2026-12-24T14:00:51Z",
-"quote": "Sweden ordered 60 of the larger Gripen E in 2013, and Brazil, which builds part of its fleet locally, has just signed for a further 16 of the newer model."
+"url": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet",
+"published_at": "2026-12-31T22:00:58Z",
+"quote": "Micael Johansson, President and CEO of Saab, said: “This contract amendment deepens Saab’s strategic partnership with Brazil and significantly expands Brazil’s Gripen fleet, enhancing its long-term air power capabilities."
 },
 {
 "url": "https://c4defence.com/en/brazil-orders-16-additional-gripen-e-fighters",
 "published_at": "2026-12-22T14:05:59Z",
-"quote": "Brazil Orders 16 Additional Gripen E Fighters"
-},
-{
-"url": "https://defence24.com/industry/good-news-for-the-gripen-brazil-is-buying-more-fighter-jets",
-"published_at": "2026-12-21T18:00:02Z",
-"quote": "After years of deliberation, Brazil has decided to buy 16 additional Gripen fighter jets, all of them ordered in the single-seat E configuration."
+"quote": "Strategic Partnership Strengthens Saab President and CEO Micael Johansson stated that the contract amendment strengthened Saab’s strategic partnership with Brazil, noting that the expansion of Brazil’s Gripen fleet enhanced the country’s lo"
 },
 {
 "url": "https://overtdefense.com/2026/12/21/brazil-signs-order-for-16-more-gripen-es",
 "published_at": "2026-12-21T13:00:18Z",
-"quote": "Brazil Signs Order For 16 More Gripen Es"
+"quote": "The first prototype Gripen E in a partially assembled state in 2016 (Saab) “This contract amendment deepens Saab’s strategic partnership with Brazil and significantly expands Brazil’s Gripen fleet, enhancing its long-term air power capabili"
 },
 {
 "url": "https://theaviationist.com/2026/12/19/brazil-orders-16-more-gripen-e-fighters",
 "published_at": "2026-12-19T14:36:05Z",
-"quote": "Brazil Orders 16 More Gripen E Fighters"
+"quote": "The intent to produce 16 additional fighters for the Brazilian Air Force reflects the expertise and industrial capabilities developed over the past decade, while further strengthening Brazil’s aerospace and defense industry.” Micael Johanss"
+},
+{
+"url": "https://aerotime.aero/articles/brazil-orders-16-more-saab-gripen-e-fighters",
+"published_at": "2026-12-18T14:02:47Z",
+"quote": "“This contract amendment deepens Saab’s strategic partnership with Brazil and significantly expands Brazil’s Gripen fleet, enhancing its long-term air power capabilities,” said Micael Johansson, President and CEO of Saab."
 }
 ],
 "sentiment": {
-"score_pm1": 0.3,
+"score_pm1": 0.5,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_169b5ca5c77a5365",
+"from": "ent_78f1ace85264a541",
+"to": "ent_f4de600127d3237b",
+"type": "разработка",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet",
+"published_at": "2026-12-31T22:00:58Z",
+"quote": "The two-seat Gripen F was developed jointly by Saab and Brazilian industry as part of the original agreement, and Brazilian engineers have worked on the programme at Saab’s facilities in Linköping as well as in Brazil."
+},
+{
+"url": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters",
+"published_at": "2026-12-24T14:00:51Z",
+"quote": "1 billion of further Gripen C/D development from Saab, including weapons integration preparations and more radar systems, according to the company ."
+},
+{
+"url": "https://overtdefense.com/2026/12/21/brazil-signs-order-for-16-more-gripen-es",
+"published_at": "2026-12-21T13:00:18Z",
+"quote": "Saab describes the Gripen F as being co-developed by the Swedish firm with the Brazilian Air Force and Brazilian industry, as part of its industrial cooperation plans for the Brazilian Gripen purchase."
+},
+{
+"url": "https://edrmagazine.eu/saab-receives-order-for-further-development-of-gripen-c-d",
+"published_at": "2026-12-21T09:27:34Z",
+"quote": "The order forms part of the ongoing efforts to further develop and strengthen Gripen C/D’s capabilities photo courtesy Saab The post Saab receives order for further development of Gripen C/D appeared first on EDR Magazine ."
+},
+{
+"url": "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
+"published_at": "2026-12-18T16:11:51Z",
+"quote": "Окрім цього, під час офіційних заходів Saab продемонструвала Жозе Мусіо перший літак Gripen F — двомісну версію винищувача, яку розробили спеціально з урахуванням вимог бразильських Повітряних сил."
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -12220,6 +12420,41 @@
 }
 },
 {
+"id": "rel_b975c88ee3978ff8",
+"from": "ent_7c6e825e936897ed",
+"to": "ent_ff878af017a8077e",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://foxnews.com/us/tucson-f-16-ground-crash-taiwan-jets-train-us-codes-washington-gains",
+"published_at": "2026-12-31T22:00:00Z",
+"quote": "Taiwan's existing Block 20 aircraft have been upgraded to the F-16V configuration, while the island continues receiving its order of 66 newly built Block 70 fighter jets."
+},
+{
+"url": "https://fakti.bg/world/1112745-taivan-poluchi-oshte-f-16-a-brazilia-kupi-16-gripen",
+"published_at": "2026-12-18T21:39:23Z",
+"quote": "В Тайван основният въпрос остава наваксването на изостаналите доставки на американските F-16V, докато Бразилия разширява вече действаща програма за Gripen с нов договор и по-дълъг производствен хоризонт."
+},
+{
+"url": "https://bmpd.livejournal.com/5011646.html",
+"published_at": "2026-10-06T20:09:50Z",
+"quote": "В 2018 году Тайвань запросил у администрации Дональда Трампа уже 66 истребителей последней модификации F-16V Block 70 (и плюс шесть таких дополнительных машин для замены эксплуатационных потерь тайваньского парка истребителей F-16 в последн"
+},
+{
+"url": "https://defensenews.com/global/asia-pacific/2026/10/02/taiwans-first-two-f-16v-fighter-jets-arrive-to-bolster-defenses-against-china",
+"published_at": "2026-10-02T14:15:53Z",
+"quote": "TAITUNG, Taiwan — The first two of a batch of 66 new F-16V Block 70 fighter jets ordered in 2019 arrived in Taiwan on Friday after months of delays, helping to strengthen an air force that has to scramble almost daily to shadow China’s mili"
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_3d12f6183620f8b4",
 "from": "ent_ebcab0b315957eba",
 "to": "ent_868a15ba4aeb446a",
@@ -12250,6 +12485,41 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_6616e69bcf13a620",
+"from": "ent_c4d02534cbe847ba",
+"to": "ent_14d1757585b55c53",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "Air Force contract, according to SpaceX, and the service runs on Starlink’s constellation of more than 11,000 satellites."
+},
+{
+"url": "https://c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "Air Force contract, according to SpaceX, and the service runs on Starlink’s constellation of more than 11,000 satellites."
+},
+{
+"url": "https://aerotime.aero/articles/iran-spacexs-starlink-attacks-us-forces",
+"published_at": "2026-11-29T13:18:05Z",
+"quote": "82 billion order for 15 more KC-46 tankers The post Iran used SpaceX’s Starlink to launch attacks against US forces: Washington Post appeared first on AeroTime ."
+},
+{
+"url": "https://overtdefense.com/2026/11/12/ukraine-says-starshield-drone-speed-limits-have-returned",
+"published_at": "2026-11-12T14:00:03Z",
+"quote": "After the end of the October disruption, SpaceX CEO Elon Musk accused Ukraine of having “violated Starlink terms of service” by using civilian Starlink terminals in drones, but insisted that the Starshield disruption had been ordered by the"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -12950,6 +13220,41 @@
 ],
 "sentiment": {
 "score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_614a2ac6a42b511b",
+"from": "ent_cc536968c15118bb",
+"to": "ent_86a408b5b14fa5a6",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "9 billion contract to produce new truck-mounted Patriot fire units for Germany, according to the company, and Lockheed Martin’s seeker test for its PAC-3 Edge interceptor."
+},
+{
+"url": "https://dronexl.co/2026/11/24/pentagon-gm-ford-magna-drone-motors-parts-talks",
+"published_at": "2026-11-24T15:14:00Z",
+"quote": "<strong>Lockheed Martin</strong> and GM Defense signed a contract on August 6 for housing components for the PAC-3 MSE Patriot interceptor, and <a href=\"https://news."
+},
+{
+"url": "https://c4defence.com/en/pac-3-mse-rocket-motor-order",
+"published_at": "2026-11-22T14:10:28Z",
+"quote": "The multi-year order, which forms part of the agreements totalling $3 billion announced in August, covers the production of solid rocket motors and ignition safety devices used in PAC-3 MSE interceptor missiles manufactured by Lockheed Mart"
+},
+{
+"url": "https://defensedaily.com/northrop-grumman-nabs-1-6-billion-lockheed-martin-order-for-pac-3-mse-propulsion/weapons",
+"published_at": "2026-11-16T21:27:40Z",
+"quote": "6 Billion Lockheed Martin Order For PAC-3 MSE Propulsion"
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
 "score_pm2": 1,
 "label": "умеренно позитивный"
 }
@@ -14600,41 +14905,6 @@
 }
 },
 {
-"id": "rel_44970116a28722ad",
-"from": "ent_76aae9f116d88191",
-"to": "ent_2ea283e971c4fe16",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://onalert.gr/eksoplismoi/iris-t-i-oukraniki-aeramyna-enisxyetai-me-akomi-ena-systima-apo-tin-germania/841577",
-"published_at": "2026-12-21T15:00:58Z",
-"quote": "Ukraine’s President Zelenskyy has announced that Germany has delivered another IRIS-T SLM fire unit to Ukraine."
-},
-{
-"url": "https://defence-ua.com/news/jakscho_ukrajina_tsogorich_otrimala_3_zrk_iris_t_slm_to_skilki_sche_rokiv_budut_postachati_tsi_sistemi_ppo_do_zsu-25104.html",
-"published_at": "2026-12-21T14:58:24Z",
-"quote": "Україна отримала 12-тий ЗРК Iris-T SLM, що збільшує арсенал перевірених систем ППО для перехоплення аеродинамічних цілей"
-},
-{
-"url": "https://militarnyi.com/uk/news/ukrayina-otrymala-12-y-zrk-iris-t-vid-nimechchyny",
-"published_at": "2026-12-20T15:17:51Z",
-"quote": "Україна отримала 12-й ЗРК IRIS-T від Німеччини"
-},
-{
-"url": "https://bastion-karpenko.ru/%d0%b3%d0%b5%d1%80%d0%bc%d0%b0%d0%bd%d0%b8%d1%8f-%d0%bf%d0%b5%d1%80%d0%b5%d0%b4%d0%b0%d1%81%d1%82-%d1%83%d0%ba%d1%80%d0%b0%d0%b8%d0%bd%d0%b5-%d0%b7%d0%b5%d0%bd%d0%b8%d1%82%d0%bd%d1%8b%d0%b5-%d1%80",
-"published_at": "2026-12-04T09:00:05Z",
-"quote": "ГЕРМАНИЯ ПЕРЕДАСТ УКРАИНЕ ЗЕНИТНЫЕ РАКЕТЫ ДЛЯ СИСТЕМ ПВО IRIS-T SLM"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_3cbe7dea1dc424fa",
 "from": "ent_868a15ba4aeb446a",
 "to": "ent_7c4278bb1c2365e3",
@@ -15017,41 +15287,6 @@
 "score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_161ea00912eaf533",
-"from": "ent_286ac1a705054b05",
-"to": "ent_ba903dccb0560ddb",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://israeldefense.co.il/en/node/74256",
-"published_at": "2026-12-17T00:00:00Z",
-"quote": "sharing Four European Nations Order Patriot GEM-T Interceptors Procured under the Sky Shield initiative, the missiles will be manufactured by Raytheon and MBDA at a facility in Schrobenhausen, Germany."
-},
-{
-"url": "https://defensedaily.com/rtx-and-mbda-joint-venture-win-2-7-billion-for-nato-patriot-interceptors/international",
-"published_at": "2026-12-16T22:15:31Z",
-"quote": "67 billion contract to a joint venture of RTX [RTX] and MBDA Deutchland GmbH to deliver Patriot GEM-T interceptors […"
-},
-{
-"url": "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture",
-"published_at": "2026-12-15T15:59:06Z",
-"quote": "7 billion order for Patriot interceptors from RTX, MBDA joint venture"
-},
-{
-"url": "https://overtdefense.com/2026/12/15/germany-approves-e2-4-billion-deal-for-400-patriot-air-defense-missiles",
-"published_at": "2026-12-15T13:00:23Z",
-"quote": "The prime contractor is COMLOG, a joint venture of MBDA Deutschland and Raytheon."
-}
-],
-"sentiment": {
-"score_pm1": 0.4,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -15440,41 +15675,6 @@
 }
 },
 {
-"id": "rel_593bbf56eb10226a",
-"from": "ent_3178a1a609edac4f",
-"to": "ent_78f1ace85264a541",
-"type": "должность",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://c4defence.com/en/brazil-orders-16-additional-gripen-e-fighters",
-"published_at": "2026-12-22T14:05:59Z",
-"quote": "Strategic Partnership Strengthens Saab President and CEO Micael Johansson stated that the contract amendment strengthened Saab’s strategic partnership with Brazil, noting that the expansion of Brazil’s Gripen fleet enhanced the country’s lo"
-},
-{
-"url": "https://overtdefense.com/2026/12/21/brazil-signs-order-for-16-more-gripen-es",
-"published_at": "2026-12-21T13:00:18Z",
-"quote": "The first prototype Gripen E in a partially assembled state in 2016 (Saab) “This contract amendment deepens Saab’s strategic partnership with Brazil and significantly expands Brazil’s Gripen fleet, enhancing its long-term air power capabili"
-},
-{
-"url": "https://theaviationist.com/2026/12/19/brazil-orders-16-more-gripen-e-fighters",
-"published_at": "2026-12-19T14:36:05Z",
-"quote": "The intent to produce 16 additional fighters for the Brazilian Air Force reflects the expertise and industrial capabilities developed over the past decade, while further strengthening Brazil’s aerospace and defense industry.” Micael Johanss"
-},
-{
-"url": "https://aerotime.aero/articles/brazil-orders-16-more-saab-gripen-e-fighters",
-"published_at": "2026-12-18T14:02:47Z",
-"quote": "“This contract amendment deepens Saab’s strategic partnership with Brazil and significantly expands Brazil’s Gripen fleet, enhancing its long-term air power capabilities,” said Micael Johansson, President and CEO of Saab."
-}
-],
-"sentiment": {
-"score_pm1": 0.5,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_8e10462443973a5d",
 "from": "ent_740f46e4ee27b6b6",
 "to": "ent_28fea1c77915c37a",
@@ -15507,41 +15707,6 @@
 "score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_169b5ca5c77a5365",
-"from": "ent_78f1ace85264a541",
-"to": "ent_f4de600127d3237b",
-"type": "разработка",
-"event_date": null,
-"evidence_count": 4,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters",
-"published_at": "2026-12-24T14:00:51Z",
-"quote": "1 billion of further Gripen C/D development from Saab, including weapons integration preparations and more radar systems, according to the company ."
-},
-{
-"url": "https://overtdefense.com/2026/12/21/brazil-signs-order-for-16-more-gripen-es",
-"published_at": "2026-12-21T13:00:18Z",
-"quote": "Saab describes the Gripen F as being co-developed by the Swedish firm with the Brazilian Air Force and Brazilian industry, as part of its industrial cooperation plans for the Brazilian Gripen purchase."
-},
-{
-"url": "https://edrmagazine.eu/saab-receives-order-for-further-development-of-gripen-c-d",
-"published_at": "2026-12-21T09:27:34Z",
-"quote": "The order forms part of the ongoing efforts to further develop and strengthen Gripen C/D’s capabilities photo courtesy Saab The post Saab receives order for further development of Gripen C/D appeared first on EDR Magazine ."
-},
-{
-"url": "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
-"published_at": "2026-12-18T16:11:51Z",
-"quote": "Окрім цього, під час офіційних заходів Saab продемонструвала Жозе Мусіо перший літак Gripen F — двомісну версію винищувача, яку розробили спеціально з урахуванням вимог бразильських Повітряних сил."
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -15612,6 +15777,41 @@
 "score_pm1": 0.5,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_441d3d771ad42964",
+"from": "ent_78f1ace85264a541",
+"to": "ent_097574baffc9bef9",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet",
+"published_at": "2026-12-31T22:00:58Z",
+"quote": "The programme includes extensive technology transfer, with Embraer responsible for final assembly of Brazilian aircraft at its site in Gavião Peixoto in São Paulo state, where a production line for the type was opened in 2023, according to "
+},
+{
+"url": "https://c4defence.com/en/brazil-orders-16-additional-gripen-e-fighters",
+"published_at": "2026-12-22T14:05:59Z",
+"quote": "Under the agreement, which strengthens the strategic partnership between Saab and Brazil, deliveries will continue until 2036."
+},
+{
+"url": "https://vpk.name/news/1181666_saab_postavit_dopolnitelnye_istrebiteli_gripen_vvs_brazilii.html",
+"published_at": "2026-12-21T21:00:01Z",
+"quote": "Saab поставит дополнительные истребители Gripen ВВС Бразилии"
+},
+{
+"url": "https://airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab",
+"published_at": "2026-12-21T15:23:28Z",
+"quote": "Saab has signed a contract amendment with the Brazilian Federal Government to supply 16 additional Gripen E single-seat fighter aircraft in a deal worth approximately Skr22."
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -16045,36 +16245,6 @@
 }
 },
 {
-"id": "rel_b975c88ee3978ff8",
-"from": "ent_7c6e825e936897ed",
-"to": "ent_ff878af017a8077e",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://fakti.bg/world/1112745-taivan-poluchi-oshte-f-16-a-brazilia-kupi-16-gripen",
-"published_at": "2026-12-18T21:39:23Z",
-"quote": "В Тайван основният въпрос остава наваксването на изостаналите доставки на американските F-16V, докато Бразилия разширява вече действаща програма за Gripen с нов договор и по-дълъг производствен хоризонт."
-},
-{
-"url": "https://bmpd.livejournal.com/5011646.html",
-"published_at": "2026-10-06T20:09:50Z",
-"quote": "В 2018 году Тайвань запросил у администрации Дональда Трампа уже 66 истребителей последней модификации F-16V Block 70 (и плюс шесть таких дополнительных машин для замены эксплуатационных потерь тайваньского парка истребителей F-16 в последн"
-},
-{
-"url": "https://defensenews.com/global/asia-pacific/2026/10/02/taiwans-first-two-f-16v-fighter-jets-arrive-to-bolster-defenses-against-china",
-"published_at": "2026-10-02T14:15:53Z",
-"quote": "TAITUNG, Taiwan — The first two of a batch of 66 new F-16V Block 70 fighter jets ordered in 2019 arrived in Taiwan on Friday after months of delays, helping to strengthen an air force that has to scramble almost daily to shadow China’s mili"
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_be705171de6f4ebe",
 "from": "ent_b0bba4c8f275ffd0",
 "to": "ent_7c4278bb1c2365e3",
@@ -16366,36 +16536,6 @@
 "url": "https://armyrecognition.com/news/aerospace-news/2026/u-s-b-21-raider-demonstrates-strike-capability-as-future-backbone-of-u-s-air-force-bomber-fleet",
 "published_at": "2026-11-13T16:52:18Z",
 "quote": "B-21 Raider Demonstrates Strike Capability as Future Backbone of U."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_2372d8d545627a3a",
-"from": "ent_ea737724a72411d4",
-"to": "ent_28fea1c77915c37a",
-"type": "применение",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://focus.ua/voennye-novosti/779900-ugrozy-rf-v-adres-ilona-maska-kreml-mog-sdelat-sputniki-starlink-mishenyami",
-"published_at": "2026-12-30T08:49:15Z",
-"quote": "По оценке издания, именно военная зашифрованная версия сервиса сыграла ключевую роль на фронте: \"Сервис Starshield от SpaceX — военная зашифрованная версия спутникового интернет-сервиса Starlink – помог украинцам провести в этом году очень "
-},
-{
-"url": "https://france24.com/en/video/20261116-russia-says-intercepted-over-1-300-ukrainian-drones-in-a-major-attack",
-"published_at": "2026-11-16T14:00:25Z",
-"quote": "Russia, meanwhile, has battered Ukrainian civilian areas with relentless strikes that seek to choke the economy and break public morale, in attacks President Volodymyr Zelensky said were made possible ⁠partly due to restrictions on Ukraine'"
-},
-{
-"url": "https://dronexl.co/2026/11/12/zelensky-starshield-100-mph-cap-returns-spacex-denies",
-"published_at": "2026-11-13T02:04:00Z",
-"quote": "com/starshield-speed-restrictions-return-hampering-efforts-to-intercept-russian-drones-zelensky-says/\">Kyiv Independent</a> the limit was still in place and made Ukraine’s mid-range strike drones easier for Russia to intercept or evade."
 }
 ],
 "sentiment": {
@@ -17275,36 +17415,6 @@
 }
 },
 {
-"id": "rel_614a2ac6a42b511b",
-"from": "ent_cc536968c15118bb",
-"to": "ent_86a408b5b14fa5a6",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://dronexl.co/2026/11/24/pentagon-gm-ford-magna-drone-motors-parts-talks",
-"published_at": "2026-11-24T15:14:00Z",
-"quote": "<strong>Lockheed Martin</strong> and GM Defense signed a contract on August 6 for housing components for the PAC-3 MSE Patriot interceptor, and <a href=\"https://news."
-},
-{
-"url": "https://c4defence.com/en/pac-3-mse-rocket-motor-order",
-"published_at": "2026-11-22T14:10:28Z",
-"quote": "The multi-year order, which forms part of the agreements totalling $3 billion announced in August, covers the production of solid rocket motors and ignition safety devices used in PAC-3 MSE interceptor missiles manufactured by Lockheed Mart"
-},
-{
-"url": "https://defensedaily.com/northrop-grumman-nabs-1-6-billion-lockheed-martin-order-for-pac-3-mse-propulsion/weapons",
-"published_at": "2026-11-16T21:27:40Z",
-"quote": "6 Billion Lockheed Martin Order For PAC-3 MSE Propulsion"
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_ccc07d3aaa83e693",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_8f23924900ea30f8",
@@ -17605,6 +17715,36 @@
 }
 },
 {
+"id": "rel_c21729fa75cc4351",
+"from": "ent_e50e9b8e1c289c1d",
+"to": "ent_422593a4ae9bc429",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://armadainternational.com/2027/01/germany-orders-israeli-extra-rockets-for-europuls-foc",
+"published_at": "2027-01-01T01:24:16Z",
+"quote": "The project has two parts: first, a government-to-government agreement between the Israeli and German defence ministries with Elbit supplies training rockets and EXTRA missiles."
+},
+{
+"url": "https://israeldefense.co.il/en/node/73000",
+"published_at": "2026-11-19T00:00:00Z",
+"quote": "IsraelDefense has learned that Elbit Systems, operating through its subsidiary Elbit Systems Deutschland, has been selected to supply the German Armed Forces (Bundeswehr) with passive location systems designed to identify the origin of arti"
+},
+{
+"url": "https://aerotime.aero/articles/romania-first-modernized-iar-99-trainers-f-16",
+"published_at": "2026-11-17T15:40:47Z",
+"quote": "The company contracted Israel’s Elbit Systems to supply avionics for the modernization program."
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_afb6ffa627550edd",
 "from": "ent_d2e22355d8368901",
 "to": "ent_9a78ce074ce78826",
@@ -17782,6 +17922,36 @@
 "score_pm1": -0.4,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_864800eead95a06f",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_fb9d115f2c2a9a7b",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "The post NATO agency orders Patriot interceptors for four Allies first appeared on UK Defence Journal ."
+},
+{
+"url": "https://ukdefencejournal.org.uk/four-allies-order-patriot-gem-t-missiles-through-nato",
+"published_at": "2026-12-23T13:00:34Z",
+"quote": "The post Four allies order Patriot GEM-T missiles through NATO first appeared on UK Defence Journal ."
+},
+{
+"url": "https://ukdefencejournal.org.uk/nato-counter-drone-marketplace-offers-24-hour-contracts",
+"published_at": "2026-11-18T14:15:56Z",
+"quote": "The post NATO counter-drone marketplace offers 24-hour contracts first appeared on UK Defence Journal ."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -18565,6 +18735,36 @@
 }
 },
 {
+"id": "rel_3c9cdf6787262a7b",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_28fea1c77915c37a",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "military official confirmed that China tested a weapon in orbit and German media reported that NATO intelligence services believe Russia intends to launch a nuclear-armed satellite this year after denying in 2024 that it was developing such"
+},
+{
+"url": "https://c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "military official confirmed that China tested a weapon in orbit and German media reported that NATO intelligence services believe Russia intends to launch a nuclear-armed satellite this year after denying in 2024 that it was developing such"
+},
+{
+"url": "https://theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya",
+"published_at": "2026-11-23T11:42:51Z",
+"quote": "com/world/live/2026/nov/23/russia-ukraine-war-zelenskyy-libya-benghazi-drone-attack-ship-merkury-un-nato-europe-latest-news-updates\">Europe live – latest updates</a></p></li></ul><p>Ukraine has confirmed it deployed naval drones in <a href="
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_eab126348bab2a21",
 "from": "ent_86a408b5b14fa5a6",
 "to": "ent_b677547c4bb180c5",
@@ -19036,6 +19236,36 @@
 "url": "https://focus.ua/voennye-novosti/776030-oruzhie-dlya-ukrainy-amerikanskiy-general-prizval-peredat-ukraine-50-60-istrebiteley-ssha",
 "published_at": "2026-11-25T13:20:19Z",
 "quote": "2026 в 15:20 154 Генерал-лейтенант ВВС США считает, что Америка должна передать Украине самолеты F-15C/D | Фото: \"Википедия\" Генерал-лейтенант Военно-воздушных сил США в отставке Дэвид Дептула считает, что необходимо \"оснастить и передать У"
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_0d6de39b6a79b0ee",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_461f895cd3ecdc32",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "military official confirmed that China tested a weapon in orbit and German media reported that NATO intelligence services believe Russia intends to launch a nuclear-armed satellite this year after denying in 2024 that it was developing such"
+},
+{
+"url": "https://c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "military official confirmed that China tested a weapon in orbit and German media reported that NATO intelligence services believe Russia intends to launch a nuclear-armed satellite this year after denying in 2024 that it was developing such"
+},
+{
+"url": "https://defenseromania.ro/drone-si-tehnologii-emergentearmata-germana-trece-la-drone-kamikaze-pentru-a-opri-o-posibila-ofensiva-a-tancurilor-rusesti-primul-exercitiu-real-in-lituania-a-inclus-si-un-incident-652569.html",
+"published_at": "2026-11-25T16:38:00Z",
+"quote": "Armata germană a desfășurat primul său exercițiu tactic cu drone de atac în care a simulat lovirea unei coloane de tancuri rusești aflate în ofensivă, confirmând o reorientare clară a pregătirii Bundeswehr-ului pentru un eventual conflict p"
 }
 ],
 "sentiment": {
@@ -21775,6 +22005,36 @@
 }
 },
 {
+"id": "rel_30b4f048dc74b9ea",
+"from": "ent_286ac1a705054b05",
+"to": "ent_cd3c86a3a1af0b40",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "The NATO Support and Procurement Agency has awarded COMLOG, a joint venture between Raytheon and MBDA Deutschland, a €2."
+},
+{
+"url": "https://israeldefense.co.il/en/node/74256",
+"published_at": "2026-12-17T00:00:00Z",
+"quote": "Dan Arkin | 17/12/2026 Photo: MSgt Jeffrey Grossi / via DVIDS Four European nations have ordered advanced Patriot GEM-T interceptors from a joint venture between Raytheon and MBDA, with NATO…"
+},
+{
+"url": "https://defence-blog.com/nato-agency-orders-2-67b-in-patriot-missiles-for-four-allies",
+"published_at": "2026-12-15T12:21:14Z",
+"quote": "The NATO Support and Procurement Agency awarded the contract to COMLOG, an equally owned joint venture between Raytheon, an RTX business, and the […"
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_9cc4d8a27b1f7358",
 "from": "ent_15f8eb5484169610",
 "to": "ent_88b9583e076cfd82",
@@ -22375,6 +22635,36 @@
 }
 },
 {
+"id": "rel_102e7a4c6e3bfa7e",
+"from": "ent_1af8e80224936974",
+"to": "ent_c75a2b13c407ffbe",
+"type": "должность",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://fakti.bg/world/1116411-zelenski-i-irlandia-obsadiha-sporazumenie-za-dronove",
+"published_at": "2026-12-31T20:30:51Z",
+"quote": "Президентът на Украйна Владимир Зеленски и ирландският премиер Михол Мартин са обсъдили възможността за сключване на споразумение за сътрудничество в сферата на дроновете."
+},
+{
+"url": "https://fakti.bg/world/1108069-dron-rani-petima-krai-kolednata-elha-v-zaporojie",
+"published_at": "2026-12-05T12:55:07Z",
+"quote": "Президентът на Украйна Володимир Зеленски съобщи, че дронът е ударил в близост до хората, които са били край елхата. „Известно е за петима пострадали, сред тях две деца: двегодишно момиче и неговият брат, който още няма една година“, заяви "
+},
+{
+"url": "https://offnews.bg/sviat/obrat-vav-vojnata-ukrajna-demonstrira-obsega-na-dronovete-si-s-udarit-879138.html",
+"published_at": "2026-11-24T09:24:02Z",
+"quote": "Украинските удари по руски кораби и хеликоптер край бреговете на Либия, потвърдени вчера от президента на Украйна Володимир Зеленски, са сред основните теми на западния печат."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_56ae16e5ccb8d622",
 "from": "ent_fa323d4f8a738909",
 "to": "ent_41767653bfd25859",
@@ -22430,6 +22720,36 @@
 ],
 "sentiment": {
 "score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_ffbd5b80fef950a9",
+"from": "ent_ba903dccb0560ddb",
+"to": "ent_cd3c86a3a1af0b40",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "The NATO Support and Procurement Agency has awarded COMLOG, a joint venture between Raytheon and MBDA Deutschland, a €2."
+},
+{
+"url": "https://edrmagazine.eu/occar-awards-eurosam-a-new-order-to-further-equip-the-danish-armed-forces-with-samp-t-ng-long-range-air-and-missile-defence-systems",
+"published_at": "2026-12-21T09:07:45Z",
+"quote": "I would like to take the opportunity of this order to assure again the Danish armed forces of the complete commitment of eurosam team to provide, together with MBDA and Thales, this strategic capability contributing not only to protect the "
+},
+{
+"url": "https://israeldefense.co.il/en/node/74256",
+"published_at": "2026-12-17T00:00:00Z",
+"quote": "Dan Arkin | 17/12/2026 Photo: MSgt Jeffrey Grossi / via DVIDS Four European nations have ordered advanced Patriot GEM-T interceptors from a joint venture between Raytheon and MBDA, with NATO…"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
 }
@@ -22795,6 +23115,36 @@
 }
 },
 {
+"id": "rel_9b148bcafde6c587",
+"from": "ent_d2b94781544e4aeb",
+"to": "ent_2ea283e971c4fe16",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters",
+"published_at": "2026-12-31T23:00:19Z",
+"quote": "The Czech Republic has signed a contract with Diehl Defence to procure the IRIS-T air-to-air missile for the Czech Air Force’s JAS 39 Gripen fighters, according to the company ."
+},
+{
+"url": "https://militarnyi.com/uk/news/shveytsariia-posylytsia-dvoma-dodatkovymy-kompleksamy-ppo-iris-t-slm",
+"published_at": "2026-12-21T17:50:02Z",
+"quote": "Швейцарія підписала контракти на закупівлю двох додаткових вогневих підрозділів зенітного ракетного комплексу IRIS-T SLM німецької компанії Diehl Defence."
+},
+{
+"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
+"published_at": "2026-12-18T17:12:24Z",
+"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_217b56cc18e5d177",
 "from": "ent_28fea1c77915c37a",
 "to": "ent_14d1757585b55c53",
@@ -22996,36 +23346,6 @@
 "url": "https://edrmagazine.eu/patria-to-supply-infantry-fighting-vehicles-to-the-finnish-defence-forces-in-partnership-with-bae-systems",
 "published_at": "2026-12-21T17:33:02Z",
 "quote": "Patria to supply infantry fighting vehicles to the Finnish Defence Forces in partnership with BAE Systems"
-}
-],
-"sentiment": {
-"score_pm1": 0.2,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_441d3d771ad42964",
-"from": "ent_78f1ace85264a541",
-"to": "ent_097574baffc9bef9",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 3,
-"evidence": [
-{
-"url": "https://c4defence.com/en/brazil-orders-16-additional-gripen-e-fighters",
-"published_at": "2026-12-22T14:05:59Z",
-"quote": "Under the agreement, which strengthens the strategic partnership between Saab and Brazil, deliveries will continue until 2036."
-},
-{
-"url": "https://vpk.name/news/1181666_saab_postavit_dopolnitelnye_istrebiteli_gripen_vvs_brazilii.html",
-"published_at": "2026-12-21T21:00:01Z",
-"quote": "Saab поставит дополнительные истребители Gripen ВВС Бразилии"
-},
-{
-"url": "https://airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab",
-"published_at": "2026-12-21T15:23:28Z",
-"quote": "Saab has signed a contract amendment with the Brazilian Federal Government to supply 16 additional Gripen E single-seat fighter aircraft in a deal worth approximately Skr22."
 }
 ],
 "sentiment": {
@@ -23296,6 +23616,36 @@
 "url": "https://kyivpost.com/post/93904",
 "published_at": "2026-12-25T06:37:00Z",
 "quote": "US President Donald Trump has announced at Mar-a-Lago that Washington will help Ukraine obtain Patriot air defense missiles through European NATO allies, with NATO paying for the shipment."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_c55374cda40ff691",
+"from": "ent_c4d02534cbe847ba",
+"to": "ent_76aae9f116d88191",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "SpaceX confirmed last week that it capped Starlink-based connections in Ukraine at 80 mph over unauthorized drone use and said the limit remains in Russian-controlled territory."
+},
+{
+"url": "https://c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "SpaceX confirmed last week that it capped Starlink-based connections in Ukraine at 80 mph over unauthorized drone use and said the limit remains in Russian-controlled territory."
+},
+{
+"url": "https://militarnyi.com/uk/news/zakonodavtsi-ssha-vymahaiut-vid-spacex-poiasnen-shchodo-obmezen-starlink-v-ukrayini",
+"published_at": "2026-12-24T08:04:04Z",
+"quote": "Законодавці США вимагають від SpaceX пояснень щодо обмежень Starlink в Україні Після публічного підтвердження SpaceX обмежень швидкості Starlink в Україні американські законодавці порушили питання про повноваження компанії та роль уряду США"
 }
 ],
 "sentiment": {
@@ -23662,6 +24012,36 @@
 "score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
+}
+},
+{
+"id": "rel_8c6997964efd2ae0",
+"from": "ent_b677547c4bb180c5",
+"to": "ent_31fc8fd80270acae",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/armiia-ssha-otrymala-pershyy-onovlenyy-prototyp-tanka-m1e3-abrams",
+"published_at": "2026-12-31T16:47:55Z",
+"quote": "Армія США отримала перший оновлений прототип танка M1E3 Abrams"
+},
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype",
+"published_at": "2026-12-30T18:49:25Z",
+"quote": "” The first M1 Abrams tanks were delivered to the U."
+},
+{
+"url": "https://defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype",
+"published_at": "2026-12-30T18:49:25Z",
+"quote": "” The first M1 Abrams tanks were delivered to the U."
+}
+],
+"sentiment": {
+"score_pm1": 0.2,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -24295,31 +24675,6 @@
 ],
 "sentiment": {
 "score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_6616e69bcf13a620",
-"from": "ent_c4d02534cbe847ba",
-"to": "ent_14d1757585b55c53",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/iran-spacexs-starlink-attacks-us-forces",
-"published_at": "2026-11-29T13:18:05Z",
-"quote": "82 billion order for 15 more KC-46 tankers The post Iran used SpaceX’s Starlink to launch attacks against US forces: Washington Post appeared first on AeroTime ."
-},
-{
-"url": "https://overtdefense.com/2026/11/12/ukraine-says-starshield-drone-speed-limits-have-returned",
-"published_at": "2026-11-12T14:00:03Z",
-"quote": "After the end of the October disruption, SpaceX CEO Elon Musk accused Ukraine of having “violated Starlink terms of service” by using civilian Starlink terminals in drones, but insisted that the Starshield disruption had been ordered by the"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -26925,31 +27280,6 @@
 }
 },
 {
-"id": "rel_c21729fa75cc4351",
-"from": "ent_e50e9b8e1c289c1d",
-"to": "ent_422593a4ae9bc429",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://israeldefense.co.il/en/node/73000",
-"published_at": "2026-11-19T00:00:00Z",
-"quote": "IsraelDefense has learned that Elbit Systems, operating through its subsidiary Elbit Systems Deutschland, has been selected to supply the German Armed Forces (Bundeswehr) with passive location systems designed to identify the origin of arti"
-},
-{
-"url": "https://aerotime.aero/articles/romania-first-modernized-iar-99-trainers-f-16",
-"published_at": "2026-11-17T15:40:47Z",
-"quote": "The company contracted Israel’s Elbit Systems to supply avionics for the modernization program."
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_1e9f58bf57e2e987",
 "from": "ent_d54ac6fc23eb6450",
 "to": "ent_ff878af017a8077e",
@@ -27372,31 +27702,6 @@
 "score_pm1": -0.1,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_864800eead95a06f",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_fb9d115f2c2a9a7b",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/four-allies-order-patriot-gem-t-missiles-through-nato",
-"published_at": "2026-12-23T13:00:34Z",
-"quote": "The post Four allies order Patriot GEM-T missiles through NATO first appeared on UK Defence Journal ."
-},
-{
-"url": "https://ukdefencejournal.org.uk/nato-counter-drone-marketplace-offers-24-hour-contracts",
-"published_at": "2026-11-18T14:15:56Z",
-"quote": "The post NATO counter-drone marketplace offers 24-hour contracts first appeared on UK Defence Journal ."
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
 }
 },
 {
@@ -30000,6 +30305,31 @@
 }
 },
 {
+"id": "rel_5a50b262e7c55dcc",
+"from": "ent_0cd95a38dd7f8f40",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/na-ukrayinskomu-f-16-pomityly-poznachku-pro-zbyttia-rosiyskoho-su-35",
+"published_at": "2026-12-30T13:28:14Z",
+"quote": "На українському F-16 помітили позначку про збиття російського Су-35"
+},
+{
+"url": "https://rg.ru/2026/11/29/bojcy-vsu-sniali-emocionalno-video-udara-su-34-pod-prikrytiem-su-35.html",
+"published_at": "2026-11-29T15:05:43Z",
+"quote": "Бойцы ВСУ сняли эмоционально видео удара Су-34 под прикрытием Су-35"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_9794f0176e6bd8e4",
 "from": "ent_e8eeb9a25ef30ef7",
 "to": "ent_7c6e825e936897ed",
@@ -31820,6 +32150,31 @@
 ],
 "sentiment": {
 "score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_069a4c5797dbd471",
+"from": "ent_1a1881d433103ad3",
+"to": "ent_88b9583e076cfd82",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://overtdefense.com/2026/12/30/bangladesh-air-force-orders-six-turkish-t129-atak-attack-helicopters",
+"published_at": "2026-12-30T18:00:44Z",
+"quote": "A Turkish Aerospace spokesman said the “delivery timeline is relatively short” and shipments “could begin in the near future."
+},
+{
+"url": "https://israeldefense.co.il/en/node/73720",
+"published_at": "2026-12-07T00:00:00Z",
+"quote": "sharing Turkey's F-35 Return Hinges on Relinquishing S-400, US Reaffirms Washington underscores that federal law bars transferring stealth fighters to Ankara as long as the Russian air defense system remains in its possession."
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
 }
@@ -35025,17 +35380,17 @@
 }
 },
 {
-"id": "rel_30b4f048dc74b9ea",
+"id": "rel_684c82d4693a2fd1",
 "from": "ent_286ac1a705054b05",
-"to": "ent_cd3c86a3a1af0b40",
+"to": "ent_e9549e1a12518b22",
 "type": "контракт",
 "event_date": null,
 "evidence_count": 2,
 "evidence": [
 {
-"url": "https://israeldefense.co.il/en/node/74256",
-"published_at": "2026-12-17T00:00:00Z",
-"quote": "Dan Arkin | 17/12/2026 Photo: MSgt Jeffrey Grossi / via DVIDS Four European nations have ordered advanced Patriot GEM-T interceptors from a joint venture between Raytheon and MBDA, with NATO…"
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "The NATO Support and Procurement Agency has awarded COMLOG, a joint venture between Raytheon and MBDA Deutschland, a €2."
 },
 {
 "url": "https://defence-blog.com/nato-agency-orders-2-67b-in-patriot-missiles-for-four-allies",
@@ -37000,31 +37355,6 @@
 }
 },
 {
-"id": "rel_102e7a4c6e3bfa7e",
-"from": "ent_1af8e80224936974",
-"to": "ent_c75a2b13c407ffbe",
-"type": "должность",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://fakti.bg/world/1108069-dron-rani-petima-krai-kolednata-elha-v-zaporojie",
-"published_at": "2026-12-05T12:55:07Z",
-"quote": "Президентът на Украйна Володимир Зеленски съобщи, че дронът е ударил в близост до хората, които са били край елхата. „Известно е за петима пострадали, сред тях две деца: двегодишно момиче и неговият брат, който още няма една година“, заяви "
-},
-{
-"url": "https://offnews.bg/sviat/obrat-vav-vojnata-ukrajna-demonstrira-obsega-na-dronovete-si-s-udarit-879138.html",
-"published_at": "2026-11-24T09:24:02Z",
-"quote": "Украинските удари по руски кораби и хеликоптер край бреговете на Либия, потвърдени вчера от президента на Украйна Володимир Зеленски, са сред основните теми на западния печат."
-}
-],
-"sentiment": {
-"score_pm1": -0.5,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_a3b5d8bac3b9770b",
 "from": "ent_82e7db2d9eb367cd",
 "to": "ent_cbecc516f76ba895",
@@ -37070,31 +37400,6 @@
 ],
 "sentiment": {
 "score_pm1": 0.5,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_ffbd5b80fef950a9",
-"from": "ent_ba903dccb0560ddb",
-"to": "ent_cd3c86a3a1af0b40",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://edrmagazine.eu/occar-awards-eurosam-a-new-order-to-further-equip-the-danish-armed-forces-with-samp-t-ng-long-range-air-and-missile-defence-systems",
-"published_at": "2026-12-21T09:07:45Z",
-"quote": "I would like to take the opportunity of this order to assure again the Danish armed forces of the complete commitment of eurosam team to provide, together with MBDA and Thales, this strategic capability contributing not only to protect the "
-},
-{
-"url": "https://israeldefense.co.il/en/node/74256",
-"published_at": "2026-12-17T00:00:00Z",
-"quote": "Dan Arkin | 17/12/2026 Photo: MSgt Jeffrey Grossi / via DVIDS Four European nations have ordered advanced Patriot GEM-T interceptors from a joint venture between Raytheon and MBDA, with NATO…"
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
 }
@@ -37800,31 +38105,6 @@
 }
 },
 {
-"id": "rel_9b148bcafde6c587",
-"from": "ent_d2b94781544e4aeb",
-"to": "ent_2ea283e971c4fe16",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://militarnyi.com/uk/news/shveytsariia-posylytsia-dvoma-dodatkovymy-kompleksamy-ppo-iris-t-slm",
-"published_at": "2026-12-21T17:50:02Z",
-"quote": "Швейцарія підписала контракти на закупівлю двох додаткових вогневих підрозділів зенітного ракетного комплексу IRIS-T SLM німецької компанії Diehl Defence."
-},
-{
-"url": "https://calibredefence.co.uk/denmark-expands-sampt-ng-order",
-"published_at": "2026-12-18T17:12:24Z",
-"quote": "Denmark has ordered the IRIS-T from Diehl Defence , VL MICA from MBDA, and NASAMS from Kongsberg to provide its short and medium-range air defence capabilities."
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_fab92e77390ed88e",
 "from": "ent_b13f51a44caf63cf",
 "to": "ent_76aae9f116d88191",
@@ -38200,6 +38480,31 @@
 }
 },
 {
+"id": "rel_53a014b1a80d3c0d",
+"from": "ent_8b6284be6bb3c44c",
+"to": "ent_286ac1a705054b05",
+"type": "должность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "Pete Bata, senior vice president of Global Patriot at Raytheon, said: “As demand for air and missile defense grows across Europe, Patriot continues to deliver the proven capability that allies trust."
+},
+{
+"url": "https://overtdefense.com/2026/12/21/germany-contracts-raytheon-for-new-truck-mounted-patriot-missile-systems",
+"published_at": "2026-12-21T15:00:27Z",
+"quote": "“We are evolving faster than the threat and enhancing the mobility of the world’s most combat-proven air and missile defense system,” said Pete Bata, senior vice president of Global Patriot at Raytheon."
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_b35b99fd1b5bb9c8",
 "from": "ent_78f1ace85264a541",
 "to": "ent_b31f8cec89da9384",
@@ -38397,6 +38702,31 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_248b591a732730bf",
+"from": "ent_f11f0b51e9b8bad0",
+"to": "ent_097574baffc9bef9",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet",
+"published_at": "2026-12-31T22:00:58Z",
+"quote": "The programme includes extensive technology transfer, with Embraer responsible for final assembly of Brazilian aircraft at its site in Gavião Peixoto in São Paulo state, where a production line for the type was opened in 2023, according to "
+},
+{
+"url": "https://aerotime.aero/articles/india-considers-support-program-for-local-regional-aircraft-production-reuters",
+"published_at": "2026-12-22T12:09:51Z",
+"quote": "One of these is Brazilian aircraft maker Embraer, which has been investing in developing its supply chain in India and signed a memorandum of understanding (MoU) with Adani Defence & Aerospace in January 2026, with a view to potentially ass"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -38972,6 +39302,31 @@
 "score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_05e7b20f1d8f40e6",
+"from": "ent_fb9d115f2c2a9a7b",
+"to": "ent_f4de600127d3237b",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet",
+"published_at": "2026-12-31T22:00:58Z",
+"quote": "1 billion deal, as reported by the UK Defence Journal, while Saab signed a contract in June for 16 Gripen E fighters for Ukraine worth around SEK 24."
+},
+{
+"url": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters",
+"published_at": "2026-12-24T14:00:51Z",
+"quote": "The post Sweden orders more upgrades for its older Gripen fighters first appeared on UK Defence Journal ."
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
 }
 },
 {
@@ -39825,6 +40180,56 @@
 }
 },
 {
+"id": "rel_0a9effa099516263",
+"from": "ent_88b9583e076cfd82",
+"to": "ent_641cb4856c1200c1",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://overtdefense.com/2026/12/30/bangladesh-air-force-orders-six-turkish-t129-atak-attack-helicopters",
+"published_at": "2026-12-30T18:00:44Z",
+"quote": "Bangladesh Air Force Orders Six Turkish T129 ATAK Attack Helicopters"
+},
+{
+"url": "https://armyrecognition.com/news/aerospace-news/2026/bangladesh-orders-six-turkish-t129-atak-helicopters-to-establish-dedicated-rotary-wing-strike-capability",
+"published_at": "2026-12-29T12:28:25Z",
+"quote": "Bangladesh Orders Six Turkish T129 ATAK Helicopters to Establish Dedicated Rotary-Wing Strike Capability"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_abf4eed53e2f1c56",
+"from": "ent_5afd501d9791dd5e",
+"to": "ent_c16efff674163671",
+"type": "принадлежность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/american-destroyer-downs-twelve-drones-and-four-missiles",
+"published_at": "2026-12-31T19:10:28Z",
+"quote": "It sailed as part of the Abraham Lincoln Carrier Strike Group under Destroyer Squadron 21, alongside the carrier USS Abraham Lincoln, the destroyers USS Michael Murphy and USS Frank E."
+},
+{
+"url": "https://ukdefencejournal.org.uk/american-warship-downs-twelve-drones-and-four-missiles",
+"published_at": "2026-12-29T13:25:23Z",
+"quote": "It sailed as part of the Abraham Lincoln Carrier Strike Group under Destroyer Squadron 21, alongside the carrier USS Abraham Lincoln, the destroyers USS Michael Murphy and USS Frank E."
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_11efe07efe59b13c",
 "from": "ent_1b2f079aca5fe187",
 "to": "ent_269e37b30183e56f",
@@ -40200,31 +40605,6 @@
 }
 },
 {
-"id": "rel_8c6997964efd2ae0",
-"from": "ent_b677547c4bb180c5",
-"to": "ent_31fc8fd80270acae",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://militarytimes.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype",
-"published_at": "2026-12-30T18:49:25Z",
-"quote": "” The first M1 Abrams tanks were delivered to the U."
-},
-{
-"url": "https://defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype",
-"published_at": "2026-12-30T18:49:25Z",
-"quote": "” The first M1 Abrams tanks were delivered to the U."
-}
-],
-"sentiment": {
-"score_pm1": 0.3,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_5f192b7f60613bb1",
 "from": "ent_72167ac7999f6b9e",
 "to": "ent_c32678e4a0ae4599",
@@ -40250,6 +40630,31 @@
 }
 },
 {
+"id": "rel_784164a3bcce627e",
+"from": "ent_ff878af017a8077e",
+"to": "ent_0cd95a38dd7f8f40",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://militarnyi.com/uk/news/fpv-dron-zi-starlink-povstantsiv-atakuvav-reaktyvnyy-litak-k-8-khunty-u-mianmi",
+"published_at": "2026-12-30T16:43:50Z",
+"quote": "На українському F-16 помітили позначку про збиття російського Су-35"
+},
+{
+"url": "https://militarnyi.com/uk/news/na-ukrayinskomu-f-16-pomityly-poznachku-pro-zbyttia-rosiyskoho-su-35",
+"published_at": "2026-12-30T13:28:14Z",
+"quote": "На українському F-16 помітили позначку про збиття російського Су-35"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_74988f74b0747f36",
 "from": "ent_89e787df8d2c47ff",
 "to": "ent_30330fd44f6a965a",
@@ -40270,6 +40675,81 @@
 ],
 "sentiment": {
 "score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_b3f2f246f5ec163c",
+"from": "ent_c4d02534cbe847ba",
+"to": "ent_28fea1c77915c37a",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "SpaceX confirmed last week that it capped Starlink-based connections in Ukraine at 80 mph over unauthorized drone use and said the limit remains in Russian-controlled territory."
+},
+{
+"url": "https://c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "SpaceX confirmed last week that it capped Starlink-based connections in Ukraine at 80 mph over unauthorized drone use and said the limit remains in Russian-controlled territory."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_9df3f35d076f092b",
+"from": "ent_43015c357a9bf248",
+"to": "ent_28fea1c77915c37a",
+"type": "опровержение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "Kremlin spokesman Dmitry Peskov has denied that Russia had pressured Musk."
+},
+{
+"url": "https://c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "Kremlin spokesman Dmitry Peskov has denied that Russia had pressured Musk."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_d7f40bdaba67f0aa",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_db376d4d7bc4d9da",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://militarytimes.com/industry/techwatch/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "military official confirmed that China tested a weapon in orbit and German media reported that NATO intelligence services believe Russia intends to launch a nuclear-armed satellite this year after denying in 2024 that it was developing such"
+},
+{
+"url": "https://c4isrnet.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
+"published_at": "2026-12-31T17:45:10Z",
+"quote": "military official confirmed that China tested a weapon in orbit and German media reported that NATO intelligence services believe Russia intends to launch a nuclear-armed satellite this year after denying in 2024 that it was developing such"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
 }
@@ -60395,26 +60875,6 @@
 }
 },
 {
-"id": "rel_3c9cdf6787262a7b",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_28fea1c77915c37a",
-"type": "подтверждение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya",
-"published_at": "2026-11-23T11:42:51Z",
-"quote": "com/world/live/2026/nov/23/russia-ukraine-war-zelenskyy-libya-benghazi-drone-attack-ship-merkury-un-nato-europe-latest-news-updates\">Europe live – latest updates</a></p></li></ul><p>Ukraine has confirmed it deployed naval drones in <a href="
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_8bbddc403350281e",
 "from": "ent_cd3c86a3a1af0b40",
 "to": "ent_76aae9f116d88191",
@@ -63858,26 +64318,6 @@
 "id": "rel_93caef0cf6dea8bc",
 "from": "ent_cd3c86a3a1af0b40",
 "to": "ent_7af60e51312772aa",
-"type": "подтверждение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://defenseromania.ro/drone-si-tehnologii-emergentearmata-germana-trece-la-drone-kamikaze-pentru-a-opri-o-posibila-ofensiva-a-tancurilor-rusesti-primul-exercitiu-real-in-lituania-a-inclus-si-un-incident-652569.html",
-"published_at": "2026-11-25T16:38:00Z",
-"quote": "Armata germană a desfășurat primul său exercițiu tactic cu drone de atac în care a simulat lovirea unei coloane de tancuri rusești aflate în ofensivă, confirmând o reorientare clară a pregătirii Bundeswehr-ului pentru un eventual conflict p"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_0d6de39b6a79b0ee",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_461f895cd3ecdc32",
 "type": "подтверждение",
 "event_date": null,
 "evidence_count": 1,
@@ -67478,26 +67918,6 @@
 "id": "rel_41b2748f608f034e",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_0cd95a38dd7f8f40",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://rg.ru/2026/11/29/bojcy-vsu-sniali-emocionalno-video-udara-su-34-pod-prikrytiem-su-35.html",
-"published_at": "2026-11-29T15:05:43Z",
-"quote": "Бойцы ВСУ сняли эмоционально видео удара Су-34 под прикрытием Су-35"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_5a50b262e7c55dcc",
-"from": "ent_0cd95a38dd7f8f40",
-"to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
 "evidence_count": 1,
@@ -75672,26 +76092,6 @@
 "score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
-}
-},
-{
-"id": "rel_069a4c5797dbd471",
-"from": "ent_1a1881d433103ad3",
-"to": "ent_88b9583e076cfd82",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://israeldefense.co.il/en/node/73720",
-"published_at": "2026-12-07T00:00:00Z",
-"quote": "sharing Turkey's F-35 Return Hinges on Relinquishing S-400, US Reaffirms Washington underscores that federal law bars transferring stealth fighters to Ankara as long as the Russian air defense system remains in its possession."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
 }
 },
 {
@@ -89326,26 +89726,6 @@
 "url": "https://overtdefense.com/2026/12/15/germany-approves-e2-4-billion-deal-for-400-patriot-air-defense-missiles",
 "published_at": "2026-12-15T13:00:23Z",
 "quote": "The committee also approved upgrades to the Bundeswehr’s new F-35A fighters (precision-bomb components) and a €200 million rail freight contract for troop movements."
-}
-],
-"sentiment": {
-"score_pm1": 0.5,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_684c82d4693a2fd1",
-"from": "ent_286ac1a705054b05",
-"to": "ent_e9549e1a12518b22",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://defence-blog.com/nato-agency-orders-2-67b-in-patriot-missiles-for-four-allies",
-"published_at": "2026-12-15T12:21:14Z",
-"quote": "The NATO Support and Procurement Agency awarded the contract to COMLOG, an equally owned joint venture between Raytheon, an RTX business, and the […"
 }
 ],
 "sentiment": {
@@ -104875,26 +105255,6 @@
 }
 },
 {
-"id": "rel_53a014b1a80d3c0d",
-"from": "ent_8b6284be6bb3c44c",
-"to": "ent_286ac1a705054b05",
-"type": "должность",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://overtdefense.com/2026/12/21/germany-contracts-raytheon-for-new-truck-mounted-patriot-missile-systems",
-"published_at": "2026-12-21T15:00:27Z",
-"quote": "“We are evolving faster than the threat and enhancing the mobility of the world’s most combat-proven air and missile defense system,” said Pete Bata, senior vice president of Global Patriot at Raytheon."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_5921d8b6791c9abc",
 "from": "ent_286ac1a705054b05",
 "to": "ent_d8a707bdf6697026",
@@ -106518,26 +106878,6 @@
 "id": "rel_02136e5ff3084e62",
 "from": "ent_f11f0b51e9b8bad0",
 "to": "ent_b9e63951ba06e9db",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://aerotime.aero/articles/india-considers-support-program-for-local-regional-aircraft-production-reuters",
-"published_at": "2026-12-22T12:09:51Z",
-"quote": "One of these is Brazilian aircraft maker Embraer, which has been investing in developing its supply chain in India and signed a memorandum of understanding (MoU) with Adani Defence & Aerospace in January 2026, with a view to potentially ass"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_248b591a732730bf",
-"from": "ent_f11f0b51e9b8bad0",
-"to": "ent_097574baffc9bef9",
 "type": "поставка",
 "event_date": null,
 "evidence_count": 1,
@@ -109975,26 +110315,6 @@
 }
 },
 {
-"id": "rel_05e7b20f1d8f40e6",
-"from": "ent_fb9d115f2c2a9a7b",
-"to": "ent_f4de600127d3237b",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters",
-"published_at": "2026-12-24T14:00:51Z",
-"quote": "The post Sweden orders more upgrades for its older Gripen fighters first appeared on UK Defence Journal ."
-}
-],
-"sentiment": {
-"score_pm1": 0.5,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_3bc4d3286f9973ec",
 "from": "ent_c00d60278e21bf7e",
 "to": "ent_cbecc516f76ba895",
@@ -111906,26 +112226,6 @@
 "url": "https://militarnyi.com/uk/news/postachannia-boyeprypasiv-iz-kndr-do-rosiyi-mayze-zupynylysia-bloomberg",
 "published_at": "2026-12-24T11:14:26Z",
 "quote": "У липні 2026 року заступник начальника ГУР Міноборони України Вадим Скібіцький повідомив, що Росія отримала від КНДР щонайменше 7,5 млн великокаліберних артилерійських боєприпасів."
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
-"id": "rel_c55374cda40ff691",
-"from": "ent_c4d02534cbe847ba",
-"to": "ent_76aae9f116d88191",
-"type": "подтверждение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://militarnyi.com/uk/news/zakonodavtsi-ssha-vymahaiut-vid-spacex-poiasnen-shchodo-obmezen-starlink-v-ukrayini",
-"published_at": "2026-12-24T08:04:04Z",
-"quote": "Законодавці США вимагають від SpaceX пояснень щодо обмежень Starlink в Україні Після публічного підтвердження SpaceX обмежень швидкості Starlink в Україні американські законодавці порушили питання про повноваження компанії та роль уряду США"
 }
 ],
 "sentiment": {
@@ -116915,26 +117215,6 @@
 }
 },
 {
-"id": "rel_0a9effa099516263",
-"from": "ent_88b9583e076cfd82",
-"to": "ent_641cb4856c1200c1",
-"type": "контракт",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://armyrecognition.com/news/aerospace-news/2026/bangladesh-orders-six-turkish-t129-atak-helicopters-to-establish-dedicated-rotary-wing-strike-capability",
-"published_at": "2026-12-29T12:28:25Z",
-"quote": "Bangladesh Orders Six Turkish T129 ATAK Helicopters to Establish Dedicated Rotary-Wing Strike Capability"
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_12a21e25bde23ca0",
 "from": "ent_a6df7175414b7cd4",
 "to": "ent_81959b57edfbbe78",
@@ -116952,26 +117232,6 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
-}
-},
-{
-"id": "rel_abf4eed53e2f1c56",
-"from": "ent_5afd501d9791dd5e",
-"to": "ent_c16efff674163671",
-"type": "принадлежность",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://ukdefencejournal.org.uk/american-warship-downs-twelve-drones-and-four-missiles",
-"published_at": "2026-12-29T13:25:23Z",
-"quote": "It sailed as part of the Abraham Lincoln Carrier Strike Group under Destroyer Squadron 21, alongside the carrier USS Abraham Lincoln, the destroyers USS Michael Murphy and USS Frank E."
-}
-],
-"sentiment": {
-"score_pm1": -0.5,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -119055,26 +119315,6 @@
 }
 },
 {
-"id": "rel_784164a3bcce627e",
-"from": "ent_ff878af017a8077e",
-"to": "ent_0cd95a38dd7f8f40",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://militarnyi.com/uk/news/fpv-dron-zi-starlink-povstantsiv-atakuvav-reaktyvnyy-litak-k-8-khunty-u-mianmi",
-"published_at": "2026-12-30T16:43:50Z",
-"quote": "На українському F-16 помітили позначку про збиття російського Су-35"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_28daea31b22a425c",
 "from": "ent_18e89092cc626c84",
 "to": "ent_c7d8c36146a3ff8a",
@@ -119966,6 +120206,526 @@
 "url": "https://c4defence.com/en/160-cv9035-finland",
 "published_at": "2026-12-31T11:26:33Z",
 "quote": "Captain Jukka Kananen, Head of the Armoured Forces Sector at the Kymen Jäger Battalion, stated that the primary role of infantry fighting vehicles is to transport infantry to the battlefield under protection and provide support after dismou"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_e67673aff5b4bdde",
+"from": "ent_17a081cf2cacb00c",
+"to": "ent_422593a4ae9bc429",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+"published_at": "2026-12-31T20:38:29Z",
+"quote": "A senior Israeli Defense Forces (IDF) official confirmed that to us Thursday morning."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_e83123fac9fd29b8",
+"from": "ent_db376d4d7bc4d9da",
+"to": "ent_7dd017240177bffa",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
+"published_at": "2026-12-31T18:00:53Z",
+"quote": "Once online, the CFR-600s will reestablish China’s ability to produce weapons-grade plutonium (WGPu)."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_56268729aa8bf67a",
+"from": "ent_db376d4d7bc4d9da",
+"to": "ent_bebe207f19d89722",
+"type": "производство",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
+"published_at": "2026-12-31T18:00:53Z",
+"quote": "Once online, the CFR-600s will reestablish China’s ability to produce weapons-grade plutonium (WGPu)."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_f4d782e7006c9f97",
+"from": "ent_3a39305e851ed0fe",
+"to": "ent_db376d4d7bc4d9da",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/31/pentagon-swarm-forge-one-operator-drone-test-200000-drones",
+"published_at": "2026-12-31T16:20:00Z",
+"quote": "co/2026/11/18/lantronix-blue-uas-supply-chain-98-percent-out-of-china/\">Red Cat’s Black Widow</a>, and in November it and Latent AI <a href=\"https://www."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_ad17d310c57d5bb2",
+"from": "ent_d8a707bdf6697026",
+"to": "ent_641cb4856c1200c1",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://overtdefense.com/2026/12/30/bangladesh-air-force-orders-six-turkish-t129-atak-attack-helicopters",
+"published_at": "2026-12-30T18:00:44Z",
+"quote": "The post Bangladesh Air Force Orders Six Turkish T129 ATAK Attack Helicopters appeared first on Overt Defense ."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_666515820c6b72b7",
+"from": "ent_cbf397b9d9e74ffd",
+"to": "ent_35a15e8171933e57",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/dutch-marines-order-armed-landing-craft-for-the-high-north",
+"published_at": "2026-12-31T18:30:37Z",
+"quote": "Eric Gret, director of IHC Defence, said: “We look forward to building these vessels in close cooperation with COMMIT, the Royal Netherlands Navy and the end user,” SWZ Maritime reported , adding that the contract confirms the company as a "
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_962eccf675dfe8db",
+"from": "ent_ba903dccb0560ddb",
+"to": "ent_e9549e1a12518b22",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "The NATO Support and Procurement Agency has awarded COMLOG, a joint venture between Raytheon and MBDA Deutschland, a €2."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_7e00673de6f3f302",
+"from": "ent_e9549e1a12518b22",
+"to": "ent_cd3c86a3a1af0b40",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "” Paula Folkes, general manager of the NATO Support and Procurement Agency, said: “By streamlining our procurement processes and implementing a proven contractual instrument, we enable Nations to pool resources together, increase production"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_668372ea2e85594d",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": "2026-12-31",
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/SOF_news24/3146",
+"published_at": "2026-12-31T17:58:59Z",
+"quote": "🇺🇸🇨🇺 Сводка по обстановке вокруг Кубы за 31 декабря 2026 года 🔻 Военно-политическая обстановка – Пентагон поручил объединённому командованию ВС США в зоне Центральной и Южной Америки уточнить планы действий на случай нанесения Кубой ответны"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_57d84611ae1e654e",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_ad059cb3b3af6951",
+"type": "применение",
+"event_date": "2026-12-31",
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://t.me/SOF_news24/3146",
+"published_at": "2026-12-31T17:58:59Z",
+"quote": "🇺🇸🇨🇺 Сводка по обстановке вокруг Кубы за 31 декабря 2026 года 🔻 Военно-политическая обстановка – Пентагон поручил объединённому командованию ВС США в зоне Центральной и Южной Америки уточнить планы действий на случай нанесения Кубой ответны"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_bd34d5e3eb5ecc49",
+"from": "ent_d2b94781544e4aeb",
+"to": "ent_f4de600127d3237b",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters",
+"published_at": "2026-12-31T23:00:19Z",
+"quote": "The Czech Republic has signed a contract with Diehl Defence to procure the IRIS-T air-to-air missile for the Czech Air Force’s JAS 39 Gripen fighters, according to the company ."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_86829477c6694a10",
+"from": "ent_d2b94781544e4aeb",
+"to": "ent_b31f8cec89da9384",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters",
+"published_at": "2026-12-31T23:00:19Z",
+"quote": "The Czech Republic has signed a contract with Diehl Defence to procure the IRIS-T air-to-air missile for the Czech Air Force’s JAS 39 Gripen fighters, according to the company ."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_3e4eb59d42150ea9",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_cf48e112ca717001",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters",
+"published_at": "2026-12-31T23:00:19Z",
+"quote": "The Czech Air Force operates 14 Gripen C/D fighters leased from Sweden, which it uses for air policing of Czech airspace and has deployed on NATO air policing missions in the Baltic states and Iceland."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_649a5126cd3e635d",
+"from": "ent_f4de600127d3237b",
+"to": "ent_9e51a7ee6340af7b",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters",
+"published_at": "2026-12-31T23:00:19Z",
+"quote": "The Czech Air Force operates 14 Gripen C/D fighters leased from Sweden, which it uses for air policing of Czech airspace and has deployed on NATO air policing missions in the Baltic states and Iceland."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_0599c13ad56399a5",
+"from": "ent_f4de600127d3237b",
+"to": "ent_cf48e112ca717001",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters",
+"published_at": "2026-12-31T23:00:19Z",
+"quote": "The Czech Air Force operates 14 Gripen C/D fighters leased from Sweden, which it uses for air policing of Czech airspace and has deployed on NATO air policing missions in the Baltic states and Iceland."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_c288156f5999f3ae",
+"from": "ent_c32678e4a0ae4599",
+"to": "ent_2ea283e971c4fe16",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters",
+"published_at": "2026-12-31T23:00:19Z",
+"quote": "Germany has delivered multiple IRIS-T SLM batteries to Kyiv, and the system has been adopted by several European countries under the European Sky Shield Initiative."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_f21ff367787a62a1",
+"from": "ent_f0e1d4966848f06e",
+"to": "ent_f4de600127d3237b",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet",
+"published_at": "2026-12-31T22:00:58Z",
+"quote": "Colombia ordered 17 Gripen E and F aircraft in a €3."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_07093f7db8744957",
+"from": "ent_78f1ace85264a541",
+"to": "ent_fb9d115f2c2a9a7b",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet",
+"published_at": "2026-12-31T22:00:58Z",
+"quote": "1 billion deal, as reported by the UK Defence Journal, while Saab signed a contract in June for 16 Gripen E fighters for Ukraine worth around SEK 24."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_62cc0e6317d1414c",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_8d2d2b0c8b13a6aa",
+"type": "контракт",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/31/8070241",
+"published_at": "2026-12-31T12:49:00Z",
+"quote": "In June, Ukrainian Defense Drones Tech Corp received a Pentagon contract to supply 2,000 drones."
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_b21aeac89f7b46cc",
+"from": "ent_59965f590d8fcc04",
+"to": "ent_76aae9f116d88191",
+"type": "дислокация",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/31/8070238",
+"published_at": "2026-12-31T12:24:00Z",
+"quote": "Satellite image shows damage caused by Ukrainian Navy strike on airfield where Su-34s are stationed"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_e537702f74b18993",
+"from": "ent_b325c734e79246ee",
+"to": "ent_18c9b23b02d0c6b0",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+"published_at": "2026-12-31T20:38:29Z",
+"quote": "“Iranian Armed Forces Chief of Staff Maj. Gen. Ali Abdollahi said on Wednesday that revenge against the killers of slain Supreme Leader Ali Khamenei is ‘certain,'” the Jerusalem News Syndicat e (JNS) reported , citing the Iranian state-run "
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_3f64acc307bf853e",
+"from": "ent_ebe31de0f4f684ec",
+"to": "ent_49226d19b91e20a5",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/31/croatian-drone-maker-technologic-chesapeake-virginia-letter-of-intent",
+"published_at": "2026-12-31T17:00:00Z",
+"quote": "Apart from the 100,000 square feet, the release puts no number on any of it, lease terms included.</p> <p>A letter of intent sets out what two parties plan to negotiate, and Praetorian’s <a href=\"https://praetorianpark.com/?page_id=853\">pag"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_bf5682a850dfcd15",
+"from": "ent_b330fa4b3ddbf748",
+"to": "ent_e9549e1a12518b22",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies",
+"published_at": "2026-12-31T16:45:30Z",
+"quote": "Strong collaboration with NSPA, MBDA, the U.S. Army and European partners is critical to boosting interceptor inventories, deterring aggression and strengthening Europe’s defense industrial base.” Paula Folkes, general manager of the NATO S"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_38c71c57c6ab9c5a",
+"from": "ent_b0ce49bc637bddb8",
+"to": "ent_8e64c4da39136d6d",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/31/pentagon-swarm-forge-one-operator-drone-test-200000-drones",
+"published_at": "2026-12-31T16:20:00Z",
+"quote": "The Pentagon’s Chief Digital and AI Office <a href=\"https://defensescoop.com/2026/03/31/pentagon-preparing-drone-swarm-crucible/\">opened Swarm Forge in March 2026</a> as a series of quarterly “Crucible” demonstrations of multi-vendor drone "
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_7f818526e48e360e",
+"from": "ent_08e9cd5fe091b547",
+"to": "ent_3bb49b5cabc8446f",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://dronexl.co/2026/12/31/houston-drone-delivery-price-zipline-wing-amazon",
+"published_at": "2026-12-31T16:00:00Z",
+"quote": "Makani’s owner, Ashraf Farag, partners with Zipline and told the paper it is still unclear how much the drone orders do for the shop.</p> <h2 id=\"the-drone-order-ran-282-above-pickup-and-about-7-below-a-driver\">The Drone Order Ran $2.82 Abo"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_a33db48c8f4bb32a",
+"from": "ent_fff768c03689100f",
+"to": "ent_cd3c86a3a1af0b40",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/31/8070289",
+"published_at": "2026-12-31T18:27:00Z",
+"quote": "In response to Russian Foreign Minister Sergei Lavrov's idea that NATO return to its 1997 borders, Polish Foreign Minister Radosław Sikorski has suggested that Russia could go back to its 1994 borders and return Ukraine's nuclear warheads."
 }
 ],
 "sentiment": {
