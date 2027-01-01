@@ -214,11 +214,11 @@
       <details class="cbr-help-inline" id="cbr-legend"><summary>Справка: окрас, субъективность, ОИ 5×5</summary></details>
       <div id="cbr-exp-reg"></div>
       <h2>Сведения и связи организаций, компаний и фирм</h2>
-      <p class="muted">Все разделы и сферы. Сведения — материалы с кодом ОИ 5×5 за все периоды базы (2023–2026), привязанные к узлу движком связей Контура (t167u): официальный домен компании как источник, имя или псевдоним в заголовке или тексте, упоминание контура с тем же именем. Страна и тема — не основание; материал без связи остаётся самостоятельной новостью (<a href="../news-map/">Новостная карта</a>). Порядок — дата, достоверность, значимость. Связи — именованные связи из опубликованных материалов с окрасом, без «совместного упоминания». Узел без подтверждённого или обоснованного признаками места показан с пометкой «без точки» — координаты не выдумываются. Приблизительные точки помечены ≈. Телефоны, e-mail и домашние адреса не публикуются.</p>
+      <p class="muted">Все разделы и сферы. Сведения — материалы с кодом ОИ 5×5 за все периоды базы (с 2023 года), привязанные к узлу движком связей Контура (t167u): официальный домен компании как источник, имя или псевдоним в заголовке или тексте, упоминание контура с тем же именем. Страна и тема — не основание; материал без связи остаётся самостоятельной новостью (<a href="../news-map/">Новостная карта</a>). Порядок — дата, достоверность, значимость. Связи — именованные связи из опубликованных материалов с окрасом, без «совместного упоминания». Узел без подтверждённого или обоснованного признаками места показан с пометкой «без точки» — координаты не выдумываются. Приблизительные точки помечены ≈. Телефоны, e-mail и домашние адреса не публикуются.</p>
       <select class="f" id="fsph"><option value="">Сфера: все</option></select>
       <!-- t167u: фильтры сведений узла (действуют на список узлов, всплывающие карточки и подсказки) -->
       <div id="t167f">
-        <select class="f" id="fper"><option value="">Период: все (2023–2026)</option><option value="d7">последние 7 дней</option><option value="d30">последние 30 дней</option><option value="d90">последние 90 дней</option><option value="y2026">2026 год</option><option value="y2025">2025 год</option><option value="y2024">2024 год</option><option value="y2023">2023 год</option></select>
+        <select class="f" id="fper"><option value="">Период: все (с 2023 года)</option><option value="d7">последние 7 дней</option><option value="d30">последние 30 дней</option><option value="d90">последние 90 дней</option><option value="y2027">2027 год</option><option value="y2026">2026 год</option><option value="y2025">2025 год</option><option value="y2024">2024 год</option><option value="y2023">2023 год</option></select>
         <div class="row"><input type="date" class="f" id="fd1" title="с даты (Europe/Minsk)"><input type="date" class="f" id="fd2" title="по дату (Europe/Minsk)"></div>
         <input type="search" id="fsq" placeholder="Источник: часть имени или домена" list="fsq-list"><datalist id="fsq-list"></datalist>
         <select class="f" id="frel"><option value="">Достоверность (сведения ОИ): любая</option><option value="1">1 — подтверждено</option><option value="2">2 — вероятно</option><option value="3">3 — возможно</option><option value="4">4 — сомнительно</option><option value="5">5 — маловероятно</option><option value="12">1–2</option><option value="123">1–3</option></select>
@@ -382,6 +382,13 @@ function curSph(){ return document.getElementById("fsph").value; }
 // t167u: фильтры сведений (одни и те же для списка узлов, карточек и подсказок)
 function fv(id){ const e=document.getElementById(id); return e?e.value.trim():""; }
 function dshift(d){ const t=new Date(Date.now()+3*3600e3-d*864e5); return t.toISOString().slice(0,10); }   // Europe/Minsk = UTC+3
+(function(){ const sel=document.getElementById("fper"); if(!sel) return;
+  const first=Array.from(sel.options).find(o=>/^y\d{4}$/.test(o.value));
+  const current=new Date(Date.now()+3*3600e3).getUTCFullYear();
+  const latest=first?+first.value.slice(1):2026;
+  for(let y=latest+1;y<=current;y++){ const o=document.createElement("option"); o.value="y"+y; o.textContent=y+" год";
+    sel.insertBefore(o,Array.from(sel.options).find(o=>/^y\d{4}$/.test(o.value))||null); }
+})();
 function FL(){ const p=fv("fper"); let d1=fv("fd1"), d2=fv("fd2");
   if(p.startsWith("d")) d1=d1||dshift(+p.slice(1)); if(p.startsWith("y")){ d1=d1||p.slice(1)+"-01-01"; d2=d2||p.slice(1)+"-12-31"; }
   return {sp:curSph(), d1, d2, sq:fv("fsq").toLowerCase(), rel:fv("frel"), imp:fv("fimp"), okr:fv("fokr"), typ:fv("ftyp"), how:fv("fhow")}; }
