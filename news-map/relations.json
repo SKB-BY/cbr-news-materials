@@ -5,8 +5,23 @@
 "to": "ent_76aae9f116d88191",
 "type": "применение",
 "event_date": null,
-"evidence_count": 1403,
+"evidence_count": 1406,
 "evidence": [
+{
+"url": "https://t.me/nm_dnr/16419",
+"published_at": "2027-01-02T05:59:01Z",
+"quote": "📹 150 мсд уничтожила БЛА «Майя» ВСУ"
+},
+{
+"url": "https://tass.ru/proisshestviya/28471925",
+"published_at": "2027-01-02T05:40:10Z",
+"quote": "Над регионами РФ и Черным морем за ночь уничтожили 91 беспилотник ВСУ"
+},
+{
+"url": "https://t.me/rybar/85834",
+"published_at": "2027-01-02T05:33:13Z",
+"quote": "▪️В Курской области сегодня день траура по погибшим от ударов ВСУ по Льгову 30 декабря."
+},
 {
 "url": "https://ria.ru/20270101/pvo-2142810445.html",
 "published_at": "2027-01-01T09:27:41Z",
@@ -16,21 +31,6 @@
 "url": "https://ria.ru/20270101/svo-2142809005.html",
 "published_at": "2027-01-01T09:20:38Z",
 "quote": "ВСУ продолжили удары беспилотниками, несмотря на режим прекращения огня"
-},
-{
-"url": "https://tass.ru/obschestvo/28470239",
-"published_at": "2027-01-01T03:01:01Z",
-"quote": "\"Север\" украсил блиндажи елочными игрушками из гильз и сбитых дронов ВСУ"
-},
-{
-"url": "https://focus.ua/voennye-novosti/780050-sdaval-zapuski-dronov-zhenshchine-iz-rf-v-vsu-razoblachili-krota",
-"published_at": "2026-12-31T12:39:31Z",
-"quote": "Кроме того, мужчина сообщал врагу о запусках ударных и разведывательных беспилотников ВСУ в глубокий тыл РФ."
-},
-{
-"url": "https://ria.ru/20261231/pvo-2142690813.html",
-"published_at": "2026-12-31T09:52:34Z",
-"quote": "ПВО сбила четыре крылатые ракеты и 521 беспилотник ВСУ до прекращения огня"
 }
 ],
 "sentiment": {
@@ -45,8 +45,13 @@
 "to": "ent_28fea1c77915c37a",
 "type": "применение",
 "event_date": null,
-"evidence_count": 393,
+"evidence_count": 394,
 "evidence": [
+{
+"url": "https://tass.ru/proisshestviya/28471925",
+"published_at": "2027-01-02T05:40:10Z",
+"quote": "Над регионами РФ и Черным морем за ночь уничтожили 91 беспилотник ВСУ"
+},
 {
 "url": "https://tass.ru/armiya-i-opk/28469653",
 "published_at": "2026-12-31T09:16:56Z",
@@ -66,11 +71,6 @@
 "url": "https://tvzvezda.ru/news/202612301324-lv1ix.html",
 "published_at": "2026-12-30T10:49:35Z",
 "quote": "Минобороны России опубликовало кадры ударов FPV-дронов испытательного центра перспективных беспилотных технологий «Рубикон» по военнослужащим ВСУ на различных участках фронта."
-},
-{
-"url": "https://tass.ru/armiya-i-opk/28467287",
-"published_at": "2026-12-30T10:11:19Z",
-"quote": "ВС РФ уничтожили дроны-камикадзе Hornet ВСУ в районе Донецка"
 }
 ],
 "sentiment": {
@@ -445,8 +445,18 @@
 "to": "ent_b677547c4bb180c5",
 "type": "применение",
 "event_date": null,
-"evidence_count": 45,
+"evidence_count": 47,
 "evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28471523",
+"published_at": "2027-01-02T00:48:44Z",
+"quote": "Пентагон сообщил о высокоточных ударах по позициям КСИР в Иране"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28471373",
+"published_at": "2027-01-01T23:21:36Z",
+"quote": "Пентагон отказался комментировать данные об ударе США и Израиля по Ирану"
+},
 {
 "url": "https://warfiles.ru/274964-pentagon-nazval-dve-rakety-knr-dlja-vozmozhnogo-otvetno-vstrechnogo-jadernogo-u.html",
 "published_at": "2027-01-01T09:15:05Z",
@@ -461,16 +471,6 @@
 "url": "https://t.me/rybar/85756",
 "published_at": "2026-12-31T10:03:39Z",
 "quote": "Пентагон хочет и защищать передовые модели, и применять их."
-},
-{
-"url": "https://belvpo.com/pentagon-izuchaet-vozmozhnost-osnashheniya-dronov-rentgenovskimi-skanerami",
-"published_at": "2026-12-30T12:44:02Z",
-"quote": "Американское военное ведомство изучает возможность оснащения беспилотников рентгеновскими сканерами для обнаружения оружия массового поражения, следует из тендерной базы американского правительства, изученной РИА Новости «Оборонное агентств"
-},
-{
-"url": "https://c4isrnet.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
-"published_at": "2026-12-28T21:02:20Z",
-"quote": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones"
 }
 ],
 "sentiment": {
@@ -720,6 +720,46 @@
 }
 },
 {
+"id": "rel_07388c3a84cef149",
+"from": "ent_7902a5283b8ea891",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 33,
+"evidence": [
+{
+"url": "https://topwar.ru/296199-postupajut-svedenija-o-raketnom-udare-po-britanskoj-baze-akrotiri-na-kipre.html",
+"published_at": "2027-01-02T06:07:28Z",
+"quote": "С этого аэродрома поднимались в воздух самолёты ВВС США для ударов по Ирану"
+},
+{
+"url": "https://t.me/milinfolive/185898",
+"published_at": "2027-01-02T05:59:06Z",
+"quote": "Кадры уничтожения 4 пусковых установок баллистических ракет Ирана ударами ВВС США."
+},
+{
+"url": "https://topwar.ru/296194-verojatno-zrk-arman-iran-zajavil-chto-sbil-samolet-vvs-ssha-novejshej-sistemoj-pvo.html",
+"published_at": "2027-01-02T04:38:14Z",
+"quote": "Вероятно, ЗРК Arman: Иран заявил, что сбил самолёт ВВС США новейшей системой ПВО"
+},
+{
+"url": "https://airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict",
+"published_at": "2027-01-02T01:27:02Z",
+"quote": "1 strikes, more than a dozen U."
+},
+{
+"url": "https://warfiles.ru/274977-v-seti-pojavilos-video-predpolagaemogo-udara-iranskogo-drona-po-e-3-vvs-ssha.html",
+"published_at": "2027-01-01T17:04:57Z",
+"quote": "В Сети появилось видео предполагаемого удара иранского дрона по E-3 ВВС США"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_1a30761eec3bd5b1",
 "from": "ent_ff878af017a8077e",
 "to": "ent_b677547c4bb180c5",
@@ -751,6 +791,46 @@
 "url": "https://nova.bg/news/view/2026/12/07/561978/%D1%81%D0%B5%D0%BD%D1%82%D0%BA%D0%BE%D0%BC-%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D0%BB%D0%B8%D1%8F%D1%82-%D1%81%D0%B5-%D0%B1%D0%BB%D0%B8%D0%B7%D0%BE-%D0%B4%D0%BE-%D0%BE%D1%80%D0%BC%D1%83%D0%B7%D0%BA%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BA-f-16-%D0%B5-%D0%B1%D0%B8%D0%BB-%D0%BF%D0%BE%D0%B3%D1%80%D0%B5%D1%88%D0%BD%D0%BE-%D1%81%D0%B2%D0%B0%D0%BB%D0%B5%D0%BD-%D0%BE%D1%82-%D0%B4%D1%80%D1%83%D0%B3-%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82",
 "published_at": "2026-12-07T06:10:41Z",
 "quote": "СЕНТКОМ: Разбилият се близо до Ормузкия проток F-16 е бил погрешно свален от друг американски самолет"
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_4a8082603ee4132a",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_4596fd0f95231b61",
+"type": "применение",
+"event_date": null,
+"evidence_count": 30,
+"evidence": [
+{
+"url": "https://t.me/rybar/85834",
+"published_at": "2027-01-02T05:33:13Z",
+"quote": "▪️В Курской области сегодня день траура по погибшим от ударов ВСУ по Льгову 30 декабря."
+},
+{
+"url": "https://t.me/milinfolive/185731",
+"published_at": "2026-12-30T18:20:23Z",
+"quote": "Последствия удара дронов ВСУ по привокзальной площади, отделу полиции и недействующей школе в городе Льгов Курской области."
+},
+{
+"url": "https://t.me/milinfolive/185718",
+"published_at": "2026-12-30T11:25:19Z",
+"quote": "Последствия удара дронов ВСУ по привокзальной площади, отделу полиции и недействующей школе в городе Льгов Курской области."
+},
+{
+"url": "https://tass.ru/proisshestviya/28466431",
+"published_at": "2026-12-30T06:22:00Z",
+"quote": "Над Курской областью за сутки сбили 109 беспилотников ВСУ"
+},
+{
+"url": "https://tass.ru/proisshestviya/28463063",
+"published_at": "2026-12-29T06:24:13Z",
+"quote": "Над Курской областью за сутки сбили около 130 беспилотников ВСУ"
 }
 ],
 "sentiment": {
@@ -797,86 +877,6 @@
 "score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
-}
-},
-{
-"id": "rel_4a8082603ee4132a",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_4596fd0f95231b61",
-"type": "применение",
-"event_date": null,
-"evidence_count": 29,
-"evidence": [
-{
-"url": "https://t.me/milinfolive/185731",
-"published_at": "2026-12-30T18:20:23Z",
-"quote": "Последствия удара дронов ВСУ по привокзальной площади, отделу полиции и недействующей школе в городе Льгов Курской области."
-},
-{
-"url": "https://t.me/milinfolive/185718",
-"published_at": "2026-12-30T11:25:19Z",
-"quote": "Последствия удара дронов ВСУ по привокзальной площади, отделу полиции и недействующей школе в городе Льгов Курской области."
-},
-{
-"url": "https://tass.ru/proisshestviya/28466431",
-"published_at": "2026-12-30T06:22:00Z",
-"quote": "Над Курской областью за сутки сбили 109 беспилотников ВСУ"
-},
-{
-"url": "https://tass.ru/proisshestviya/28463063",
-"published_at": "2026-12-29T06:24:13Z",
-"quote": "Над Курской областью за сутки сбили около 130 беспилотников ВСУ"
-},
-{
-"url": "https://tass.ru/proisshestviya/28458921",
-"published_at": "2026-12-28T06:21:10Z",
-"quote": "Над Курской областью за сутки сбили 39 дронов ВСУ"
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_07388c3a84cef149",
-"from": "ent_7902a5283b8ea891",
-"to": "ent_b677547c4bb180c5",
-"type": "применение",
-"event_date": null,
-"evidence_count": 28,
-"evidence": [
-{
-"url": "https://belvpo.com/ne-polosa",
-"published_at": "2026-12-31T06:48:12Z",
-"quote": "на базе ВВС США Эдвардс в южной Калифорнии вскоре после взлёта разбился бомбардировщик B-52, в результате чего погибли все восемь человек, находившихся на борту."
-},
-{
-"url": "https://t.me/Belarus_VPO/91369",
-"published_at": "2026-12-30T09:12:22Z",
-"quote": "на базе ВВС США Эдвардс в южной Калифорнии вскоре после взлёта разбился бомбардировщик B-52, в результате чего погибли все восемь человек, находившихся на борту."
-},
-{
-"url": "https://t.me/rybar/85705",
-"published_at": "2026-12-29T09:12:00Z",
-"quote": "📝32 бомбы на кубинский сарай📝 иранские уроки для США прошли даром Глядя на спутниковые снимки последствий ударов ВВС США по портовой инфраструктуре Гаваны, сразу возникает ощущение, что 32 бомбы израсходовали просто, чтобы израсходовать."
-},
-{
-"url": "https://t.me/milinfolive/185639",
-"published_at": "2026-12-29T07:25:15Z",
-"quote": "— Последствия удара ВВС США территории верфи в порту Гаваны."
-},
-{
-"url": "https://foxnews.com/opinion/rebecca-grant-f-35-stealth-strike-stops-cuba-drone-threat-90-miles-us",
-"published_at": "2026-12-28T21:28:22Z",
-"quote": "</p><p>Precision strikes by U."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
 }
 },
 {
@@ -1360,6 +1360,46 @@
 }
 },
 {
+"id": "rel_45e8ee5eb18d7389",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_934031688aa80182",
+"type": "применение",
+"event_date": null,
+"evidence_count": 21,
+"evidence": [
+{
+"url": "https://t.me/rybar/85834",
+"published_at": "2027-01-02T05:33:13Z",
+"quote": "▪️В Белгородской области в Шебекино от ударов ВСУ, в т."
+},
+{
+"url": "https://ria.ru/20261229/postradavshie-2142325855.html",
+"published_at": "2026-12-29T18:36:43Z",
+"quote": "В Белгородской области от ударов дронов ВСУ пострадали три человека"
+},
+{
+"url": "https://ria.ru/20261222/udary-2140438655.html",
+"published_at": "2026-12-22T14:15:28Z",
+"quote": "В Белгородской области четыре человека ранены при ударах дронов ВСУ"
+},
+{
+"url": "https://rg.ru/2026/12/20/reg-cfo/v-belgorodskoj-oblasti-sbili-dva-drona-vsu-e-300-enterprise-s-300-kg-vzryvchatki.html",
+"published_at": "2026-12-20T07:18:09Z",
+"quote": "В Белгородской области сбили два дрона ВСУ E-300 Enterprise с 300 кг взрывчатки"
+},
+{
+"url": "https://bastion-karpenko.ru/%d1%80%d0%b0%d1%81%d1%87%d0%b5%d1%82%d1%8b-%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d0%be%d0%b3%d0%bd%d0%b5%d0%b2%d1%8b%d1%85-%d0%b3%d1%80%d1%83%d0%bf%d0%bf-%d0%b3%d1%80%d1%83%d0%bf",
+"published_at": "2026-12-18T08:22:16Z",
+"quote": "РАСЧЕТЫ МОБИЛЬНЫХ ОГНЕВЫХ ГРУПП ГРУППИРОВКИ ВОЙСК «СЕВЕР» ЕЖЕДНЕВНО УНИЧТОЖАЮТ БПЛА РАЗЛИЧНОГО ТИПА ВСУ В БЕЛГОРОДСКОМ ПРИГРАНИЧЬЕ"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_b389a96449de5b8b",
 "from": "ent_7c4278bb1c2365e3",
 "to": "ent_b677547c4bb180c5",
@@ -1431,46 +1471,6 @@
 "url": "https://defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use",
 "published_at": "2026-12-23T19:12:10Z",
 "quote": "At the heart of the confusion is the distinction between Starlink, SpaceX’s commercial internet service, which Musk says cannot be used for offensive military attacks, and Starshield , a military service provided to the U."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_45e8ee5eb18d7389",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_934031688aa80182",
-"type": "применение",
-"event_date": null,
-"evidence_count": 20,
-"evidence": [
-{
-"url": "https://ria.ru/20261229/postradavshie-2142325855.html",
-"published_at": "2026-12-29T18:36:43Z",
-"quote": "В Белгородской области от ударов дронов ВСУ пострадали три человека"
-},
-{
-"url": "https://ria.ru/20261222/udary-2140438655.html",
-"published_at": "2026-12-22T14:15:28Z",
-"quote": "В Белгородской области четыре человека ранены при ударах дронов ВСУ"
-},
-{
-"url": "https://rg.ru/2026/12/20/reg-cfo/v-belgorodskoj-oblasti-sbili-dva-drona-vsu-e-300-enterprise-s-300-kg-vzryvchatki.html",
-"published_at": "2026-12-20T07:18:09Z",
-"quote": "В Белгородской области сбили два дрона ВСУ E-300 Enterprise с 300 кг взрывчатки"
-},
-{
-"url": "https://bastion-karpenko.ru/%d1%80%d0%b0%d1%81%d1%87%d0%b5%d1%82%d1%8b-%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d0%be%d0%b3%d0%bd%d0%b5%d0%b2%d1%8b%d1%85-%d0%b3%d1%80%d1%83%d0%bf%d0%bf-%d0%b3%d1%80%d1%83%d0%bf",
-"published_at": "2026-12-18T08:22:16Z",
-"quote": "РАСЧЕТЫ МОБИЛЬНЫХ ОГНЕВЫХ ГРУПП ГРУППИРОВКИ ВОЙСК «СЕВЕР» ЕЖЕДНЕВНО УНИЧТОЖАЮТ БПЛА РАЗЛИЧНОГО ТИПА ВСУ В БЕЛГОРОДСКОМ ПРИГРАНИЧЬЕ"
-},
-{
-"url": "https://ria.ru/20261215/vsu-2138489698.html",
-"published_at": "2026-12-15T11:09:59Z",
-"quote": "В Белгородской области при ударе дрона ВСУ пострадал мужчина"
 }
 ],
 "sentiment": {
@@ -1840,6 +1840,46 @@
 }
 },
 {
+"id": "rel_39afbfb4accaa021",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_42945ce6b8f796c3",
+"type": "применение",
+"event_date": null,
+"evidence_count": 17,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28471523",
+"published_at": "2027-01-02T00:48:44Z",
+"quote": "Пентагон сообщил о высокоточных ударах по позициям КСИР в Иране"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28471373",
+"published_at": "2027-01-01T23:21:36Z",
+"quote": "Пентагон отказался комментировать данные об ударе США и Израиля по Ирану"
+},
+{
+"url": "https://twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+"published_at": "2026-12-31T20:38:29Z",
+"quote": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba"
+},
+{
+"url": "https://vpk.name/news/1182603_zhnecov_na_pereprave_resheno_ne_menyat_v_ssha_vozobnovili_vypusk_mq-9_reaper.html",
+"published_at": "2026-12-24T21:00:01Z",
+"quote": "Пока Пентагон ищет замену своим изрядно поредевшим в войне с Ираном ударным беспилотникам MQ-9 Reaper (\"Жнец\"), их производитель нашел весьма оригинальный выход из положения."
+},
+{
+"url": "https://rg.ru/2026/12/24/zhnecov-na-pereprave-resheno-ne-meniat-v-ssha-vozobnovili-vypusk-mq-9-reaper.html",
+"published_at": "2026-12-24T05:00:03Z",
+"quote": "Пока Пентагон ищет замену своим изрядно поредевшим в войне с Ираном ударным беспилотникам MQ-9 Reaper (\"Жнец\"), их производитель нашел весьма оригинальный выход из положения."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_8ce93377b6096661",
 "from": "ent_14d1757585b55c53",
 "to": "ent_ea737724a72411d4",
@@ -1957,6 +1997,46 @@
 "score_pm1": 0.1,
 "score_pm2": 0,
 "label": "нейтральный"
+}
+},
+{
+"id": "rel_272b1513d1c17ba9",
+"from": "ent_ed88ced226e6c399",
+"to": "ent_4018d1bb0230fed7",
+"type": "применение",
+"event_date": null,
+"evidence_count": 16,
+"evidence": [
+{
+"url": "https://tass.ru/proisshestviya/28471925",
+"published_at": "2027-01-02T05:40:10Z",
+"quote": "Над регионами РФ и Черным морем за ночь уничтожили 91 беспилотник ВСУ"
+},
+{
+"url": "https://ria.ru/20261220/spetsoperatsiya-2139909878.html",
+"published_at": "2026-12-20T17:13:49Z",
+"quote": "Российские дроны поразили в Черном море три сухогруза ВСУ"
+},
+{
+"url": "https://tass.ru/proisshestviya/28434605",
+"published_at": "2026-12-19T05:23:43Z",
+"quote": "Дроны ВСУ уничтожили, в том числе над Азовским и Черным морями"
+},
+{
+"url": "https://t.me/mod_russia/69874",
+"published_at": "2026-12-14T05:01:20Z",
+"quote": "🔥 Кроме того, в акватории Черного моря поражены четыре морских судна типа «сухогруз» юго-западнее Одессы с вооружением и грузами военного назначения для ВСУ, а также судно типа «буксир», сопровождавшее сухогрузы."
+},
+{
+"url": "https://t.me/mod_russia/69842",
+"published_at": "2026-12-13T06:02:20Z",
+"quote": "▪️ Кроме того, поражены три морских судна типа «сухогруз» с вооружением и грузами военного назначения для ВСУ: одно – в порту Одесса, еще два – в акватории Черного моря в 23 километрах северо-восточнее Одессы."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -2160,46 +2240,6 @@
 }
 },
 {
-"id": "rel_272b1513d1c17ba9",
-"from": "ent_ed88ced226e6c399",
-"to": "ent_4018d1bb0230fed7",
-"type": "применение",
-"event_date": null,
-"evidence_count": 15,
-"evidence": [
-{
-"url": "https://ria.ru/20261220/spetsoperatsiya-2139909878.html",
-"published_at": "2026-12-20T17:13:49Z",
-"quote": "Российские дроны поразили в Черном море три сухогруза ВСУ"
-},
-{
-"url": "https://tass.ru/proisshestviya/28434605",
-"published_at": "2026-12-19T05:23:43Z",
-"quote": "Дроны ВСУ уничтожили, в том числе над Азовским и Черным морями"
-},
-{
-"url": "https://t.me/mod_russia/69874",
-"published_at": "2026-12-14T05:01:20Z",
-"quote": "🔥 Кроме того, в акватории Черного моря поражены четыре морских судна типа «сухогруз» юго-западнее Одессы с вооружением и грузами военного назначения для ВСУ, а также судно типа «буксир», сопровождавшее сухогрузы."
-},
-{
-"url": "https://t.me/mod_russia/69842",
-"published_at": "2026-12-13T06:02:20Z",
-"quote": "▪️ Кроме того, поражены три морских судна типа «сухогруз» с вооружением и грузами военного назначения для ВСУ: одно – в порту Одесса, еще два – в акватории Черного моря в 23 километрах северо-восточнее Одессы."
-},
-{
-"url": "https://t.me/mod_russia/69535",
-"published_at": "2026-12-02T05:06:45Z",
-"quote": "📍 Кроме того, в акватории Черного моря, юго-западнее Одессы, поражено морское судно типа «сухогруз», доставлявшее грузы двойного назначения в интересах ВСУ."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_9e363114949dde1f",
 "from": "ent_ed88ced226e6c399",
 "to": "ent_eb8cb296fc293dc4",
@@ -2315,46 +2355,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.2,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_39afbfb4accaa021",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_42945ce6b8f796c3",
-"type": "применение",
-"event_date": null,
-"evidence_count": 15,
-"evidence": [
-{
-"url": "https://twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
-"published_at": "2026-12-31T20:38:29Z",
-"quote": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba"
-},
-{
-"url": "https://vpk.name/news/1182603_zhnecov_na_pereprave_resheno_ne_menyat_v_ssha_vozobnovili_vypusk_mq-9_reaper.html",
-"published_at": "2026-12-24T21:00:01Z",
-"quote": "Пока Пентагон ищет замену своим изрядно поредевшим в войне с Ираном ударным беспилотникам MQ-9 Reaper (\"Жнец\"), их производитель нашел весьма оригинальный выход из положения."
-},
-{
-"url": "https://rg.ru/2026/12/24/zhnecov-na-pereprave-resheno-ne-meniat-v-ssha-vozobnovili-vypusk-mq-9-reaper.html",
-"published_at": "2026-12-24T05:00:03Z",
-"quote": "Пока Пентагон ищет замену своим изрядно поредевшим в войне с Ираном ударным беспилотникам MQ-9 Reaper (\"Жнец\"), их производитель нашел весьма оригинальный выход из положения."
-},
-{
-"url": "https://t.me/uav_tech/37673",
-"published_at": "2026-12-16T18:24:50Z",
-"quote": "❗️❗️❗️ Иранские беспилотники поставили Пентагон перед неприятной реальностью Шеф Пентагона пират Хегсет признал, что американская военная стратегия столкнулась с серьёзной проблемой: США вынуждены тратить миллионы долларов на уничтожение ир"
-},
-{
-"url": "https://en.abna24.com/news/1901553/Democratic-senators-called-for-ceasefire-and-end-to-US-naval",
-"published_at": "2026-12-14T07:40:01Z",
-"quote": "They are also working to prevent Pentagon funding from being used for offensive operations against Iran."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -2720,6 +2720,46 @@
 }
 },
 {
+"id": "rel_ac61adfc42482edf",
+"from": "ent_7902a5283b8ea891",
+"to": "ent_42945ce6b8f796c3",
+"type": "применение",
+"event_date": null,
+"evidence_count": 14,
+"evidence": [
+{
+"url": "https://topwar.ru/296199-postupajut-svedenija-o-raketnom-udare-po-britanskoj-baze-akrotiri-na-kipre.html",
+"published_at": "2027-01-02T06:07:28Z",
+"quote": "С этого аэродрома поднимались в воздух самолёты ВВС США для ударов по Ирану"
+},
+{
+"url": "https://t.me/milinfolive/185898",
+"published_at": "2027-01-02T05:59:06Z",
+"quote": "Кадры уничтожения 4 пусковых установок баллистических ракет Ирана ударами ВВС США."
+},
+{
+"url": "https://topwar.ru/296194-verojatno-zrk-arman-iran-zajavil-chto-sbil-samolet-vvs-ssha-novejshej-sistemoj-pvo.html",
+"published_at": "2027-01-02T04:38:14Z",
+"quote": "Вероятно, ЗРК Arman: Иран заявил, что сбил самолёт ВВС США новейшей системой ПВО"
+},
+{
+"url": "https://warfiles.ru/274977-v-seti-pojavilos-video-predpolagaemogo-udara-iranskogo-drona-po-e-3-vvs-ssha.html",
+"published_at": "2027-01-01T17:04:57Z",
+"quote": "В Сети появилось видео предполагаемого удара иранского дрона по E-3 ВВС США"
+},
+{
+"url": "https://t.me/rybar/85705",
+"published_at": "2026-12-29T09:12:00Z",
+"quote": "📝32 бомбы на кубинский сарай📝 иранские уроки для США прошли даром Глядя на спутниковые снимки последствий ударов ВВС США по портовой инфраструктуре Гаваны, сразу возникает ощущение, что 32 бомбы израсходовали просто, чтобы израсходовать."
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_2a880ee5da38f938",
 "from": "ent_78f1ace85264a541",
 "to": "ent_f4de600127d3237b",
@@ -2917,6 +2957,46 @@
 "score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_acc1e2cfa0bda4bc",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_b677547c4bb180c5",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 13,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/20271260-3KgnS.html",
+"published_at": "2027-01-02T03:00:44Z",
+"quote": "Пентагон подтвердил применение «Матери всех бомб» против Ирана"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28471661",
+"published_at": "2027-01-02T02:32:19Z",
+"quote": "Пентагон подтвердил применение против Ирана сверхмощной \"матери всех бомб\""
+},
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/28/8069746",
+"published_at": "2026-12-28T13:05:00Z",
+"quote": "He said that no information about additional restrictions imposed by the Pentagon, the US government or SpaceX has been confirmed."
+},
+{
+"url": "https://pravda.com.ua/eng/news/2026/12/27/8069637",
+"published_at": "2026-12-27T16:45:00Z",
+"quote": "Details: Beskrestnov said that information about additional restrictions from the Pentagon, the US government or SpaceX was not confirmed."
+},
+{
+"url": "https://eadaily.com/ru/news/2026/12/27/spacex-ni-pri-chem-starshield-zamedlyaet-rossiyskaya-reb-sovetnik-zelenskogo",
+"published_at": "2026-12-27T16:27:00Z",
+"quote": "«Информация о дополнительных ограничениях по Starshield со стороны Пентагона, правительства США или SpaceX не подтвердилась."
+}
+],
+"sentiment": {
+"score_pm1": 0.1,
+"score_pm2": 0,
+"label": "нейтральный"
 }
 },
 {
@@ -3560,46 +3640,6 @@
 }
 },
 {
-"id": "rel_acc1e2cfa0bda4bc",
-"from": "ent_b0bba4c8f275ffd0",
-"to": "ent_b677547c4bb180c5",
-"type": "подтверждение",
-"event_date": null,
-"evidence_count": 11,
-"evidence": [
-{
-"url": "https://pravda.com.ua/eng/news/2026/12/28/8069746",
-"published_at": "2026-12-28T13:05:00Z",
-"quote": "He said that no information about additional restrictions imposed by the Pentagon, the US government or SpaceX has been confirmed."
-},
-{
-"url": "https://pravda.com.ua/eng/news/2026/12/27/8069637",
-"published_at": "2026-12-27T16:45:00Z",
-"quote": "Details: Beskrestnov said that information about additional restrictions from the Pentagon, the US government or SpaceX was not confirmed."
-},
-{
-"url": "https://eadaily.com/ru/news/2026/12/27/spacex-ni-pri-chem-starshield-zamedlyaet-rossiyskaya-reb-sovetnik-zelenskogo",
-"published_at": "2026-12-27T16:27:00Z",
-"quote": "«Информация о дополнительных ограничениях по Starshield со стороны Пентагона, правительства США или SpaceX не подтвердилась."
-},
-{
-"url": "https://c4isrnet.com/battlefield-tech/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race",
-"published_at": "2026-12-22T13:42:24Z",
-"quote": "The Pentagon confirmed China’s test in a statement to Reuters, saying: “In late October, China tested a space-based missile defense system by launching a missile from an orbital platform."
-},
-{
-"url": "https://militarytimes.com/industry/techwatch/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race",
-"published_at": "2026-12-22T13:42:24Z",
-"quote": "The Pentagon confirmed China’s test in a statement to Reuters, saying: “In late October, China tested a space-based missile defense system by launching a missile from an orbital platform."
-}
-],
-"sentiment": {
-"score_pm1": 0.1,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_71810bfb904f7bed",
 "from": "ent_72167ac7999f6b9e",
 "to": "ent_59965f590d8fcc04",
@@ -3677,6 +3717,46 @@
 "score_pm1": 0.2,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_9b2060d92dc9ada7",
+"from": "ent_ff878af017a8077e",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": null,
+"evidence_count": 11,
+"evidence": [
+{
+"url": "https://t.me/milinfolive/185845",
+"published_at": "2027-01-01T17:07:18Z",
+"quote": "Удар \"Ланцета\" по F-16 ВС Украины (или его макету) на одном из украинских аэродромов, архивные кадры."
+},
+{
+"url": "https://t.me/milinfolive/185811",
+"published_at": "2027-01-01T09:18:02Z",
+"quote": "Удар \"Ланцета\" по F-16 ВС Украины (или его макету) на одном из украинских аэродромов, архивные кадры."
+},
+{
+"url": "https://militarnyi.com/uk/news/na-ukrayinskomu-f-16-pomityly-poznachku-pro-zbyttia-rosiyskoho-su-35",
+"published_at": "2026-12-30T13:28:14Z",
+"quote": "На українському F-16 помітили позначку про збиття російського Су-35"
+},
+{
+"url": "https://defence24.com/armed-forces/f-16s-destroy-russian-drones-over-ukraine-pilot-reveals-statistics",
+"published_at": "2026-12-22T13:00:00Z",
+"quote": "F-16s destroy Russian drones over Ukraine."
+},
+{
+"url": "https://foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+"published_at": "2026-12-19T17:54:06Z",
+"quote": "com/world/drone-strikes-apartment-building-nato-member-romania-russia-attacks-neighboring-ukraine\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>DRONE STRIKES APARTMENT BUILDING IN NATO MEMBER ROMANIA AS RUSSIA ATTACKS NEIGHBORING UKRAI"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -3960,46 +4040,6 @@
 }
 },
 {
-"id": "rel_9b2060d92dc9ada7",
-"from": "ent_ff878af017a8077e",
-"to": "ent_76aae9f116d88191",
-"type": "применение",
-"event_date": null,
-"evidence_count": 10,
-"evidence": [
-{
-"url": "https://t.me/milinfolive/185811",
-"published_at": "2027-01-01T09:18:02Z",
-"quote": "Удар \"Ланцета\" по F-16 ВС Украины (или его макету) на одном из украинских аэродромов, архивные кадры."
-},
-{
-"url": "https://militarnyi.com/uk/news/na-ukrayinskomu-f-16-pomityly-poznachku-pro-zbyttia-rosiyskoho-su-35",
-"published_at": "2026-12-30T13:28:14Z",
-"quote": "На українському F-16 помітили позначку про збиття російського Су-35"
-},
-{
-"url": "https://defence24.com/armed-forces/f-16s-destroy-russian-drones-over-ukraine-pilot-reveals-statistics",
-"published_at": "2026-12-22T13:00:00Z",
-"quote": "F-16s destroy Russian drones over Ukraine."
-},
-{
-"url": "https://foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
-"published_at": "2026-12-19T17:54:06Z",
-"quote": "com/world/drone-strikes-apartment-building-nato-member-romania-russia-attacks-neighboring-ukraine\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>DRONE STRIKES APARTMENT BUILDING IN NATO MEMBER ROMANIA AS RUSSIA ATTACKS NEIGHBORING UKRAI"
-},
-{
-"url": "https://militarnyi.com/uk/news/rumunskyy-vynyshchuvach-f-16-zbyv-dron-nad-chornym-morem",
-"published_at": "2026-12-19T16:11:52Z",
-"quote": "Румунський винищувач F-16 збив дрон над Чорним морем СВІТ 18:11, 19 грудня 2026 Поділитися Винищувач F-16 Міністерство оборони Румунії ВЛАДИСЛАВ ХОМЕНКО Редактор та автор коротких відеороликів Мілітарного Згадки в матеріалі Румунія Україна "
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_ae9a06d1b10cb52b",
 "from": "ent_e66a2be7fe38d473",
 "to": "ent_e5f190ccc39e3fdd",
@@ -4115,46 +4155,6 @@
 ],
 "sentiment": {
 "score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_ac61adfc42482edf",
-"from": "ent_7902a5283b8ea891",
-"to": "ent_42945ce6b8f796c3",
-"type": "применение",
-"event_date": null,
-"evidence_count": 10,
-"evidence": [
-{
-"url": "https://t.me/rybar/85705",
-"published_at": "2026-12-29T09:12:00Z",
-"quote": "📝32 бомбы на кубинский сарай📝 иранские уроки для США прошли даром Глядя на спутниковые снимки последствий ударов ВВС США по портовой инфраструктуре Гаваны, сразу возникает ощущение, что 32 бомбы израсходовали просто, чтобы израсходовать."
-},
-{
-"url": "https://warfiles.ru/274868-poka-ssha-vyjasnjali-unichtozhena-li-raketnaja-baza-irancy-vnov-pustili-ee-v-d.html",
-"published_at": "2026-12-28T08:15:15Z",
-"quote": "Пока в ВВС США выясняли, удалось ли уничтожить одну из иранских ракетных баз, иранцы успели расчистить завалы и вновь пустить её в дело."
-},
-{
-"url": "https://en.abna24.com/news/1906583/US-Air-Force-could-need-up-to-10-years-to-replenish-weapons-used",
-"published_at": "2026-12-28T04:39:14Z",
-"quote": "US Air Force could need up to 10 years to replenish weapons used in Iran war"
-},
-{
-"url": "https://en.abna24.com/news/1906569/US-Air-Force-may-need-up-to-10-years-to-replenish-munitions-used",
-"published_at": "2026-12-28T04:06:58Z",
-"quote": "US Air Force may need up to 10 years to replenish munitions used in Iran war, report says"
-},
-{
-"url": "https://t.me/rybar/85621",
-"published_at": "2026-12-26T12:22:01Z",
-"quote": "📝В поисках «Гераней»📝 Дальнобойные БЛА как фактор сдерживания На фоне активизации ВМС и ВВС США у берегов Кубы в американской прессе ожидаемо появились инсайды о якобы наличии у кубинцев российских и иранских дальнобойных ударных дронов."
-}
-],
-"sentiment": {
-"score_pm1": -0.2,
 "score_pm2": -1,
 "label": "умеренно негативный"
 }
@@ -10200,6 +10200,46 @@
 }
 },
 {
+"id": "rel_f6e7ca9c661f2cdf",
+"from": "ent_0dd93c1cbb5c85fa",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 5,
+"evidence": [
+{
+"url": "https://rg.ru/2027/01/02/ksir-zaiavil-ob-unichtozhenii-treh-amerikanskih-sistem-pro-thaad.html",
+"published_at": "2027-01-02T05:43:04Z",
+"quote": "КСИР заявил об уничтожении трех американских систем ПРО THAAD"
+},
+{
+"url": "https://warfiles.ru/274989-ksir-zajavil-ob-unichtozhenii-treh-amerikanskih-kompleksov-pro-thaad.html",
+"published_at": "2027-01-02T05:34:00Z",
+"quote": "КСИР заявил об уничтожении трёх американских комплексов ПРО THAAD"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28471849",
+"published_at": "2027-01-02T04:58:30Z",
+"quote": "КСИР заявил об уничтожении трех систем противоракетной обороны США THAAD"
+},
+{
+"url": "https://t.me/uav_tech/35370",
+"published_at": "2026-03-04T06:58:00Z",
+"quote": "🚨🔥 КСИР заявляет об уничтожении второй американской системы ПРО THAAD на Ближнем Востоке"
+},
+{
+"url": "https://t.me/uav_tech/35345",
+"published_at": "2026-03-03T15:25:45Z",
+"quote": "Вторая американская противоракетная система THAAD в регионе Западной Азии была поражена точными ракетами ВВС и Ракетных войск КСИР и выведена из боевого режима."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_2e6faea1d9ffa812",
 "from": "ent_469aac1a6973d563",
 "to": "ent_8b12f5f9da21e937",
@@ -15922,6 +15962,41 @@
 "score_pm1": 0.4,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_0eff31f9547b160e",
+"from": "ent_15f8eb5484169610",
+"to": "ent_42945ce6b8f796c3",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 4,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/202712357-8veWX.html",
+"published_at": "2027-01-02T00:57:02Z",
+"quote": "Американский президент Дональд Трамп подтвердил нанесение массированного комбинированного удара по Ирану."
+},
+{
+"url": "https://tvzvezda.ru/news/202712331-pbksp.html",
+"published_at": "2027-01-02T00:31:49Z",
+"quote": "Ранее американский президент Дональд Трамп подтвердил нанесение массированного комбинированного удара по Ирану."
+},
+{
+"url": "https://tvzvezda.ru/news/202712243-JJr6R.html",
+"published_at": "2027-01-01T23:43:53Z",
+"quote": "Американский президент Дональд Трамп также подтвердил нанесение массированного удара по Ирану ."
+},
+{
+"url": "https://rg.ru/2027/01/02/tramp-zaiavil-o-samoj-krupnoj-v-istorii-operacii-protiv-irana.html",
+"published_at": "2027-01-01T23:40:04Z",
+"quote": "Американский президент Дональд Трамп подтвердил, что США начали новую военную операцию против Ирана ."
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -24175,6 +24250,66 @@
 }
 },
 {
+"id": "rel_e66b818283163081",
+"from": "ent_df2bc2e91d0ccd55",
+"to": "ent_42945ce6b8f796c3",
+"type": "применение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf",
+"published_at": "2027-01-02T04:26:23Z",
+"quote": "forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the…"
+},
+{
+"url": "https://rg.ru/2027/01/02/axios-ssha-sbrosili-na-iran-sverhmoshchnuiu-mat-vseh-bomb.html",
+"published_at": "2027-01-02T01:45:04Z",
+"quote": "США во время удара по Ирану в ночь на субботу применили сверхмощную фугасную авиационную бомбу GBU-43/B (Massive Ordnance Air Blast Bomb - MOAB), которую называют также \"матерью всех бомб\"."
+},
+{
+"url": "https://airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict",
+"published_at": "2027-01-02T01:27:02Z",
+"quote": "forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the…"
+}
+],
+"sentiment": {
+"score_pm1": -0.1,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_30b61176e9a4a856",
+"from": "ent_df2bc2e91d0ccd55",
+"to": "ent_b677547c4bb180c5",
+"type": "применение",
+"event_date": null,
+"evidence_count": 3,
+"evidence": [
+{
+"url": "https://t.me/SOF_news24/3164",
+"published_at": "2027-01-02T06:07:39Z",
+"quote": "– В течение первого часа операции ВС США применили по объекту КСИР в Персидском заливе фугасную авиационную бомбу большой мощности GBU-43/B (MOAB)."
+},
+{
+"url": "https://twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf",
+"published_at": "2027-01-02T04:26:23Z",
+"quote": "Reports came not long after the air strikes began that the United States used one of its rarest and most specialized munitions during the aerial onslaught: the GBU-43/B Massive Ordnance Air Blast (MOAB), also known as the Mother of All Bomb"
+},
+{
+"url": "https://rg.ru/2027/01/02/axios-ssha-sbrosili-na-iran-sverhmoshchnuiu-mat-vseh-bomb.html",
+"published_at": "2027-01-02T01:45:04Z",
+"quote": "США во время удара по Ирану в ночь на субботу применили сверхмощную фугасную авиационную бомбу GBU-43/B (Massive Ordnance Air Blast Bomb - MOAB), которую называют также \"матерью всех бомб\"."
+}
+],
+"sentiment": {
+"score_pm1": -0.2,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_90764f505d1b282e",
 "from": "ent_625d6ffaa03583cc",
 "to": "ent_28fea1c77915c37a",
@@ -25750,6 +25885,31 @@
 }
 },
 {
+"id": "rel_62cc856a3a5f54a0",
+"from": "ent_cd3c86a3a1af0b40",
+"to": "ent_f0b2f8109fce6ff2",
+"type": "поставка",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://t.me/sbbytoday_by/207165",
+"published_at": "2027-01-01T19:50:06Z",
+"quote": "Финляндия получила доступ к общим данным НАТО о воздушной обстановке, которые собирают радары, датчики, спутники и самолет радиолокационного дозора AWACS."
+},
+{
+"url": "https://t.me/uav_tech/36593",
+"published_at": "2026-07-02T19:58:49Z",
+"quote": "Не хочу даже подозревать, что стратегический план по противодействию расширению НАТО мог привести к вступлению в альянс Швеции и Финляндии и появлению натовских баз на ближних подступах к Санкт-Петербургу, не хочу даже об этом думать, но на"
+}
+],
+"sentiment": {
+"score_pm1": 0.4,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
 "id": "rel_b1778ce16eaf989e",
 "from": "ent_7bc34647511f8698",
 "to": "ent_702cd694780d897f",
@@ -26600,31 +26760,6 @@
 }
 },
 {
-"id": "rel_f6e7ca9c661f2cdf",
-"from": "ent_0dd93c1cbb5c85fa",
-"to": "ent_b677547c4bb180c5",
-"type": "применение",
-"event_date": null,
-"evidence_count": 2,
-"evidence": [
-{
-"url": "https://t.me/uav_tech/35370",
-"published_at": "2026-03-04T06:58:00Z",
-"quote": "🚨🔥 КСИР заявляет об уничтожении второй американской системы ПРО THAAD на Ближнем Востоке"
-},
-{
-"url": "https://t.me/uav_tech/35345",
-"published_at": "2026-03-03T15:25:45Z",
-"quote": "Вторая американская противоракетная система THAAD в регионе Западной Азии была поражена точными ракетами ВВС и Ракетных войск КСИР и выведена из боевого режима."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_5e30497d796036f2",
 "from": "ent_7902a5283b8ea891",
 "to": "ent_16ae998a15fd862f",
@@ -26647,6 +26782,31 @@
 "score_pm1": -0.6,
 "score_pm2": -2,
 "label": "резко негативный"
+}
+},
+{
+"id": "rel_9a2e6e05a116cc62",
+"from": "ent_0dd93c1cbb5c85fa",
+"to": "ent_90ac71ee611cbc4c",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://rg.ru/2027/01/02/ksir-zaiavil-ob-unichtozhenii-treh-amerikanskih-sistem-pro-thaad.html",
+"published_at": "2027-01-02T05:43:04Z",
+"quote": "Корпус стражей исламской революции заявил об уничтожении трех американских систем противоракетной обороны THAAD на территории ОАЭ, Саудовской Аравии и Иордании."
+},
+{
+"url": "https://t.me/uav_tech/35289",
+"published_at": "2026-03-02T07:08:12Z",
+"quote": "Иранские тг-каналы пишут, что Иран полностью уничтожил израильский сверхсовременный радар «THAAD» системы противоракетной обороны в ОАЭ."
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -35475,6 +35635,31 @@
 }
 },
 {
+"id": "rel_b7ada1273441b936",
+"from": "ent_15f8eb5484169610",
+"to": "ent_b677547c4bb180c5",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://rg.ru/2027/01/02/tramp-zaiavil-o-samoj-krupnoj-v-istorii-operacii-protiv-irana.html",
+"published_at": "2027-01-01T23:40:04Z",
+"quote": "Американский президент Дональд Трамп подтвердил, что США начали новую военную операцию против Ирана ."
+},
+{
+"url": "https://cyprus-mail.com/2026/12/15/turkish-analyst-casts-doubt-on-us-turkey-deal-over-s-400s-and-f-35s",
+"published_at": "2026-12-15T11:36:59Z",
+"quote": "Turkish journalist Murat Yetkin has expressed reservations over whether Turkey and the United States have reached an agreement on the Russian-made S-400 air defence systems and F-35 fighter jets, pointing to contradictions in statements by "
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
 "id": "rel_64202e02605119e2",
 "from": "ent_868a15ba4aeb446a",
 "to": "ent_b677547c4bb180c5",
@@ -40800,6 +40985,31 @@
 }
 },
 {
+"id": "rel_af9e85fb84f335cc",
+"from": "ent_59965f590d8fcc04",
+"to": "ent_a22db82c40874406",
+"type": "применение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://focus.ua/voennye-novosti/780134-usatyy-shahed-rossiyskie-bespilotniki-stali-eshche-opasnee",
+"published_at": "2027-01-01T21:05:51Z",
+"quote": "Сбрасывал бомбы на Запорожье: появилось спутниковое фото уничтоженного российского самолета Су-34"
+},
+{
+"url": "https://focus.ua/voennye-novosti/780056-samolet-su-34-na-aerodrome-hanska-unichtozhen-bombardirovshchik-foto",
+"published_at": "2026-12-31T13:19:38Z",
+"quote": "Сбрасывал бомбы на Запорожье: появилось спутниковое фото уничтоженного российского самолета Су-34"
+}
+],
+"sentiment": {
+"score_pm1": -0.3,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
 "id": "rel_b3f2f246f5ec163c",
 "from": "ent_c4d02534cbe847ba",
 "to": "ent_28fea1c77915c37a",
@@ -40872,6 +41082,56 @@
 "score_pm1": 0.3,
 "score_pm2": 1,
 "label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_ac265912bb802965",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_42945ce6b8f796c3",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/20271260-3KgnS.html",
+"published_at": "2027-01-02T03:00:44Z",
+"quote": "Пентагон подтвердил применение «Матери всех бомб» против Ирана"
+},
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28471661",
+"published_at": "2027-01-02T02:32:19Z",
+"quote": "Пентагон подтвердил применение против Ирана сверхмощной \"матери всех бомб\""
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_39748d7a4722933b",
+"from": "ent_edbf2dd87eedfe9e",
+"to": "ent_8a0e8b664bab9fe5",
+"type": "должность",
+"event_date": null,
+"evidence_count": 2,
+"evidence": [
+{
+"url": "https://defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
+"published_at": "2027-01-02T01:05:47Z",
+"quote": "Ebrahim Azizi, head of the Iranian parliament’s national security committee, said all U.S.-Israeli “tangible and intangible assets” were now targets, in response to the renewed strikes."
+},
+{
+"url": "https://militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
+"published_at": "2027-01-02T01:05:47Z",
+"quote": "Ebrahim Azizi, head of the Iranian parliament’s national security committee, said all U.S.-Israeli “tangible and intangible assets” were now targets, in response to the renewed strikes."
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
 }
 },
 {
@@ -47575,26 +47835,6 @@
 }
 },
 {
-"id": "rel_62cc856a3a5f54a0",
-"from": "ent_cd3c86a3a1af0b40",
-"to": "ent_f0b2f8109fce6ff2",
-"type": "поставка",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://t.me/uav_tech/36593",
-"published_at": "2026-07-02T19:58:49Z",
-"quote": "Не хочу даже подозревать, что стратегический план по противодействию расширению НАТО мог привести к вступлению в альянс Швеции и Финляндии и появлению натовских баз на ближних подступах к Санкт-Петербургу, не хочу даже об этом думать, но на"
-}
-],
-"sentiment": {
-"score_pm1": 0.5,
-"score_pm2": 1,
-"label": "умеренно позитивный"
-}
-},
-{
 "id": "rel_98d0e63003e20683",
 "from": "ent_cd3c86a3a1af0b40",
 "to": "ent_f21e3f20f2f1139f",
@@ -50358,26 +50598,6 @@
 "id": "rel_ce3bd090aef2384a",
 "from": "ent_0dd93c1cbb5c85fa",
 "to": "ent_42945ce6b8f796c3",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://t.me/uav_tech/35289",
-"published_at": "2026-03-02T07:08:12Z",
-"quote": "Иранские тг-каналы пишут, что Иран полностью уничтожил израильский сверхсовременный радар «THAAD» системы противоракетной обороны в ОАЭ."
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
-"id": "rel_9a2e6e05a116cc62",
-"from": "ent_0dd93c1cbb5c85fa",
-"to": "ent_90ac71ee611cbc4c",
 "type": "применение",
 "event_date": null,
 "evidence_count": 1,
@@ -89975,26 +90195,6 @@
 }
 },
 {
-"id": "rel_b7ada1273441b936",
-"from": "ent_15f8eb5484169610",
-"to": "ent_b677547c4bb180c5",
-"type": "подтверждение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://cyprus-mail.com/2026/12/15/turkish-analyst-casts-doubt-on-us-turkey-deal-over-s-400s-and-f-35s",
-"published_at": "2026-12-15T11:36:59Z",
-"quote": "Turkish journalist Murat Yetkin has expressed reservations over whether Turkey and the United States have reached an agreement on the Russian-made S-400 air defence systems and F-35 fighter jets, pointing to contradictions in statements by "
-}
-],
-"sentiment": {
-"score_pm1": 0.0,
-"score_pm2": 0,
-"label": "нейтральный"
-}
-},
-{
 "id": "rel_ef295e0927436f4d",
 "from": "ent_76aae9f116d88191",
 "to": "ent_3fbad649a9f64883",
@@ -120155,26 +120355,6 @@
 }
 },
 {
-"id": "rel_af9e85fb84f335cc",
-"from": "ent_59965f590d8fcc04",
-"to": "ent_a22db82c40874406",
-"type": "применение",
-"event_date": null,
-"evidence_count": 1,
-"evidence": [
-{
-"url": "https://focus.ua/voennye-novosti/780056-samolet-su-34-na-aerodrome-hanska-unichtozhen-bombardirovshchik-foto",
-"published_at": "2026-12-31T13:19:38Z",
-"quote": "Сбрасывал бомбы на Запорожье: появилось спутниковое фото уничтоженного российского самолета Су-34"
-}
-],
-"sentiment": {
-"score_pm1": -0.3,
-"score_pm2": -1,
-"label": "умеренно негативный"
-}
-},
-{
 "id": "rel_73fb49e3fa609ece",
 "from": "ent_24280e4791faf3e6",
 "to": "ent_9e1d3676eef9e045",
@@ -120986,6 +121166,166 @@
 "url": "https://tvzvezda.ru/news/202711102-8Vfuh.html",
 "published_at": "2027-01-01T07:40:59Z",
 "quote": "В публикации в американский лидер подчеркнул, что раньше документ принят при 34-м президенте США Дуайте Дэвиде Эйзенхауэре, который занимал пост главы Белого дома с 20 января 1953 по 20 января 1961 годов."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_e87ce849529ded2b",
+"from": "ent_7902a5283b8ea891",
+"to": "ent_801f9ef8848ff36b",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://zona-militar.com/2027/01/01/por-us293-millones-la-fuerza-aerea-de-ee-uu-encargo-seis-nuevos-helicopteros-csar-hh-60w-jolly-green-ii",
+"published_at": "2027-01-01T17:00:00Z",
+"quote": "La Fuerza Aérea de Estados Unidos (USAF) avanzará en la ampliación de su flota de helicópteros de búsqueda y rescate en combate (CSAR) HH-60W Jolly Green II, luego de que el Departamento de Defensa confirmara una nueva modificación contract"
+}
+],
+"sentiment": {
+"score_pm1": 0.3,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_085076aad17e5f57",
+"from": "ent_e66a2be7fe38d473",
+"to": "ent_28fea1c77915c37a",
+"type": "применение",
+"event_date": "2027-01-01",
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://focus.ua/voennye-novosti/780134-usatyy-shahed-rossiyskie-bespilotniki-stali-eshche-opasnee",
+"published_at": "2027-01-01T21:05:51Z",
+"quote": "ВОЕННЫЙ ФОКУС РОССИЙСКО-УКРАИНСКАЯ ВОЙНА УДАРЫ ВС РФ ПО ЭНЕРГООБЪЕКТАМ УКРАИНЫ В 2027 году Россия может изменить цели ударов по энергетике: \"Флеш\" назвал новую угрозу Алексей Руденко 01."
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_db3822dc0d02c3d9",
+"from": "ent_e66a2be7fe38d473",
+"to": "ent_76aae9f116d88191",
+"type": "применение",
+"event_date": "2027-01-01",
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://focus.ua/voennye-novosti/780134-usatyy-shahed-rossiyskie-bespilotniki-stali-eshche-opasnee",
+"published_at": "2027-01-01T21:05:51Z",
+"quote": "ВОЕННЫЙ ФОКУС РОССИЙСКО-УКРАИНСКАЯ ВОЙНА УДАРЫ ВС РФ ПО ЭНЕРГООБЪЕКТАМ УКРАИНЫ В 2027 году Россия может изменить цели ударов по энергетике: \"Флеш\" назвал новую угрозу Алексей Руденко 01."
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_bd57a8b62320e867",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_422593a4ae9bc429",
+"type": "применение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tass.ru/mezhdunarodnaya-panorama/28471373",
+"published_at": "2027-01-01T23:21:36Z",
+"quote": "Пентагон отказался комментировать данные об ударе США и Израиля по Ирану"
+}
+],
+"sentiment": {
+"score_pm1": -0.5,
+"score_pm2": -1,
+"label": "умеренно негативный"
+}
+},
+{
+"id": "rel_3eabe07501b934dd",
+"from": "ent_b0bba4c8f275ffd0",
+"to": "ent_df2bc2e91d0ccd55",
+"type": "подтверждение",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://tvzvezda.ru/news/20271260-3KgnS.html",
+"published_at": "2027-01-02T03:00:44Z",
+"quote": "Пентагон официально подтвердил применение против Ирана сверхмощной фугасной авиабомбы GBU-43, получившей неофициальное название «Мать всех бомб»."
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_6e27d8e86c0b1a46",
+"from": "ent_c1985f8fc8f0a144",
+"to": "ent_dde97a0cec90c7af",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://pravda.com.ua/eng/news/2027/01/02/8070409",
+"published_at": "2027-01-02T02:08:00Z",
+"quote": "Source: Vitalii Karabanov, Head of Balakliia City Military Administration, on Telegram"
+}
+],
+"sentiment": {
+"score_pm1": 0.0,
+"score_pm2": 0,
+"label": "нейтральный"
+}
+},
+{
+"id": "rel_3d5ceb6bf7644ba5",
+"from": "ent_ccb63e35dab8a8a3",
+"to": "ent_2818d12c143d37bd",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://e-cis.info/news/569/140991",
+"published_at": "2027-01-02T00:00:00Z",
+"quote": "rbc.ru Заместитель президента — председателя правления компании «Ростелеком» Валерий Ермаков — о том, как меняется оценка эффективности внедрения цифровых решений в компаниях разных масштабов и отраслей Отрасль информационно-коммуникационны"
+}
+],
+"sentiment": {
+"score_pm1": 0.5,
+"score_pm2": 1,
+"label": "умеренно позитивный"
+}
+},
+{
+"id": "rel_7fd59c19e64a7165",
+"from": "ent_31c221c3d7b8e4d4",
+"to": "ent_5cfaf8d8043ccfb5",
+"type": "должность",
+"event_date": null,
+"evidence_count": 1,
+"evidence": [
+{
+"url": "https://focus.ua/voennye-novosti/780131-zaporozhskiy-front-rossiya-perebrasyvaet-pehotu-i-bronetehniku",
+"published_at": "2027-01-01T20:23:07Z",
+"quote": "Соответствующие кадры обнародовал руководитель общественной организации \"Центр изучения оккупации\" Петр Андрющенко."
 }
 ],
 "sentiment": {
